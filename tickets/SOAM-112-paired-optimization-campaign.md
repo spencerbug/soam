@@ -151,3 +151,26 @@ SOAM-115/116 are now active for implementation, with no fitting release yet.
 Thirty new fits are reserved across the final pair (15 charged each), leaving one
 unreserved slot and all20 verification fits. Root and source contracts precede
 new exposure. The judge has withdrawn from design and implementation.
+
+### Final-round execution checkpoint
+
+R2 source fingerprint `d45fe8ce40d51fcff2118088dee645360927888717ac8fc6d0780cb36befb7b8`
+is identical in both worktrees, generated from A `7c31efe4cd607567074a723ff5facfe963aeedd7`
+and B `680a82bbb42b9e5cbcc41aa74f17410b5a3bbb8b`. All19 R1 scientific files remain
+unchanged. Eight new no-fit checks pass. Both50-update fixtures pass; conservative
+remaining projections A225.09CPU/226.75wall/120,015,864B and B161.57CPU/162.11wall/
+92,967,280B pass the450CPU/900wall/150MiB preflight. Physical archive hard cap200MiB
+per track allows retained integration copies within the campaign cap.
+
+[Fixture release](../reports/gcap-opt-campaign/release-r2-fixtures.json) and
+[screen release](../reports/gcap-opt-campaign/release-r2-screen.json) bind protocol,
+source and resource identity. The coordinator launched both scientific CPU jobs,
+A15 remaining fits plus2 BANK evaluations and B13 remaining fits, <=600CPU/1200wall
+seconds/1GiB process tree each. R2 fixtures add2 fitting attempts, taking completed
+pre-screen use to151. Scheduled final use179/200. Raw active/completed trial status
+is authoritative in each sibling `reports/gcap-opt-r2-*/archive/ledger.json`;
+outer PIDs/status and process-tree samples are in the coordinator `R2-*-screen-job.json`.
+Never launch replacements before reconciling those files and active processes.
+No retries or changes to source, criteria or exposure are authorized. After both
+complete, researchers lock reports, then the same judge adjudicates both together.
+No third round is permitted. Qwen/GPU remain disabled.

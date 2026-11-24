@@ -1,0 +1,40 @@
+{
+  "phase": "R2 fixture release",
+  "utc": "2026-11-24T23:22:42Z",
+  "common_protocol_sha256": "d6af1572529234e805a5ee8100a15c5f81f0e87c05aeff65ea6e460f05bf6bec",
+  "source_fingerprint": "d45fe8ce40d51fcff2118088dee645360927888717ac8fc6d0780cb36befb7b8",
+  "prerequisites": {
+    "independent_proposals_and_critique": true,
+    "code_review": "Coordinator reviewed gradient decomposition/veto, complete new runner, block sampler, aligned evaluator and tests. All19 R1 scientific source files unchanged in both trees.",
+    "no_fit_tests": "Eight combined new invariants passed; A .80CPU/.87wall, B earlier sampler .13CPU/.15wall. No model fitting.",
+    "numerical_rotation_floor": "Accepted proposal requires relative L2 change >1e-12 in addition to both strict positive gradient dots; trace strengths still require interpretation.",
+    "resource_projection": "Fixture only; science requires passing measured450CPU/900wall/150MiB projection per track.",
+    "no_qwen_or_gpu": true
+  },
+  "reservations": [
+    {
+      "id": "R2-A-fixture",
+      "source_commit": "7c31efe4cd607567074a723ff5facfe963aeedd7",
+      "root": 24112493,
+      "fits": 1,
+      "updates": 50,
+      "cpu_seconds": 120,
+      "wall_seconds": 240,
+      "process_tree_bytes": 1073741824,
+      "archive_hard_bytes": 209715200,
+      "output": "/Users/spencerneilan/workspace/soam-gcap-opt-a/reports/gcap-opt-r2-a/archive"
+    },
+    {
+      "id": "R2-B-fixture",
+      "source_commit": "680a82bbb42b9e5cbcc41aa74f17410b5a3bbb8b",
+      "root": 24112494,
+      "fits": 1,
+      "updates": 50,
+      "cpu_seconds": 120,
+      "wall_seconds": 240,
+      "process_tree_bytes": 1073741824,
+      "archive_hard_bytes": 209715200,
+      "output": "/Users/spencerneilan/workspace/soam-gcap-opt-b/reports/gcap-opt-r2-b/archive"
+    }
+  ]
+}

@@ -99,7 +99,7 @@
   "round_one_archive_bytes": 48830247,
   "baseline_temporary_artifact_bytes": 10381797,
   "baseline_temporary_artifact_path": "/private/var/folders/y0/61j6myds59q05htwh6d5b9640000gn/T/pytest-of-spencerneilan/pytest-69",
-  "phase": "Final pair selected prospectively; implementation/no-fit checks only, no R2 exposure.",
+  "phase": "Final-round scientific jobs running concurrently after passing fixtures; sources frozen, no duplicate launch.",
   "other_checks": {
     "A_no_fit_tests": {
       "cpu_seconds": 0.73,
@@ -165,7 +165,46 @@
       24112493,
       24112494
     ],
-    "source_gate": "pending",
-    "scientific_release": false
-  }
+    "source_gate": "passed",
+    "scientific_release": true,
+    "source_fingerprint": "d45fe8ce40d51fcff2118088dee645360927888717ac8fc6d0780cb36befb7b8"
+  },
+  "round_two_preflight_checks": {
+    "B_sampler_no_fit": {
+      "fits": 0,
+      "cpu_seconds": 0.13,
+      "wall_seconds": 0.15,
+      "peak_rss_bytes": 50479104,
+      "commit": "92fbaa646def56d7e13a2ebd92402b16f83412e9"
+    },
+    "combined_eight_no_fit": {
+      "cpu_seconds": 0.8,
+      "wall_seconds": 0.87,
+      "peak_rss_bytes": 229081088,
+      "fits": 0
+    }
+  },
+  "current_round_two_design": {
+    "A": "Gradient projection with pre-Adam alignment veto, explicit prioritization and error-exchange alternatives",
+    "B": "Same multiset per50-update block; target-balanced minibatch order",
+    "independent_proposals": [
+      "b6f1767",
+      "195e6d5"
+    ],
+    "critique": [
+      "92b9dae",
+      "ae4c185"
+    ],
+    "common_contract_commit": "26709f3",
+    "judge_role": "Public between-round brief only; withdrawn until both locked reports",
+    "fits_started": 0
+  },
+  "round_two_fixture_fits": 2,
+  "total_fit_attempts_before_r2_screen": 151,
+  "r2_status_authority": [
+    "R2-A-screen-job.json",
+    "R2-B-screen-job.json",
+    "../gcap-opt-r2-a/archive/ledger.json",
+    "../gcap-opt-r2-b/archive/ledger.json"
+  ]
 }

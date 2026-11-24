@@ -1,0 +1,64 @@
+{
+  "phase": "R2 scientific screen release",
+  "utc": "2026-11-24T23:24:02Z",
+  "common_protocol_sha256": "d6af1572529234e805a5ee8100a15c5f81f0e87c05aeff65ea6e460f05bf6bec",
+  "source_fingerprint": "d45fe8ce40d51fcff2118088dee645360927888717ac8fc6d0780cb36befb7b8",
+  "prerequisites": {
+    "independent_proposals_and_critique": true,
+    "code_review": "Coordinator reviewed gradient decomposition/veto, complete new runner, block sampler, aligned evaluator and tests. All19 R1 scientific source files unchanged in both trees.",
+    "no_fit_tests": "Eight combined new invariants passed; A .80CPU/.87wall, B earlier sampler .13CPU/.15wall. No model fitting.",
+    "numerical_rotation_floor": "Accepted proposal requires relative L2 change >1e-12 in addition to both strict positive gradient dots; trace strengths still require interpretation.",
+    "resource_projection": "Both measured preflights pass the exact450CPU/900wall/150MiB caps; all sources unchanged.",
+    "no_qwen_or_gpu": true
+  },
+  "reservations": [
+    {
+      "id": "R2-A-screen",
+      "source_commit": "7c31efe4cd607567074a723ff5facfe963aeedd7",
+      "fits": 15,
+      "cpu_seconds": 600,
+      "wall_seconds": 1200,
+      "process_tree_bytes": 1073741824,
+      "archive_hard_bytes": 209715200,
+      "output": "/Users/spencerneilan/workspace/soam-gcap-opt-a/reports/gcap-opt-r2-a/archive",
+      "max_updates_per_fit": 1200,
+      "scientific_roots": [
+        24112403,
+        24112404
+      ]
+    },
+    {
+      "id": "R2-B-screen",
+      "source_commit": "680a82bbb42b9e5cbcc41aa74f17410b5a3bbb8b",
+      "fits": 13,
+      "cpu_seconds": 600,
+      "wall_seconds": 1200,
+      "process_tree_bytes": 1073741824,
+      "archive_hard_bytes": 209715200,
+      "output": "/Users/spencerneilan/workspace/soam-gcap-opt-b/reports/gcap-opt-r2-b/archive",
+      "max_updates_per_fit": 1200,
+      "scientific_roots": [
+        24112403,
+        24112404
+      ]
+    }
+  ],
+  "fixture_preflights": {
+    "A": {
+      "bytes_multiplier": 4,
+      "passes_local_ceilings": true,
+      "projected_bytes": 120015864,
+      "projected_cpu_seconds": 225.08916900000003,
+      "projected_wall_seconds": 226.7519706643594,
+      "time_multiplier": 2
+    },
+    "B": {
+      "bytes_multiplier": 4,
+      "passes_local_ceilings": true,
+      "projected_bytes": 92967280,
+      "projected_cpu_seconds": 161.57232,
+      "projected_wall_seconds": 162.11047810690894,
+      "time_multiplier": 2
+    }
+  }
+}
