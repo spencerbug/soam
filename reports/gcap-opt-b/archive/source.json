@@ -1,0 +1,41 @@
+{
+  "commit": "75167845251fbcdc3e6f39cea459cf65fd356691",
+  "deterministic": true,
+  "device": "cpu",
+  "dtype": "float64",
+  "fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+  "hashes": {
+    "docs/GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md": "b66d2f97ec196a5ddc9f343e3e1ef31267042f66739cce374aeddff573e70d6d",
+    "docs/GCAP_OPT_TRACK_A.md": "ec09e898581d5f21c631f666df43ed9cc7628194b62088f62146e22a8038529b",
+    "docs/GCAP_OPT_TRACK_B.md": "53c2ae948b059b74b332d10884450a1f920635dd63e21e95079cca19977f380f",
+    "docs/protocols/gated_capacity_dev_v1.json": "3aacc11daf5dfe2ad01652a60792d41db0d5d4bb4ea3572038b33ff5fb1f958e",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "reports/gcap-opt-a/manifest.json": "ca5cde244d381cde68ae1deededdd5bd33429393dd0a1217c10888d3d206a31e",
+    "reports/gcap-opt-b/manifest.json": "56a544d735353444094025edcad60bdabcf3d64b8bb053dc60d8c7c6821bcfca",
+    "soam/capacity/__init__.py": "e4e8e10ab1c4b29b3f67c38cba5f09688442a269b4972b816c57af3d5f8a4a71",
+    "soam/capacity/data.py": "dc3bde08cc1cf8b72ad38eff80c21fae995bbe57606521ec080f1e6b6c1bc302",
+    "soam/capacity/engine.py": "5b3521a81147666a1150ad25f708ece5d6d53938eb7de1ac3b4f07389767baac",
+    "soam/capacity/models.py": "c8e5184c846ff9cfbe9b8201457c366f9fe5ab1804479bfd83d2553c7873144a",
+    "soam/capacity/opt_a.py": "594281ae777b9c5c8982b434a27fa309078569e464e545f451fcf20cd54cd812",
+    "soam/capacity/opt_b.py": "9d0b23df794a5d05be888fded5ab92d06de99db0c582800680775d4007a34bf3",
+    "soam/capacity/opt_common.py": "8cad526b1c84f4ada0312c7c15f3139a1ebf75f687025ab0cb8f674a77a77fef",
+    "soam/capacity/runner.py": "68ce9b7f30b3d3dec0fcab898d436c2a6100572c7c7e09cbbb8e315ed33de270",
+    "tests/test_capacity.py": "5aaf28ac6a7e0ba2a35538271a46bf7df3d769ab858869f7ffebd7da90f6f6c8",
+    "tests/test_capacity_opt_a.py": "f9acf80a8066d73a7039ca11a6651088dbde879bd4efc00ab92418b7695c4d15",
+    "tests/test_capacity_opt_b.py": "0326c2dcdc6c4cad35df751abac4e7f05ab3cd2234c40c964349b798a37c6ae2",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+  },
+  "interop_threads": 1,
+  "numpy": "2.5.4",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.13",
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "torch": "2.14.1",
+  "torch_threads": 1
+}
