@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scientific_fits": 36,
+  "scientific_fits": 62,
   "baseline_fit_attempts": 109,
   "observed_profile_entries": 61,
   "profile_failure": "Counter raised at 61; Python disabled profiling; pytest continued. One setup error was induced, not a repository failure. No source modification or scientific fit occurred.",
@@ -34,18 +34,20 @@
     "fit_ceiling": 200,
     "owner_revision": "Explicit November24 answer: Raise fit ceiling to200; all other limits unchanged",
     "verification_fit_reserve": 20,
-    "charged_to_each_track": 74.5,
-    "unreserved_fits_remaining": 31,
+    "charged_to_each_track": 89.5,
+    "unreserved_fits_remaining": 1,
     "initial_pair_reserved_fits": 0,
-    "remaining_followup_fits_after_initial_pair": 31
+    "remaining_followup_fits_after_initial_pair": 31,
+    "rounds_complete": 2,
+    "further_experiments_authorized": false
   },
-  "next": "Lock both reports/manifests, fresh-context judge evaluates raw evidence with no-fit verification; then prospective follow-up selection if useful.",
+  "next": "Lock final reports and artifact manifests; same judge independently verifies each and compares. Then integrate sequentially and close campaign with recommendation; no third round.",
   "baseline_correction_fits": 1,
   "baseline_correction_receipt": "baseline-correction.json",
   "round_one_fixture_fits": 2,
   "round_one_repeat_fits": 2,
-  "total_fit_attempts": 149,
-  "bank_evaluations": 2,
+  "total_fit_attempts": 179,
+  "bank_evaluations": 4,
   "numerical_jobs": {
     "supervisor-smoke": {
       "id": "supervisor-smoke",
@@ -91,6 +93,42 @@
       "peak_sampled_tree_rss_bytes": 343375872,
       "started_utc": "2026-11-24T22:57:30Z",
       "completed_utc": "2026-11-24T22:58:04Z"
+    },
+    "R2-A-fixture-job": {
+      "id": "R2-A-fixture",
+      "status": "complete",
+      "cpu_seconds": 2.084874,
+      "execution_wall_seconds": 3.0792650419753045,
+      "peak_sampled_tree_rss_bytes": 338739200,
+      "started_utc": "2026-11-24T23:22:59Z",
+      "completed_utc": "2026-11-24T23:23:02Z"
+    },
+    "R2-B-fixture-job": {
+      "id": "R2-B-fixture",
+      "status": "complete",
+      "cpu_seconds": 2.094851,
+      "execution_wall_seconds": 3.0782222088892013,
+      "peak_sampled_tree_rss_bytes": 330792960,
+      "started_utc": "2026-11-24T23:22:59Z",
+      "completed_utc": "2026-11-24T23:23:02Z"
+    },
+    "R2-A-screen-job": {
+      "id": "R2-A-screen",
+      "status": "complete",
+      "cpu_seconds": 52.905221,
+      "execution_wall_seconds": 52.37301916698925,
+      "peak_sampled_tree_rss_bytes": 343801856,
+      "started_utc": "2026-11-24T23:24:13Z",
+      "completed_utc": "2026-11-24T23:25:05Z"
+    },
+    "R2-B-screen-job": {
+      "id": "R2-B-screen",
+      "status": "complete",
+      "cpu_seconds": 33.829356000000004,
+      "execution_wall_seconds": 33.89824975002557,
+      "peak_sampled_tree_rss_bytes": 342376448,
+      "started_utc": "2026-11-24T23:24:13Z",
+      "completed_utc": "2026-11-24T23:24:47Z"
     }
   },
   "measured_cpu_seconds_including_supervisors": 119.70039500000001,
@@ -99,7 +137,7 @@
   "round_one_archive_bytes": 48830247,
   "baseline_temporary_artifact_bytes": 10381797,
   "baseline_temporary_artifact_path": "/private/var/folders/y0/61j6myds59q05htwh6d5b9640000gn/T/pytest-of-spencerneilan/pytest-69",
-  "phase": "Final-round scientific jobs running concurrently after passing fixtures; sources frozen, no duplicate launch.",
+  "phase": "All scientific work in both rounds complete; final reports/audits in progress before joint judge.",
   "other_checks": {
     "A_no_fit_tests": {
       "cpu_seconds": 0.73,
@@ -206,5 +244,10 @@
     "R2-B-screen-job.json",
     "../gcap-opt-r2-a/archive/ledger.json",
     "../gcap-opt-r2-b/archive/ledger.json"
-  ]
+  ],
+  "round_two_repeat_fits": 2,
+  "round_two_archive_bytes": 44639542,
+  "experimental_updates_including_fixtures_repeats": 79400,
+  "experimental_training_presentations_including_fixtures_repeats": 2540800,
+  "r2_screen_aggregate_sampled_tree_rss_upper_bound": 686178304
 }

@@ -174,3 +174,17 @@ Never launch replacements before reconciling those files and active processes.
 No retries or changes to source, criteria or exposure are authorized. After both
 complete, researchers lock reports, then the same judge adjudicates both together.
 No third round is permitted. Qwen/GPU remain disabled.
+
+### Final-round batch complete
+
+Both screens completed with zero scientific failures/restarts and exact repeats
+verified. A physical16fits plus2 BANKs and B14fits include their fixtures. Outer
+screen costs: A52.905221CPU/52.373019wall seconds, B33.829356CPU/33.898250wall seconds.
+Sum of sampled process-tree peaks686,178,304B; raw R2 archives44,639,542B before
+reporting. All campaign scientific fitting is complete:179 total attempts,
+including109 baseline attempts,62 scientific fits,4 fixtures and4 exact repeats.
+The two rounds include4 no-fit BANK cells,79,400 optimizer updates and2,540,800
+training presentations across experimental fits (baseline regression exposure is
+separate). Twenty reserved verification fits and one unreserved slot remain;
+no third round is authorized. No process remains active for simulation. Next:
+researcher lock, simultaneous final adjudication, sequential integration and close.
