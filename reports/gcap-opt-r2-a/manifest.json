@@ -1,0 +1,12 @@
+{
+  "track": "A", "version": "gcap-opt-r2-a-v1", "intervention": "projection",
+  "roots": [24112403, 24112404], "fixture_root": 24112493, "fixture_updates": 50,
+  "repeat_root": 24112403, "shared_anchors": 2, "physical_fits": 16, "charged_fits": 15,
+  "candidate_fits": 12, "retries": 0, "bank_evaluations": 2, "updates": 1200,
+  "batch_size": 32, "lr": 0.01, "exact_gain": 0.02, "lower_best_validation_bce": true,
+  "worst_noninferiority": 0.015625, "ber_noninferiority": 0.001,
+  "hard_count": 8, "hard_positive_min": 5, "hard_net_min": 16, "hard_missing_only_net_min": 16,
+  "whole_bank_erased_bit_errors_strictly_decrease": true, "accepted_rotations_min": 60,
+  "alignment_veto": ["data", "regularized"], "norm_restore": "raw_sum_data_l2",
+  "insufficient_opportunity": "inconclusive for hard-set mechanism", "compute": "CPU float64 one thread"
+}
