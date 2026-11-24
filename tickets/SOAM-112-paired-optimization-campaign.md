@@ -138,3 +138,16 @@ GATE anchors; it cannot identify fixed-policy treatment effects for conventional
 families. IDs115/116 are reserved, not active experiments yet. No round2 fits,
 fixtures or new-root exposure have occurred. Next: independently committed
 proposals, reciprocal critique, coordinator selection and prospective contract.
+
+### Final pair selected before code
+
+The [R2 contract](../docs/GCAP_OPT_ROUND2.md) selects A's gradient-conflict policy
+and B's identical-multiset balanced minibatches after independent proposal commits
+`b6f1767` / `195e6d5` and critique commits `92b9dae` / `ae4c185`. An antiparallel
+gradient counterexample led to a prospective pre-Adam objective-alignment veto;
+its limited guarantee and implicit prioritization remain explicit. B's block
+capacity/multiplicity proof and hard-set rank-selection confound are recorded.
+SOAM-115/116 are now active for implementation, with no fitting release yet.
+Thirty new fits are reserved across the final pair (15 charged each), leaving one
+unreserved slot and all20 verification fits. Root and source contracts precede
+new exposure. The judge has withdrawn from design and implementation.

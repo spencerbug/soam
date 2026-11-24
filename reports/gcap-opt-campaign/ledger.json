@@ -99,7 +99,7 @@
   "round_one_archive_bytes": 48830247,
   "baseline_temporary_artifact_bytes": 10381797,
   "baseline_temporary_artifact_path": "/private/var/folders/y0/61j6myds59q05htwh6d5b9640000gn/T/pytest-of-spencerneilan/pytest-69",
-  "phase": "First adjudication complete; owner clarifies judge proposes public next-competition brief; no round2 selected yet.",
+  "phase": "Final pair selected prospectively; implementation/no-fit checks only, no R2 exposure.",
   "other_checks": {
     "A_no_fit_tests": {
       "cpu_seconds": 0.73,
@@ -151,5 +151,21 @@
     "artifact_bytes": 34635,
     "assessment": "Both valid; informative negative for frozen paired rules; population effect/adequacy inconclusive; no treatment preference.",
     "report": "judge-round1.md"
+  },
+  "round_two_reservation": {
+    "fits": 30,
+    "charged_each": 15,
+    "A_physical": 16,
+    "B_physical": 14,
+    "scientific_roots": [
+      24112403,
+      24112404
+    ],
+    "fixture_roots": [
+      24112493,
+      24112494
+    ],
+    "source_gate": "pending",
+    "scientific_release": false
   }
 }
