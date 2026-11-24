@@ -1,0 +1,528 @@
+{
+  "config": {
+    "armijo": 0.0001,
+    "artifact_bytes": 268435456,
+    "backtrack_halvings": 12,
+    "bank_evaluations": 8,
+    "batch_size": 32,
+    "bit_error_ceiling": 0.01,
+    "confirmation_roots": [],
+    "cpu_seconds": 1800,
+    "cue_counts": {
+      "screen": 64,
+      "train": 32,
+      "validation": 32
+    },
+    "deployment_bytes": {
+      "16": 65536,
+      "32": 196608
+    },
+    "dimension": 16,
+    "energy_tolerance": 1e-12,
+    "erased": 4,
+    "fixture_fits": 6,
+    "fixture_root": 24112492,
+    "fixture_updates": 50,
+    "input_gain": 4.0,
+    "learning_rate": 0.01,
+    "loads": [
+      32
+    ],
+    "mask_pool_sizes": [
+      600,
+      600,
+      620
+    ],
+    "max_pattern_proposals": 100000,
+    "maximum_optimizer_updates": 58872,
+    "maximum_updates": 1200,
+    "minimum_hamming": 6,
+    "minimum_updates": 200,
+    "models": [
+      "GATE",
+      "MOD",
+      "FLAT",
+      "RNN",
+      "RNN2",
+      "FF"
+    ],
+    "plateau_absolute_loss": 0.0001,
+    "plateau_accuracy": 0.01,
+    "plateau_checkpoints": 3,
+    "plateau_relative_loss": 0.01,
+    "preflight_fraction": 0.75,
+    "preflight_time_multiplier": 2.0,
+    "projection_seed": 2026112499,
+    "recall_target": 0.95,
+    "regularization": 0.0001,
+    "repeat": {
+      "load": 8,
+      "model": "GATE",
+      "root": 2026112401,
+      "size": 16
+    },
+    "repeat_fits": 1,
+    "report_reserve_fraction": 0.1,
+    "roots": [
+      24112401,
+      24112402
+    ],
+    "rss_bytes": 2147483648,
+    "scientific_fits": 48,
+    "scientific_retries": 0,
+    "settling_steps": 12,
+    "sizes": [
+      32
+    ],
+    "step": 0.5,
+    "temperature": 0.7,
+    "validation_every": 50,
+    "version": "gcap-dev-v1",
+    "wall_seconds": 3600,
+    "worst_association_target": 0.9
+  },
+  "inventory": [
+    {
+      "arm": "coverage",
+      "id": "R1-B-fixture",
+      "model": "GATE",
+      "phase": "fixture",
+      "root": 24112492
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-GATE-coverage-24112401",
+      "model": "GATE",
+      "phase": "screen",
+      "root": 24112401
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-MOD-coverage-24112401",
+      "model": "MOD",
+      "phase": "screen",
+      "root": 24112401
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-FLAT-coverage-24112401",
+      "model": "FLAT",
+      "phase": "screen",
+      "root": 24112401
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-RNN-coverage-24112401",
+      "model": "RNN",
+      "phase": "screen",
+      "root": 24112401
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-RNN2-coverage-24112401",
+      "model": "RNN2",
+      "phase": "screen",
+      "root": 24112401
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-FF-coverage-24112401",
+      "model": "FF",
+      "phase": "screen",
+      "root": 24112401
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-GATE-coverage-24112402",
+      "model": "GATE",
+      "phase": "screen",
+      "root": 24112402
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-MOD-coverage-24112402",
+      "model": "MOD",
+      "phase": "screen",
+      "root": 24112402
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-FLAT-coverage-24112402",
+      "model": "FLAT",
+      "phase": "screen",
+      "root": 24112402
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-RNN-coverage-24112402",
+      "model": "RNN",
+      "phase": "screen",
+      "root": 24112402
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-RNN2-coverage-24112402",
+      "model": "RNN2",
+      "phase": "screen",
+      "root": 24112402
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-FF-coverage-24112402",
+      "model": "FF",
+      "phase": "screen",
+      "root": 24112402
+    },
+    {
+      "arm": "coverage",
+      "id": "R1-B-repeat",
+      "model": "GATE",
+      "phase": "repeat",
+      "root": 24112401
+    }
+  ],
+  "preflight": {
+    "bytes_multiplier": 4,
+    "passes_local_ceilings": true,
+    "projected_bytes": 91508984,
+    "projected_cpu_seconds": 153.59282899999997,
+    "projected_wall_seconds": 154.0393935481567,
+    "time_multiplier": 2
+  },
+  "repeat_exact": true,
+  "sessions": [
+    {
+      "archive_bytes": 2049174,
+      "cpu_seconds": 1.547885,
+      "finished_utc": "2026-11-24T22:56:10.752765+00:00",
+      "peak_rss_bytes": 317063168,
+      "phase": "fixture",
+      "source_commit": "75167845251fbcdc3e6f39cea459cf65fd356691",
+      "started_utc": "2026-11-24T22:56:10.068583+00:00",
+      "status": "complete",
+      "wall_seconds": 0.6836168749723583
+    },
+    {
+      "archive_bytes": 17486267,
+      "cpu_seconds": 32.651103,
+      "finished_utc": "2026-11-24T22:58:03.444847+00:00",
+      "peak_rss_bytes": 321142784,
+      "phase": "screen",
+      "source_commit": "75167845251fbcdc3e6f39cea459cf65fd356691",
+      "started_utc": "2026-11-24T22:57:31.609934+00:00",
+      "status": "complete",
+      "wall_seconds": 31.834350500022992
+    }
+  ],
+  "source_fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+  "track": "B",
+  "track_manifest": {
+    "automatic_retries": 0,
+    "batch_size": 32,
+    "common_control_fit_charge": 6,
+    "common_screen_signal_each_root": {
+      "lower_selected_validation_bce": true,
+      "max_bit_error_increase": 0.001,
+      "max_worst_association_decrease": 0.015625,
+      "min_exact_gain": 0.02
+    },
+    "compute": {
+      "blas_threads": 1,
+      "device": "cpu",
+      "dtype": "float64",
+      "torch_threads": 1
+    },
+    "confirmation_fits": 0,
+    "coverage_evidence_each_root": {
+      "erased_bit_error_increase_at_most": 0,
+      "original_practice_minus_validation_gap_strictly_decreases": true,
+      "requires_common_screen_signal": true,
+      "validation_exact_strictly_increases": true,
+      "worst_association_decrease_at_most": 0
+    },
+    "fixture_root": 24112492,
+    "fixture_updates": 50,
+    "fixtures": 1,
+    "intervention": "coverage",
+    "load": 32,
+    "local_physical_fit_count": 14,
+    "lr": 0.01,
+    "models": [
+      "GATE",
+      "MOD",
+      "FLAT",
+      "RNN",
+      "RNN2",
+      "FF"
+    ],
+    "new_maximum_optimizer_updates": 15650,
+    "optimizer": "Adam",
+    "optimizer_updates": 1200,
+    "repeat_model": "GATE",
+    "repeat_root": 24112401,
+    "repeats": 1,
+    "researcher_fit_charge": 20,
+    "roots": [
+      24112401,
+      24112402
+    ],
+    "round_one_new_scientific_fits": 12,
+    "scientific_stopping": "fixed_horizon",
+    "selection": "earliest minimum validation BCE including initialization",
+    "shared_references": [
+      "constant/fixed",
+      "BANK"
+    ],
+    "size": 32,
+    "track": "B",
+    "training_data": {
+      "available_training_masks_per_target": 600,
+      "clean_slots": "preserved",
+      "coverage_stream": [
+        "root",
+        "gcap-opt-b",
+        "coverage_draws"
+      ],
+      "fixed_masks_per_target": 32,
+      "held_screen_masks_per_target": 64,
+      "held_validation_masks_per_target": 32,
+      "pool_selection": "same per-target train-only partition as GCAP-D1",
+      "presentations_per_scientific_fit": 38400,
+      "sampling": "uniform with replacement on each inherited corrupted presentation"
+    },
+    "usable_each_root": {
+      "max_ber": 0.01,
+      "min_exact": 0.95,
+      "min_identity": 0.95,
+      "min_worst": 0.9
+    },
+    "validation_every": 50,
+    "version": "gcap-opt-b-v1"
+  },
+  "trials": {
+    "R1-B-FF-coverage-24112401": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "0a55f22d6fee93937209307355495c84f05d0f0f7da47c7bd4abe4de39965677",
+        "predictions.npz": "3bfe33c96952e68b9f943ed0d9344f939cf6908c7f1f63ae690a1615a6c8c9db",
+        "result.json": "96d50ca5bfb062d884f6edef8581a2c858685a93a158fb90b37e31aadfd1c6d8",
+        "selected.pt": "81afde1c64efb19956f1ae10f80145711859f6e065fb94c40b13aa5adc8f9606"
+      },
+      "finished_utc": "2026-11-24T22:57:44.710698+00:00",
+      "id": "R1-B-FF-coverage-24112401",
+      "model": "FF",
+      "phase": "screen",
+      "root": 24112401,
+      "started_utc": "2026-11-24T22:57:43.979555+00:00",
+      "status": "complete"
+    },
+    "R1-B-FF-coverage-24112402": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "3e14c10c628bc0645669b8aa5c97ed0beac5978e90b07b209fcf4687b4043562",
+        "predictions.npz": "8b7fe821f542eda6f0b89c42c2196005a497cc44fc21675be51b75f57b620754",
+        "result.json": "b4fb1b158609dbc08c62300cee2eb6ce436ee827d4152bad7efd1e6ed5aa0b32",
+        "selected.pt": "ae83fde3293a8c718cb4b2738c5da31a98839ccd9cfe3016023758738cc90a64"
+      },
+      "finished_utc": "2026-11-24T22:57:57.885424+00:00",
+      "id": "R1-B-FF-coverage-24112402",
+      "model": "FF",
+      "phase": "screen",
+      "root": 24112402,
+      "started_utc": "2026-11-24T22:57:57.220402+00:00",
+      "status": "complete"
+    },
+    "R1-B-FLAT-coverage-24112401": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "fb748daa137ca2164910edf72a60017e29dc9159b046a581dd5789286d708fef",
+        "predictions.npz": "16e1421a74d57255e89c5add29db66a93d157b3476f9cf6a83c51f3ffe99989a",
+        "result.json": "e82bc02da7a168086b19498a4591ff179ed3f4cf36c1feb542b70d94f3ab70cb",
+        "selected.pt": "61d6a87e0fdacd4e96acd19b46f87f58b4dd75d0e6e7f3525b8fbae539d91876"
+      },
+      "finished_utc": "2026-11-24T22:57:41.168390+00:00",
+      "id": "R1-B-FLAT-coverage-24112401",
+      "model": "FLAT",
+      "phase": "screen",
+      "root": 24112401,
+      "started_utc": "2026-11-24T22:57:39.232867+00:00",
+      "status": "complete"
+    },
+    "R1-B-FLAT-coverage-24112402": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "21ea2ae897328f279edbd587542191ea60afafb503e34e2b9354a21f038baec8",
+        "predictions.npz": "e74acab2bbc6441cf2bb4879140cd87622a20f550a0d6f592a89a5aa7669914c",
+        "result.json": "d6cf59c5b5569fd201b6fc764b06cd8a345d88d101dc34702843c141ba48c518",
+        "selected.pt": "ab9b370e57ca0d951818c12d3f910dda63e428c9deee09dd86618e4038aeda8d"
+      },
+      "finished_utc": "2026-11-24T22:57:54.411699+00:00",
+      "id": "R1-B-FLAT-coverage-24112402",
+      "model": "FLAT",
+      "phase": "screen",
+      "root": 24112402,
+      "started_utc": "2026-11-24T22:57:52.469279+00:00",
+      "status": "complete"
+    },
+    "R1-B-GATE-coverage-24112401": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "0a4e42ee64713271cedffb3e440759f95ee334cd6f7f0e95a75c7d5ffbe0cc5a",
+        "predictions.npz": "8624387bc82658fa8708e5a3defe1678399c6a3ca4110c7d51543b363fd68a99",
+        "result.json": "c0d9f5f82b3807bbbc36ceb0054be9524ad6026d951268bbe6c39746216dc0f3",
+        "selected.pt": "1315e9b4fab3af063accd0bd077c7b27a4e53257914d97eb01e2b9d3100d17fe"
+      },
+      "finished_utc": "2026-11-24T22:57:37.086043+00:00",
+      "id": "R1-B-GATE-coverage-24112401",
+      "model": "GATE",
+      "phase": "screen",
+      "root": 24112401,
+      "started_utc": "2026-11-24T22:57:31.611681+00:00",
+      "status": "complete"
+    },
+    "R1-B-GATE-coverage-24112402": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "7fdc2855dbe95d6d05d68292a2922978b3c31ef5c1ea60df3ed2bdeac44df206",
+        "predictions.npz": "83b6779a7b2df17f97e2a552f30c4b5a6d252e0fb9c767e30a913932160e82a1",
+        "result.json": "e05f02bc024e4c5ed35b4da22017036a6fdea8534173bbcedae21f9b6ac94398",
+        "selected.pt": "eeb4e6fc808910d6bc71ca8a727127f0b20d297d2d45771b8b574fc7dd23bb34"
+      },
+      "finished_utc": "2026-11-24T22:57:50.294973+00:00",
+      "id": "R1-B-GATE-coverage-24112402",
+      "model": "GATE",
+      "phase": "screen",
+      "root": 24112402,
+      "started_utc": "2026-11-24T22:57:44.713292+00:00",
+      "status": "complete"
+    },
+    "R1-B-MOD-coverage-24112401": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "d5bafefcbc9e4c43815e8e71611fb5744c47641b7f53f9a030a31b24a0793828",
+        "predictions.npz": "e3f2b5712de0d1e6d5d1e24f16e9b09c429e9004027ffe4f68e93e994874d851",
+        "result.json": "36a7ab4b80e8e94268f8c008e31a59dd21fb9f8d9dcc3a061928a8aa491e7ab8",
+        "selected.pt": "d4714b80965b8d18ab4fcdc9525314329f5c4500723d042e73bb2afa72c1e11d"
+      },
+      "finished_utc": "2026-11-24T22:57:39.230692+00:00",
+      "id": "R1-B-MOD-coverage-24112401",
+      "model": "MOD",
+      "phase": "screen",
+      "root": 24112401,
+      "started_utc": "2026-11-24T22:57:37.088809+00:00",
+      "status": "complete"
+    },
+    "R1-B-MOD-coverage-24112402": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "6ae96f54165c42c0757ef79364956b6138266ff8540f5d31086acbcda710027d",
+        "predictions.npz": "a6e856f30ed315678f3073472e44ac0c4fcf5677de12f07729d26f8b5adedcd5",
+        "result.json": "29e254837bcd37884f1372aceda948244b103bbcf3c2fd65bb4dc7c68e10c7e3",
+        "selected.pt": "2f47454217d96a13e186afa76b0f10f60478a74a2a09e20f7fb8ef37b0f5cf90"
+      },
+      "finished_utc": "2026-11-24T22:57:52.466618+00:00",
+      "id": "R1-B-MOD-coverage-24112402",
+      "model": "MOD",
+      "phase": "screen",
+      "root": 24112402,
+      "started_utc": "2026-11-24T22:57:50.298030+00:00",
+      "status": "complete"
+    },
+    "R1-B-RNN-coverage-24112401": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "f101260173ecc1808cb9d37837e432de5c2553f4ac1c601e21bf94c01d63c581",
+        "predictions.npz": "096331faeaef59d6a1dbdc2e2c6a82ee8e67657b9ecc9479dd1f464e46380055",
+        "result.json": "b298a46c3e4b78b3865eedef66a376a631d273c253b67e9bd7397d08c528d99e",
+        "selected.pt": "1b44d697551e55569fb654355d0d6472deaf378fc4c84fd56da8673eae98da35"
+      },
+      "finished_utc": "2026-11-24T22:57:42.431615+00:00",
+      "id": "R1-B-RNN-coverage-24112401",
+      "model": "RNN",
+      "phase": "screen",
+      "root": 24112401,
+      "started_utc": "2026-11-24T22:57:41.170715+00:00",
+      "status": "complete"
+    },
+    "R1-B-RNN-coverage-24112402": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "b3d330226a3e58403a9fc14b182be0a57fa61a8ba3d2cf1baf446aadca5b6b50",
+        "predictions.npz": "78f0f31b47319cb045dbd271908086ea6bcb7d91401a78729a4b017901dbce1b",
+        "result.json": "0d38cf895d3149305dd5db6250c669799280974da60f9c2589a7876b56e58925",
+        "selected.pt": "62d71bc354d5a292a5aa27d06b57410b3d32617e62eedd914fa0416d22a1c525"
+      },
+      "finished_utc": "2026-11-24T22:57:55.655616+00:00",
+      "id": "R1-B-RNN-coverage-24112402",
+      "model": "RNN",
+      "phase": "screen",
+      "root": 24112402,
+      "started_utc": "2026-11-24T22:57:54.414695+00:00",
+      "status": "complete"
+    },
+    "R1-B-RNN2-coverage-24112401": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "5d8d6c72570267a44f4dd45f697c02747f160468fa21974559ab42f9035078c3",
+        "predictions.npz": "c6f1c1c2d7c5edd75053b622faf1a7ecec83269dff6af72e75510aeba60f1b19",
+        "result.json": "ad90193755141108f8911e08b8b46904dc14dafce4fef5a3979e1d99587f3e6a",
+        "selected.pt": "462bce36950794a88e85fb2be2e5a74e7f90285fc4eb072d0266b2d0d8ab7f2f"
+      },
+      "finished_utc": "2026-11-24T22:57:43.976895+00:00",
+      "id": "R1-B-RNN2-coverage-24112401",
+      "model": "RNN2",
+      "phase": "screen",
+      "root": 24112401,
+      "started_utc": "2026-11-24T22:57:42.434134+00:00",
+      "status": "complete"
+    },
+    "R1-B-RNN2-coverage-24112402": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "0b785eac687c25447945d83c8ea232e373cadea3c5effc2aafad0493fa739cc0",
+        "predictions.npz": "6064db2493f82300ff2e416c85c50b3270b67157e9086f26c08c1a1d758337a3",
+        "result.json": "aaf250e65c637ca7bba0fddc9ffcb1dace630172cb17cafc674e91d3c3beddc3",
+        "selected.pt": "29eb1f4f9fbf657513eaee6e2b528d845debccd88bb34bbe82132f6f8e465bdb"
+      },
+      "finished_utc": "2026-11-24T22:57:57.217671+00:00",
+      "id": "R1-B-RNN2-coverage-24112402",
+      "model": "RNN2",
+      "phase": "screen",
+      "root": 24112402,
+      "started_utc": "2026-11-24T22:57:55.658421+00:00",
+      "status": "complete"
+    },
+    "R1-B-fixture": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "ffb9b203041428cbb47ceca69bc0cf5949b669cf17bde149cf8270ac42adba50",
+        "predictions.npz": "e29ad67c13356bcd13e5369f96012e522553e439ab3a05a545d89bf7b79f4c1a",
+        "result.json": "d76ddc0c8bac46e62d2a3a69055285ca9b41df66ec02cf9e0ad79b72d076759b",
+        "selected.pt": "4285b26d0ebd86611811b56d043d6dcac0a6e98c8c00ed671fe3d5ec0389eb94"
+      },
+      "finished_utc": "2026-11-24T22:56:10.750712+00:00",
+      "id": "R1-B-fixture",
+      "model": "GATE",
+      "phase": "fixture",
+      "root": 24112492,
+      "started_utc": "2026-11-24T22:56:10.070045+00:00",
+      "status": "complete"
+    },
+    "R1-B-repeat": {
+      "arm": "coverage",
+      "artifacts": {
+        "checkpoint.pt": "0a4e42ee64713271cedffb3e440759f95ee334cd6f7f0e95a75c7d5ffbe0cc5a",
+        "predictions.npz": "8624387bc82658fa8708e5a3defe1678399c6a3ca4110c7d51543b363fd68a99",
+        "result.json": "d7ba27327c4d3138388fc4f079e7279feabce96f0684e2dfcd0dd3dea2041b02",
+        "selected.pt": "1315e9b4fab3af063accd0bd077c7b27a4e53257914d97eb01e2b9d3100d17fe"
+      },
+      "finished_utc": "2026-11-24T22:58:03.441473+00:00",
+      "id": "R1-B-repeat",
+      "model": "GATE",
+      "phase": "repeat",
+      "root": 24112401,
+      "started_utc": "2026-11-24T22:57:57.888122+00:00",
+      "status": "complete"
+    }
+  }
+}

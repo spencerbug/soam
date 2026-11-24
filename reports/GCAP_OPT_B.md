@@ -1,0 +1,63 @@
+# GCAP-OPT B — wider training-mask coverage improved gated recall on one of two roots
+
+**Locked round-one development result, November 24, 2026.** Training GATE with a pool of 600 corruption masks per target instead of 32 changed held-out exact recall by **−2.54 and +4.69 percentage points** on the two fresh roots. The first root failed all four common comparison criteria. The second passed them and the coverage-specific checks. Neither root qualified at 32 associations. The result is **inconclusive for a reproducible coverage benefit** and provides no basis for advancing gated memory over the conventional controls. [Frozen protocol](../docs/GCAP_OPT_TRACK_B.md) · [numeric manifest](gcap-opt-b/manifest.json) · [complete guard table](gcap-opt-b/cell_outcomes.md)
+
+## What changed in training
+
+GATE stored 32 supplied, separated 16-bit patterns offline on 32 paired units. Each query retained 12 visible bits and erased four. The original 32 practiced masks were drawn from a per-pattern training partition of 600 masks. Both arms sampled uniformly with replacement. The coverage arm could draw from all 600. Training retained exactly the same target sequence, clean slots, number of presentations, dense fixed projection, initial model parameters, 12 settling steps, and constant Adam learning rate .01. All neural models trained for 1,200 updates of 32 presentations. The earliest lowest validation BCE selected the checkpoint. Validation and screen masks belonged to separate reserved pools. Each fresh screen began from reset and contained 2,048 cues. No previous fit was continued. [Frozen model and evaluator](../docs/GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md)
+
+The scientific independent unit was a corpus/training root. Roots 24112401 and 24112402 are abbreviated 1 and 2 in the tables. Each fixed arm encountered all 1,056 available target/cue records. Coverage arms encountered 16,349 and 16,420 distinct records, including clean cues. Different targets saw 484–530 and 485–522 distinct erased masks respectively. Each fit presented the same 32 distinct complete target associations 38,400 times in total, including 1,168 and 1,242 clean presentations. The extra distinct synthetic observations and their changed repetition intervals are part of this intervention. Only training used target patterns to construct augmented cues. The neural model at inference received a masked observation. The explicit BANK control retained the complete bank and was charged for it.
+
+## Gated outcomes
+
+| GATE endpoint | Root 1, 32 → 600 masks | Root 2, 32 → 600 masks |
+| --- | ---: | ---: |
+| Screen exact recall | 92.92 → 90.38% | 85.40 → 90.09% |
+| Nearest-target identity | 99.22 → 99.37% | 98.93 → 99.76% |
+| Mean BER | 0.974 → 1.245% | 1.761 → 1.047% |
+| Worst-association recall | 71.88 → 59.38% | 54.69 → 65.62% |
+| Selected validation BCE | .03745 → .04343 | .05376 → .03846 |
+| Selected update | 1,200 → 900 | 950 → 1,200 |
+| Practiced-mask exact | 96.78 → 90.14% | 91.89 → 89.94% |
+| Validation exact | 92.77 → 91.89% | 87.21 → 89.45% |
+| Practiced minus validation recall | +4.00 → −1.76 pp | +4.69 → +0.49 pp |
+| Erased-bit errors out of 8,192 | 214 → 300 | 420 → 240 |
+| Visible-bit errors out of 24,576 | 105 → 108 | 157 → 103 |
+
+The common comparison required ≥2 points more exact recall and lower selected validation BCE in both roots. Each root also had to stay within a 1/64 worst-association decline and .001 absolute BER increase. On root 1, coverage lost 52 exactly retrieved cues, the worst association lost eight of its 64 cues, and overall BER rose .002716. On root 2, coverage gained 96 exact cues, the worst association gained seven cues, and BER fell .007141. The coverage-specific criterion additionally required a narrower original-practice minus validation gap, better validation exact recall, nondecreasing worst-association recall, and nonworsening erased BER in both roots. Root 1 illustrates the prespecified false success: its gap narrowed because practiced-mask recall fell and validation recall also declined. Grounding the mechanism in that gap alone would have reversed the decision.
+
+Usable-load qualification required exact and identity recall ≥95%, BER ≤1%, and recall ≥90% for every association in each root. Both coverage GATE fits met only the identity guard. The across-root exact-effect range spans −2.54 to +4.69 points. Two roots cannot estimate practical equivalence or a population capacity bound; the two gains have opposite signs. Reusing 2,048 correlated cues as independent replicates would overstate precision. The tested load is limited to 32. No extrapolation across sizes or loads follows.
+
+## Mandatory comparisons
+
+| Model | Coverage exact, roots 1 / 2 | Coverage worst, roots 1 / 2 | Fixed qualifies 1 / 2 | Coverage qualifies 1 / 2 | Deployment bytes |
+| --- | ---: | ---: | --- | --- | ---: |
+| GATE | 90.38 / 90.09% | 59.38 / 65.62% | no / no | no / no | 59,008 |
+| MOD | 93.51 / 90.97% | 71.88 / 75.00% | no / no | no / no | 59,008 |
+| FLAT | 98.34 / 98.78% | 93.75 / 93.75% | yes / no | yes / yes | 58,752 |
+| RNN | 92.58 / 94.24% | 76.56 / 76.56% | no / no | no / no | 25,216 |
+| RNN2 | 98.58 / 99.27% | 90.62 / 95.31% | no / yes | yes / yes | 57,472 |
+| FF | 99.80 / 99.66% | 96.88 / 95.31% | yes / yes | yes / yes | 53,336 |
+| BANK | 100 / 100% | 100 / 100% | yes / yes | same reference | 13,568 |
+
+The flat gate and the ordinary 64-state RNN each qualified on both roots with broader practice. The feedforward model qualified under both policies and reached ≥99.66% under coverage. BANK was exact using a float64 explicit bank of 4,096 persistent bytes and no fitting. At this tested qualifying load, FLAT stored 32 associations per 32 indexed units, RNN2 stored 32 per 64 ordinary states, and FF stored 32 per 82 hidden units. Their corresponding associations per deployed byte are 32/58,752, 32/57,472, and 32/53,336. These figures are censored at the tested load and refer to actual denominators. GATE has 32 paired units, 64 retained scalars and 1,584 trainable parameters. Among the controls, MOD, FLAT and RNN match its trainable count, RNN2 matches retained scalar count with 5,200 parameters, and FF has 5,059 parameters without retained episode state. The bank result supports explicit recall as a simpler reference for these identified targets. [Complete scores, resource components, history, and intervention diagnostics](gcap-opt-b/paired_results.json)
+
+![Validation loss on both roots for GATE, MOD, FLAT, RNN, RNN2 and FF](gcap-opt-b/learning_curves.png)
+
+No GATE fit at either mask count reached the inherited three-checkpoint plateau at any point. None of the 24 compared neural fits met it in its final three checkpoints. FF briefly met it earlier in root 1 under both policies, as did the fixed-mask RNN2 on that root. Root 2 selected the coverage GATE endpoint at update 1,200. Remaining optimization sensitivity or structural limitations are viable explanations. The comparison cannot decide between them. The larger pool changed which mask gradients the fit encountered; two paired runs cannot separate that change from root-dependent optimization trajectories.
+
+Mean gates remained mostly open (.9733 and .9121 for coverage). GATE clean recall was 100% on both banks. Coverage cue-change exact recall was .59% and 0%; blind continuation was 79.49% and 78.27%. Forcing gates fully open gave 25.93% and 1.66%, while removing the content-to-modulation term gave 82.18% and 85.40%. These altered inference dynamics do not identify learned graph recruitment. Read-only inference and fixed-input energy checks passed. No action was executed; the study measures offline storage of supplied associations after reset. Acquiring structure through active sensing, continual acquisition, causal recruitment and sensorimotor play remain open.
+
+## Provenance, verification and cost
+
+The B archive has 12 scientific coverage fits, one separate 50-update GATE fixture and one 1,200-update GATE exact repeat on root 24112401. All 14 completed with zero exclusions, failures, restarts or extra fits. Physical B execution used 15,650 updates and 500,800 presentations. The 12 shared fixed-mask controls and two shared BANK assessments were reused from track A, with a six-fit charge to B. The exact B repeat matched the selected weight fingerprint, numerical histories, diagnostics, exposure and prediction arrays. The three no-fit sampler tests passed. [Full B run ledger](gcap-opt-b/archive/ledger.json) · [shared reference ledger](gcap-opt-a/archive/ledger.json)
+
+Scientific code commit `75167845251fbcdc3e6f39cea459cf65fd356691`; fingerprint `f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a`. Both tracks had identical scientific source fingerprints. The two full run configurations differ only in the fixture root (A 24112491, B 24112492), which no scientific cell uses. All remaining configuration keys and complete source hash rosters match. The distinct track manifests select the experimental arm and inventory. Both contrast the same constant-.01 fixed-mask control, objective, checkpoint and scorer. Every paired initial model, validation/screen corpus, target/clean sequence and original slot stream matched. A implemented the shared fitting hooks, exposure ledger, scorer, and fixed-mask control execution; B implemented and tested the coverage sampler. Actual mask sequences differed as prescribed. The archived source records Python 3.12.13, PyTorch 2.14.1, NumPy 2.5.4, arm64 macOS, deterministic CPU float64 and one Torch/interop/BLAS thread. [Source and numerical settings](gcap-opt-b/archive/source.json)
+
+Adding coverage required 211,840 bytes of training-only integer tables and per-batch temporaries. GATE's deployment uses 28,800 bytes of persistent tensors, 512 for retained state and a 29,696-byte single-query workspace allowance. Adam moments and gradient occupy 38,016 bytes. Each coverage GATE fit required 26,112 base forward MACs per cue plus 2,048 MACs per energy evaluation; training recorded 921,600 energy evaluations. The estimate excludes scalar nonlinear and backward computation. The independent supervisor measured 1.802 CPU / 2.045 wall seconds for the fixture and 33.457 CPU / 33.880 wall seconds for the screen and repeat combined. Peak sampled process-tree RSS was 343,375,872 bytes. Concurrent timing includes contention and sampling can miss short memory peaks. The archive contains 77 files totaling 17,486,326 bytes. Shared baselines and the common regression have separate campaign charges.
+
+The NumPy audit checked the committed artifact hashes, rebuilt both banks, mask partitions, complete ordered training streams and held-out queries independently, and rescored all 26 required reference/coverage cells. It verified erased and visible errors from saved predictions, all four joint thresholds, per-association scores, checkpoint choice and root pairing. The two audit invocations, including the explicit cross-track configuration comparison, took 0.50 CPU / 0.52 wall seconds in total. Rendering all histories including first-time font cache took 9.31 CPU / 9.40 wall seconds. No additional fitting or evaluation of the numerical model was needed. [Audit code](gcap-opt-b/audit.py) · [plot and table code](gcap-opt-b/render.py) · [archive and deliverable hashes](gcap-opt-b/artifact_sha256.json)
+
+**Recommended decision: stop the standalone coverage track.** Additional mask exposure reduced the practice–validation gap in both roots, yet the first root lost recall and missed the practical error guards. A new experiment would need a specified diagnosis that separates optimization sensitivity from limitations of the gated dynamics. The evidence does not justify spending a second round on the same coverage contrast. Conventional qualification at the same tested load, especially FLAT and FF, is relevant to a joint blog/report discussion of what property of recurrent memory would still need to earn its cost. No publication or additional simulation was performed.
+
+**Publication candidate.** The clearest example is root 1: the practice–validation gap shrank by 5.76 points even as held-out exact recall fell 2.54 points. It shows how a favorable gap can conceal degraded retrieval. The root-level score reconstruction and prediction hashes allow that example to be checked directly. Root 2 improved, conventional models behaved differently, and the pattern ensemble and single projection were supplied. Joint adjudication and independent inspection of the root-1 erased-bit counts should precede any publication discussion; a general claim would require fresh, adequately replicated evidence.
