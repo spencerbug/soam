@@ -311,6 +311,8 @@ Order is a preference within the selected path. It never schedules all alternati
 | 110 | [SOAM-110: Implement and preflight the bounded gated-capacity harness](tickets/SOAM-110-gated-capacity-harness.md) | P0 | done | M1 | high | [SOAM-109](tickets/SOAM-109-gated-assembly-protocol.md) |
 | 111 | [SOAM-111: Execute and review the bounded gated-capacity development screen](tickets/SOAM-111-gated-capacity-development.md) | P0 | done | M1 | high | [SOAM-109](tickets/SOAM-109-gated-assembly-protocol.md), [SOAM-110](tickets/SOAM-110-gated-capacity-harness.md) |
 | 112 | [SOAM-112: Coordinate paired gated-capacity optimization research](tickets/SOAM-112-paired-optimization-campaign.md) | P0 | in_progress | M1 | xhigh | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
+| 113 | [SOAM-113: Test late learning-rate decay in gated recall](tickets/SOAM-113-late-rate-calibration.md) | P0 | in_progress | M1 | high | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
+| 114 | [SOAM-114: Test training-cue coverage in gated recall](tickets/SOAM-114-cue-coverage-calibration.md) | P0 | in_progress | M1 | high | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
 
 ## Housekeeping check
 

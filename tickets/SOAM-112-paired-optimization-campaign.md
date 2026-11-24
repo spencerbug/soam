@@ -71,7 +71,7 @@ extensions to completed GCAP-D1 fits or historical allocations.
   and `/root/researcher_b`; impartial fresh-context `/root/judge` available/idle.
 - Reserved IDs:113/114 initial experiments,115/116 potential follow-ups. Allocating
   an ID does not activate a future experiment. Root and budget reservations are
-  in the contract. Baseline counter failed at entry61 and did not stop subsequent tests; static reconciliation finds108 total fit attempts, charged54/track. Only12 verification-reserve fits remain. The coordinator requested an owner decision on raising the fit ceiling to200; this is pending, not authorization.
+  in the contract. Baseline counter failed at entry61 and did not stop subsequent tests; static reconciliation finds108 total fit attempts, charged54/track. The owner explicitly raised the fit ceiling to200;20fits are reserved for verification/judging, and90fits opportunity per researcher includes54.5 shared-baseline charges after the one-test correction. All other limits remain unchanged.
 - Exposure: historical reports and proposed methods read; no new scientific root
   generated or inspected. No old run resumed. No judge assessment yet.
 - Collaboration: paired prefix and exposure hashes, absolute loss/recall evidence,
@@ -79,7 +79,7 @@ extensions to completed GCAP-D1 fits or historical allocations.
 - Owner paused briefly to disable Qwen, then explicitly resumed. Qwen unloaded;
   no further use authorized. Failed extraction and resource limitation disclosed
   in the contract. No simulation was active at interruption.
-- Next: resolve the fit-budget decision and counted one-test correction; then freeze track protocols, shared implementation
+- Next: freeze track protocols and shared implementation after the passed one-test correction; then
   and source, verify fixtures/resources, allocate unique trial IDs, then release
   concurrent CPU jobs. No fitting before prerequisites pass. Stop on invalid
   execution, resource exhaustion, unavailable judge or an out-of-scope decision.
@@ -91,3 +91,7 @@ In progress. All substantive claims and completion remain pending evidence.
 ## Resource accounting incident
 
 The baseline suite used108 fitting attempts (including historical miniature fits and deliberate failure tests). The coordinator should have inventoried them before execution. Its60-fit profiling reservation did not enforce job termination: raising from the profile callback disabled the profiler while pytest continued. Raw [receipt](../reports/gcap-opt-campaign/baseline-tests.json), [log](../reports/gcap-opt-campaign/baseline-tests.log), [counter](../reports/gcap-opt-campaign/baseline-counter.py), and [reconciled ledger](../reports/gcap-opt-campaign/ledger.json) preserve the failure. Actual measured test-process cost was24.087088 CPU seconds and35.544897 wall seconds, peak535,412,736 bytes. No scientific interpretation depends on this invalid instrumentation. No further numerical work is released until the resource decision is resolved; no existing allocation is silently extended.
+
+### Authorized recovery
+
+The owner raised only the fit ceiling to200. The single interrupted test passed on its counted rerun (`baseline-correction.json`/`.log`), one additional fit, .818490 CPU/.818502 wall seconds. All358 baseline test cases now pass across the initial run and this targeted correction. No full-suite repeat was performed. Baseline charge109fits,24.905578CPU/36.363399wall seconds. Protocol/implementation work is released; fixture/scientific execution remains gated on source/invariant/resource review. The original incident and cost remain preserved.

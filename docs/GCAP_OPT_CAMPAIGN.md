@@ -74,16 +74,15 @@ prospective counted reservation; no automatic retries.
 
 ## Resources and execution
 
-Campaign ceilings:120 total fits (including fixtures, failures, restarts, repeats
+Campaign ceilings:200 total fits (owner raised the original120 on November24 after the baseline accounting incident; no other ceiling changed), (including fixtures, failures, restarts, repeats
 and fitting tests),7200 CPU seconds,14400 summed job-wall seconds,2GiB aggregate
-experimental process-tree memory,1GiB new artifacts. Reserve12 fits,720CPU seconds,
+experimental process-tree memory,1GiB new artifacts. Reserve20 fits,720CPU seconds,
 1440wall seconds and102.4MiB for verification/adjudication. Remaining opportunity
-is split equally,54 fits/3240CPU seconds/6480wall seconds/460.8MiB per researcher,
+is split equally,90 fits/3240CPU seconds/6480wall seconds/460.8MiB per researcher,
 including half of shared overhead. These are ceilings, not targets.
 
 The baseline full regression suite is reserved at <=60 conservative fitting calls,
-600CPU seconds/1200wall seconds/2GiB while alone/10MiB artifacts. Its actual
-consumption will be counted before allocating scientific execution. Proposed first
+600CPU seconds/1200wall seconds/2GiB while alone/10MiB artifacts. Its actual consumption was108 attempts; the instrumentation-induced failed test was rerun once and passed, totaling109. This was reconciled before scientific execution. The owner prospectively raised only the total fit ceiling to200. Proposed first
 round uses12 shared constant/fixed controls plus12 interventions per researcher,
 one fixture and one exact repeat each:40 unique fits,20 charged to each track.
 Any fitting test must be declared and counted. Non-fitting diagnostics, scoring,

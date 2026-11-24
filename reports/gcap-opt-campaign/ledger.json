@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scientific_fits": 0,
-  "baseline_fit_attempts": 108,
+  "baseline_fit_attempts": 109,
   "observed_profile_entries": 61,
   "profile_failure": "Counter raised at 61; Python disabled profiling; pytest continued. One setup error was induced, not a repository failure. No source modification or scientific fit occurred.",
   "reconciled_unprofiled_entries": {
@@ -23,18 +23,23 @@
     "tests/test_temporal_magnitude.py:68"
   ],
   "review": "Both researchers conducted bounded read-only audits; coordinator checked cited source. Not empirical replication.",
-  "cpu_seconds": 24.087087999999998,
-  "execution_wall_seconds": 35.544897000072524,
+  "cpu_seconds": 24.905578,
+  "execution_wall_seconds": 36.36339945811778,
   "peak_rss_bytes": 535412736,
   "tests_passed": 357,
   "errors": 1,
   "cpu_time_scope": "Test Python process including instrumentation; uv startup and collection-only audit telemetry not captured.",
   "artifact_scope": "Test temporary artifacts not yet reconciled; no scientific artifacts.",
   "allocation": {
-    "fit_ceiling": 120,
-    "verification_fit_reserve": 12,
-    "charged_to_each_track": 54,
-    "unreserved_fits_remaining": 0
+    "fit_ceiling": 200,
+    "owner_revision": "Explicit November24 answer: Raise fit ceiling to200; all other limits unchanged",
+    "verification_fit_reserve": 20,
+    "charged_to_each_track": 54.5,
+    "unreserved_fits_remaining": 71,
+    "initial_pair_reserved_fits": 40,
+    "remaining_followup_fits_after_initial_pair": 31
   },
-  "next": "Await prospective owner resource decision; no numerical execution. One failed test needs a counted rerun if resources authorized."
+  "next": "Freeze source/trackcontracts, review invariants and release fixtures; scientific execution gated.",
+  "baseline_correction_fits": 1,
+  "baseline_correction_receipt": "baseline-correction.json"
 }

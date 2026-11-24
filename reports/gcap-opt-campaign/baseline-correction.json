@@ -1,0 +1,16 @@
+{
+  "job": "baseline-uv-run-pytest",
+  "exitstatus": 0,
+  "fit_entries": [
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    }
+  ],
+  "fits_conservative": 1,
+  "cpu_seconds": 0.81849,
+  "wall_seconds": 0.8185024580452591,
+  "peak_rss_bytes": 221069312,
+  "counting": "outermost soam fit/fit_* or train_one calls plus optimizer construction outside fits; failed attempts counted; profiling overhead included"
+}
