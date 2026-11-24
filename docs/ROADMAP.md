@@ -1,6 +1,6 @@
 # Work packages and completion criteria
 
-**November 24 capacity development selected:** The owner makes usable association capacity primary and requests experimentation. [GCAP-D1](GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md) is frozen under SOAM-109 done/proceed; [SOAM-110](../tickets/SOAM-110-gated-capacity-harness.md) owns the harness/resource gate before SOAM-111 execution. Two sizes/loads and two roots provide bounded development evidence only. No confirmation allocation, broad scaling campaign, or integration gate is activated.
+**November 24 GCAP-D1 complete:** [The first capacity development screen](../reports/STUDY_GCAP_DEV.md) completes SOAM-109–111: 48 screen fits, eight lookup controls and an exact repeat. GATE passes eight associations but fails 32; larger recurrent/feedforward controls pass 32. No gated-capacity advantage is observed; 28/48 fits do not plateau. Cue-change failures expose a reset-versus-continuous-recall distinction. No confirmation, successor or integration gate is activated.
 
 
 **November 24 design started:** [SOAM-109](../tickets/SOAM-109-gated-assembly-protocol.md) is in progress. The [working RFC](GATED_ROUTING_PROTOCOL_DESIGN.md) establishes a two-field indirect recruitment path and an ordinary-recurrence counterexample to mediation-only scoring; eight untrained checks pass. The empirical protocol remains unfrozen, with no fitting or implementation handoff.

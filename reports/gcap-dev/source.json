@@ -1,0 +1,26 @@
+{
+  "commit": "a207ffac07f944914dfdb67f35fe644231273b24",
+  "deterministic": true,
+  "device": "cpu",
+  "dtype": "float64",
+  "fingerprint": "24dacaed28355cfad83b6d0e4d0efa5b729aa8127238fdee944d11681e6b608a",
+  "git_status": [],
+  "hashes": {
+    "docs/GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md": "b66d2f97ec196a5ddc9f343e3e1ef31267042f66739cce374aeddff573e70d6d",
+    "docs/protocols/gated_capacity_dev_v1.json": "3aacc11daf5dfe2ad01652a60792d41db0d5d4bb4ea3572038b33ff5fb1f958e",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "soam/capacity/__init__.py": "e4e8e10ab1c4b29b3f67c38cba5f09688442a269b4972b816c57af3d5f8a4a71",
+    "soam/capacity/data.py": "dc3bde08cc1cf8b72ad38eff80c21fae995bbe57606521ec080f1e6b6c1bc302",
+    "soam/capacity/engine.py": "1313bff212d407f229d4ef8c6f2a8517651597e2f465a8e5c4d2f077d6c9108e",
+    "soam/capacity/models.py": "c8e5184c846ff9cfbe9b8201457c366f9fe5ab1804479bfd83d2553c7873144a",
+    "soam/capacity/report.py": "5ebdce12d386325bffec157f5aed9f361a518b45414751300677744101b55698",
+    "soam/capacity/runner.py": "68ce9b7f30b3d3dec0fcab898d436c2a6100572c7c7e09cbbb8e315ed33de270",
+    "tests/test_capacity.py": "5aaf28ac6a7e0ba2a35538271a46bf7df3d769ab858869f7ffebd7da90f6f6c8",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+  },
+  "numpy": "2.5.4",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.13",
+  "threads": 1,
+  "torch": "2.14.1"
+}

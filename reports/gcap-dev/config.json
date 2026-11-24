@@ -1,0 +1,84 @@
+{
+  "armijo": 0.0001,
+  "artifact_bytes": 268435456,
+  "backtrack_halvings": 12,
+  "bank_evaluations": 8,
+  "batch_size": 32,
+  "bit_error_ceiling": 0.01,
+  "confirmation_roots": [],
+  "cpu_seconds": 1800,
+  "cue_counts": {
+    "screen": 64,
+    "train": 32,
+    "validation": 32
+  },
+  "deployment_bytes": {
+    "16": 65536,
+    "32": 196608
+  },
+  "dimension": 16,
+  "energy_tolerance": 1e-12,
+  "erased": 4,
+  "fixture_fits": 6,
+  "fixture_root": 2026112400,
+  "fixture_updates": 12,
+  "input_gain": 4.0,
+  "learning_rate": 0.01,
+  "loads": [
+    8,
+    32
+  ],
+  "mask_pool_sizes": [
+    600,
+    600,
+    620
+  ],
+  "max_pattern_proposals": 100000,
+  "maximum_optimizer_updates": 58872,
+  "maximum_updates": 1200,
+  "minimum_hamming": 6,
+  "minimum_updates": 200,
+  "models": [
+    "GATE",
+    "MOD",
+    "FLAT",
+    "RNN",
+    "RNN2",
+    "FF"
+  ],
+  "plateau_absolute_loss": 0.0001,
+  "plateau_accuracy": 0.01,
+  "plateau_checkpoints": 3,
+  "plateau_relative_loss": 0.01,
+  "preflight_fraction": 0.75,
+  "preflight_time_multiplier": 2.0,
+  "projection_seed": 2026112499,
+  "recall_target": 0.95,
+  "regularization": 0.0001,
+  "repeat": {
+    "load": 8,
+    "model": "GATE",
+    "root": 2026112401,
+    "size": 16
+  },
+  "repeat_fits": 1,
+  "report_reserve_fraction": 0.1,
+  "roots": [
+    2026112401,
+    2026112402
+  ],
+  "rss_bytes": 2147483648,
+  "scientific_fits": 48,
+  "scientific_retries": 0,
+  "settling_steps": 12,
+  "sizes": [
+    16,
+    32
+  ],
+  "step": 0.5,
+  "temperature": 0.7,
+  "validation_every": 50,
+  "version": "gcap-dev-v1",
+  "wall_seconds": 3600,
+  "worst_association_target": 0.9
+}
