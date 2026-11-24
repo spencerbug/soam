@@ -1,0 +1,5 @@
+# Floating-point attribution in the paired optimizer comparison
+
+The candidate differentiates the missing-bit and visible-bit contributions to full-target BCE separately and adds their gradients. The anchor differentiates a single reduction over all logits. In exact arithmetic these operations give the same data gradient on an update that uses the ordinary direction. In float64, intermediate sums and gradient accumulations can round in a different order. Consequently, bitwise equality on such updates is not guaranteed. Adam's running moments and subsequent recurrent trajectories can carry an early difference forward.
+
+The paired recalls, repair and loss counts, accepted-rotation counts, and frozen decisions in the [locked report](../GCAP_OPT_R2_A.md) describe the two implementations as executed. The comparison does not identify how much of every later divergence arose specifically from accepted projections. This clarification uses source inspection only and adds no numerical experiment.
