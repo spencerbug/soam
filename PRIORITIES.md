@@ -1,6 +1,6 @@
 # Priority and milestone tracker
 
-**Current owner selection — November 24:** [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md), P0/in_progress, xhigh, coordinates two fresh Astra optimization tracks at N=32/M=32 and an impartial Astra judge under the [GCAP-OPT contract](docs/GCAP_OPT_CAMPAIGN.md). Initial hypotheses are late learning-rate instability and insufficient cue-mask coverage. Baseline resource accounting is being reconciled before implementation or scientific execution. Qwen is disabled by owner instruction. Historical GCAP-D1 and all gates remain intact.
+**Current owner selection — November 24:** [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md), P0/in_progress, xhigh, coordinates two fresh Astra optimization tracks at N=32/M=32 and an impartial Astra judge under the [GCAP-OPT contract](docs/GCAP_OPT_CAMPAIGN.md). Initial hypotheses are late learning-rate instability and insufficient cue-mask coverage. SOAM-113/114 are done: both valid initial interventions fail their paired gain criterion and GATE usability; independent replay passes. The judge is preparing the next competition brief under the owner’s clarified between-round role. Qwen is disabled by owner instruction. Historical GCAP-D1 and all gates remain intact.
 
 **Completed predecessor — November 24:** [GCAP-D1](reports/STUDY_GCAP_DEV.md) is complete through SOAM-109–111. SOAM-109 is P0/done/proceed, xhigh, for development design; SOAM-110/111 are P0/done, high, for verified implementation and execution. All 48 screen fits, eight BANK cells and one exact repeat complete. GATE passes eight associations but fails 32; larger conventional controls pass 32. No gated-capacity advantage is observed, and 28/48 fits lack a training plateau. No confirmation, successor or broad scaling campaign is selected.
 
@@ -311,8 +311,8 @@ Order is a preference within the selected path. It never schedules all alternati
 | 110 | [SOAM-110: Implement and preflight the bounded gated-capacity harness](tickets/SOAM-110-gated-capacity-harness.md) | P0 | done | M1 | high | [SOAM-109](tickets/SOAM-109-gated-assembly-protocol.md) |
 | 111 | [SOAM-111: Execute and review the bounded gated-capacity development screen](tickets/SOAM-111-gated-capacity-development.md) | P0 | done | M1 | high | [SOAM-109](tickets/SOAM-109-gated-assembly-protocol.md), [SOAM-110](tickets/SOAM-110-gated-capacity-harness.md) |
 | 112 | [SOAM-112: Coordinate paired gated-capacity optimization research](tickets/SOAM-112-paired-optimization-campaign.md) | P0 | in_progress | M1 | xhigh | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
-| 113 | [SOAM-113: Test late learning-rate decay in gated recall](tickets/SOAM-113-late-rate-calibration.md) | P0 | in_progress | M1 | high | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
-| 114 | [SOAM-114: Test training-cue coverage in gated recall](tickets/SOAM-114-cue-coverage-calibration.md) | P0 | in_progress | M1 | high | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
+| 113 | [SOAM-113: Test late learning-rate decay in gated recall](tickets/SOAM-113-late-rate-calibration.md) | P0 | done | M1 | high | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
+| 114 | [SOAM-114: Test training-cue coverage in gated recall](tickets/SOAM-114-cue-coverage-calibration.md) | P0 | done | M1 | high | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
 
 ## Housekeeping check
 

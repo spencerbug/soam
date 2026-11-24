@@ -99,7 +99,7 @@
   "round_one_archive_bytes": 48830247,
   "baseline_temporary_artifact_bytes": 10381797,
   "baseline_temporary_artifact_path": "/private/var/folders/y0/61j6myds59q05htwh6d5b9640000gn/T/pytest-of-spencerneilan/pytest-69",
-  "phase": "Both round1 scientific batches complete; researchers analyzing then locking reports; judge not yet exposed",
+  "phase": "First adjudication complete; owner clarifies judge proposes public next-competition brief; no round2 selected yet.",
   "other_checks": {
     "A_no_fit_tests": {
       "cpu_seconds": 0.73,
@@ -117,5 +117,39 @@
       "fits": 0
     },
     "limitations": "Untimed collect-only/read-only audit and startup work not reconstructed. Recorded CPU subtotal is not asserted complete telemetry. Allocation margins remain large."
+  },
+  "reporting": {
+    "A": {
+      "cpu_seconds": 9.52,
+      "wall_seconds": 9.66,
+      "fits": 0,
+      "locked_commit": "57750a954099f794da0b2aa6d0299383cdc8f0e3"
+    },
+    "B": {
+      "cpu_seconds": 9.81,
+      "wall_seconds": 9.92,
+      "fits": 0,
+      "locked_commit": "ecc9c2aaf79e22d3f7b07c0678d892ec14578e19"
+    }
+  },
+  "integration": {
+    "A_merge": "e48ab79",
+    "B_merge": "0ff9645",
+    "order": [
+      "A",
+      "B"
+    ],
+    "hash_audit": "integration-hash-audit.json",
+    "all_verified": true,
+    "local_copies": "Raw experiment archives retained both in researcher worktrees and integrated repository; 48,830,247 additional raw bytes charged for the integration copies."
+  },
+  "judge_round_one": {
+    "cpu_seconds": 2.53,
+    "wall_seconds": 2.6,
+    "fits": 0,
+    "peak_rss_bytes": 309477376,
+    "artifact_bytes": 34635,
+    "assessment": "Both valid; informative negative for frozen paired rules; population effect/adequacy inconclusive; no treatment preference.",
+    "report": "judge-round1.md"
   }
 }

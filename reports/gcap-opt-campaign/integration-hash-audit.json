@@ -1,0 +1,21 @@
+{
+  "a": {
+    "manifest": "reports/gcap-opt-a/archive-sha256.json",
+    "artifact_entries_verified": 129,
+    "scientific_sources_verified": 19,
+    "source_fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+    "report_sha256": "25502a9e66e9dc6fa99bfa20aeb71278d939e586bb479159d1a977d632557da3",
+    "manifest_sha256": "3d11704333ed654826c8b28c2e19d462f5e82704faecc30fa68219fa8a1c02fc"
+  },
+  "b": {
+    "manifest": "reports/gcap-opt-b/artifact_sha256.json",
+    "artifact_entries_verified": 84,
+    "scientific_sources_verified": 19,
+    "source_fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+    "report_sha256": "da0dbdc655efca55f6d0134d38f812f43d9cc4fc4b207b7185593a09d58669ff",
+    "manifest_sha256": "95a930fccf16dcd8f76151f15429791e02e9bf94fef6c4b70c4bd4373c5bba2b"
+  },
+  "cpu_seconds": 0.02318,
+  "wall_seconds": 0.023180915974080563,
+  "fits": 0
+}

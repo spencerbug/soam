@@ -1,0 +1,655 @@
+{
+  "fits": 0,
+  "torch": "2.14.1",
+  "numpy": "2.5.4",
+  "scientific_fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+  "sources": {
+    "A": "a7c73c212c7334f0eb1bff4650c4f9cd83d44748",
+    "B": "75167845251fbcdc3e6f39cea459cf65fd356691"
+  },
+  "results": [
+    {
+      "root": 24112401,
+      "model": "GATE",
+      "arm": "constant",
+      "selected_update": 1200,
+      "selected_bce": 0.03745328742562261,
+      "late_range": 0.02911302898185336,
+      "distinct_training_records": 1056,
+      "train_exact": 0.9677734375,
+      "validation_exact": 0.927734375,
+      "exact": 1903,
+      "worst": 46,
+      "worst_ids": [
+        22
+      ],
+      "identity": 2032,
+      "erased_errors": 214,
+      "visible_errors": 105,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "GATE",
+      "arm": "decay",
+      "selected_update": 1150,
+      "selected_bce": 0.031218604899064927,
+      "late_range": 0.0015259197001694404,
+      "distinct_training_records": 1056,
+      "train_exact": 0.9892578125,
+      "validation_exact": 0.9375,
+      "exact": 1899,
+      "worst": 49,
+      "worst_ids": [
+        2
+      ],
+      "identity": 2034,
+      "erased_errors": 228,
+      "visible_errors": 78,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "GATE",
+      "arm": "coverage",
+      "selected_update": 900,
+      "selected_bce": 0.04343209866947726,
+      "late_range": 0.02671428831653335,
+      "distinct_training_records": 16349,
+      "train_exact": 0.9013671875,
+      "validation_exact": 0.9189453125,
+      "exact": 1851,
+      "worst": 38,
+      "worst_ids": [
+        26
+      ],
+      "identity": 2035,
+      "erased_errors": 300,
+      "visible_errors": 108,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "MOD",
+      "arm": "constant",
+      "exact": 1857,
+      "worst": 43,
+      "worst_ids": [
+        20
+      ],
+      "identity": 2024,
+      "erased_errors": 293,
+      "visible_errors": 130,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "MOD",
+      "arm": "decay",
+      "exact": 1890,
+      "worst": 47,
+      "worst_ids": [
+        20
+      ],
+      "identity": 2031,
+      "erased_errors": 242,
+      "visible_errors": 96,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "MOD",
+      "arm": "coverage",
+      "exact": 1915,
+      "worst": 46,
+      "worst_ids": [
+        10
+      ],
+      "identity": 2027,
+      "erased_errors": 203,
+      "visible_errors": 108,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "FLAT",
+      "arm": "constant",
+      "exact": 1993,
+      "worst": 60,
+      "worst_ids": [
+        8,
+        17,
+        26
+      ],
+      "identity": 2039,
+      "erased_errors": 71,
+      "visible_errors": 31,
+      "qualified": true
+    },
+    {
+      "root": 24112401,
+      "model": "FLAT",
+      "arm": "decay",
+      "exact": 1973,
+      "worst": 58,
+      "worst_ids": [
+        4
+      ],
+      "identity": 2043,
+      "erased_errors": 91,
+      "visible_errors": 35,
+      "qualified": true
+    },
+    {
+      "root": 24112401,
+      "model": "FLAT",
+      "arm": "coverage",
+      "exact": 2014,
+      "worst": 60,
+      "worst_ids": [
+        5,
+        12
+      ],
+      "identity": 2047,
+      "erased_errors": 36,
+      "visible_errors": 20,
+      "qualified": true
+    },
+    {
+      "root": 24112401,
+      "model": "RNN",
+      "arm": "constant",
+      "exact": 1855,
+      "worst": 48,
+      "worst_ids": [
+        5
+      ],
+      "identity": 2035,
+      "erased_errors": 250,
+      "visible_errors": 105,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "RNN",
+      "arm": "decay",
+      "exact": 1891,
+      "worst": 50,
+      "worst_ids": [
+        9
+      ],
+      "identity": 2043,
+      "erased_errors": 216,
+      "visible_errors": 55,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "RNN",
+      "arm": "coverage",
+      "exact": 1896,
+      "worst": 49,
+      "worst_ids": [
+        22,
+        25
+      ],
+      "identity": 2043,
+      "erased_errors": 193,
+      "visible_errors": 73,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "RNN2",
+      "arm": "constant",
+      "exact": 2025,
+      "worst": 56,
+      "worst_ids": [
+        4
+      ],
+      "identity": 2048,
+      "erased_errors": 36,
+      "visible_errors": 2,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "RNN2",
+      "arm": "decay",
+      "exact": 2027,
+      "worst": 57,
+      "worst_ids": [
+        4
+      ],
+      "identity": 2048,
+      "erased_errors": 35,
+      "visible_errors": 3,
+      "qualified": false
+    },
+    {
+      "root": 24112401,
+      "model": "RNN2",
+      "arm": "coverage",
+      "exact": 2019,
+      "worst": 58,
+      "worst_ids": [
+        21,
+        29
+      ],
+      "identity": 2048,
+      "erased_errors": 35,
+      "visible_errors": 9,
+      "qualified": true
+    },
+    {
+      "root": 24112401,
+      "model": "FF",
+      "arm": "constant",
+      "exact": 2032,
+      "worst": 62,
+      "worst_ids": [
+        2,
+        17
+      ],
+      "identity": 2048,
+      "erased_errors": 19,
+      "visible_errors": 0,
+      "qualified": true
+    },
+    {
+      "root": 24112401,
+      "model": "FF",
+      "arm": "decay",
+      "exact": 2030,
+      "worst": 61,
+      "worst_ids": [
+        29
+      ],
+      "identity": 2048,
+      "erased_errors": 21,
+      "visible_errors": 0,
+      "qualified": true
+    },
+    {
+      "root": 24112401,
+      "model": "FF",
+      "arm": "coverage",
+      "exact": 2044,
+      "worst": 62,
+      "worst_ids": [
+        4
+      ],
+      "identity": 2048,
+      "erased_errors": 6,
+      "visible_errors": 0,
+      "qualified": true
+    },
+    {
+      "root": 24112401,
+      "model": "BANK",
+      "arm": "bank",
+      "exact": 2048,
+      "worst": 64,
+      "worst_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "identity": 2048,
+      "erased_errors": 0,
+      "visible_errors": 0,
+      "qualified": true
+    },
+    {
+      "root": 24112402,
+      "model": "GATE",
+      "arm": "constant",
+      "selected_update": 950,
+      "selected_bce": 0.05375625435668798,
+      "late_range": 0.02421846812565988,
+      "distinct_training_records": 1056,
+      "train_exact": 0.9189453125,
+      "validation_exact": 0.8720703125,
+      "exact": 1749,
+      "worst": 35,
+      "worst_ids": [
+        30
+      ],
+      "identity": 2026,
+      "erased_errors": 420,
+      "visible_errors": 157,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "GATE",
+      "arm": "decay",
+      "selected_update": 1050,
+      "selected_bce": 0.04571749231972349,
+      "late_range": 0.0010495849700039028,
+      "distinct_training_records": 1056,
+      "train_exact": 0.9736328125,
+      "validation_exact": 0.8828125,
+      "exact": 1813,
+      "worst": 44,
+      "worst_ids": [
+        18
+      ],
+      "identity": 2043,
+      "erased_errors": 323,
+      "visible_errors": 83,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "GATE",
+      "arm": "coverage",
+      "selected_update": 1200,
+      "selected_bce": 0.03845801797684039,
+      "late_range": 0.013701642900292937,
+      "distinct_training_records": 16420,
+      "train_exact": 0.8994140625,
+      "validation_exact": 0.89453125,
+      "exact": 1845,
+      "worst": 42,
+      "worst_ids": [
+        11
+      ],
+      "identity": 2043,
+      "erased_errors": 240,
+      "visible_errors": 103,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "MOD",
+      "arm": "constant",
+      "exact": 1840,
+      "worst": 44,
+      "worst_ids": [
+        2
+      ],
+      "identity": 2036,
+      "erased_errors": 264,
+      "visible_errors": 114,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "MOD",
+      "arm": "decay",
+      "exact": 1835,
+      "worst": 44,
+      "worst_ids": [
+        30
+      ],
+      "identity": 2042,
+      "erased_errors": 288,
+      "visible_errors": 79,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "MOD",
+      "arm": "coverage",
+      "exact": 1863,
+      "worst": 48,
+      "worst_ids": [
+        29
+      ],
+      "identity": 2038,
+      "erased_errors": 236,
+      "visible_errors": 99,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "FLAT",
+      "arm": "constant",
+      "exact": 1972,
+      "worst": 53,
+      "worst_ids": [
+        31
+      ],
+      "identity": 2038,
+      "erased_errors": 90,
+      "visible_errors": 61,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "FLAT",
+      "arm": "decay",
+      "exact": 1949,
+      "worst": 51,
+      "worst_ids": [
+        31
+      ],
+      "identity": 2032,
+      "erased_errors": 134,
+      "visible_errors": 61,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "FLAT",
+      "arm": "coverage",
+      "exact": 2023,
+      "worst": 60,
+      "worst_ids": [
+        19,
+        29
+      ],
+      "identity": 2047,
+      "erased_errors": 21,
+      "visible_errors": 13,
+      "qualified": true
+    },
+    {
+      "root": 24112402,
+      "model": "RNN",
+      "arm": "constant",
+      "exact": 1852,
+      "worst": 45,
+      "worst_ids": [
+        12
+      ],
+      "identity": 2022,
+      "erased_errors": 300,
+      "visible_errors": 145,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "RNN",
+      "arm": "decay",
+      "exact": 1894,
+      "worst": 53,
+      "worst_ids": [
+        5
+      ],
+      "identity": 2037,
+      "erased_errors": 245,
+      "visible_errors": 84,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "RNN",
+      "arm": "coverage",
+      "exact": 1930,
+      "worst": 49,
+      "worst_ids": [
+        14
+      ],
+      "identity": 2039,
+      "erased_errors": 184,
+      "visible_errors": 54,
+      "qualified": false
+    },
+    {
+      "root": 24112402,
+      "model": "RNN2",
+      "arm": "constant",
+      "exact": 2025,
+      "worst": 60,
+      "worst_ids": [
+        11
+      ],
+      "identity": 2047,
+      "erased_errors": 35,
+      "visible_errors": 7,
+      "qualified": true
+    },
+    {
+      "root": 24112402,
+      "model": "RNN2",
+      "arm": "decay",
+      "exact": 2019,
+      "worst": 59,
+      "worst_ids": [
+        16
+      ],
+      "identity": 2045,
+      "erased_errors": 48,
+      "visible_errors": 5,
+      "qualified": true
+    },
+    {
+      "root": 24112402,
+      "model": "RNN2",
+      "arm": "coverage",
+      "exact": 2033,
+      "worst": 61,
+      "worst_ids": [
+        24,
+        28
+      ],
+      "identity": 2046,
+      "erased_errors": 21,
+      "visible_errors": 10,
+      "qualified": true
+    },
+    {
+      "root": 24112402,
+      "model": "FF",
+      "arm": "constant",
+      "exact": 2016,
+      "worst": 59,
+      "worst_ids": [
+        8,
+        21
+      ],
+      "identity": 2048,
+      "erased_errors": 36,
+      "visible_errors": 0,
+      "qualified": true
+    },
+    {
+      "root": 24112402,
+      "model": "FF",
+      "arm": "decay",
+      "exact": 2018,
+      "worst": 60,
+      "worst_ids": [
+        8,
+        11,
+        14,
+        16,
+        21
+      ],
+      "identity": 2048,
+      "erased_errors": 33,
+      "visible_errors": 0,
+      "qualified": true
+    },
+    {
+      "root": 24112402,
+      "model": "FF",
+      "arm": "coverage",
+      "exact": 2041,
+      "worst": 61,
+      "worst_ids": [
+        30
+      ],
+      "identity": 2048,
+      "erased_errors": 9,
+      "visible_errors": 0,
+      "qualified": true
+    },
+    {
+      "root": 24112402,
+      "model": "BANK",
+      "arm": "bank",
+      "exact": 2048,
+      "worst": 64,
+      "worst_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "identity": 2048,
+      "erased_errors": 0,
+      "visible_errors": 0,
+      "qualified": true
+    }
+  ]
+}

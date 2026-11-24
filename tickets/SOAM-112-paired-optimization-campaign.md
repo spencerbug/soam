@@ -103,3 +103,38 @@ Common scientific fingerprint `f2e977d84199ad89c67db3af8eb5b4609cce079de35b036df
 ### Round1 batch complete
 
 Both CPU batches completed concurrently without failed or restarted scientific trials. All36 scientific fits, two fixtures, two exact repeats and two BANK evaluations complete; cumulative149fit attempts includes109baseline attempts. Both exact repeats passed. Outer monitors measured A57.712576CPU/57.476294wall seconds and B33.456977CPU/33.879640wall seconds. Sum of per-job sampled RSS peaks is684,802,048B; this is a sampled upper bound, not proof of unsampled peak memory. Archives total48,830,247B before reporting; baseline temporary artifacts10,381,797B are charged separately. [Cumulative ledger](../reports/gcap-opt-campaign/ledger.json) records overhead and telemetry limits. Each researcher has15.5 unreserved fit opportunity remaining, with20fits held for verification. Reports are being analyzed and locked; the judge has not seen outcomes. Next action is paired adjudication, then prospectively selected follow-up.
+
+### Adjudication and owner clarification
+
+The [first adjudication](../reports/gcap-opt-campaign/judge-round1.md) finds both
+scientific executions valid, informative negative for frozen routing, population
+benefits and optimization adequacy inconclusive, with no justified preference.
+Judge verification replayed all36 neural primary arrays and both BANK results,
+zero fits,2.53CPU/2.60wall seconds. No substantive clarification round was needed.
+Both researchers acknowledged factual metric-wording limits in separate addenda;
+locked reports and evidence remain unchanged.
+
+The owner then clarified: “It should help suggest the next design competition for
+the researchers in between each iteration.” Prospectively, the judge may propose
+a public next-competition brief from both locked submissions: the uncertainty,
+competing explanations, decision value and fair constraints. It stays outside
+private method design, tuning and implementation, then adjudicates both next locks.
+The initial stop recommendations and first adjudication are preserved. No new
+experimental fork has yet been selected. Next action: receive the judge’s brief,
+invite independent researcher proposals, select only a useful in-scope final pair,
+freeze and verify before fitting. Remaining unreserved fit opportunity31 total,
+15.5 each;20 verification fits remain reserved. Qwen remains disabled.
+
+### Final-round design brief selected
+
+The [judge’s public brief](../reports/gcap-opt-campaign/judge-round2-brief.md) now
+opens independent design for the final permitted round: distinguish reliable repair
+of aligned hard memories from exchanging errors or persistent hard cases on fresh
+banks24112403/24112404. It preserves architecture, loss, memory contract, CPU64
+precision and fixed projection; method choices belong to the two researchers.
+The same brief was sent to both before any new conference. A possible30-fit
+inventory retains all six neural families under each candidate and two shared
+GATE anchors; it cannot identify fixed-policy treatment effects for conventional
+families. IDs115/116 are reserved, not active experiments yet. No round2 fits,
+fixtures or new-root exposure have occurred. Next: independently committed
+proposals, reciprocal critique, coordinator selection and prospective contract.
