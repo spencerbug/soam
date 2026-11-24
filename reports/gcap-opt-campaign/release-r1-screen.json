@@ -1,0 +1,51 @@
+{
+  "phase": "scientific_screen_release",
+  "utc": "2026-11-24T22:57:17Z",
+  "common_protocol_sha256": "5ad3f5289a88dbd2f4861c750dde60edb91232b0b2f875d7fb6f5ea4bfcd750b",
+  "source_freeze_verified": "Both worktrees report matching file fingerprint; coordinator reviewed engine hooks, full runner, provider and tests.16 capacity invariant tests passed on synchronized tree,zero fits.",
+  "preconditions": {
+    "independent_proposals": true,
+    "reciprocal_critique": true,
+    "frozen_hypotheses_and_criteria": true,
+    "analytic_checks": "Schedule endpoints/prefix, false smoothing counterexample, coverage expectation600*(1-(599/600)^1164) approximately514, independent-root limitation, integer guard margins",
+    "baseline": "357pass plus1targeted correction pass;109fit attempts charged",
+    "qwen_disabled": true,
+    "scientific_release": true,
+    "fixture_preflight": "Both passed: A294.60CPU/297.11wall/182974400B projected, B153.59CPU/154.04wall/91508984B projected; peak RSS<318MB each. Numerical fixture fitness not inspected as evidence.",
+    "adversarial_review": "A primary Smith2018 generic minibatch explanation, deterministic slow-progress counterexample and smooth-but-bad false success. B denoising precedent and coverage/order/exposure confounds; supplied patterns not learned organization."
+  },
+  "reservations": [
+    {
+      "id": "R1-A-screen",
+      "source_commit": "a7c73c212c7334f0eb1bff4650c4f9cd83d44748",
+      "source_fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+      "fits": 25,
+      "cpu_seconds": 600,
+      "wall_seconds": 1200,
+      "process_tree_bytes": 1073741824,
+      "output": "/Users/spencerneilan/workspace/soam-gcap-opt-a/reports/gcap-opt-a/archive",
+      "max_updates_per_fit": 1200,
+      "scientific_roots": [
+        24112401,
+        24112402
+      ],
+      "evaluations": "All frozen metrics and diagnostics, plus2 BANK onA; exactrepeat included in fit count"
+    },
+    {
+      "id": "R1-B-screen",
+      "source_commit": "75167845251fbcdc3e6f39cea459cf65fd356691",
+      "source_fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+      "fits": 13,
+      "cpu_seconds": 600,
+      "wall_seconds": 1200,
+      "process_tree_bytes": 1073741824,
+      "output": "/Users/spencerneilan/workspace/soam-gcap-opt-b/reports/gcap-opt-b/archive",
+      "max_updates_per_fit": 1200,
+      "scientific_roots": [
+        24112401,
+        24112402
+      ],
+      "evaluations": "All frozen metrics and diagnostics, plus2 BANK onA; exactrepeat included in fit count"
+    }
+  ]
+}

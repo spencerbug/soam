@@ -95,3 +95,7 @@ The baseline suite used108 fitting attempts (including historical miniature fits
 ### Authorized recovery
 
 The owner raised only the fit ceiling to200. The single interrupted test passed on its counted rerun (`baseline-correction.json`/`.log`), one additional fit, .818490 CPU/.818502 wall seconds. All358 baseline test cases now pass across the initial run and this targeted correction. No full-suite repeat was performed. Baseline charge109fits,24.905578CPU/36.363399wall seconds. Protocol/implementation work is released; fixture/scientific execution remains gated on source/invariant/resource review. The original incident and cost remain preserved.
+
+### Round1 release
+
+Common scientific fingerprint `f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a` is identical across A(`a7c73c2`) and B(`7516784`). The16 no-fit invariant checks pass. Both50-update fixtures pass source/no-write/energy/resource checks. [Fixture release](../reports/gcap-opt-campaign/release-r1-fixtures.json) and [scientific release](../reports/gcap-opt-campaign/release-r1-screen.json) bind the frozen common-protocol hash and finite reservations. A executes25 remaining fits plus2 BANK evaluations, B13 remaining fits; all at one CPU thread and <=1GiB process tree each, <=600CPU/1200wall seconds per job. Source is locked. Coordinator launches both; no researcher may duplicate execution. No held-out outcomes have been used to change criteria.

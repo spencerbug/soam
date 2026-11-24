@@ -1,0 +1,41 @@
+{
+  "phase": "fixture_release",
+  "utc": "2026-11-24T22:55:44Z",
+  "common_protocol_sha256": "5ad3f5289a88dbd2f4861c750dde60edb91232b0b2f875d7fb6f5ea4bfcd750b",
+  "source_freeze_verified": "Both worktrees report matching file fingerprint; coordinator reviewed engine hooks, full runner, provider and tests.16 capacity invariant tests passed on synchronized tree,zero fits.",
+  "preconditions": {
+    "independent_proposals": true,
+    "reciprocal_critique": true,
+    "frozen_hypotheses_and_criteria": true,
+    "analytic_checks": "Schedule endpoints/prefix, false smoothing counterexample, coverage expectation600*(1-(599/600)^1164) approximately514, independent-root limitation, integer guard margins",
+    "baseline": "357pass plus1targeted correction pass;109fit attempts charged",
+    "qwen_disabled": true,
+    "scientific_release": false
+  },
+  "reservations": [
+    {
+      "id": "R1-A-fixture",
+      "source_commit": "a7c73c212c7334f0eb1bff4650c4f9cd83d44748",
+      "source_fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+      "fixture_root": 24112491,
+      "fits": 1,
+      "max_updates": 50,
+      "cpu_seconds": 120,
+      "wall_seconds": 240,
+      "process_tree_bytes": 1073741824,
+      "output": "/Users/spencerneilan/workspace/soam-gcap-opt-a/reports/gcap-opt-a/archive"
+    },
+    {
+      "id": "R1-B-fixture",
+      "source_commit": "75167845251fbcdc3e6f39cea459cf65fd356691",
+      "source_fingerprint": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a",
+      "fixture_root": 24112492,
+      "fits": 1,
+      "max_updates": 50,
+      "cpu_seconds": 120,
+      "wall_seconds": 240,
+      "process_tree_bytes": 1073741824,
+      "output": "/Users/spencerneilan/workspace/soam-gcap-opt-b/reports/gcap-opt-b/archive"
+    }
+  ]
+}

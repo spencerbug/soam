@@ -1,0 +1,52 @@
+{
+  "id": "R1-A-fixture",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "soam.capacity.opt_a",
+    "fixture",
+    "--output",
+    "reports/gcap-opt-a/archive"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-gcap-opt-a",
+  "reservation": {
+    "fits": 1,
+    "cpu_seconds": 120.0,
+    "wall_seconds": 240.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-24T22:56:07Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        59155,
+        59262,
+        59263
+      ],
+      "rss_bytes": 23019520,
+      "cpu_seconds_snapshot": 0.05,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.013916916912421584
+    },
+    {
+      "pids": [
+        59155,
+        59262,
+        59284
+      ],
+      "rss_bytes": 315260928,
+      "cpu_seconds_snapshot": 1.03,
+      "cpu_percent_snapshot": 86.8,
+      "elapsed_seconds": 1.0398090418893844
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 315260928,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 59262,
+  "supervisor_pid": 59155,
+  "returncode": 0,
+  "execution_wall_seconds": 2.0503066249657422,
+  "cpu_seconds": 1.747886,
+  "completed_utc": "2026-11-24T22:56:10Z"
+}
