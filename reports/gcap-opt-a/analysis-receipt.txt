@@ -1,0 +1,22 @@
+Matplotlib is building the font cache; this may take a moment.
+{"archive_files": 129, "archive_bytes": 31343921, "audited_trials": 28, "common_source": "f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a", "all_no_write": true}
+real 9.66
+user 9.30
+sys 0.22
+           132579328  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               20971  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 553  voluntary context switches
+                7474  involuntary context switches
+         15649406682  instructions retired
+          3920593165  cycles elapsed
+            80151008  peak memory footprint
