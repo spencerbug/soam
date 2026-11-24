@@ -12,6 +12,16 @@ The subsequent [scientific review](SCIENTIFIC_REVIEW_2026_11_05.md) sharpens thi
 rapid retained acquisition, and active disambiguation. It defines proposed numerical
 targets and RFC conventions; protocols still freeze actual trials before execution.
 
+## November 24 usable-capacity objective
+
+The owner accepts usable association capacity at specified recall accuracy, cue
+tolerance and total memory, normalized by network size, as the gated direction’s
+primary goal, and requests experimentation. [GCAP-D1](GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md)
+selects only a bounded two-size development screen through SOAM-109–111. Training
+plateau and resource controls distinguish optimization limits from capacity;
+graph recruitment remains a mechanism question. No general scaling campaign,
+confirmation allocation, online learning or historical integration gate is implied.
+
 ## November 23 gated routing direction amendment
 
 The owner's [SOAM-108 selection](../tickets/SOAM-108-gated-assembly-direction-and-theory.md)

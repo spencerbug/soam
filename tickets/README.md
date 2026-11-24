@@ -1,5 +1,8 @@
 # SOAM issue backlog
 
+**November 24 capacity development selected:** The owner makes usable association capacity primary and requests experimentation. [GCAP-D1](../docs/GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md) is frozen under SOAM-109 done/proceed; [SOAM-110](SOAM-110-gated-capacity-harness.md) owns the harness/resource gate before SOAM-111 execution. Two sizes/loads and two roots provide bounded development evidence only. No confirmation allocation, broad scaling campaign, or integration gate is activated.
+
+
 **November 23 direction frozen:** [SOAM-108](SOAM-108-gated-assembly-direction-and-theory.md) owns the new [gated assembly theory](../docs/GATED_ASSEMBLY_ROUTING_THEORY.md); [SOAM-109](SOAM-109-gated-assembly-protocol.md) owns its next protocol. SOAM-105–107 are unrun/unselected backlog, with AO-1 v1 preserved. Passing untrained equation checks does not establish learned branching or memory capacity.
 
 **Historical November 22 protocol acceptance (selection superseded above):** [SOAM-104](SOAM-104-assembly-organization-protocol.md) is done/proceed for the [AO-1 protocol](../docs/STUDY_ASSEMBLY_ORGANIZATION_PROTOCOL.md) and numeric manifest. [SOAM-105](SOAM-105-assembly-organization-harness.md) is ready for implementation and resource preflight; SOAM-106/107 remain backlog. Untrained algebra checks passed; no learned organization result or model fit exists. E0-HYS remains preserved, unrun and unselected.

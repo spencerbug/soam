@@ -1,5 +1,7 @@
 # Hypotheses and operational evidence ledger
 
+**November 24 owner goal:** usable distinguishable-association capacity per network size and total memory is primary for the gated direction. [GCAP-D1](GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md), SOAM-109–111, selects a bounded development screen with explicit recall/cue targets, resource controls and optimization limits. Recruitment is a candidate mechanism; no benefit, optimal training time or broad scaling law is presumed. Earlier “capacity later” selections below are historical.
+
 Updated 2026-11-22. The historical [v0.1 H1–H8 statements](RESEARCH_SPEC.md) retain
 their wording and provenance. The rows below are operational questions, not new
 schema IDs or retroactive changes to those statements. Scientific criteria and

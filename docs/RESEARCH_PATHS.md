@@ -1,5 +1,8 @@
 # Conditional research paths
 
+**November 24 capacity development selected:** The owner makes usable association capacity primary and requests experimentation. [GCAP-D1](GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md) is frozen under SOAM-109 done/proceed; [SOAM-110](../tickets/SOAM-110-gated-capacity-harness.md) owns the harness/resource gate before SOAM-111 execution. Two sizes/loads and two roots provide bounded development evidence only. No confirmation allocation, broad scaling campaign, or integration gate is activated.
+
+
 **Current selection — November 23:** [SOAM-108](../tickets/SOAM-108-gated-assembly-direction-and-theory.md) freezes **gated assembly routing** and its [initial theory](GATED_ASSEMBLY_ROUTING_THEORY.md). The next selected task is [SOAM-109](../tickets/SOAM-109-gated-assembly-protocol.md), a complete new mechanism/protocol decision. SOAM-105–107 are unrun/unselected backlog. SOAM-103/104 and the exact AO-1 v1 protocol/manifest/audit remain preserved.
 
 ## Current bounded organization branch

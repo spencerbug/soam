@@ -47,7 +47,10 @@ recurrent exchange without prescribed entry neurons, assembly labels or graph to
 Trees are a special case; mostly-dark/default-inhibited activity remains a candidate.
 Distinguish dormant recall from preservation of ongoing active state.
 Keep current mathematical choices and scope in the owning theory/protocol rather
-than duplicating them here. AO-1 v1/SOAM-104 remains preserved; SOAM-105–107 and
+than duplicating them here. The November 24 owner goal makes usable association
+capacity primary under [GCAP-D1](docs/GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md),
+SOAM-109–111: only the bounded development screen is selected. Preserve full
+memory accounting and distinguish optimization-limited results from capacity. AO-1 v1/SOAM-104 remains preserved; SOAM-105–107 and
 E0-HYS are unrun/unselected. Equations and analytical checks precede a fresh bounded
 pilot; no old numerical allocation transfers. Hysteresis is optional with fixed
 thresholds if included; Lean is optional. This narrow scope does not activate

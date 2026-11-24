@@ -1,5 +1,10 @@
 # Work packages and completion criteria
 
+**November 24 capacity development selected:** The owner makes usable association capacity primary and requests experimentation. [GCAP-D1](GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md) is frozen under SOAM-109 done/proceed; [SOAM-110](../tickets/SOAM-110-gated-capacity-harness.md) owns the harness/resource gate before SOAM-111 execution. Two sizes/loads and two roots provide bounded development evidence only. No confirmation allocation, broad scaling campaign, or integration gate is activated.
+
+
+**November 24 design started:** [SOAM-109](../tickets/SOAM-109-gated-assembly-protocol.md) is in progress. The [working RFC](GATED_ROUTING_PROTOCOL_DESIGN.md) establishes a two-field indirect recruitment path and an ordinary-recurrence counterexample to mediation-only scoring; eight untrained checks pass. The empirical protocol remains unfrozen, with no fitting or implementation handoff.
+
 **November 23 direction frozen:** [SOAM-108](../tickets/SOAM-108-gated-assembly-direction-and-theory.md) selects two-state gated assembly routing and records [initial theory and finite algebra checks](GATED_ASSEMBLY_ROUTING_THEORY.md). [SOAM-109](../tickets/SOAM-109-gated-assembly-protocol.md) is the next protocol-design task. SOAM-105–107 preserve unrun AO-1 v1 and are unselected backlog. No learned hierarchy, capacity improvement or empirical gate is established.
 
 **Historical November 22 protocol acceptance (selection superseded above):** [SOAM-104](../tickets/SOAM-104-assembly-organization-protocol.md) completes the [AO-1 contract](STUDY_ASSEMBLY_ORGANIZATION_PROTOCOL.md) and [untrained algebra checks](analysis/AO1_DESIGN_AUDIT.md). SOAM-105 is ready for the exact harness and resource preflight; SOAM-106/107 remain backlog. Learned connection organization is tested under dense fixed input; hysteresis is absent in v1. No AO-1 fits or empirical gate results exist. E0-HYS remains preserved, unrun and unselected; historical outcomes and integration gates are unchanged.

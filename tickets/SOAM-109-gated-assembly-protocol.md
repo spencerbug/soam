@@ -1,9 +1,9 @@
 ---
 schema_version: 2
 id: "SOAM-109"
-title: "Resolve graph modulation dynamics and freeze the bounded routing pilot"
+title: "Freeze the bounded gated-memory capacity development pilot"
 type: "decision"
-status: "ready"
+status: "done"
 priority: "P0"
 recommended_thinking: "xhigh"
 milestone: "M1"
@@ -13,35 +13,35 @@ depends_on: ["SOAM-108"]
 labels: ["type:decision", "priority:P0", "milestone:M1"]
 assignees: []
 created: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-11-24"
 github_issue: null
-decision: null
+decision: "proceed"
 ---
 
-# SOAM-109: Resolve graph modulation dynamics and freeze the bounded routing pilot
+# SOAM-109: Freeze the bounded gated-memory capacity development pilot
 
 ## Recommended thinking
 
-**xhigh** — Resolve the tension between multi-step graph recruitment, preserved recurrent memory, economical two-state gating, and a defensible joint stability argument before fitting.
+**xhigh** — Translate the owner’s capacity objective into a bounded test with fair memory accounting, identifiable recall, joint dynamics, and explicit optimization/precision limits.
 
 ## Problem / hypothesis
 
-[SOAM-108](SOAM-108-gated-assembly-direction-and-theory.md) freezes the direction
-and [initial theory](../docs/GATED_ASSEMBLY_ROUTING_THEORY.md), not an empirical
-protocol. Its compatibility gate is an energy-consistent reference with one binary
-split in its limiting form. The theory's later dormant-state and recruitment
-variants are analytical candidates outside the earlier numerical audit. None is
-an accepted final mechanism. Apply the
-[common completion requirements](README.md#completion-requirements).
+The owner clarified that usable association capacity per network size and total
+memory is primary, accepted the explanation, and requested experimentation on
+November 24. Learned modulation may reduce interference sufficiently to store
+more distinguishable associations at specified recall accuracy and cue tolerance.
+The [GCAP-D1 protocol](../docs/GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md) and
+[manifest](../docs/protocols/gated_capacity_dev_v1.json) own the exact new contract.
+Apply the [common completion requirements](README.md#completion-requirements).
 
 ## Scope
 
-Select one smallest mechanism capable of a causal graph-recruitment test. Define its
-exact updates, learning and information boundary, conduct a distinct skeptical
-review and precision/resource preflight, and freeze a fresh bounded protocol only
-if justified. No automatic implementation or numerical budget follows from the old
-AO-1 v1 decision. Theory may conclude revise/stop; do not substitute a flat-gating
-experiment for the owner's mediated-recruitment question without resolving the intent mismatch.
+Freeze one bounded **development** capacity screen, then hand off implementation
+and execution. Two sizes/loads and two independent roots test learning feasibility,
+control competence and optimization behavior. No confirmation claim, optimum-training
+claim, broad scaling campaign, learned-graph conclusion or integration gate follows.
+This owner-selected scope replaces the earlier mediation-first pilot design;
+its original acceptance list and initial theory/audit remain preserved below.
 
 ## Owner clarification — November 23
 
@@ -62,64 +62,40 @@ system; continuous content forcing is not required by the direction.
 
 ## Contract and decision order
 
-The task is to determine whether a two-state content/modulation system can learn
-useful causal recruitment across populations under dense fixed input, and to
-specify the smallest discriminating pilot if a defensible mechanism is available.
-It does not require positive learned evidence, capacity growth, or every allowed
-graph motif to appear. No root, entry subset, module boundary or routing graph is
-assigned to candidate neurons. The task may supply observable factor structure
-and evaluation probes, with that scaffolding disclosed.
+The November 24 owner amendment makes capacity the primary endpoint and recruitment
+a mechanism hypothesis. GCAP-D1 preserves two fields, dense fixed input, learned
+roles, no-write inference and explicit content-independent/flat/recurrent controls.
+The memory contract is offline persistent storage with fresh reset-state recall;
+arbitrary closed-gate live-state retention is not required. The selected continuous
+energy and discrete backtracking, exact training rule, corpus/split construction,
+resources and stopping criteria are in the protocol.
 
-First resolve mechanism feasibility, memory semantics and the causal claim. Then
-design the empirical protocol. A proceed decision requires the complete protocol
-and preflight below. A supported revise/stop decision can complete this ticket
-with the derivation/counterexample and explicit disposition of each protocol item
-as not reached; it does not require fabricating a protocol for an infeasible
-mechanism or unblock implementation.
-
-Mostly-dark activity is optional. Select whether the pilot requires dormant
-recall, maintained episode state, or both for specifically declared information;
-do not require every inactive population to be both silent and actively holding
-its previous state. Two fields means two retained scalars per indexed unit;
-derived signals and extra weight matrices must be counted but are not extra state.
-
-Distinguish cue source, ongoing drive and modulation recurrence. For the specific
-content-driven recruitment claim, a modulation system with no causal path from
-content at any time, including initialization, is a control/alternative explanation.
-With identical sensory history, modulation initialization and any stochastic draws,
-changing content cannot change that system's modulation trajectory. Such a system
-may still perform useful modulation-only graph inference. By contrast, content may
-cue a modulation state whose later autonomous trajectory carries that influence;
-removing content drive after cueing does not make its history content-independent.
-No particular direct cross matrix or reciprocal energy construction is required:
-content may influence a recipient through intermediate modulation states.
-
-If associative modulation is selected, distinguish removing external observation
-from additionally removing content-to-modulation drive. Specify the dynamics of
-each condition and test useful recovery from partial or perturbed cues; merely
-holding a mask or converging is insufficient. This remains an optional mechanism
-question, not a mandatory additional arm, new allocation or established memory claim.
+This version freezes development only. Confirmation streams and precision targets
+will require a fresh protocol after observing feasibility; none may be fabricated
+from two development roots. The original confirmation-oriented acceptance list is
+historical. SOAM-110 must pass implementation/resource preflight before SOAM-111.
 
 ## Acceptance criteria
 
-- [ ] Derive a compact two-state sensory/recurrent gate capable of causal multi-step recruitment, including how content can affect another recipient's receptiveness, or document the specific limitation without hiding added states, cross matrices or roles. Require recruitment from near-zero recipient activity only if the dormant variant is selected.
-- [ ] Compare modulation without any content influence with content-dependent alternatives analytically; distinguish cue history, ongoing drive and autonomous modulation recurrence, and identify which causal claim each can test. Associative modulation remains optional. For a viable candidate, specify a joint-energy or other explicit stability argument, support-edge removal, leakage, the selected dormant/live memory contract, and genuine-change recovery.
-- [ ] Specify fixed dense input, supplied versus learned structure, initialization/readout, integration and no-write inference. If actions are included, define action timing, predict-before-new-evidence scoring and no action replay during settling. If the pilot is stationary, declare action prediction and action selection untested rather than import a full navigation study.
-- [ ] Define the exact persistent learning rule and a pressure for useful organization; distinguish the state energy from the fitting objective, and prevent mask-controlled scoring from rewarding blindness.
-- [ ] For proceed, freeze one observable task affording linked causal recruitment and held-out reuse, with discovery/confirmation separation and matched flat/feedforward/ordinary-recurrent controls under declared total resources. Select one small discriminating motif; allow multiple entries and shared recipients without requiring every motif or imposing graph topology on candidate neurons.
-- [ ] Preflight practical margins, independent-unit counts, uncertainty and precision rules for primary mediated recruitment and all usability guards; explain outcomes whose intervals are directional but too wide.
-- [ ] Before any exploratory fit, declare a finite development allocation, permitted adjustments, stopping rules and exposure ledger; otherwise restrict work to explicitly bounded untrained checks. Freeze fresh confirmation streams and a full resource inventory before confirmation.
-- [ ] Record proceed/revise/stop and create or explicitly revise only the necessary implementation handoff after the protocol decision; preserve AO-1 v1 and all historical outcomes and integration gates.
+- [x] Preserve the owner’s usable-capacity question and distinguish it from mechanism-only evidence and universal optimum claims.
+- [x] Specify two-field dynamics, joint energy, bounded discrete integration, dormant/reset memory semantics, exact offline learning, readout and no-write inference.
+- [x] Freeze an observable association ensemble and disjoint cue streams, with no supplied neuron roles, graph or hidden target during recall.
+- [x] Define full-target accuracy, identity/cue-tolerance guards, tested-load ratios and total resource accounting with mandatory flat, feedforward, ordinary-recurrent and explicit-storage controls.
+- [x] Preflight independent units and precision honestly: two roots support development only; directional or plateau-limited results cannot become confirmation evidence.
+- [x] Freeze the finite development/fixture/repeat inventory, numerical seeds, hard budgets, permitted stopping, zero automatic retries and exposure/provenance requirements before fitting.
+- [x] Record the distinct skeptical review, relevant primary sources and sensorimotor limits without rewriting historical negative results.
+- [x] Record scoped proceed and create only the necessary implementation/execution handoff, preserving all other branch gates.
 
 ## Metrics / evidence
 
-For proceed, deliver a new versioned gated-routing protocol and numeric manifest,
-analytical/supplied-fixture evidence, primary sources, and the scoped decision.
-For revise/stop, deliver the supported limitation and the item dispositions
-specified above; a numerical protocol is not required. No thresholds, sample
-sizes, trained results or empirical resource estimates exist yet. The SOAM-108
-algebra audit is not a timing calibration or
-validation of a graph-recruitment evaluator. Lean remains optional and theorem-specific.
+[GCAP-D1](../docs/GATED_CAPACITY_DEVELOPMENT_PROTOCOL.md) freezes provisional
+95% exact/identity recall at 25% erasure, <=1% mean bit error and >=90% worst-memory
+recall. Largest tested qualifying load is not maximum capacity. Two corpus roots,
+matched parameter/state controls and an explicit storage baseline expose key
+confounds. The numerical manifest allocates 48 screen fits, one repeat, six tiny
+fixture fits and eight BANK evaluations; scientific execution remains conditional
+on full-inventory resource projection. Earlier untrained checks establish algebra,
+not statistical power or learned capacity. No fresh confirmation is allocated.
 
 ## Dependencies
 
@@ -129,15 +105,107 @@ validation of a graph-recruitment evaluator. Lean remains optional and theorem-s
 
 This is the single selected next design task. SOAM-105–107 retain the unrun,
 unselected AO-1 v1 contract; they cannot be silently reused for this mechanism.
+The owner selects only GCAP-D1’s two-size development screen through SOAM-110/111.
 E0-HYS, full integration, online structural learning and a general capacity-scaling
-campaign remain unselected. A capacity benefit is not a required positive outcome.
+campaign remain unselected. Negative, inconclusive and optimization-limited results
+are valid; a capacity benefit is not presumed.
 
 ## Completion record
 
-Ready after SOAM-108 done/proceed on November 23. Not started. The later November 23
-graph/modulation clarification is incorporated; full protocol
-work remains unstarted. No new empirical protocol, model implementation, exploratory
-fit or confirmation allocation is accepted.
+**November 24 decision: proceed with GCAP-D1 development only.** The owner’s
+capacity clarification and execution request supersede the earlier plan to defer
+capacity. The protocol freezes equations, learning, stationary information boundary,
+controls, finite exposure/budgets and a precision preflight that explicitly rules
+out confirmation from two roots. [SOAM-110](SOAM-110-gated-capacity-harness.md) is the
+implementation/resource gate; [SOAM-111](SOAM-111-gated-capacity-development.md) is
+conditional execution. No old allocation transfers and no additional fork is selected.
+
+The primary agent designed this contract; Qwen was restricted to existing-code
+extraction and a bounded data-file draft. Extraction job
+`89bc1fc620dc4a16871b34e435408565` supplied useful atomic-ledger conventions but
+mischaracterized untracked Python coverage; direct inspection corrected that claim.
+Draft job `896d23176b934c6187a42539949d578d` aborted with no pending action; the
+primary agent continued directly. No worker proposal controlled the science.
+Baseline tests: 348 passed in 27.69 s with the existing TorchScript warning after
+redirecting uv’s sandbox-blocked cache to /private/tmp/soam-uv-cache. No fit had run
+when this protocol was frozen. Its final fixture/resource feasibility is owned by
+SOAM-110, not inferred from the algebra audit. The owner was notified of the
+capacity-focused question’s conceptual blog/report significance; no publication.
+
+### Earlier start record
+
+Started November 23 from checkpoint `2cdceb9` after verifying SOAM-108 done/proceed
+and the sole selected branch. The checkpoint was committed and pushed before this
+work. Baseline `uv run pytest`: 348 passed in 23.00 s, one existing TorchScript
+deprecation warning. Assignees remain empty; no real handle is assigned.
+Mechanism, causal evaluator and fresh allocation are under design; no fitting
+or confirmation is authorized by this in-progress record.
+
+
+## First design checkpoint — November 24
+
+The [working RFC](../docs/GATED_ROUTING_PROTOCOL_DESIGN.md) derives the smallest
+candidate without the optional L cross matrix: content changes its local
+modulation, which can recruit another recipient through V, including a recipient
+whose content is initially zero. The resulting local causal chain uses two retained
+fields and two recurrent matrices. The continuous joint energy and leakage bound
+are explicit; arbitrary live-state preservation is not implied. This completes the
+first mathematical acceptance item, not the protocol or evidence of learned routing.
+
+A distinct skeptical pass constructs an ordinary linear recurrent chain that
+passes upstream/intermediate/downstream mediation despite having no sensory-access
+gating. Thus a mediation-only primary endpoint is insufficient. The next design
+step must measure an intervention-induced change in sensory receptiveness separately
+from tanh saturation, generic disruption and useful task behavior. A further review
+constraint: a local drive perturbation may lie outside the column space of the
+fixed dense sensory projection. Such a diagnostic is an evaluator intervention,
+not a realizable observation. Pair it with realizable observation perturbations and
+disclose the distinction before accepting an empirical causal-access endpoint.
+
+The predeclared [untrained audit](../scripts/check_gated_routing_feasibility.py)
+passed eight checks in its sole execution; [raw evidence](../docs/analysis/gated_routing_feasibility_checks.json)
+retains all 16 algebra cases and seven supplied four-step trajectories. Maximum
+manual/autograd error was 2.22e-16, centered finite-difference error 2.79e-10.
+The first nonzero third-recipient response was 3.83e-7 at step three; restoring
+the intermediate gate removed it exactly. This tiny supplied effect establishes
+causal possibility only, not practical size, learned organization or statistical
+power. The content-independent control had exactly zero modulation change.
+The ordinary-chain false positive is an expected counterexample, not an audit failure.
+
+Command: `uv run python scripts/check_gated_routing_feasibility.py --output
+ docs/analysis/gated_routing_feasibility_checks.json`. Measured CPU 1.057127 s,
+wall 1.404638 s, peak RSS 290,111,488 bytes and artifact 11,523 bytes, within the
+fresh declared limits. There were no failures/retries, optimizer updates or
+train/development/confirmation observation records. Source/config/draw fingerprints,
+Python/Torch/platform, dtype, threads, state/matrix counts and dirty-source status
+are recorded. The historical SOAM-108 audit was not rerun or altered.
+
+Qwen extraction job `9f7a00aefd5945268dc6ef1bd317db0c` exhausted its output limit;
+its partial material did not meet the five-file coverage criteria. The primary
+agent continued directly, verifying relevant specifications, gates and E0-HOLD
+results. No worker patch or architectural recommendation was applied. Primary
+sources were checked for Hopfield energy, input-targeted inhibition, RIMs and
+ordinary recurrent motifs; the working RFC records scope and access limitations.
+
+**Status remains in_progress; decision remains null.** Exact task/memory semantics,
+learning pressure, integrator, causal-access evaluator, competent controls,
+independent-unit/precision/resource preflight and fresh empirical allocation remain
+open. No implementation handoff is activated and no exploratory fit has run.
+Research usefulness at this checkpoint: it removes the presumed need for an extra
+N-by-N cross matrix and catches a causal-evaluator false positive before fitting.
+Only audit and test timings are recorded; total research time is not inferred.
+The owner was notified of its conceptual blog/report relevance; publication is
+not authorized. The initial checkpoint `2cdceb9` was pushed; this new design work
+is a separate local change.
+
+Checkpoint validation: final `uv run pytest` passed 348 tests in 16.96 s with
+one existing TorchScript deprecation warning. `uv run ruff format` and
+`uv run ruff check scripts/check_gated_routing_feasibility.py` pass;
+`uv run python scripts/check_tickets.py` validates 110 tickets and two templates;
+`git diff --check` passes. An inline audit verified 475 local Markdown targets,
+the exact new audit source/config hashes, and six unchanged historical files.
+The finite-difference work was 192 energy evaluations across the 16 algebra
+samples; no empirical runtime projection is inferred from these checks.
 
 ## Self-consistency review — November 23
 
@@ -181,3 +249,14 @@ for these documentation-only corrections. Qwen extraction job
 `65c11467694041c09a042589d74ed011` returned relevant phrases but incomplete source
 coverage and inaccurate line offsets; the primary agent verified the cited
 requirements directly. No worker recommendation determined an architectural choice.
+
+## Historical November 23 acceptance list — superseded scope
+
+- [x] Derive a compact two-state sensory/recurrent gate capable of causal multi-step recruitment, including how content can affect another recipient's receptiveness, or document the specific limitation without hiding added states, cross matrices or roles. Require recruitment from near-zero recipient activity only if the dormant variant is selected.
+- [ ] Compare modulation without any content influence with content-dependent alternatives analytically; distinguish cue history, ongoing drive and autonomous modulation recurrence, and identify which causal claim each can test. Associative modulation remains optional. For a viable candidate, specify a joint-energy or other explicit stability argument, support-edge removal, leakage, the selected dormant/live memory contract, and genuine-change recovery.
+- [ ] Specify fixed dense input, supplied versus learned structure, initialization/readout, integration and no-write inference. If actions are included, define action timing, predict-before-new-evidence scoring and no action replay during settling. If the pilot is stationary, declare action prediction and action selection untested rather than import a full navigation study.
+- [ ] Define the exact persistent learning rule and a pressure for useful organization; distinguish the state energy from the fitting objective, and prevent mask-controlled scoring from rewarding blindness.
+- [ ] For proceed, freeze one observable task affording linked causal recruitment and held-out reuse, with discovery/confirmation separation and matched flat/feedforward/ordinary-recurrent controls under declared total resources. Select one small discriminating motif; allow multiple entries and shared recipients without requiring every motif or imposing graph topology on candidate neurons.
+- [ ] Preflight practical margins, independent-unit counts, uncertainty and precision rules for primary mediated recruitment and all usability guards; explain outcomes whose intervals are directional but too wide.
+- [ ] Before any exploratory fit, declare a finite development allocation, permitted adjustments, stopping rules and exposure ledger; otherwise restrict work to explicitly bounded untrained checks. Freeze fresh confirmation streams and a full resource inventory before confirmation.
+- [ ] Record proceed/revise/stop and create or explicitly revise only the necessary implementation handoff after the protocol decision; preserve AO-1 v1 and all historical outcomes and integration gates.
