@@ -1,0 +1,99 @@
+{
+  "completed_utc": "2026-11-24T23:42:24.040313+00:00",
+  "fits": 0,
+  "checks": [
+    {
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/check_tickets.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.05227708304300904,
+      "output": "Validated 117 tickets, ordering/dependencies/links, and 2 GitHub templates."
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "soam/capacity/engine.py",
+        "soam/capacity/opt_a.py",
+        "soam/capacity/opt_b.py",
+        "soam/capacity/opt_common.py",
+        "soam/capacity/opt_r2_a.py",
+        "soam/capacity/opt_r2_b.py",
+        "soam/capacity/opt_r2_common.py",
+        "soam/capacity/opt_r2_evaluation.py",
+        "tests/test_capacity_opt_a.py",
+        "tests/test_capacity_opt_b.py",
+        "tests/test_capacity_opt_r2_a.py",
+        "tests/test_capacity_opt_r2_b.py",
+        "scripts/gcap_opt_job.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.0236220418009907,
+      "output": "All checks passed!"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.016725790919736028,
+      "output": ""
+    }
+  ],
+  "preliminary_check_failure": {
+    "command": "uv run python scripts/check_tickets.py",
+    "reason": "Final receipt link was added before its target existed. Receipt initialized before retry; no scientific source or evidence changed.",
+    "fits": 0,
+    "tool_wall_seconds": 0.090154125,
+    "cpu_seconds": null
+  },
+  "cpu_seconds": 0.225084,
+  "execution_wall_seconds": 0.23542370810173452,
+  "memory_scope": "No fitting or model inference. Administrative source/metadata/storage scan; peak tree RSS not sampled.",
+  "campaign_elapsed_approx_seconds": 3864.040313,
+  "campaign_start_precision": "First hardware observation at minute resolution, not exact start.",
+  "physical_worktree_artifacts": {
+    "/Users/spencerneilan/workspace/soam": {
+      "files": 747,
+      "logical_bytes": 98442436,
+      "allocated_bytes": 100093952
+    },
+    "/Users/spencerneilan/workspace/soam-gcap-opt-a": {
+      "files": 344,
+      "logical_bytes": 56895654,
+      "allocated_bytes": 57638912
+    },
+    "/Users/spencerneilan/workspace/soam-gcap-opt-b": {
+      "files": 252,
+      "logical_bytes": 39275070,
+      "allocated_bytes": 39845888
+    }
+  },
+  "all_git_objects_conservatively_charged": {
+    "files": 2772,
+    "logical_bytes": 102930219,
+    "allocated_bytes": 110272512
+  },
+  "supporting_tmp_and_caches": {
+    "files": 10,
+    "logical_bytes": 303784,
+    "allocated_bytes": 319488
+  },
+  "historical_baseline_tmp_bytes_charged": 10381797,
+  "conservative_artifact_logical_bytes": 308228960,
+  "conservative_artifact_storage_charge_bytes": 318552549,
+  "artifact_ceiling_bytes": 1073741824,
+  "artifact_scope": "All changed/new campaign files and report trees across three checkouts, full Python/test/lint caches, supporting gcap temporary files, integration duplicates, all current Git objects (including preexisting), and full historical regression temporary artifacts. This conservatively charges old cache/Git content; it does not include unchanged historical checkout files or installed software. Final commit adds small Git/report metadata; a 10MiB closing allowance is charged below.",
+  "closing_metadata_allowance_bytes": 10485760,
+  "total_storage_charge_with_closing_allowance_bytes": 329038309,
+  "final_runtime_state": "No simulation process or loaded Ollama model; idle sidecar/service processes remain. Final memory_pressure87%free; pmset reports no thermal/performance warning, no direct temperature reading.",
+  "limits": "Some prior read-only/collect-only/startup work was not timed. No CPU/thermal isolation or unsampled memory guarantee. No fits, trials or full-suite rerun in this audit."
+}

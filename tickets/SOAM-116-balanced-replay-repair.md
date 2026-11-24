@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-116"
 title: "Test balanced replay of hard associations"
 type: "experiment"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "high"
 milestone: "M1"
@@ -38,10 +38,10 @@ anchors and aligned per-association analysis. No confirmation or integration.
 
 ## Acceptance criteria
 
-- [ ] Freeze independently proposed method after reciprocal critique and analytical checks.
-- [ ] Verify source/invariants and measured fixture preflight before execution.
-- [ ] Complete only the finite inventory or preserve counted invalid/partial outcomes.
-- [ ] Lock full evidence, receive impartial joint judgment and record scoped conclusion.
+- [x] Freeze independently proposed method after reciprocal critique and analytical checks.
+- [x] Verify source/invariants and measured fixture preflight before execution.
+- [x] Complete only the finite inventory or preserve counted invalid/partial outcomes.
+- [x] Lock full evidence, receive impartial joint judgment and record scoped conclusion.
 
 ## Metrics / evidence
 
@@ -57,7 +57,20 @@ The common contract permits negative and inconclusive outcomes.
 
 ## Completion record
 
-Implementation selected after independent proposals and public judge brief.
-No second-round fixture or scientific fit has run. Pre-run source and resource
-release remains required. See the owning campaign checkpoint for all cumulative
-consumption and original historical gates; no unused allocation transfers.
+Completed the frozen finite inventory on roots 24112403/24112404 with no scientific
+failure, restart or exclusion. Balanced replay gained 4/56 exact responses; only the second root passed the common rule. Both hard-set count predictions passed, but first-root complement losses and worst-target degradation prevent advancement. Supported scoped manipulation, informative negative joint result; no usable GATE. Physical 14 fits including fixture/repeat and one shared-anchor credit; 15 fits charged.
+FF/BANK qualified on both roots. Optimization adequacy and capacity remain open.
+
+[Locked report](../reports/GCAP_OPT_R2_B.md),
+[final independent judgment](../reports/gcap-opt-campaign/judge-round2.md) and
+[campaign report](../reports/GCAP_OPT_CAMPAIGN.md) preserve all outcomes, controls,
+exposure, memory/compute, curves, strongest alternatives and publication notes.
+Generating commit `680a82bbb42b9e5cbcc41aa74f17410b5a3bbb8b`; report lock `269022f4d4673117701fda74cdee83cc8f3a31eb`;
+common fingerprint `d45fe8ce40d51fcff2118088dee645360927888717ac8fc6d0780cb36befb7b8`.
+Eight new combined no-fit checks, resource fixture and exact repeat passed.
+The impartial judge reproduced all 26 neural predictions and both BANKs without
+fitting, including this track's consequential mechanism/exposure checks. Integrated
+hashes match source and artifacts. All costs belong to the cumulative 179-fit
+campaign; no unused budget transfers and no next experiment is selected.
+The agent learned offline recall of supplied patterns, with fixed projection and
+no-write inference; actions, online organization and play remain untested.

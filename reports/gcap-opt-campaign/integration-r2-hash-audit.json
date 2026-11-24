@@ -1,0 +1,19 @@
+{
+  "a": {
+    "artifact_entries_verified": 149,
+    "source_files_verified": 29,
+    "source_fingerprint": "d45fe8ce40d51fcff2118088dee645360927888717ac8fc6d0780cb36befb7b8",
+    "report_sha256": "38da8cb10552ba18cb10e8ec9800826bfaa6af703dcb3c462d772088d1152510",
+    "manifest_sha256": "e7a4469d18da0e8e48af46f5a69bb911ba2255fad15bedd7e50af7f6ec351179"
+  },
+  "b": {
+    "artifact_entries_verified": 124,
+    "source_files_verified": 29,
+    "source_fingerprint": "d45fe8ce40d51fcff2118088dee645360927888717ac8fc6d0780cb36befb7b8",
+    "report_sha256": "d228b0ff8d8b7260a4f73f49b83fd935eec505416963cb817fd6e9143e85ab90",
+    "manifest_sha256": "5a73e8f53fd5619ce3b84dd94b45ae7a7fb53ba1a158b1bc9d112c1d626c5e65"
+  },
+  "cpu_seconds": 0.023464,
+  "wall_seconds": 0.023462832905352116,
+  "fits": 0
+}

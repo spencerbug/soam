@@ -28,8 +28,8 @@
   "peak_rss_bytes": 535412736,
   "tests_passed": 357,
   "errors": 1,
-  "cpu_time_scope": "Test Python process including instrumentation; uv startup and collection-only audit telemetry not captured.",
-  "artifact_scope": "Test temporary artifacts not yet reconciled; no scientific artifacts.",
+  "cpu_time_scope": "Measured components itemized below; outer job costs include numerical child work and are not added to inner fit telemetry. Startup, collect-only, some read-only audits and final documentation tools were not fully timed. This is a measured subtotal, not exhaustive CPU telemetry.",
+  "artifact_scope": "Final physical artifact inventory, integration duplicates, historical test temporary bytes and conservative Git storage charge are reconciled in final-resource-audit.json.",
   "allocation": {
     "fit_ceiling": 200,
     "owner_revision": "Explicit November24 answer: Raise fit ceiling to200; all other limits unchanged",
@@ -39,9 +39,11 @@
     "initial_pair_reserved_fits": 0,
     "remaining_followup_fits_after_initial_pair": 31,
     "rounds_complete": 2,
-    "further_experiments_authorized": false
+    "further_experiments_authorized": false,
+    "fit_attempts_remaining": 21,
+    "remaining_followup_field_scope": "Historical availability afterR1;30 subsequently consumed inR2, leaving1 unreserved slot. No third round authorized."
   },
-  "next": "Lock final reports and artifact manifests; same judge independently verifies each and compares. Then integrate sequentially and close campaign with recommendation; no third round.",
+  "next": "Owner decision only: authorize or decline a fresh competition on history-sensitive retrieval after an executed observation-gathering action, with conventional recurrence and explicit history-memory controls.",
   "baseline_correction_fits": 1,
   "baseline_correction_receipt": "baseline-correction.json",
   "round_one_fixture_fits": 2,
@@ -131,13 +133,13 @@
       "completed_utc": "2026-11-24T23:24:47Z"
     }
   },
-  "measured_cpu_seconds_including_supervisors": 119.70039500000001,
-  "measured_summed_execution_wall_seconds": 134.89122504135594,
-  "aggregate_sampled_tree_rss_upper_bound": 684802048,
+  "measured_cpu_seconds_including_supervisors": 240.401341,
+  "measured_summed_execution_wall_seconds": 258.28553524911473,
+  "aggregate_sampled_tree_rss_upper_bound": 686178304,
   "round_one_archive_bytes": 48830247,
   "baseline_temporary_artifact_bytes": 10381797,
   "baseline_temporary_artifact_path": "/private/var/folders/y0/61j6myds59q05htwh6d5b9640000gn/T/pytest-of-spencerneilan/pytest-69",
-  "phase": "All scientific work in both rounds complete; final reports/audits in progress before joint judge.",
+  "phase": "Complete: both rounds locked, independently adjudicated and integrated sequentially; no active trials or further authorization.",
   "other_checks": {
     "A_no_fit_tests": {
       "cpu_seconds": 0.73,
@@ -168,6 +170,18 @@
       "wall_seconds": 9.92,
       "fits": 0,
       "locked_commit": "ecc9c2aaf79e22d3f7b07c0678d892ec14578e19"
+    },
+    "R2_A": {
+      "cpu_seconds": 1.47,
+      "wall_seconds": 1.5,
+      "fits": 0,
+      "locked_commit": "c813896008cd6dedb0b6998fc44b97245b1bf6a3"
+    },
+    "R2_B": {
+      "cpu_seconds": 1.89,
+      "wall_seconds": 1.93,
+      "fits": 0,
+      "locked_commit": "269022f4d4673117701fda74cdee83cc8f3a31eb"
     }
   },
   "integration": {
@@ -235,7 +249,8 @@
     ],
     "common_contract_commit": "26709f3",
     "judge_role": "Public between-round brief only; withdrawn until both locked reports",
-    "fits_started": 0
+    "fits_started": 30,
+    "fits_status": "All30 complete, including fixtures/repeats;62 total scientific fits across both rounds."
   },
   "round_two_fixture_fits": 2,
   "total_fit_attempts_before_r2_screen": 151,
@@ -249,5 +264,202 @@
   "round_two_archive_bytes": 44639542,
   "experimental_updates_including_fixtures_repeats": 79400,
   "experimental_training_presentations_including_fixtures_repeats": 2540800,
-  "r2_screen_aggregate_sampled_tree_rss_upper_bound": 686178304
+  "r2_screen_aggregate_sampled_tree_rss_upper_bound": 686178304,
+  "measured_cost_components": [
+    {
+      "id": "baseline",
+      "cpu_seconds": 24.905578,
+      "execution_wall_seconds": 36.36339945811778
+    },
+    {
+      "id": "supervisor-smoke",
+      "cpu_seconds": 0.07518799999999999,
+      "execution_wall_seconds": 3.076421291101724
+    },
+    {
+      "id": "R1-A-fixture-job",
+      "cpu_seconds": 1.747886,
+      "execution_wall_seconds": 2.0503066249657422
+    },
+    {
+      "id": "R1-B-fixture-job",
+      "cpu_seconds": 1.80219,
+      "execution_wall_seconds": 2.0451636670622975
+    },
+    {
+      "id": "R1-A-screen-job",
+      "cpu_seconds": 57.712576000000006,
+      "execution_wall_seconds": 57.47629441716708
+    },
+    {
+      "id": "R1-B-screen-job",
+      "cpu_seconds": 33.456977,
+      "execution_wall_seconds": 33.87963958294131
+    },
+    {
+      "id": "R2-A-fixture-job",
+      "cpu_seconds": 2.084874,
+      "execution_wall_seconds": 3.0792650419753045
+    },
+    {
+      "id": "R2-B-fixture-job",
+      "cpu_seconds": 2.094851,
+      "execution_wall_seconds": 3.0782222088892013
+    },
+    {
+      "id": "R2-A-screen-job",
+      "cpu_seconds": 52.905221,
+      "execution_wall_seconds": 52.37301916698925
+    },
+    {
+      "id": "R2-B-screen-job",
+      "cpu_seconds": 33.829356000000004,
+      "execution_wall_seconds": 33.89824975002557
+    },
+    {
+      "id": "A_no_fit_tests",
+      "cpu_seconds": 0.73,
+      "execution_wall_seconds": 0.73
+    },
+    {
+      "id": "B_no_fit_tests",
+      "cpu_seconds": 0.62,
+      "execution_wall_seconds": 0.63
+    },
+    {
+      "id": "r1-report-A",
+      "cpu_seconds": 9.52,
+      "execution_wall_seconds": 9.66
+    },
+    {
+      "id": "r1-report-B",
+      "cpu_seconds": 9.81,
+      "execution_wall_seconds": 9.92
+    },
+    {
+      "id": "r2-preflight-B_sampler_no_fit",
+      "cpu_seconds": 0.13,
+      "execution_wall_seconds": 0.15
+    },
+    {
+      "id": "r2-preflight-combined_eight_no_fit",
+      "cpu_seconds": 0.8,
+      "execution_wall_seconds": 0.87
+    },
+    {
+      "id": "r2-report-A",
+      "cpu_seconds": 1.47,
+      "execution_wall_seconds": 1.5
+    },
+    {
+      "id": "r2-report-B",
+      "cpu_seconds": 1.89,
+      "execution_wall_seconds": 1.93
+    },
+    {
+      "id": "judge-r1",
+      "cpu_seconds": 2.53,
+      "execution_wall_seconds": 2.6
+    },
+    {
+      "id": "judge-r2",
+      "cpu_seconds": 2.24,
+      "execution_wall_seconds": 2.25
+    },
+    {
+      "id": "hash-r1",
+      "cpu_seconds": 0.02318,
+      "execution_wall_seconds": 0.023180915974080563
+    },
+    {
+      "id": "hash-r2",
+      "cpu_seconds": 0.023464,
+      "execution_wall_seconds": 0.023462832905352116
+    }
+  ],
+  "judge_round_two": {
+    "cpu_seconds": 2.24,
+    "wall_seconds": 2.25,
+    "fits": 0,
+    "peak_rss_bytes": 312786944,
+    "artifact_bytes": 46878,
+    "assessment": "Both valid and informative negative for joint rule. B has stronger scoped hard-set evidence; no deployment preference. Close campaign.",
+    "report": "judge-round2.md",
+    "clarification_rounds": 0
+  },
+  "final_integration": {
+    "A_merge": "d823ffe",
+    "B_merge": "05b2b23",
+    "A_attribution_addendum_merge": "9846f9f",
+    "order": [
+      "A",
+      "B"
+    ],
+    "hash_audit": "integration-r2-hash-audit.json",
+    "all_verified": true
+  },
+  "memory_measurement_scope": "Maximum sum of concurrent screen job sampled maxima; one-second sampling can miss short peaks. Not a measured instantaneous total or guaranteed upper bound on unsampled memory.",
+  "baseline_result": "357 pass/1 instrumentation-induced setup error in initial suite; targeted rerun of that one case passes. All358 cases passed across two calls, not one clean full-suite run.",
+  "baseline_telemetry_scope": "Test Python process including instrumentation; uv startup and collection-only audit telemetry not captured.",
+  "campaign_clock": {
+    "first_hardware_observation_utc": "2026-11-24T22:38:00Z",
+    "start_precision": "minute-resolution uptime observation, not exact start",
+    "end_record": "final-resource-audit.json",
+    "completed_utc": "2026-11-24T23:42:24.040313+00:00",
+    "approx_elapsed_seconds": 3864.040313
+  },
+  "qwen": {
+    "enabled": false,
+    "owner_override": true,
+    "prior_extraction_wall_seconds": 156.33,
+    "prior_reported_model_footprint": "25GB,100%GPU",
+    "full_process_memory_measurement": null,
+    "simulation_overlap": false,
+    "final_ollama_models_loaded": 0
+  },
+  "scientific_exposure": {
+    "round1_roots": [
+      24112401,
+      24112402
+    ],
+    "round2_roots": [
+      24112403,
+      24112404
+    ],
+    "fixture_roots": [
+      24112491,
+      24112492,
+      24112493,
+      24112494
+    ],
+    "independent_units": "two paired corpus/training roots per round; shared roots are not independent researcher replications",
+    "confirmation": false,
+    "prior_GCAP_D1": "Already exposed; not resumed or counted as fresh"
+  },
+  "complete_inventory": {
+    "active_trials": 0,
+    "failed_scientific_trials": 0,
+    "restarts": 0,
+    "exclusions": 0,
+    "exact_repeats_passed": 4,
+    "rounds": 2,
+    "branch_experiments": 4,
+    "baseline_failures_preserved": true,
+    "authoritative_trial_ledgers": [
+      "../gcap-opt-a/archive/ledger.json",
+      "../gcap-opt-b/archive/ledger.json",
+      "../gcap-opt-r2-a/archive/ledger.json",
+      "../gcap-opt-r2-b/archive/ledger.json"
+    ]
+  },
+  "final_administrative_audit": {
+    "cpu_seconds": 0.225084,
+    "execution_wall_seconds": 0.23542370810173452,
+    "fits": 0,
+    "completed_utc": "2026-11-24T23:42:24.040313+00:00",
+    "receipt": "final-resource-audit.json"
+  },
+  "final_measured_cpu_seconds": 240.626425,
+  "final_measured_summed_wall_seconds": 258.6111130822165,
+  "final_artifact_storage_charge_bytes": 329038309
 }

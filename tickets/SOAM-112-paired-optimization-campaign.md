@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-112"
 title: "Coordinate paired gated-capacity optimization research"
 type: "research"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "xhigh"
 milestone: "M1"
@@ -39,17 +39,19 @@ contract, integration, online learning or publication. Historical results stand.
 
 ## Acceptance criteria
 
-- [ ] Freeze distinct methods after independent proposals and reciprocal critique.
-- [ ] Complete valid bounded executions or preserve failures/partial stops.
-- [ ] Judge both locked submissions together and record verification/objections.
-- [ ] Select and complete only useful authorized follow-ups within cumulative limits.
-- [ ] Record north-star implications, resources, provenance and publication candidates.
+- [x] Freeze distinct methods after independent proposals and reciprocal critique.
+- [x] Complete valid bounded executions or preserve failures/partial stops.
+- [x] Judge both locked submissions together and record verification/objections.
+- [x] Select and complete only useful authorized follow-ups within cumulative limits.
+- [x] Record north-star implications, resources, provenance and publication candidates.
 
 ## Metrics / evidence
 
 Common criteria, budgets, roots, report structure and judge rubric are in the
 campaign contract. [Baseline test receipt](../reports/gcap-opt-campaign/baseline-tests.json)
-will record actual pre-edit verification cost; no test outcome is yet claimed.
+records actual pre-edit verification cost and the corrected instrumentation incident.
+The [final report](../reports/GCAP_OPT_CAMPAIGN.md) and both independent judgments
+own the completed measured findings.
 
 ## Dependencies
 
@@ -58,6 +60,66 @@ engineering gates are complete. The owner's fresh selection authorizes this camp
 extensions to completed GCAP-D1 fits or historical allocations.
 
 ## Campaign checkpoint
+
+- **Owner objective / authorized scope:** resolve optimization versus capacity at
+  N=32/M=32 as a bounded prerequisite for useful persistent memory. Two rounds,
+  four experiments complete. Offline recall has not demonstrated actions,
+  learned organization or play. GCAP-D1 and every historical gate remain intact.
+- **Status / hypotheses:** R1 late-rate decay and expanded cue coverage, R2
+  gradient projection and balanced replay all complete and independently judged.
+  All four fail their frozen two-bank joint rule; GATE never qualifies. FF/BANK
+  qualify on all fresh banks under evaluated policies. Optimization adequacy and
+  maximum gated capacity remain unresolved.
+- **Authoritative evidence:** [final report](../reports/GCAP_OPT_CAMPAIGN.md),
+  [R1 contract](../docs/GCAP_OPT_CAMPAIGN.md), [R2 contract](../docs/GCAP_OPT_ROUND2.md),
+  [first judgment](../reports/gcap-opt-campaign/judge-round1.md),
+  [final judgment](../reports/gcap-opt-campaign/judge-round2.md),
+  [ledger](../reports/gcap-opt-campaign/ledger.json). Both common protocols also
+  have immutable pre-run copies. The joint gain/guard/usability rules did not change.
+- **Resources / trials:** 179/200 fitting attempts (109 baseline, 62 scientific,
+  four fixtures, four repeats), four no-fit BANK cells. All scientific inventory
+  complete; no active, failed, excluded or restarted scientific trials. Each track
+  charged 89.5 fits. Twenty verification slots and one unreserved slot unused;
+  no third round authorized. Approximately 240.4 measured CPU seconds and 258.3
+  summed numerical/reporting/audit wall seconds; final administrative audit adds
+  its separately recorded cost. Sampled concurrent RSS-max sum 686,178,304 B.
+  [Final storage/closeout receipt](../reports/gcap-opt-campaign/final-resource-audit.json)
+  records physical copies and telemetry limits. CPU/float64/one-thread throughout;
+  Qwen disabled by owner, no GPU experiments, no model loaded at final inspection.
+- **Source / exposure:** R1 fingerprint `f2e977d84199ad89c67db3af8eb5b4609cce079de35b036dfc5771e5b36bea5a`;
+  R2 `d45fe8ce40d51fcff2118088dee645360927888717ac8fc6d0780cb36befb7b8`.
+  Generating/lock/merge commits and exact inventories are linked in the report.
+  Scientific roots 24112401–04 and separate fixtures 24112491–94 are exposed
+  development data. No old run resumed; no confirmation occurred.
+- **Collaboration / judge:** independent proposals and reciprocal critique preceded
+  both freezes. Shared baselines, exposure checks, gradient counterexample/veto and
+  aligned/mirrored hard-subset analysis were consequential transfers. The owner's
+  judge-role clarification was applied through a public between-round brief;
+  judge remained outside method design and independently replayed both locks.
+  Both rounds valid; A policies informative negative, B policies fail joint rules,
+  with stronger limited hard-subset evidence for final B. No deployment preference,
+  no unresolved factual objection and no substantive clarification round.
+- **Exact next action / stopping:** campaign closed. Owner decision only on a new
+  competition testing history-sensitive retrieval after an executed informative
+  action, including conventional recurrent and explicit history-memory controls.
+  No successor, confirmation, architectural/memory change, integration, publication,
+  remote push or further fit is selected. A restart must preserve all exposure,
+  source locks, costs and the completed two-round limit.
+
+## Completion record
+
+Completed all acceptance items with documented negative/inconclusive scientific
+outcomes. The final report links all four locked reports, raw manifests, curves,
+source snapshots, independent replays and publication-candidate notes. Both
+rounds were integrated sequentially after locks. All 358 baseline cases passed
+across the original suite and its one-case correction; 16 R1 and 8 R2 no-fit
+invariant checks, four exact repeats and both complete judge replays passed.
+Ruff and `uv run python scripts/check_tickets.py` passed at closeout; the final
+receipt records commands and results. No publication or remote push occurred.
+The coordinator's baseline accounting mistake and owner-authorized 200-fit ceiling
+are retained below, without reclassifying failures or transferring old budgets.
+
+## Historical initial-design checkpoint
 
 - Objective: resolve optimization/capacity uncertainty as a prerequisite to useful
   persistent memory; offline recall does not demonstrate action selection or play.
@@ -84,9 +146,7 @@ extensions to completed GCAP-D1 fits or historical allocations.
   concurrent CPU jobs. No fitting before prerequisites pass. Stop on invalid
   execution, resource exhaustion, unavailable judge or an out-of-scope decision.
 
-## Completion record
 
-In progress. All substantive claims and completion remain pending evidence.
 
 ## Resource accounting incident
 
@@ -188,3 +248,13 @@ training presentations across experimental fits (baseline regression exposure is
 separate). Twenty reserved verification fits and one unreserved slot remain;
 no third round is authorized. No process remains active for simulation. Next:
 researcher lock, simultaneous final adjudication, sequential integration and close.
+
+### Final adjudication and closeout
+
+Both locked R2 submissions were independently checked together; all26 neural
+primary arrays and both BANK results replayed exactly, with schedule/source/guard
+checks. The judge used zero fits and2.24CPU/2.25wall seconds. B's limited hard-set
+support does not overcome its first-root whole-bank and worst-target failures;
+A's whole-bank and mechanism signature fail both roots. Close all four optimization
+tracks. The integrated final report and cumulative ledger are the current record;
+earlier phase checkpoints below/above retain their historical meaning.
