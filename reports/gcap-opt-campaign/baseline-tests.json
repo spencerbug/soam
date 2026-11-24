@@ -1,0 +1,316 @@
+{
+  "job": "baseline-uv-run-pytest",
+  "exitstatus": 1,
+  "fit_entries": [
+    {
+      "module": "soam.acquisition.models",
+      "function": "fit",
+      "line": 17
+    },
+    {
+      "module": "soam.ambiguity.engine",
+      "function": "fit_linear",
+      "line": 79
+    },
+    {
+      "module": "soam.ambiguity.engine",
+      "function": "fit_linear",
+      "line": 79
+    },
+    {
+      "module": "soam.ambiguity.engine",
+      "function": "fit_linear",
+      "line": 79
+    },
+    {
+      "module": "soam.evaluation.runner",
+      "function": "train_one",
+      "line": 45
+    },
+    {
+      "module": "soam.evaluation.runner",
+      "function": "train_one",
+      "line": 45
+    },
+    {
+      "module": "soam.evaluation.runner",
+      "function": "train_one",
+      "line": 45
+    },
+    {
+      "module": "soam.evaluation.runner",
+      "function": "train_one",
+      "line": 45
+    },
+    {
+      "module": "soam.evaluation.runner",
+      "function": "train_one",
+      "line": 45
+    },
+    {
+      "module": "soam.evaluation.runner",
+      "function": "train_one",
+      "line": 45
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.gating.engine",
+      "function": "fit",
+      "line": 127
+    },
+    {
+      "module": "soam.handover.training",
+      "function": "fit_component",
+      "line": 135
+    },
+    {
+      "module": "soam.handover.training",
+      "function": "fit_component",
+      "line": 135
+    },
+    {
+      "module": "soam.handover.training",
+      "function": "fit_component",
+      "line": 135
+    },
+    {
+      "module": "soam.handover.training",
+      "function": "fit_component",
+      "line": 135
+    },
+    {
+      "module": "soam.handover.training",
+      "function": "fit_component",
+      "line": 135
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.hold.training",
+      "function": "fit",
+      "line": 66
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.hold.training",
+      "function": "fit",
+      "line": 66
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.hold.training",
+      "function": "fit",
+      "line": 66
+    },
+    {
+      "module": "soam.hold.training",
+      "function": "fit",
+      "line": 66
+    },
+    {
+      "module": "soam.hold.training",
+      "function": "fit",
+      "line": 66
+    },
+    {
+      "module": "soam.hold.training",
+      "function": "fit",
+      "line": 66
+    },
+    {
+      "module": "soam.hold.training",
+      "function": "fit",
+      "line": 66
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.navigation.engine",
+      "function": "fit",
+      "line": 89
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    },
+    {
+      "module": "soam.temporal.engine",
+      "function": "fit_linear",
+      "line": 131
+    }
+  ],
+  "fits_conservative": 61,
+  "cpu_seconds": 24.087087999999998,
+  "wall_seconds": 35.544897000072524,
+  "peak_rss_bytes": 535412736,
+  "counting": "outermost soam fit/fit_* or train_one calls plus optimizer construction outside fits; failed attempts counted; profiling overhead included"
+}

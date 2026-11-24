@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "scientific_fits": 0,
+  "baseline_fit_attempts": 108,
+  "observed_profile_entries": 61,
+  "profile_failure": "Counter raised at 61; Python disabled profiling; pytest continued. One setup error was induced, not a repository failure. No source modification or scientific fit occurred.",
+  "reconciled_unprofiled_entries": {
+    "robust_remaining": 13,
+    "shared_continuation_two_runs_times_seven_models": 14,
+    "shared_data_seven_families_times_two_plus_intentional_failure": 15,
+    "temporal": 3,
+    "temporal_magnitude": 2
+  },
+  "evidence": [
+    "tests/test_robust.py:13",
+    "tests/test_shared_continuation.py:51",
+    "tests/test_shared_continuation.py:63",
+    "soam/shared/execution.py:163",
+    "tests/test_shared_data_fitting.py:123",
+    "tests/test_shared_data_fitting.py:185",
+    "tests/test_temporal.py:109",
+    "tests/test_temporal.py:136",
+    "tests/test_temporal_magnitude.py:68"
+  ],
+  "review": "Both researchers conducted bounded read-only audits; coordinator checked cited source. Not empirical replication.",
+  "cpu_seconds": 24.087087999999998,
+  "execution_wall_seconds": 35.544897000072524,
+  "peak_rss_bytes": 535412736,
+  "tests_passed": 357,
+  "errors": 1,
+  "cpu_time_scope": "Test Python process including instrumentation; uv startup and collection-only audit telemetry not captured.",
+  "artifact_scope": "Test temporary artifacts not yet reconciled; no scientific artifacts.",
+  "allocation": {
+    "fit_ceiling": 120,
+    "verification_fit_reserve": 12,
+    "charged_to_each_track": 54,
+    "unreserved_fits_remaining": 0
+  },
+  "next": "Await prospective owner resource decision; no numerical execution. One failed test needs a counted rerun if resources authorized."
+}

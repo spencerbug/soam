@@ -1,6 +1,8 @@
 # Priority and milestone tracker
 
-**Current state — November 24:** [GCAP-D1](reports/STUDY_GCAP_DEV.md) is complete through SOAM-109–111. SOAM-109 is P0/done/proceed, xhigh, for development design; SOAM-110/111 are P0/done, high, for verified implementation and execution. All 48 screen fits, eight BANK cells and one exact repeat complete. GATE passes eight associations but fails 32; larger conventional controls pass 32. No gated-capacity advantage is observed, and 28/48 fits lack a training plateau. No confirmation, successor or broad scaling campaign is selected.
+**Current owner selection — November 24:** [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md), P0/in_progress, xhigh, coordinates two fresh Astra optimization tracks at N=32/M=32 and an impartial Astra judge under the [GCAP-OPT contract](docs/GCAP_OPT_CAMPAIGN.md). Initial hypotheses are late learning-rate instability and insufficient cue-mask coverage. Baseline resource accounting is being reconciled before implementation or scientific execution. Qwen is disabled by owner instruction. Historical GCAP-D1 and all gates remain intact.
+
+**Completed predecessor — November 24:** [GCAP-D1](reports/STUDY_GCAP_DEV.md) is complete through SOAM-109–111. SOAM-109 is P0/done/proceed, xhigh, for development design; SOAM-110/111 are P0/done, high, for verified implementation and execution. All 48 screen fits, eight BANK cells and one exact repeat complete. GATE passes eight associations but fails 32; larger conventional controls pass 32. No gated-capacity advantage is observed, and 28/48 fits lack a training plateau. No confirmation, successor or broad scaling campaign is selected.
 
 **Historical selection — November 23:** [SOAM-108](tickets/SOAM-108-gated-assembly-direction-and-theory.md), P0/done/proceed, xhigh, freezes the gated assembly routing direction and records its verified initial theory. [SOAM-109](tickets/SOAM-109-gated-assembly-protocol.md), P0/in_progress, xhigh, is resolving exact graph modulation dynamics, learning and a fresh bounded protocol. Content and receptiveness states must support learned multi-step recruitment in sensory access and selective recurrent exchange. AO-1 v1 and SOAM-103/104 remain preserved; SOAM-105–107 are unrun/unselected backlog. No new numerical study is frozen or fitted. Earlier dated records retain their historical meaning.
 
@@ -125,7 +127,7 @@ IDs are thematic provenance groups, not sequential dates or compulsory stages fo
 
 ## Execution paths and dependency changes
 
-Completed selected path: **SOAM-108 → SOAM-109 → SOAM-110 → SOAM-111**. GCAP-D1 is complete. A fresh bounded optimization calibration is recommended, not activated; no next experimental fork is selected.
+Current selected path: completed **SOAM-108 → SOAM-109 → SOAM-110 → SOAM-111**, followed by the owner-authorized paired optimization campaign **SOAM-112**. No completed run is resumed. The new selection is bounded by its own fresh allocation and impartial adjudication.
 
 Historical November 23 path: **SOAM-108 → SOAM-109**. SOAM-108 is done/proceed for direction and initial theory; SOAM-109 is the sole active protocol-design task. Its November 23 consistency review established readiness; work started from pushed checkpoint `2cdceb9`: first resolve mechanism feasibility, memory semantics and the causal claim, then freeze a pilot only if justified. A supported revise/stop needs no fabricated empirical protocol. The earlier **SOAM-103 → SOAM-104 → SOAM-105 → SOAM-106 → SOAM-107** path is preserved but unselected before implementation. A new complete protocol is required before a gated harness or scientific fitting. Lean is optional; E0-HYS is unselected and SOAM-042/043 integration gates are unchanged.
 
@@ -308,6 +310,7 @@ Order is a preference within the selected path. It never schedules all alternati
 
 | 110 | [SOAM-110: Implement and preflight the bounded gated-capacity harness](tickets/SOAM-110-gated-capacity-harness.md) | P0 | done | M1 | high | [SOAM-109](tickets/SOAM-109-gated-assembly-protocol.md) |
 | 111 | [SOAM-111: Execute and review the bounded gated-capacity development screen](tickets/SOAM-111-gated-capacity-development.md) | P0 | done | M1 | high | [SOAM-109](tickets/SOAM-109-gated-assembly-protocol.md), [SOAM-110](tickets/SOAM-110-gated-capacity-harness.md) |
+| 112 | [SOAM-112: Coordinate paired gated-capacity optimization research](tickets/SOAM-112-paired-optimization-campaign.md) | P0 | in_progress | M1 | xhigh | [SOAM-111](tickets/SOAM-111-gated-capacity-development.md) |
 
 ## Housekeeping check
 
