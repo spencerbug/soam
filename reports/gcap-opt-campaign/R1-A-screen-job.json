@@ -1,0 +1,646 @@
+{
+  "id": "R1-A-screen",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "soam.capacity.opt_a",
+    "screen",
+    "--output",
+    "reports/gcap-opt-a/archive"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-gcap-opt-a",
+  "reservation": {
+    "fits": 25,
+    "cpu_seconds": 600.0,
+    "wall_seconds": 1200.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-24T22:57:31Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        60585,
+        60692,
+        60693
+      ],
+      "rss_bytes": 23609344,
+      "cpu_seconds_snapshot": 0.04,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.015361125115305185
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60723
+      ],
+      "rss_bytes": 306937856,
+      "cpu_seconds_snapshot": 1.03,
+      "cpu_percent_snapshot": 90.39999999999999,
+      "elapsed_seconds": 1.0417704591527581
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60725
+      ],
+      "rss_bytes": 315621376,
+      "cpu_seconds_snapshot": 2.05,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 2.0689907921478152
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60745
+      ],
+      "rss_bytes": 315768832,
+      "cpu_seconds_snapshot": 3.0799999999999996,
+      "cpu_percent_snapshot": 99.1,
+      "elapsed_seconds": 3.095607666997239
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60765
+      ],
+      "rss_bytes": 315785216,
+      "cpu_seconds_snapshot": 4.109999999999999,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 4.1221079169772565
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60785
+      ],
+      "rss_bytes": 315817984,
+      "cpu_seconds_snapshot": 5.13,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 5.148189542116597
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60805
+      ],
+      "rss_bytes": 318291968,
+      "cpu_seconds_snapshot": 6.159999999999999,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 6.1684280841145664
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60826
+      ],
+      "rss_bytes": 337362944,
+      "cpu_seconds_snapshot": 7.1899999999999995,
+      "cpu_percent_snapshot": 99.1,
+      "elapsed_seconds": 7.1955514589790255
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60846
+      ],
+      "rss_bytes": 337395712,
+      "cpu_seconds_snapshot": 8.21,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 8.2222800841555
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60866
+      ],
+      "rss_bytes": 337395712,
+      "cpu_seconds_snapshot": 9.24,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 9.249200459104031
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60886
+      ],
+      "rss_bytes": 337428480,
+      "cpu_seconds_snapshot": 10.280000000000001,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 10.276023542042822
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60906
+      ],
+      "rss_bytes": 337444864,
+      "cpu_seconds_snapshot": 11.3,
+      "cpu_percent_snapshot": 99.4,
+      "elapsed_seconds": 11.30309975007549
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60908
+      ],
+      "rss_bytes": 340590592,
+      "cpu_seconds_snapshot": 12.33,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 12.330133249983191
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60928
+      ],
+      "rss_bytes": 340639744,
+      "cpu_seconds_snapshot": 13.36,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 13.356865500099957
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60948
+      ],
+      "rss_bytes": 340738048,
+      "cpu_seconds_snapshot": 14.38,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 14.383920459076762
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60969
+      ],
+      "rss_bytes": 340754432,
+      "cpu_seconds_snapshot": 15.42,
+      "cpu_percent_snapshot": 99.7,
+      "elapsed_seconds": 15.410254625137895
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        60989
+      ],
+      "rss_bytes": 340836352,
+      "cpu_seconds_snapshot": 16.45,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 16.437711874954402
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61009
+      ],
+      "rss_bytes": 340836352,
+      "cpu_seconds_snapshot": 17.47,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 17.46529879211448
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61032
+      ],
+      "rss_bytes": 340836352,
+      "cpu_seconds_snapshot": 18.5,
+      "cpu_percent_snapshot": 99.3,
+      "elapsed_seconds": 18.492485959082842
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61052
+      ],
+      "rss_bytes": 340836352,
+      "cpu_seconds_snapshot": 19.529999999999998,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 19.520783917047083
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61072
+      ],
+      "rss_bytes": 340836352,
+      "cpu_seconds_snapshot": 20.57,
+      "cpu_percent_snapshot": 99.4,
+      "elapsed_seconds": 20.548012792132795
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61092
+      ],
+      "rss_bytes": 340869120,
+      "cpu_seconds_snapshot": 21.59,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 21.576068666996434
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61112
+      ],
+      "rss_bytes": 340885504,
+      "cpu_seconds_snapshot": 22.62,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 22.6034319170285
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61160
+      ],
+      "rss_bytes": 340901888,
+      "cpu_seconds_snapshot": 23.65,
+      "cpu_percent_snapshot": 99.5,
+      "elapsed_seconds": 23.630706042051315
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61222
+      ],
+      "rss_bytes": 340918272,
+      "cpu_seconds_snapshot": 24.69,
+      "cpu_percent_snapshot": 98.7,
+      "elapsed_seconds": 24.658235375070944
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61242
+      ],
+      "rss_bytes": 341295104,
+      "cpu_seconds_snapshot": 25.71,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 25.68516350002028
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61244
+      ],
+      "rss_bytes": 341327872,
+      "cpu_seconds_snapshot": 26.740000000000002,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 26.712226417148486
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61265
+      ],
+      "rss_bytes": 341327872,
+      "cpu_seconds_snapshot": 27.770000000000003,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 27.739174667047337
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61394
+      ],
+      "rss_bytes": 341327872,
+      "cpu_seconds_snapshot": 28.78,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 28.759783334098756
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61414
+      ],
+      "rss_bytes": 341327872,
+      "cpu_seconds_snapshot": 29.82,
+      "cpu_percent_snapshot": 99.5,
+      "elapsed_seconds": 29.787005667109042
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61416
+      ],
+      "rss_bytes": 341327872,
+      "cpu_seconds_snapshot": 30.849999999999998,
+      "cpu_percent_snapshot": 99.2,
+      "elapsed_seconds": 30.813428417081013
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61436
+      ],
+      "rss_bytes": 341327872,
+      "cpu_seconds_snapshot": 31.88,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 31.839863375062123
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61456
+      ],
+      "rss_bytes": 341327872,
+      "cpu_seconds_snapshot": 32.9,
+      "cpu_percent_snapshot": 99.4,
+      "elapsed_seconds": 32.86607474996708
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61475
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 33.94,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 33.891612916952
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61494
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 34.96,
+      "cpu_percent_snapshot": 98.8,
+      "elapsed_seconds": 34.917289334116504
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61513
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 35.989999999999995,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 35.94319300004281
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61514
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 37.01,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 36.96942066703923
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61550
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 38.04,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 37.996043167077005
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61569
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 39.080000000000005,
+      "cpu_percent_snapshot": 99.3,
+      "elapsed_seconds": 39.02253108401783
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61588
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 40.1,
+      "cpu_percent_snapshot": 99.1,
+      "elapsed_seconds": 40.04906562506221
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61607
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 41.13,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 41.07579733408056
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61626
+      ],
+      "rss_bytes": 341344256,
+      "cpu_seconds_snapshot": 42.150000000000006,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 42.1023203341756
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61627
+      ],
+      "rss_bytes": 341377024,
+      "cpu_seconds_snapshot": 43.18,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 43.12803008407354
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61646
+      ],
+      "rss_bytes": 341377024,
+      "cpu_seconds_snapshot": 44.22,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 44.154424959095195
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61666
+      ],
+      "rss_bytes": 341377024,
+      "cpu_seconds_snapshot": 45.24,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 45.18047608411871
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61667
+      ],
+      "rss_bytes": 341377024,
+      "cpu_seconds_snapshot": 46.27,
+      "cpu_percent_snapshot": 99.0,
+      "elapsed_seconds": 46.2065161250066
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61686
+      ],
+      "rss_bytes": 341377024,
+      "cpu_seconds_snapshot": 47.29,
+      "cpu_percent_snapshot": 99.1,
+      "elapsed_seconds": 47.23189733410254
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61705
+      ],
+      "rss_bytes": 341377024,
+      "cpu_seconds_snapshot": 48.32,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 48.25796104199253
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61724
+      ],
+      "rss_bytes": 341377024,
+      "cpu_seconds_snapshot": 49.35,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 49.28401454212144
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61725
+      ],
+      "rss_bytes": 341377024,
+      "cpu_seconds_snapshot": 50.379999999999995,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 50.30938795907423
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61746
+      ],
+      "rss_bytes": 341393408,
+      "cpu_seconds_snapshot": 51.4,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 51.334743125131354
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61765
+      ],
+      "rss_bytes": 341409792,
+      "cpu_seconds_snapshot": 52.43,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 52.36094716703519
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61784
+      ],
+      "rss_bytes": 341409792,
+      "cpu_seconds_snapshot": 53.46,
+      "cpu_percent_snapshot": 99.0,
+      "elapsed_seconds": 53.38708250015043
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61803
+      ],
+      "rss_bytes": 341426176,
+      "cpu_seconds_snapshot": 54.489999999999995,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 54.413605709094554
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61825
+      ],
+      "rss_bytes": 341426176,
+      "cpu_seconds_snapshot": 55.519999999999996,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 55.44024862512015
+    },
+    {
+      "pids": [
+        60585,
+        60692,
+        61844
+      ],
+      "rss_bytes": 341426176,
+      "cpu_seconds_snapshot": 56.54,
+      "cpu_percent_snapshot": 99.7,
+      "elapsed_seconds": 56.465562500059605
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 341426176,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 60692,
+  "supervisor_pid": 60585,
+  "returncode": 0,
+  "execution_wall_seconds": 57.47629441716708,
+  "cpu_seconds": 57.712576000000006,
+  "completed_utc": "2026-11-24T22:58:28Z"
+}
