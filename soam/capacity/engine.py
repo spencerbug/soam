@@ -73,7 +73,19 @@ def plateau(history, config):
     )
 
 
-def fit(model, bank, root, config, check, checkpoint, *, fixture=False):
+def fit(
+    model,
+    bank,
+    root,
+    config,
+    check,
+    checkpoint,
+    *,
+    fixture=False,
+    learning_rate_at=None,
+    training_inputs=None,
+    fixed_horizon=False,
+):
     train = corpus(bank, root, "train", config)
     dev = corpus(bank, root, "validation", config)
     generator = rng(root, model.n, len(bank), "presentations")
@@ -96,6 +108,11 @@ def fit(model, bank, root, config, check, checkpoint, *, fixture=False):
         visited.update(map(int, indices))
         presentations.update(indices.astype(np.int64).tobytes())
         x, y = train["x"][indices], train["y"][indices]
+        if training_inputs is not None:
+            x = training_inputs(update, indices, x, y, train["mask_ids"][indices])
+        if learning_rate_at is not None:
+            for group in optimizer.param_groups:
+                group["lr"] = learning_rate_at(update)
         start = time.process_time()
         optimizer.zero_grad(set_to_none=True)
         logits, _, diagnostic = model(x)
@@ -128,7 +145,7 @@ def fit(model, bank, root, config, check, checkpoint, *, fixture=False):
                     "history": history,
                 }
             )
-            if not fixture and plateau(history[1:], config):
+            if not fixed_horizon and not fixture and plateau(history[1:], config):
                 stopped = True
                 break
     model.load_state_dict(best_state)
