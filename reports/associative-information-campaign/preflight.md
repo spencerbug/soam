@@ -44,3 +44,15 @@ releases each reserve0 fits,30 CPU seconds,60 wall seconds,1GiB memory and8MiB
 artifacts; concurrent aggregate remains2GiB. These are reservations, not measured
 consumption. A has8 constructed tests; B5 tests/5 model forwards/98 examples.
 No scientific root has been generated. Existing source remains unchanged.
+
+## Constructed checks
+
+Both registered jobs completed successfully: A8/B5 tests;0 fits;2.554528 CPU
+seconds and4.114304 summed wall seconds. Sampled peak RSS sum588,087,296 bytes
+(about0.55GiB), conservative sum of individual sampled peaks rather than an exact
+simultaneous peak. B stable/cue batch32 constructed forward timing ratio1.2446
+is used only for conservative cost forecasting, with a predeclared minimum1.5.
+This is not a performance claim. Engineering exposure is recorded in the ledger.
+One fixture per track now reserved: A15CPU/30wall seconds, B60CPU/120wall; each
+1GiB process-tree cap, one thread. Tests/fixture consumption uses initial research
+allocation and does not draw on the adjudication reserve.
