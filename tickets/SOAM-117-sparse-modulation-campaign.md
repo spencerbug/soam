@@ -171,3 +171,7 @@ partial lock825aa92 records insufficient old-array opportunity,0fits/0forwards.
 The two preflights used0.236599CPU seconds total. A implementation only released;
 CHECK15CPU/30wall seconds and DIAGNOSTIC120CPU/240wall seconds reserved, no fresh
 queries yet. No B opportunity transferred and no new architecture/learning contract.
+
+### Final diagnostic execution release
+
+A source dadfb4d,39-file fingerprint `01858632fa84865366ef5ec955094342f892314b6bf1450e21d02ebccb6debda`. Eight new no-fit tests pass (1.329652CPU/2.058240wall seconds;322,306,048B sampled tree). Existing measured replay plus explicit metadata allowance at2× projects49.20644CPU/66.955956wall seconds and28MiB artifacts, below the120CPU/240wall/32MiB job and remaining track allocation. CPU/memory headroom rechecked; no other numerical job or loaded Qwen model. SM2-A-DIAGNOSTIC-01 released once, max27,648 evaluations,0fits. B remains stopped. On completion lock A, integrate A/B partial submissions sequentially and request independent final judgment; no third round.

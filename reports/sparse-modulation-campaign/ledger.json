@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Final-round A source frozen; eight zero-fit checks released; fresh query execution still pending",
+  "phase": "Final diagnostic invariant/resource preflight passed; sole A fresh-query job released; B remains locked partial stop",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -125,6 +125,17 @@
       "wall_seconds": 1.0277572921477258,
       "peak_sampled_tree_rss_bytes": 23707648,
       "status": "complete",
+      "charge": "A research allocation"
+    },
+    {
+      "id": "SM2-A-CHECK-01",
+      "receipt": "../sparse-modulation-r2-a/check-receipt.json",
+      "fits": 0,
+      "cpu_seconds": 1.329652,
+      "wall_seconds": 2.058239709120244,
+      "peak_sampled_tree_rss_bytes": 322306048,
+      "status": "complete",
+      "tests_passed": 8,
       "charge": "A research allocation"
     }
   ],
@@ -294,8 +305,8 @@
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
   },
-  "cumulative_cpu_seconds": 131.38403,
-  "cumulative_summed_job_wall_seconds": 137.85182537743822,
+  "cumulative_cpu_seconds": 132.713682,
+  "cumulative_summed_job_wall_seconds": 139.91006508655846,
   "preflight_results": {
     "A": {
       "byte_safety_factor": 2,
@@ -593,7 +604,7 @@
     "question": "Can already learned weights recover the same partial cue with target-compatible alternative support beyond matched route disruption?",
     "scope": "Zero fits/recompilation; locked checkpoints; fresh unused masks in already trained banks; privileged information labeled; no capacity credit, new architecture/learning contract or sensing",
     "independent_proposals_pending": false,
-    "numerical_release": false,
+    "numerical_release": true,
     "independent_proposal_commits": {
       "A": "2bd50c3ed651551350e24ee76b3f4317596ca344",
       "B": "9362c5f2a97a2835ed778f7ae4e29ca8f4084275"
@@ -651,7 +662,7 @@
   "followup_run_reservations": [
     {
       "id": "SM2-A-CHECK-01",
-      "status": "released",
+      "status": "complete",
       "fits": 0,
       "cpu_seconds": 15,
       "wall_seconds": 30,
@@ -660,7 +671,7 @@
     },
     {
       "id": "SM2-A-DIAGNOSTIC-01",
-      "status": "reserved_not_released",
+      "status": "released",
       "fits": 0,
       "max_evaluations": 27648,
       "cpu_seconds": 120,
@@ -674,5 +685,15 @@
     "source_files": 39,
     "fingerprint": "01858632fa84865366ef5ec955094342f892314b6bf1450e21d02ebccb6debda",
     "original_fitting_source_unchanged": true
+  },
+  "followup_resource_preflight": {
+    "passed": true,
+    "projected_cpu_seconds": 49.20644,
+    "projected_wall_seconds": 66.95595600600001,
+    "assumptions": "Scale complete judge4-replay numerical job by max diagnostic calls; add10CPU/15wall seconds for donor/exposure/serialization before2x. Conservative relative to remaining A allocation; not a runtime guarantee. Arrays dimensionally under12MiB plus2MiB JSON/headers,2x gives28MiB. RSS2x recentcheck~644.6MB <1GiB. Old parents unchanged.",
+    "projected_artifact_bytes": 29360128,
+    "projected_memory_bytes": 644612096,
+    "scientific_new_masks_exposed": false,
+    "new_tests_passed": 8
   }
 }
