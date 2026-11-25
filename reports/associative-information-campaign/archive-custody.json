@@ -1,0 +1,25 @@
+{
+  "tracks": {
+    "A": {
+      "canonical_path": "/Users/spencerneilan/workspace/soam/runs/associative-information/A",
+      "original_path_alias": "/Users/spencerneilan/workspace/soam-info-a/reports/associative-information-a/archive",
+      "manifest_sha256": "2ccf969fb66a8c5066277d2a231fef074bdf383d42c598f40843f80ff74fc9ae",
+      "files": 215,
+      "raw_bytes": 3428200,
+      "before_and_after_sha256_verified": true,
+      "physical_raw_copies": 1,
+      "git_raw_blobs_created": 0
+    },
+    "B": {
+      "canonical_path": "/Users/spencerneilan/workspace/soam/runs/associative-information/B",
+      "original_path_alias": "/Users/spencerneilan/workspace/soam-info-b/reports/associative-information-b/archive",
+      "manifest_sha256": "7ce50d277095b81dd5216d6a25f05bbeb7c9c5faeeeb9339a5dc729d28024a3a",
+      "files": 221,
+      "raw_bytes": 45311297,
+      "before_and_after_sha256_verified": true,
+      "physical_raw_copies": 1,
+      "git_raw_blobs_created": 0
+    }
+  },
+  "complete": true
+}

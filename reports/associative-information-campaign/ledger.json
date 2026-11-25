@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "both submissions locked and sequentially integrated; canonical custody transfer reserved",
+  "phase": "both locked submissions and verified canonical raw archives handed to independent judge",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -102,6 +102,19 @@
       "cpu_seconds": 9.739968999999999,
       "execution_wall_seconds": 10.267984292004257,
       "peak_sampled_tree_rss_bytes": 379043840
+    },
+    {
+      "id": "AI1-CUSTODY",
+      "receipt": "reports/associative-information-campaign/jobs/AI1-CUSTODY.json",
+      "fits": 0,
+      "status": "complete",
+      "cpu_seconds": 0.123027,
+      "execution_wall_seconds": 1.0310262921266258,
+      "peak_sampled_tree_rss_bytes": 24625152,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
     }
   ],
   "active_trials": [],
@@ -183,7 +196,9 @@
     "model": "gpt-6.2-astra",
     "fresh_context": true,
     "available": true,
-    "outside_design": true
+    "outside_design": true,
+    "packet": "reports/associative-information-campaign/judge-packet.md",
+    "clarification_rounds": 0
   },
   "common_protocol": "docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
   "reviewed_methods": {
@@ -210,8 +225,8 @@
   },
   "resource_consumption": {
     "fits": 54,
-    "numerical_cpu_seconds": 100.15493799999999,
-    "summed_numerical_job_wall_seconds": 105.93454616819508,
+    "numerical_cpu_seconds": 100.277965,
+    "summed_numerical_job_wall_seconds": 106.96557246032171,
     "numerical_artifact_bytes": 0,
     "note": "Administrative/design documents exist; aggregate disk accounting will include them. No numerical job has run."
   },
@@ -232,27 +247,7 @@
     "note": "Idle sidecar tool servers exist; no model runner or local inference. ps required sandbox escalation."
   },
   "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e",
-  "job_reservations": [
-    {
-      "id": "AI1-CUSTODY",
-      "role": "coordinator integration",
-      "status": "reserved",
-      "fits": 0,
-      "cpu_seconds": 15,
-      "wall_seconds": 30,
-      "memory_bytes": 1073741824,
-      "artifact_bytes": 8388608,
-      "source": "reports/associative-information-campaign/relocate_archives.py",
-      "file_count": 436,
-      "raw_bytes": 48739497,
-      "new_model_calls": 0,
-      "new_data": false,
-      "cost_shares": {
-        "A": 0.5,
-        "B": 0.5
-      }
-    }
-  ],
+  "job_reservations": [],
   "engineering_exposure": [
     {
       "track": "A",
@@ -441,5 +436,6 @@
       "raw_files": 221,
       "raw_bytes": 45311297
     }
-  }
+  },
+  "archive_custody": "reports/associative-information-campaign/archive-custody.json"
 }
