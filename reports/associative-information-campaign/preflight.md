@@ -1,0 +1,35 @@
+# Execution preflight checkpoint
+
+SOAM-122, November 25, 2026. Scope and budget approved; numerical release pending.
+This record supports the owning protocol and ledger, not an additional approval layer.
+
+- Independent designs and reciprocal method review: A7350aa7/Bd89f58e, integrated.
+- Protocol v1/initial54-trial inventory:02626b3; owner budget approval:e4227c9.
+- Allocation AI-72-2026-11-25:72 attempts,1800 CPU seconds,3600 summed job-wall seconds,
+  2GiB aggregate experimental memory,512MiB new artifacts;8 attempts and10% other
+  resources reserved. Initial physical A32/B22; charged A28/B26.
+- Numerical consumption so far:0 fits,0 numerical jobs,0 exposed scientific banks.
+- Historical source is unchanged. Full regression suite is not rerun (108 expected
+  fits); additive tests must have their own finite reviewed inventory. Historical
+  passing checks are reused only for unchanged code, not claimed as current reruns.
+- Hardware refresh at14:02 CST:14 cores/36GiB; load1.83/2.34/2.47; memory_pressure
+  reported90% free capacity; no thermal/performance warning;566GiB disk available.
+  No simulation or loaded local inference process observed. Idle Qwen connector
+  servers remain but no local model is called. Qwen and GPU execution stay disabled.
+- Existing supervisor scripts/gcap_opt_job.py includes process-tree RSS/CPU snapshots,
+  elapsed wall timeout, terminal status and actual process+descendant CPU. On this
+  machine ps is sandbox restricted; authorized execution needs sandbox escalation.
+  Supervisor polls each second and may miss peaks; RSS can double-count shared pages.
+  One job per researcher,1GiB process-tree cap each, one numerical thread each. This
+  does not provide exclusive cores, equal throughput or uncontended latency.
+- No numerical command has been launched. Pending: final additive source, finite
+  constructed-test calls, reciprocal engineering review, integrated source hashes and
+  explicit module-path custody, then command-specific reservations. Fixtures precede
+  measured2x projections; native reference gate precedes common scientific exposure.
+- Resource monitoring: coordinator retains every job receipt, charges CPU/wall including
+  failed/stopped runs and audit work, samples combined memory/pressure/disk, and stops
+  dependent work if limits or validity are threatened. No automatic retries.
+- Artifact accounting at phase boundaries includes retained archives/copies in main and
+  both worktrees, new source/tests/docs/tickets and attributable Git objects. Byte sizes
+  and filesystem allocation are reported separately where relevant. Copies are not
+  dismissed as free. No existing artifact is deleted to hide cost or exposure.
