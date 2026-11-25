@@ -1,11 +1,11 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "20 no-fit invariants passed; two bounded engineering fixture jobs released; scientific release pending measured costs",
+  "phase": "Engineering preflight passed; initial paired CPU screen released under frozen inventory",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
-  "fit_attempts": 0,
+  "fit_attempts": 3,
   "scientific_fits": 0,
   "numerical_jobs": [
     {
@@ -17,6 +17,28 @@
       "peak_sampled_tree_rss_bytes": 263847936,
       "status": "complete",
       "tests_passed": 20
+    },
+    {
+      "id": "SM1-A-FIXTURE-01",
+      "receipt": "a-fixture-01.json",
+      "fits": 1,
+      "cpu_seconds": 3.7432119999999998,
+      "wall_seconds": 4.135894167004153,
+      "peak_sampled_tree_rss_bytes": 344686592,
+      "status": "complete",
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317"
+    },
+    {
+      "id": "SM1-B-FIXTURE-01",
+      "receipt": "b-fixture-01.json",
+      "fits": 2,
+      "cpu_seconds": 3.707211,
+      "wall_seconds": 4.132013792172074,
+      "peak_sampled_tree_rss_bytes": 342556672,
+      "status": "complete",
+      "source_commit": "788ae1b360353561dd718e4ae3afdb77aca50b8d",
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317"
     }
   ],
   "fresh_corpus_exposure": [
@@ -24,6 +46,16 @@
       "root": 25112591,
       "scope": "engineering no-fit data separation test, including fixture screen; never scientific",
       "fits": 0
+    },
+    {
+      "root": 25112591,
+      "scope": "engineering fixture train/validation/screen + fixed read-only probes; no tuning or scientific claim",
+      "fits": 1
+    },
+    {
+      "root": 25112592,
+      "scope": "engineering fixture train/validation/screen + fixed read-only probes; no tuning or scientific claim",
+      "fits": 2
     }
   ],
   "reserved_ticket_ids": [
@@ -109,7 +141,7 @@
   "remaining_unreserved_fits_after_initial": 31,
   "verification_reserve": 9,
   "implementation_released": true,
-  "scientific_execution_released": false,
+  "scientific_execution_released": true,
   "hardware_refresh": {
     "utc": "2026-11-25T14:49:34Z",
     "load_average": [
@@ -138,7 +170,7 @@
     },
     {
       "id": "SM1-A-FIXTURE-01",
-      "status": "released",
+      "status": "complete",
       "fits": 1,
       "cpu_seconds": 120,
       "wall_seconds": 240,
@@ -149,7 +181,7 @@
     },
     {
       "id": "SM1-B-FIXTURE-01",
-      "status": "released",
+      "status": "complete",
       "fits": 2,
       "cpu_seconds": 120,
       "wall_seconds": 240,
@@ -165,6 +197,76 @@
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
   },
-  "cumulative_cpu_seconds": 1.4804690000000003,
-  "cumulative_summed_job_wall_seconds": 2.063103625085205
+  "cumulative_cpu_seconds": 8.930892,
+  "cumulative_summed_job_wall_seconds": 10.331011584261432,
+  "preflight_results": {
+    "A": {
+      "byte_safety_factor": 2,
+      "limits": {
+        "bytes": 155436526.5,
+        "cpu": 2427.4640385000002,
+        "wall": 4858.124866124941
+      },
+      "passed": true,
+      "projected_bytes": 70270840,
+      "projected_cpu": 248.7109069999999,
+      "projected_wall": 249.5808413531965,
+      "time_safety_factor": 2,
+      "used_archive_bytes": 2466498,
+      "external_tree_peak_bytes": 344686592,
+      "all_checks_pass": true,
+      "external_cost_and_half_shared_test_cost_included": true
+    },
+    "B": {
+      "byte_safety_factor": 2,
+      "limits": {
+        "bytes": 155766340.5,
+        "cpu": 2427.5047965,
+        "wall": 4858.165472156194
+      },
+      "passed": true,
+      "projected_bytes": 36504268,
+      "projected_cpu": 131.10767800000002,
+      "projected_wall": 131.26909646213534,
+      "time_safety_factor": 2,
+      "used_archive_bytes": 2026746,
+      "external_tree_peak_bytes": 342556672,
+      "all_checks_pass": true,
+      "external_cost_and_half_shared_test_cost_included": true
+    }
+  },
+  "resource_preflight": "Passed: twice projected remaining initial jobs ~380CPU seconds total versus >6400 track pool; archive projection~107MB; sampled peak sum687243264B <2GiB. External checks/supervisor charged; one-second samples can miss peaks.",
+  "screen_reservations": [
+    {
+      "id": "SM1-A-SCREEN-01",
+      "status": "released",
+      "fits": 23,
+      "cpu_seconds": 600,
+      "wall_seconds": 1200,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 134217728,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "root_ids": [
+        25112501,
+        25112502
+      ],
+      "includes": "all original finite science cells, required probes and exact repeat; B compilation separately inventoried; no automatic retries"
+    },
+    {
+      "id": "SM1-B-SCREEN-01",
+      "status": "released",
+      "fits": 24,
+      "cpu_seconds": 600,
+      "wall_seconds": 1200,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 134217728,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "root_ids": [
+        25112501,
+        25112502
+      ],
+      "includes": "all original finite science cells, required probes and exact repeat; B compilation separately inventoried; no automatic retries"
+    }
+  ],
+  "elapsed_campaign_seconds_at_screen_release": 2415.596666
 }

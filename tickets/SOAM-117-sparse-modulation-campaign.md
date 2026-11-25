@@ -135,3 +135,7 @@ Implementation only is released. No scientific finding or fitting has occurred.
 ### Source-freeze checkpoint
 
 Combined additive source5868107 / fingerprint `dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317`. All historical code/tests/dependency files unchanged. Initial inventory is [explicit](../reports/sparse-modulation-a/trial-inventory.json). Common scoring and descriptive plateau details are [frozen](../reports/sparse-modulation-a/scoring-and-implementation.md). B review added real training activity measurements. Twenty new no-fit checks released under SM1-CHECK-01 (0fits,90CPU/180wall seconds,1GiB memory); fixtures reserved but not yet released. Scientific roots remain unexposed.
+
+### Initial screen release
+
+20 no-fit checks and both engineering fixtures pass, no method changes. Three attempts consumed (A1 neural; B1 compiler+1 neural), 8.930892CPU seconds and10.331012 summed job-wall seconds externally measured. Concurrent sampled process-tree peak upper sum687,243,264 bytes; pressure/headroom checks pass, Qwen unloaded. At2× measured cost the remaining initial pair projects379.819CPU seconds and106.775MB artifacts. Reserved SM1-A-SCREEN-01 (23 fits) and SM1-B-SCREEN-01 (24 fits), each max600CPU/1200wall seconds,1GiB RSS/128MiB artifacts, one Torch/BLAS thread. No numerical adjustment from fixture scores. Scientific roots25112501/02 now released; every trial/failed run counts. Next: concurrent screens, independent reports and joint judging; stop/reconcile any invalid execution before replacements.
