@@ -1,0 +1,44 @@
+{
+  "files": {
+    "commands-v2.md": {
+      "bytes": 2252,
+      "sha256": "38e539df566121d79521c7daeff424ed1f6cb96dba97155c6a72c1b6a7443449"
+    },
+    "engineering-review.md": {
+      "bytes": 1518,
+      "sha256": "f5c8cf4c4e05d673f53f7a6368e84d324c81111a12c1197d9d0defddc256a416"
+    },
+    "execution-v2.json": {
+      "bytes": 1678,
+      "sha256": "d7117d2a1a98f5c0136ee054a223baf1a68ab1f8ce427bd26597dbfdb8f648f7"
+    },
+    "independent-proposal.md": {
+      "bytes": 10913,
+      "sha256": "a5a1759a1719d5475fbe3038803e1afb68555ba9b94628627f7480cabf62a345"
+    },
+    "outcomes.json": {
+      "bytes": 90878,
+      "sha256": "5f59fe4969e8f7b7316462403626a00012211ff2a353e6e905cd05596ee7cddb"
+    },
+    "raw-manifest.json": {
+      "bytes": 1464,
+      "sha256": "764e83f0e38b7ee78135421a2044ec929ef64d299663223536705d0f397b896b"
+    },
+    "reciprocal-review.md": {
+      "bytes": 2136,
+      "sha256": "4ce47f82a004a8c6df07a6cc30ed12984058e9ba54ffb2a70197352a42e59055"
+    },
+    "report.md": {
+      "bytes": 16121,
+      "sha256": "d1df46aa60ac8b2697fe572491f7a4a17f29e5dd311da553cde9911ad2b2a357"
+    },
+    "reviewed-method.md": {
+      "bytes": 9567,
+      "sha256": "c152fbd80ba639ef8899afed349d4bdca5d9752ecfee214562c4ff213f82f030"
+    }
+  },
+  "generating_commit": "634852f8e030239fa8b6e168a9a909c1d2b6fc11",
+  "source_fingerprint": "92bf62831d96613d1ef52a6e0bbd14cd3210f5abd73694293fdcc3afc66e1209",
+  "status": "locked",
+  "ticket": "SOAM-125"
+}

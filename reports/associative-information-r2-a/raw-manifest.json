@@ -1,0 +1,40 @@
+{
+  "canonical": "/Users/spencerneilan/workspace/soam/runs/associative-information/R2-A",
+  "files": {
+    "AI2-A-CHECK/attempt.json": {
+      "bytes": 8458,
+      "sha256": "a6b1d4826e5c352fd67ff57ad65fa0a08a44c8497189ca48cd9c06402e847064"
+    },
+    "AI2-A-WEIGHT/251125101.npz": {
+      "bytes": 98436,
+      "sha256": "468d71086c96cf2f6f994d6c928004883d213eb620c98fa81109b5ac69a2c330"
+    },
+    "AI2-A-WEIGHT/251125102.npz": {
+      "bytes": 96693,
+      "sha256": "6961a76ea82f796312b61501db118a0b71125acb458777a6ad00b02c07094de8"
+    },
+    "AI2-A-WEIGHT/251125103.npz": {
+      "bytes": 93765,
+      "sha256": "f5eaaba2b6d27b145929785dde525a8c5368e2c6e1a6211a92fcf557817ca6d9"
+    },
+    "AI2-A-WEIGHT/251125104.npz": {
+      "bytes": 95886,
+      "sha256": "b823e5dd4257994ccee7738411d4aead61da74ae46eafc06b39709a119af7b85"
+    },
+    "AI2-A-WEIGHT/attempt.json": {
+      "bytes": 9415,
+      "sha256": "5157b40b606203145ba6637378385cfa6fa42c798ae0c1ee435dcb3f6b8b4c39"
+    },
+    "AI2-A-WEIGHT/counts.npy": {
+      "bytes": 160,
+      "sha256": "44e0bca370b3270b35c5d9a8613004f9e3734bfa12034949ef730a6d8f74e28f"
+    },
+    "AI2-A-WEIGHT/outcomes.json": {
+      "bytes": 90878,
+      "sha256": "5f59fe4969e8f7b7316462403626a00012211ff2a353e6e905cd05596ee7cddb"
+    }
+  },
+  "generating_commit": "634852f8e030239fa8b6e168a9a909c1d2b6fc11",
+  "raw_bytes": 493691,
+  "source_fingerprint": "92bf62831d96613d1ef52a6e0bbd14cd3210f5abd73694293fdcc3afc66e1209"
+}
