@@ -1,0 +1,546 @@
+{
+  "A": [
+    {
+      "id": "SM1-A-fixture-modulated-25112591-M24",
+      "track": "A",
+      "method": "modulated",
+      "phase": "fixture",
+      "root": 25112591,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-modulated-25112501-M8",
+      "track": "A",
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-ordinary_sparse-25112501-M8",
+      "track": "A",
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-frozen_address-25112501-M8",
+      "track": "A",
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-RNN20-25112501-M8",
+      "track": "A",
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-FF20-25112501-M8",
+      "track": "A",
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-BANK-25112501-M8",
+      "track": "A",
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "bank",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-modulated-25112501-M24",
+      "track": "A",
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-ordinary_sparse-25112501-M24",
+      "track": "A",
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-frozen_address-25112501-M24",
+      "track": "A",
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-controller_only-25112501-M24",
+      "track": "A",
+      "method": "controller_only",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-RNN20-25112501-M24",
+      "track": "A",
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-FF20-25112501-M24",
+      "track": "A",
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-BANK-25112501-M24",
+      "track": "A",
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "bank",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-modulated-25112502-M8",
+      "track": "A",
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-ordinary_sparse-25112502-M8",
+      "track": "A",
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-frozen_address-25112502-M8",
+      "track": "A",
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-RNN20-25112502-M8",
+      "track": "A",
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-FF20-25112502-M8",
+      "track": "A",
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-BANK-25112502-M8",
+      "track": "A",
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "bank",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-modulated-25112502-M24",
+      "track": "A",
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-ordinary_sparse-25112502-M24",
+      "track": "A",
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-frozen_address-25112502-M24",
+      "track": "A",
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-controller_only-25112502-M24",
+      "track": "A",
+      "method": "controller_only",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-RNN20-25112502-M24",
+      "track": "A",
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-FF20-25112502-M24",
+      "track": "A",
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-BANK-25112502-M24",
+      "track": "A",
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "bank",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-A-repeat-modulated-25112501-M24",
+      "track": "A",
+      "method": "modulated",
+      "phase": "repeat",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": null
+    }
+  ],
+  "B": [
+    {
+      "id": "SM1-B-fixture-compile-competitive-25112592-M24",
+      "track": "B",
+      "method": "competitive",
+      "phase": "fixture",
+      "root": 25112592,
+      "load": 24,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-fixture-B-competitive-25112592-M24",
+      "track": "B",
+      "method": "B-competitive",
+      "phase": "fixture",
+      "root": 25112592,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-fixture-compile-competitive-25112592-M24"
+    },
+    {
+      "id": "SM1-B-compile-competitive-25112501-M8",
+      "track": "B",
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-compile-local-25112501-M8",
+      "track": "B",
+      "method": "local",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-B-competitive-25112501-M8",
+      "track": "B",
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112501-M8"
+    },
+    {
+      "id": "SM1-B-B-local-25112501-M8",
+      "track": "B",
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-local-25112501-M8"
+    },
+    {
+      "id": "SM1-B-B-permuted-25112501-M8",
+      "track": "B",
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112501-M8"
+    },
+    {
+      "id": "SM1-B-compile-competitive-25112501-M24",
+      "track": "B",
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-compile-local-25112501-M24",
+      "track": "B",
+      "method": "local",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-B-competitive-25112501-M24",
+      "track": "B",
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24"
+    },
+    {
+      "id": "SM1-B-B-local-25112501-M24",
+      "track": "B",
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-local-25112501-M24"
+    },
+    {
+      "id": "SM1-B-B-permuted-25112501-M24",
+      "track": "B",
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24"
+    },
+    {
+      "id": "SM1-B-B-route-ff-25112501-M24",
+      "track": "B",
+      "method": "B-route-ff",
+      "phase": "screen",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24"
+    },
+    {
+      "id": "SM1-B-compile-competitive-25112502-M8",
+      "track": "B",
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-compile-local-25112502-M8",
+      "track": "B",
+      "method": "local",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-B-competitive-25112502-M8",
+      "track": "B",
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112502-M8"
+    },
+    {
+      "id": "SM1-B-B-local-25112502-M8",
+      "track": "B",
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-local-25112502-M8"
+    },
+    {
+      "id": "SM1-B-B-permuted-25112502-M8",
+      "track": "B",
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 8,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112502-M8"
+    },
+    {
+      "id": "SM1-B-compile-competitive-25112502-M24",
+      "track": "B",
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-compile-local-25112502-M24",
+      "track": "B",
+      "method": "local",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-B-competitive-25112502-M24",
+      "track": "B",
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24"
+    },
+    {
+      "id": "SM1-B-B-local-25112502-M24",
+      "track": "B",
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-local-25112502-M24"
+    },
+    {
+      "id": "SM1-B-B-permuted-25112502-M24",
+      "track": "B",
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24"
+    },
+    {
+      "id": "SM1-B-B-route-ff-25112502-M24",
+      "track": "B",
+      "method": "B-route-ff",
+      "phase": "screen",
+      "root": 25112502,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24"
+    },
+    {
+      "id": "SM1-B-repeat-compile-competitive-25112501-M24",
+      "track": "B",
+      "method": "competitive",
+      "phase": "repeat",
+      "root": 25112501,
+      "load": 24,
+      "kind": "compiler",
+      "allocation_id": null
+    },
+    {
+      "id": "SM1-B-repeat-B-competitive-25112501-M24",
+      "track": "B",
+      "method": "B-competitive",
+      "phase": "repeat",
+      "root": 25112501,
+      "load": 24,
+      "kind": "neural",
+      "allocation_id": "SM1-B-repeat-compile-competitive-25112501-M24"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "25112501": {
+    "24": {
+      "B-competitive": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-local": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-permuted": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-route-ff": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "BANK": {
+        "matches_actual_activity": null,
+        "qualifies": true,
+        "training_nonzero_deficits": null
+      },
+      "FF20": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "RNN20": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      }
+    },
+    "8": {
+      "B-competitive": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-local": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-permuted": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "BANK": {
+        "matches_actual_activity": null,
+        "qualifies": true,
+        "training_nonzero_deficits": null
+      },
+      "FF20": {
+        "matches_actual_activity": true,
+        "qualifies": true,
+        "training_nonzero_deficits": 0
+      },
+      "RNN20": {
+        "matches_actual_activity": true,
+        "qualifies": true,
+        "training_nonzero_deficits": 0
+      }
+    },
+    "bypass": {
+      "code_only": 0.046875,
+      "code_shift": 0.16276041666666666,
+      "controller_input_only": 0.055338541666666664,
+      "ordinary": 0.79296875
+    },
+    "prefix_gain": -42,
+    "prefix_guard": false,
+    "relative": {
+      "B-local": {
+        "ber_delta": -0.010172526041666664,
+        "exact_delta": 0.06966145833333337,
+        "worst_delta": 0.09375
+      },
+      "B-permuted": {
+        "ber_delta": -0.007039388020833336,
+        "exact_delta": 0.029296875,
+        "worst_delta": 0.0
+      },
+      "RNN20": {
+        "ber_delta": 0.027994791666666668,
+        "exact_delta": -0.02408854166666663,
+        "worst_delta": -0.109375
+      }
+    }
+  },
+  "25112502": {
+    "24": {
+      "B-competitive": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-local": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-permuted": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-route-ff": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "BANK": {
+        "matches_actual_activity": null,
+        "qualifies": true,
+        "training_nonzero_deficits": null
+      },
+      "FF20": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "RNN20": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      }
+    },
+    "8": {
+      "B-competitive": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-local": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "B-permuted": {
+        "matches_actual_activity": true,
+        "qualifies": false,
+        "training_nonzero_deficits": 0
+      },
+      "BANK": {
+        "matches_actual_activity": null,
+        "qualifies": true,
+        "training_nonzero_deficits": null
+      },
+      "FF20": {
+        "matches_actual_activity": true,
+        "qualifies": true,
+        "training_nonzero_deficits": 0
+      },
+      "RNN20": {
+        "matches_actual_activity": true,
+        "qualifies": true,
+        "training_nonzero_deficits": 0
+      }
+    },
+    "bypass": {
+      "code_only": 0.031901041666666664,
+      "code_shift": 0.2838541666666667,
+      "controller_input_only": 0.08854166666666667,
+      "ordinary": 0.7975260416666666
+    },
+    "prefix_gain": -97,
+    "prefix_guard": false,
+    "relative": {
+      "B-local": {
+        "ber_delta": -0.0035807291666666713,
+        "exact_delta": 0.01302083333333326,
+        "worst_delta": 0.046875
+      },
+      "B-permuted": {
+        "ber_delta": -0.005045572916666671,
+        "exact_delta": -0.00716145833333337,
+        "worst_delta": 0.0625
+      },
+      "RNN20": {
+        "ber_delta": 0.024861653645833332,
+        "exact_delta": -0.06575520833333337,
+        "worst_delta": -0.078125
+      }
+    }
+  }
+}

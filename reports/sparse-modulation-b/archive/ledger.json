@@ -1,0 +1,1119 @@
+{
+  "config": {
+    "bit_error_ceiling": 0.01,
+    "cue_counts": {
+      "screen": 64,
+      "train": 32,
+      "validation": 32
+    },
+    "dimension": 16,
+    "erased": 4,
+    "fixture_root": 25112592,
+    "fixture_updates": 50,
+    "loads": [
+      8,
+      24
+    ],
+    "mask_pool_sizes": [
+      600,
+      600,
+      620
+    ],
+    "max_pattern_proposals": 100000,
+    "minimum_hamming": 6,
+    "minimum_updates": 200,
+    "plateau_absolute_loss": 0.0001,
+    "plateau_accuracy": 0.01,
+    "plateau_checkpoints": 3,
+    "plateau_relative_loss": 0.01,
+    "projection_seed": 25112599,
+    "recall_target": 0.95,
+    "roots": [
+      25112501,
+      25112502
+    ],
+    "worst_association_target": 0.9
+  },
+  "inventory": [
+    {
+      "allocation_id": null,
+      "id": "SM1-B-fixture-compile-competitive-25112592-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "competitive",
+      "phase": "fixture",
+      "root": 25112592,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-fixture-compile-competitive-25112592-M24",
+      "id": "SM1-B-fixture-B-competitive-25112592-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-competitive",
+      "phase": "fixture",
+      "root": 25112592,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-compile-competitive-25112501-M8",
+      "kind": "compiler",
+      "load": 8,
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-compile-local-25112501-M8",
+      "kind": "compiler",
+      "load": 8,
+      "method": "local",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M8",
+      "id": "SM1-B-B-competitive-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-local-25112501-M8",
+      "id": "SM1-B-B-local-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M8",
+      "id": "SM1-B-B-permuted-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-compile-competitive-25112501-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-compile-local-25112501-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "local",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24",
+      "id": "SM1-B-B-competitive-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-local-25112501-M24",
+      "id": "SM1-B-B-local-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24",
+      "id": "SM1-B-B-permuted-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24",
+      "id": "SM1-B-B-route-ff-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-route-ff",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-compile-competitive-25112502-M8",
+      "kind": "compiler",
+      "load": 8,
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-compile-local-25112502-M8",
+      "kind": "compiler",
+      "load": 8,
+      "method": "local",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M8",
+      "id": "SM1-B-B-competitive-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-local-25112502-M8",
+      "id": "SM1-B-B-local-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M8",
+      "id": "SM1-B-B-permuted-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-compile-competitive-25112502-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-compile-local-25112502-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "local",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24",
+      "id": "SM1-B-B-competitive-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-local-25112502-M24",
+      "id": "SM1-B-B-local-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24",
+      "id": "SM1-B-B-permuted-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24",
+      "id": "SM1-B-B-route-ff-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-route-ff",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "B"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-B-repeat-compile-competitive-25112501-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "competitive",
+      "phase": "repeat",
+      "root": 25112501,
+      "track": "B"
+    },
+    {
+      "allocation_id": "SM1-B-repeat-compile-competitive-25112501-M24",
+      "id": "SM1-B-repeat-B-competitive-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-competitive",
+      "phase": "repeat",
+      "root": 25112501,
+      "track": "B"
+    }
+  ],
+  "manifest": {
+    "absolute_guards": {
+      "ber_max": 0.01,
+      "exact_min": 0.95,
+      "identity_min": 0.95,
+      "minimum_correct_per_target_of_64": 58
+    },
+    "active_budget": 20,
+    "active_content": 16,
+    "activity": {
+      "active_content": 16,
+      "active_memory_neurons": 20,
+      "full_recurrent_steps": 12,
+      "off_support_transmission": 0,
+      "physical_content_neurons": 64,
+      "report_serviced_and_nonzero_separately": true,
+      "separate_controller_neurons": 4,
+      "simultaneous_output_logits": 16
+    },
+    "automatic_retries": 0,
+    "compiled_allocator": {
+      "address_bits": 4,
+      "allocation": "integral maximum-weight b-matching",
+      "bit_weights": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "codes": 16,
+      "competitive_memberships_per_neuron": 4,
+      "control_local": "independent top16 per code, low index first on ties",
+      "permutation": "single independently seeded column permutation fit fresh recurrence",
+      "round": "nearest-even",
+      "score_multiplier": 1000000,
+      "score_quantization": "nearest-even on score times 1000000",
+      "selected_per_code": 16,
+      "variance_floor": 0.01
+    },
+    "compiler_fit_counts": {
+      "competitive_scientific": 4,
+      "fixture": 1,
+      "local_scientific": 4,
+      "repeat": 1
+    },
+    "conditional_r2_charge_ceiling": 5,
+    "content_reservoir": 64,
+    "content_updates_per_settling_step": 16,
+    "controller_updates_per_settling_step": 4,
+    "corrupt_cues_per_target": {
+      "screen": 64,
+      "train": 32,
+      "validation": 32
+    },
+    "diagnostics": [
+      "code_only",
+      "controller_input_only",
+      "code_shift"
+    ],
+    "dimension": 16,
+    "erased_bits": 4,
+    "fixture_root": 25112592,
+    "fixture_root_id": 25112592,
+    "fixture_updates": 50,
+    "inactive_content_neurons": 48,
+    "include_clean_training_record": true,
+    "independent_proposal_commit": "679d842ed8d649ec3f3aa9615ff612ccc9a3bf69",
+    "initial_fit": {
+      "batch": 32,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "clip": 1.0,
+      "epsilon": 1e-08,
+      "include_zero": true,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "regularization": 0.0001,
+      "selection": "earliest lowest validation BCE",
+      "steps": 1200,
+      "validation_every": 50
+    },
+    "loads": [
+      8,
+      24
+    ],
+    "mask_pools": [
+      600,
+      600,
+      620
+    ],
+    "minimum_hamming": 6,
+    "model_names": [
+      "B-competitive",
+      "B-local",
+      "B-permuted",
+      "B-route-ff"
+    ],
+    "optional_followup_root_id": 25112503,
+    "paired_independent_roots": 2,
+    "primary_positive_difference_per_active_neuron": 0.8,
+    "primary_positive_tested_load_difference": 16,
+    "projection_seed": 25112599,
+    "r1_budget_proposal": {
+      "artifact_bytes": 104857600,
+      "concurrent_process_tree_bytes": 1073741824,
+      "cpu_seconds": 600,
+      "summed_wall_seconds": 1200
+    },
+    "r1_fixtures": 1,
+    "r1_physical_fit_and_builds": 26,
+    "r1_repeats": 1,
+    "r1_separate_compiler_fits": {
+      "fixture_competitive": 1,
+      "repeat_competitive": 1,
+      "scientific_competitive": 4,
+      "scientific_local": 4
+    },
+    "r1_shared_fit_charge": 4,
+    "r1_specialized_neural_fits": {
+      "competitive": 4,
+      "compiled_feedforward_high_load_only": 2,
+      "local": 4,
+      "permutation": 4
+    },
+    "r1_total_charge": 30,
+    "relative_guards": {
+      "high_load_max_ber_increase_vs_compact_local": 0,
+      "high_load_max_worst_decline_vs_compact_local": 0,
+      "high_load_min_gain_vs_compact_local_each": 0.02,
+      "high_load_min_gain_vs_permutation": 0.02,
+      "maximum_prefix_exact_decline": 0.02,
+      "minimum_full_minus_controller_input_only_for_content_claim": 0.02
+    },
+    "release_requires": [
+      "frozen source and fresh-root inventory",
+      "passing bounded no-fit checks",
+      "counted fixture matching frozen source and baseline",
+      "separate coordinator scientific release"
+    ],
+    "repeat_root": 25112501,
+    "root_source": "sm-cap-v1",
+    "roots": [
+      25112501,
+      25112502
+    ],
+    "science_root_ids": [
+      25112501,
+      25112502
+    ],
+    "scientific_environment": {
+      "blas_threads": 1,
+      "device": "cpu",
+      "dtype": "float64",
+      "qwen_enabled": false,
+      "torch_interop_threads": 1,
+      "torch_threads": 1
+    },
+    "separate_active_controller_neurons": 4,
+    "settling_steps": 12,
+    "source_methods": {
+      "compiler": "soam/sparse_modulation/compiler_b.py",
+      "model": "soam/sparse_modulation/track_b.py"
+    },
+    "status": "frozen_method_pre_execution",
+    "step": 0.5,
+    "total_branch_charge_ceiling": 35,
+    "track": "B",
+    "training_only_geometry": "Address features, code alphabet and cardinality constraints supplied. Code memberships use training targets/observations only. No per-association test lookup.",
+    "unexposed_reserve_roots": [
+      25112503,
+      25112504
+    ],
+    "version": "sparse-mod-b-v1",
+    "whole_physical_neuron_count": 68
+  },
+  "preflight": {
+    "byte_safety_factor": 2,
+    "limits": {
+      "bytes": 155766340.5,
+      "cpu": 2427.5047965,
+      "wall": 4858.165472156194
+    },
+    "passed": true,
+    "projected_bytes": 36504268,
+    "projected_cpu": 131.10767800000002,
+    "projected_wall": 131.26909646213534,
+    "time_safety_factor": 2,
+    "used_archive_bytes": 2026746
+  },
+  "repeat_compiler": true,
+  "repeat_neural": true,
+  "sessions": [
+    {
+      "archive_bytes": 2026746,
+      "cpu_seconds": 3.328738,
+      "end_utc": "2026-11-25T15:02:01.775034+00:00",
+      "peak_rss_bytes": 320716800,
+      "phase": "fixture",
+      "source_commit": "788ae1b360353561dd718e4ae3afdb77aca50b8d",
+      "started_utc": "2026-11-25T15:01:59.326289+00:00",
+      "status": "complete",
+      "wall_seconds": 2.448532290989533
+    },
+    {
+      "archive_bytes": 15212756,
+      "cpu_seconds": 48.100597,
+      "end_utc": "2026-11-25T15:04:34.337965+00:00",
+      "peak_rss_bytes": 322666496,
+      "phase": "screen",
+      "source_commit": "788ae1b360353561dd718e4ae3afdb77aca50b8d",
+      "started_utc": "2026-11-25T15:03:47.025551+00:00",
+      "status": "complete",
+      "wall_seconds": 47.31197362486273
+    }
+  ],
+  "source": {
+    "commit": "788ae1b360353561dd718e4ae3afdb77aca50b8d",
+    "deterministic": true,
+    "device": "cpu",
+    "dtype": "float64",
+    "fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+    "hashes": {
+      "docs/SPARSE_MODULATION_CAMPAIGN.md": "4668b2be90edeb0b3e07ec786b67b11ae5114bd88999d4bedb724e2b230dc237",
+      "docs/protocols/gated_capacity_dev_v1.json": "3aacc11daf5dfe2ad01652a60792d41db0d5d4bb4ea3572038b33ff5fb1f958e",
+      "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+      "reports/sparse-modulation-a/manifest.json": "a51c72f09a29832e6145eb91b14d35847b21ed3b45b6a1de2c2d48ac2262e050",
+      "reports/sparse-modulation-a/preimplementation-contract.md": "751df078e295350b4b00bc01d2472ac3872ddb9d99824c3573993f3c89fd4dbb",
+      "reports/sparse-modulation-a/reviewed-protocol-v1.md": "3022a7efdf43941ed16d7fdae59b95ffea815d058987614d22bc78775e001598",
+      "reports/sparse-modulation-a/scoring-and-implementation.md": "2f90344301066b4efdfde8f4d1686d3dbc407527765deb2b545b288c1b8d6186",
+      "reports/sparse-modulation-a/trial-inventory.json": "2e6f523e010a0b2586ba7d47ce85f59227d7d7f7527f729bbfd00f570c1fee07",
+      "reports/sparse-modulation-b/manifest-v1.json": "82f58d023aca39a8a8a4099ded083d877ea56246bd3d1f1c8f9e5bf7c79b03e0",
+      "reports/sparse-modulation-b/release-notes-v1.md": "85016a14d5a396fde5007604be254f10b3b6adc56b1b9a8351d98afbe11861f7",
+      "reports/sparse-modulation-b/reviewed-protocol-v1.md": "5b7e6b21ffacfc6d13bf663f3242941c7f599d40337027681c897eec48e84737",
+      "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "soam/capacity/__init__.py": "e4e8e10ab1c4b29b3f67c38cba5f09688442a269b4972b816c57af3d5f8a4a71",
+      "soam/capacity/data.py": "dc3bde08cc1cf8b72ad38eff80c21fae995bbe57606521ec080f1e6b6c1bc302",
+      "soam/capacity/engine.py": "5b3521a81147666a1150ad25f708ece5d6d53938eb7de1ac3b4f07389767baac",
+      "soam/capacity/models.py": "c8e5184c846ff9cfbe9b8201457c366f9fe5ab1804479bfd83d2553c7873144a",
+      "soam/capacity/runner.py": "68ce9b7f30b3d3dec0fcab898d436c2a6100572c7c7e09cbbb8e315ed33de270",
+      "soam/sparse_modulation/__init__.py": "e50467da4ff52d38149497a50fa04ad698197ce37c0a455ce4757ecdebb5d43b",
+      "soam/sparse_modulation/common.py": "e90be4eaceb5589766521a1094b1967cd6036fb2f5c60859b9f8f49c8cfe32a4",
+      "soam/sparse_modulation/compiler_b.py": "4d24038f006be2e26ea86466fed8b889a51997db6f6c199b5259afd740facb56",
+      "soam/sparse_modulation/track_a.py": "bb4adf3f0681261f9d64b9eda85d088aefe4eb1e9b27aef156e0f71442aa93ec",
+      "soam/sparse_modulation/track_b.py": "a7336289a91786dae99773dea3fd46435cd4fdd0f866da1ee6e7f9aff28320a3",
+      "tests/test_sparse_modulation_a.py": "31b3d7ad2304a69f5f6f6e0aa5c228830d22f4dd5024d3a926ad0b469287941c",
+      "tests/test_sparse_modulation_b.py": "326736b2a9c17a35046cb7e219920219b23d0e1e24f0c50b05ac3676c9be2d71",
+      "tests/test_sparse_modulation_common.py": "38d9982d3948eedba64946bb2c57cc68d08f56282302493fe3d6a4554e5c6dca",
+      "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+    },
+    "interop_threads": 1,
+    "numpy": "2.5.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.13",
+    "thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "threads": 1,
+    "torch": "2.14.1"
+  },
+  "track": "B",
+  "trials": {
+    "SM1-B-B-competitive-25112501-M24": {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24",
+      "artifacts": {
+        "checkpoint.pt": "fca2668b5c4ae5da2429226a84e993f03c17a67ebba9098dd5744f8ba7002b51",
+        "code_only.npz": "60499279f94b532359c00e4a86b9d49c40279961b2acb1e9229073142e8a1e19",
+        "code_shift.npz": "5cf8ea7d998502b723c9b8a1846f5d954bac245fca1bf7179b9fb02e8b8e65c3",
+        "controller_input_only.npz": "36c07154dc8aab24f453581425dfab53184ab489582ee8b1cbb49d76981e135d",
+        "ordinary.npz": "1132158d9e56a59482d6a82ccbbb7aa9f02c7d06cbbe2f428b143f1b4614953c",
+        "result.json": "1041d3019408aba902b647407c9509550b8074e4ee97e482aaaae0bc39dad9a9",
+        "selected.pt": "feee3d03beae2e929d204966d3f1490dda9668557d1979f5dacadc32c41d8c8d",
+        "training.npz": "78e340f4b889287927b790d7f4b9c6f7b99f3bc895d2ae5ed2d55fb5cfcc7529"
+      },
+      "end_utc": "2026-11-25T15:04:00.843770+00:00",
+      "id": "SM1-B-B-competitive-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:55.785593+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-competitive-25112501-M8": {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M8",
+      "artifacts": {
+        "checkpoint.pt": "36a2514d0c31fc4b4e4b878e80bbb9b79344bd43210b7faae0b79c49bb0779be",
+        "code_only.npz": "463acef363bf941d72393f56e5716b140e798c314e4a6be8bafe683bf777771a",
+        "code_shift.npz": "bd74c5bb28884682299ad83403fb6918d0f82d132f0ce5ba05a154d7cf09b80a",
+        "controller_input_only.npz": "53839052c24cb62979750f3bed627dbd4175d8c9783e8a0d723b5dd7bdbe3755",
+        "ordinary.npz": "1a6e462ea5e8403f962a46ebadde305f30213c2fd5d9b262da70d77fc510e34d",
+        "result.json": "9858ed7b8eb60cd9443cd781be60195c89bcd2a30f2626dc93faa085074d7306",
+        "selected.pt": "87ed2d429bff20c2bdbd48c7a1db2db7edb4b9057ce9d302e73a7de54016c164",
+        "training.npz": "77c12c6883898a012382b2ebe20d25d8abe2f1d53aa61d1f025f8e692246feca"
+      },
+      "end_utc": "2026-11-25T15:03:50.309968+00:00",
+      "id": "SM1-B-B-competitive-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:47.094141+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-competitive-25112502-M24": {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24",
+      "artifacts": {
+        "checkpoint.pt": "d898cda0b210f4988845fdb2a8c79e0fd7275505ca6c28fad84548272aafbb14",
+        "code_only.npz": "8d8593bf26f1ac25d43c2c45fd8f34520c2a6a34eb32104ed04ac281d7727c9f",
+        "code_shift.npz": "290f581f59ba764de862b4340c5a19c3ea4cbd169c49f95da7dd2e7732484707",
+        "controller_input_only.npz": "afdef85e5b3eeb57c72355b73a4349256220fdef3cc643a281e07993404d0f42",
+        "ordinary.npz": "c7dfa519e89c3825b749546784a21d25ffb8c981851d65e462baa030d5ff4eec",
+        "result.json": "02aadb9f929ddc9e898e1336b5cc48ecc68bedbffc6976887d4f73d7395e6eee",
+        "selected.pt": "3df27a42f545087ba3c26ac412b920edd00e501e2eeaf17367e30c7f4ce3365f",
+        "training.npz": "1e2a1e77202395f92d883b199f4fcd41f0756fc08c1d0c8e67fd32f6e2d9acce"
+      },
+      "end_utc": "2026-11-25T15:04:21.875567+00:00",
+      "id": "SM1-B-B-competitive-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:16.829429+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-competitive-25112502-M8": {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M8",
+      "artifacts": {
+        "checkpoint.pt": "33668f27496b7078817f8c4b6f5220c57c66328b47412976d4b867bd8a3f6ee9",
+        "code_only.npz": "e84869b2eacd0ee6e95785950941273ef419461a39fd4c3b343f6c1fa6801149",
+        "code_shift.npz": "f687f8f22e0c00e9c9dda35f3066defc3ab6f9f4f35b769d35b7ca06d99d4569",
+        "controller_input_only.npz": "73ebfe6fa9579d50df6ee4f80d9ccccffd27402b8550502056b21b9bed7f4783",
+        "ordinary.npz": "6f450d10fed0a3f0da043130f1a635a5f7d9b12d9d7592fa62f05c5e2343132b",
+        "result.json": "3809817b9df3eb202cea723258bfec21efe80ca0f74a8d8aa0516784bc322e1e",
+        "selected.pt": "199970997795fd15df9531c0551bbd6d3ea68ec376110fe429c1556e4d2c1c43",
+        "training.npz": "2182ef8a02a39462fe9f92485e8b87e519d3764ad71d7f6ebe653fafdd199d32"
+      },
+      "end_utc": "2026-11-25T15:04:11.304823+00:00",
+      "id": "SM1-B-B-competitive-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:08.029732+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-local-25112501-M24": {
+      "allocation_id": "SM1-B-compile-local-25112501-M24",
+      "artifacts": {
+        "checkpoint.pt": "805e99e3c66bcb4c77f8a220225e4050e99f61263e6eaf4b92a1964f5e3f38f1",
+        "ordinary.npz": "dceab87b29502424f5f7d9901de16ccd2271fbbe0548d5f4f98297b9d839cefb",
+        "result.json": "a2e6aa52b0325e8483c3a4017672f7e757561250f2a7ab2439ccc21eb2aee248",
+        "selected.pt": "3cbfc3e76aca534227359ebbc107b8d0294e4850fad14ad62d8bc75ccb25e9b2",
+        "training.npz": "d5a9a0241a4360cd7618df57e04d433843a4116c849bfd3f95ccca3ebba0363c"
+      },
+      "end_utc": "2026-11-25T15:04:04.054307+00:00",
+      "id": "SM1-B-B-local-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:00.847480+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-local-25112501-M8": {
+      "allocation_id": "SM1-B-compile-local-25112501-M8",
+      "artifacts": {
+        "checkpoint.pt": "d67c6db666f57381941ab7ef126b175b88914e129b2a79fcb9a122ee288ecc7a",
+        "ordinary.npz": "de3c223750beda3249e08a37b4241fd21e43899fc83f89356a57efc7681b2024",
+        "result.json": "5eeb52586ae6f337b1d71b08ba1ca0ebfa145d1613f8f14b9284c14bdb0804b3",
+        "selected.pt": "6155d5cba3a369ae941b7ad0ae4dcb33c8f59af51748c1c0bf09f7576312dee8",
+        "training.npz": "4957300a8b0d3b93fe0b4c2ac8e6898806db7ad7bb6280e6309782e995eacf8b"
+      },
+      "end_utc": "2026-11-25T15:03:53.001956+00:00",
+      "id": "SM1-B-B-local-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:50.312868+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-local-25112502-M24": {
+      "allocation_id": "SM1-B-compile-local-25112502-M24",
+      "artifacts": {
+        "checkpoint.pt": "cc9adfafd5e8b77842af969335faf96a894edad4a236a86a61da6ab772ab469b",
+        "ordinary.npz": "8bedd859e605732c733735acbbc40d41103272e1206f711e84621a7e287a4dc7",
+        "result.json": "51dd71fde3e54fc1f508f548e9d02a63f9ac2f6c7bfd611a04301eefe3a2815c",
+        "selected.pt": "afe983e7382bd4d47783d0cb5f604244d3e96e864f2467fa915df4bc9156ff2c",
+        "training.npz": "a0e27efbeb78a94d9114bd1fa855a4445f56d9affcfd9733c9d789f86ffccaae"
+      },
+      "end_utc": "2026-11-25T15:04:25.069164+00:00",
+      "id": "SM1-B-B-local-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:21.879746+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-local-25112502-M8": {
+      "allocation_id": "SM1-B-compile-local-25112502-M8",
+      "artifacts": {
+        "checkpoint.pt": "af064f427d9004cece9c6e1ec07a2e7b72803905e45512df51b6163619051a7c",
+        "ordinary.npz": "0be2054f6b470708956ff755ade219d86e58ed9849ad3d20dddb80214ddfcb65",
+        "result.json": "bd068d0660ae714a54e4991fbf0f24c1ac865e88607f65b4a7cfc17f4c545ff5",
+        "selected.pt": "cb28dc2b2d43a59af5937e27f7dac118a657a507f69c8925b23cb0755051abd2",
+        "training.npz": "739e4f835665236f613ed4fdb32528a66c3d659d6662aedbd125d989e76a5677"
+      },
+      "end_utc": "2026-11-25T15:04:14.037936+00:00",
+      "id": "SM1-B-B-local-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-local",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:11.308518+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-permuted-25112501-M24": {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24",
+      "artifacts": {
+        "checkpoint.pt": "cbb2e17dd57e4952dd67df718e0fab541fed3d32df566210e61a4c99176c5d5f",
+        "ordinary.npz": "3d86d4c02ced336dc1f9ecf0562728c38574f160c9c7131fcb22f8fad358b637",
+        "result.json": "c914ece3d10f109fe5d6cb706eba3d9e6704d6415f1a19b9450e91bebaeffc91",
+        "selected.pt": "8fb4b17bf775515cb2c9e7e1af4120eb2a4c8587c933c49f348a83238404f61e",
+        "training.npz": "e1f61635c770dff36c42a6b2814693f4cb5819bf1b8eea6622be4c86f4641b37"
+      },
+      "end_utc": "2026-11-25T15:04:07.085413+00:00",
+      "id": "SM1-B-B-permuted-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:04.057517+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-permuted-25112501-M8": {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M8",
+      "artifacts": {
+        "checkpoint.pt": "1a9388044f2d39e3b8a22ce5ab0e880ab19e7ddbd7b2d8b68bf90241c7aef363",
+        "ordinary.npz": "fd633e16b533e436e9325c1b0335e073e1eeaf17c5703d4de5b8857dc237f41b",
+        "result.json": "1678cda3de76641e6c62f43a1fcb297a257351c89b519bf7a6410155493523ab",
+        "selected.pt": "6f6fc2c0afa86f67cc90484e36a45c114734c4d92d01b9e01394fd60581a64ac",
+        "training.npz": "f52bc81125dbea90591bd555c8f5d7b037474dcc52eeb4d09daf7e377263290b"
+      },
+      "end_utc": "2026-11-25T15:03:55.707496+00:00",
+      "id": "SM1-B-B-permuted-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:53.004664+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-permuted-25112502-M24": {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24",
+      "artifacts": {
+        "checkpoint.pt": "9856983e3c3394944728d462b6fe52d7543cc5f0d06dffcc061e4349cf092f19",
+        "ordinary.npz": "9f170828065088868910d0aeef81de920061c005d5618a56d011611f83c92cae",
+        "result.json": "6c18d907820a8ea19545596276b5d57ef0249e59559eb216ea61a4a8cf033ce7",
+        "selected.pt": "f2caae9f38cca58bb325ba7847cd4b12c03774580400c3727f58fcac3c25f7f4",
+        "training.npz": "fc2f7349bdd76619cbccc2a9a0f1a8ff6c2722fe08da47c04406efa018bf9068"
+      },
+      "end_utc": "2026-11-25T15:04:28.288829+00:00",
+      "id": "SM1-B-B-permuted-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:25.073333+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-permuted-25112502-M8": {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M8",
+      "artifacts": {
+        "checkpoint.pt": "453caff1c47b77cfb24816b37715b880ca28cc48703deba7a7e5558e2db5b571",
+        "ordinary.npz": "df5d7be2949dcb0b35cf819435191cd07dc3773d46c2b0ec99a9a8804c327e99",
+        "result.json": "ed6fb80374b3744b59fd8094c2ecf4ccdebdf2c822b0ca8bf0e803db62ba5b50",
+        "selected.pt": "d6c90a08867652e4c65741a62548fd1aaefafc896131e443a2aba9a7333d1499",
+        "training.npz": "c38cfdb390cf515b080a864525b51b2fe73885de1e8dcc18fcc721a2139e8057"
+      },
+      "end_utc": "2026-11-25T15:04:16.744676+00:00",
+      "id": "SM1-B-B-permuted-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "B-permuted",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:14.041606+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-route-ff-25112501-M24": {
+      "allocation_id": "SM1-B-compile-competitive-25112501-M24",
+      "artifacts": {
+        "checkpoint.pt": "c8ae1e2b7cc8a5be471c4aea35acfd6f06e0e700d86999078fb256bc6b2b16bb",
+        "ordinary.npz": "52c4a750ba19ee1143111785001a80b10e72f83fdd43aa52596a51de48d56c14",
+        "result.json": "e0aea2cf7a61d4cce5ab5fc34e5293bf892e86d71a1eb4620a5096e035064536",
+        "selected.pt": "858e5bc9d50c4d9ad457d45b92b6395116f4c718cdcbea0195a60bfcc6d0db63",
+        "training.npz": "05557680921ff102e4713328a164b108109652b4143a3ac206b1bed880b0463d"
+      },
+      "end_utc": "2026-11-25T15:04:07.957945+00:00",
+      "id": "SM1-B-B-route-ff-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-route-ff",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:07.089319+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-B-route-ff-25112502-M24": {
+      "allocation_id": "SM1-B-compile-competitive-25112502-M24",
+      "artifacts": {
+        "checkpoint.pt": "4234cf18b65acdf6612c6f750313cf511b272ef5115d1a2b187505cccc4468d3",
+        "ordinary.npz": "c0c6ed5d38e83bb1f996ea83816679fb1cf3f3075c1cfbafef4c0c5c04cfd605",
+        "result.json": "50da65cc607587e0e9f45867ed6ec9fb40c6f73cf8986af7aa60d75116c284c7",
+        "selected.pt": "ee5b5a3398fab31e9454b4886875e76fde897cf720ae937872d1a5443641ef4c",
+        "training.npz": "325947f5054b5567663d5c77d913d8b89309d4580f0c0a1d3458ac9b3fe1de87"
+      },
+      "end_utc": "2026-11-25T15:04:29.177951+00:00",
+      "id": "SM1-B-B-route-ff-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-route-ff",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:28.293005+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-compile-competitive-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "7341d47708e9062ca64a40100be57bb0fdca75159d091a2359e569d8de4072f8",
+        "result.json": "b008263b8403cd88b96bcd58c26d2795d4683911e3ec36dccddd5439ad9d4ce6",
+        "scores.npz": "203c4d9470eb44906dc1205bbea4478fcfe4c257dec37f60a116cb8e3b14f7cf",
+        "table.npy": "fea25d115ad892c68f239bc95e7a7919132c5f05001dcbb2e287060c029df4fc"
+      },
+      "end_utc": "2026-11-25T15:03:55.771255+00:00",
+      "id": "SM1-B-compile-competitive-25112501-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:55.710158+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-compile-competitive-25112501-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "195ce1a31c702655613da744b4021d07fa0531d13227629924fc786957039895",
+        "result.json": "e72c66559556efaf22735e8061ebc52ed43e1705ccff53f50de00378a8800ca0",
+        "scores.npz": "a3e0e3b8879e0d9d0da77e9ce6d5d7af5da8ce93e3697f519107ef1282469bac",
+        "table.npy": "d3f23847770e676a30843f2a8ca12fb2cbe59c40a8a9b1dfac746e26e2ee59b3"
+      },
+      "end_utc": "2026-11-25T15:03:47.084836+00:00",
+      "id": "SM1-B-compile-competitive-25112501-M8",
+      "kind": "compiler",
+      "load": 8,
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:47.027261+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-compile-competitive-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "327df5dde6fa24a91feca5ca864f881e6dba3e4a8c12b5b5bc2858e39d372606",
+        "result.json": "1e71e9d56e5272bff622c451153204fb65ac1d71e67c85d18584d6dda9043f0b",
+        "scores.npz": "2b9cf343f76d932e9b9c99430f87f012a6f59331e2f5c1148443b25029f18e31",
+        "table.npy": "c89675f6725a1ab1bf88193feef55610084970e3da3ae98e7ce7506bfcd0807f"
+      },
+      "end_utc": "2026-11-25T15:04:16.813444+00:00",
+      "id": "SM1-B-compile-competitive-25112502-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:16.748620+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-compile-competitive-25112502-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "30c44b7a95ad24e09fb64238bc664d9fb8a7cb648d8ca2e9eeb890a9fd627dde",
+        "result.json": "e15cd86fdca12d22a1bb08c0567f30539b7f66e9884b910b2447a4bae4617203",
+        "scores.npz": "2f0b844b403ddd6ca197b1f2a06249975f687e823823e40a7444bf7cc93cf8bc",
+        "table.npy": "9d52057a7431256a4813f9c3e856bd44dfc45d09a62cf216da1a1fe70723c78a"
+      },
+      "end_utc": "2026-11-25T15:04:08.018690+00:00",
+      "id": "SM1-B-compile-competitive-25112502-M8",
+      "kind": "compiler",
+      "load": 8,
+      "method": "competitive",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:07.961304+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-compile-local-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "fd77580498e506bba267207084b15d270765c4fd972032822234c410740378aa",
+        "result.json": "6351326ee172a01fe99b8e8cb1d7a842b89dfdc0c186cdbc8d2b1d0b81f3a381",
+        "scores.npz": "203c4d9470eb44906dc1205bbea4478fcfe4c257dec37f60a116cb8e3b14f7cf",
+        "table.npy": "f73513b8e37275f90d21fd45ca4545c2adfedf2780232cb52167577d49c78735"
+      },
+      "end_utc": "2026-11-25T15:03:55.783069+00:00",
+      "id": "SM1-B-compile-local-25112501-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "local",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:55.773545+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-compile-local-25112501-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "ed7137749fff959494fbb14a2e1c832df64802bf629f2f0d071fb710b592894d",
+        "result.json": "b327692791793c3571468a9fe899ba36a73de22ebc80744d63e76914152b0c01",
+        "scores.npz": "a3e0e3b8879e0d9d0da77e9ce6d5d7af5da8ce93e3697f519107ef1282469bac",
+        "table.npy": "e913714ebb3bf908b4fb951df8cf2455d71942cea9b331d81e75977911811210"
+      },
+      "end_utc": "2026-11-25T15:03:47.092177+00:00",
+      "id": "SM1-B-compile-local-25112501-M8",
+      "kind": "compiler",
+      "load": 8,
+      "method": "local",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:47.086824+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-compile-local-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "fb929b7e3c9d2971585130fe9a27f40d295b2203439b05a5d9ef303bd9c81120",
+        "result.json": "75d8e044afcd1de879f2cc32e986c253ff9739a91bd6e20056ada178f24b8c27",
+        "scores.npz": "2b9cf343f76d932e9b9c99430f87f012a6f59331e2f5c1148443b25029f18e31",
+        "table.npy": "045dee33bed4aa48a0d94165ca9e3280171337609c8baa26088dd2248ca3da7a"
+      },
+      "end_utc": "2026-11-25T15:04:16.826053+00:00",
+      "id": "SM1-B-compile-local-25112502-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "local",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:16.816917+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-compile-local-25112502-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "96f2e66fde83508d002b8ba22f5405705fdece197c6c369510bd8dc3196c1df2",
+        "result.json": "4479425511c984dec8bdcc1fc9bae8e03600b19ffbd5c37e742b9bcf53749043",
+        "scores.npz": "2f0b844b403ddd6ca197b1f2a06249975f687e823823e40a7444bf7cc93cf8bc",
+        "table.npy": "6d393d01e6469d077f864dd6e6f0b1b2fe7f989cdc205ed93ebefa5ecfb0e831"
+      },
+      "end_utc": "2026-11-25T15:04:08.026919+00:00",
+      "id": "SM1-B-compile-local-25112502-M8",
+      "kind": "compiler",
+      "load": 8,
+      "method": "local",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:08.021698+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-fixture-B-competitive-25112592-M24": {
+      "allocation_id": "SM1-B-fixture-compile-competitive-25112592-M24",
+      "artifacts": {
+        "checkpoint.pt": "6d37df5a4c913478900366b3f7c6767d595be35cc8430b5e72dfad97101aa28e",
+        "code_only.npz": "55170536373329fb31a81b0321cb3b809b94b656da0b217be0960c027467398c",
+        "code_shift.npz": "678652b16847e9374a6dc789500d3ec876debba2e1f513e95f551f7cdae8e023",
+        "controller_input_only.npz": "d192ad54fdcdaafd3c4aacd658b41d559cd4502dc626626d4bc249c6d0ad1b05",
+        "ordinary.npz": "ff0a36ef6bbc427b9932d39d8b753eeb2f752210e75132176dd6a71a35ab2913",
+        "result.json": "f055d3c454644a77677b1fe889df244436e01f8fb6fccf96d6e252ae1d8f02c5",
+        "selected.pt": "4bc219f98d43b66c4b82f8887b323048872cbe9dd1cfa295e42d0457239a0617",
+        "training.npz": "5ad3b84e11fae6a94b72a706fd83bde1f7d12c7a55a26d4be79f7deaf676f1be"
+      },
+      "end_utc": "2026-11-25T15:02:01.770934+00:00",
+      "id": "SM1-B-fixture-B-competitive-25112592-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-competitive",
+      "phase": "fixture",
+      "root": 25112592,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:01:59.394008+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-fixture-compile-competitive-25112592-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "185dd1a6555d0182112d1ad8f478e64f0c2b6c0d0aa33c4067422c3e13a0837e",
+        "result.json": "a62d8ffaf4c7514407182e60e48a6cfd964057aefb84742c642d728b6d8410f7",
+        "scores.npz": "cda2c6da69ec381d48eb766809e3a4ab5abffb192f6272c8ec94b2665853a237",
+        "table.npy": "080eb62c9b314c6deb68304555966c229d21eb38dc00b979d07ecc2a931c9ed5"
+      },
+      "end_utc": "2026-11-25T15:01:59.392075+00:00",
+      "id": "SM1-B-fixture-compile-competitive-25112592-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "competitive",
+      "phase": "fixture",
+      "root": 25112592,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:01:59.327703+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-repeat-B-competitive-25112501-M24": {
+      "allocation_id": "SM1-B-repeat-compile-competitive-25112501-M24",
+      "artifacts": {
+        "checkpoint.pt": "fca2668b5c4ae5da2429226a84e993f03c17a67ebba9098dd5744f8ba7002b51",
+        "code_only.npz": "60499279f94b532359c00e4a86b9d49c40279961b2acb1e9229073142e8a1e19",
+        "code_shift.npz": "5cf8ea7d998502b723c9b8a1846f5d954bac245fca1bf7179b9fb02e8b8e65c3",
+        "controller_input_only.npz": "36c07154dc8aab24f453581425dfab53184ab489582ee8b1cbb49d76981e135d",
+        "ordinary.npz": "1132158d9e56a59482d6a82ccbbb7aa9f02c7d06cbbe2f428b143f1b4614953c",
+        "result.json": "8ca24882340ffa3653ef43744b6ccd8b6408266ad7e2037383368088d1e7f175",
+        "selected.pt": "feee3d03beae2e929d204966d3f1490dda9668557d1979f5dacadc32c41d8c8d",
+        "training.npz": "78e340f4b889287927b790d7f4b9c6f7b99f3bc895d2ae5ed2d55fb5cfcc7529"
+      },
+      "end_utc": "2026-11-25T15:04:34.333088+00:00",
+      "id": "SM1-B-repeat-B-competitive-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "B-competitive",
+      "phase": "repeat",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:29.250034+00:00",
+      "status": "complete",
+      "track": "B"
+    },
+    "SM1-B-repeat-compile-competitive-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "certificate.json": "7341d47708e9062ca64a40100be57bb0fdca75159d091a2359e569d8de4072f8",
+        "result.json": "32cb58eb100554cc9e098947d2f75210018f4dfe1fc092ffa4a73a1d8a51b514",
+        "scores.npz": "203c4d9470eb44906dc1205bbea4478fcfe4c257dec37f60a116cb8e3b14f7cf",
+        "table.npy": "fea25d115ad892c68f239bc95e7a7919132c5f05001dcbb2e287060c029df4fc"
+      },
+      "end_utc": "2026-11-25T15:04:29.246160+00:00",
+      "id": "SM1-B-repeat-compile-competitive-25112501-M24",
+      "kind": "compiler",
+      "load": 24,
+      "method": "competitive",
+      "phase": "repeat",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:29.182272+00:00",
+      "status": "complete",
+      "track": "B"
+    }
+  }
+}
