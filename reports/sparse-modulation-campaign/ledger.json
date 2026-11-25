@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Initial pair judged; positive-result replications closed; second/final round zero-fit diagnostic independent design selected, no numerical release",
+  "phase": "Final round: A implementation after accepted historical feasibility; B locked partial stop; no new masks/evaluation yet",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -104,6 +104,28 @@
       "status": "complete",
       "charge": "verification reserve",
       "existing_cue_evaluations": 6144
+    },
+    {
+      "id": "SM2-B-FEASIBILITY-01",
+      "receipt": "../sparse-modulation-r2-b/feasibility-receipt.json",
+      "fits": 0,
+      "model_forwards": 0,
+      "cpu_seconds": 0.081311,
+      "wall_seconds": 1.027774749789387,
+      "peak_sampled_tree_rss_bytes": 23691264,
+      "status": "complete",
+      "charge": "B research allocation"
+    },
+    {
+      "id": "SM2-A-FEASIBILITY-01",
+      "receipt": "../sparse-modulation-r2-a/feasibility-receipt.json",
+      "fits": 0,
+      "model_forwards": 0,
+      "cpu_seconds": 0.15528799999999998,
+      "wall_seconds": 1.0277572921477258,
+      "peak_sampled_tree_rss_bytes": 23707648,
+      "status": "complete",
+      "charge": "A research allocation"
     }
   ],
   "fresh_corpus_exposure": [
@@ -272,8 +294,8 @@
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
   },
-  "cumulative_cpu_seconds": 131.14743099999998,
-  "cumulative_summed_job_wall_seconds": 135.7962933355011,
+  "cumulative_cpu_seconds": 131.38403,
+  "cumulative_summed_job_wall_seconds": 137.85182537743822,
   "preflight_results": {
     "A": {
       "byte_safety_factor": 2,
@@ -577,8 +599,71 @@
       "A": "A single target-associated historical content-index replacement can expose a stored solution beyond matched unrelated single-index disruption",
       "B": "A whole neighboring support with greater target-specific training exposure can expose a solution beyond globally/exact-overlap matched lesser-exposure support"
     },
-    "phase": "Reciprocal critique; common count/streams/inventory and preflight pending",
+    "phase": "Common final-round contract frozen; A additive implementation released; B stopped before new queries",
     "prospective_query_stream_seed": 25112577,
-    "unexposed": true
-  }
+    "unexposed": true,
+    "B_disposition": "Stop proposed neighboring-support diagnostic after old-data opportunity audit failed a practical floor on both roots; no new masks, no relaxed matcher. Theory remains unresolved.",
+    "A_reciprocal_commit": "ae81b39168971a5b7a97b0efc5895f446acbe91f",
+    "protocol": "docs/SPARSE_ROUTE_DIAGNOSTIC_PROTOCOL.md",
+    "implementation_release": "A only",
+    "max_fresh_evaluations": 27648
+  },
+  "followup_preflight_reservations": [
+    {
+      "id": "SM2-B-FEASIBILITY-01",
+      "status": "complete",
+      "fits": 0,
+      "model_forwards": 0,
+      "cpu_seconds": 5,
+      "wall_seconds": 15,
+      "memory_bytes": 268435456,
+      "artifact_bytes": 1048576,
+      "scope": "Exactly proposed matcher/opportunity counts on locked old B training/table/screen arrays; no new masks or alternative predictions, no threshold sweep",
+      "charge": "B research allocation"
+    },
+    {
+      "id": "SM2-A-FEASIBILITY-01",
+      "status": "complete",
+      "fits": 0,
+      "model_forwards": 0,
+      "cpu_seconds": 5,
+      "wall_seconds": 15,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 131072,
+      "scope": "Fixed local donor matcher on locked old A routes/training/ordinary arrays only, no fresh masks or alternative predictions or threshold sweep",
+      "charge": "A research allocation"
+    }
+  ],
+  "followup_submission_locks": {
+    "B": {
+      "commit": "825aa92de95f7751f24873770da3f68b5cbf5473",
+      "report": "reports/sparse-modulation-r2-b/reviewed-disposition.md",
+      "report_sha256": "03ea38e8400a62c5578fca11e801a66b2c900475ab575ed5cae6a4e4aafa70ee",
+      "manifest": "reports/sparse-modulation-r2-b/submission-lock.json",
+      "manifest_sha256": "6870f69d282ef08cf58fa3edf96098716b10883df663b8332a48708361416308",
+      "status": "partial stop before new queries, await final joint adjudication"
+    },
+    "A": null
+  },
+  "followup_run_reservations": [
+    {
+      "id": "SM2-A-CHECK-01",
+      "status": "reserved_not_released",
+      "fits": 0,
+      "cpu_seconds": 15,
+      "wall_seconds": 30,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 2097152
+    },
+    {
+      "id": "SM2-A-DIAGNOSTIC-01",
+      "status": "reserved_not_released",
+      "fits": 0,
+      "max_evaluations": 27648,
+      "cpu_seconds": 120,
+      "wall_seconds": 240,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 33554432
+    }
+  ]
 }

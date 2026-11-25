@@ -70,3 +70,11 @@ diagnostic selection, preserving their protocols and results.
 Independent proposal locked; reciprocal critique in progress. No new fitting,
 queries or model evaluation. Negative, low-opportunity or inconclusive results
 can complete the task with honest records and independent judgment.
+
+### Prospective stopping checkpoint
+
+B stopped before new queries after its single old-array feasibility check. The
+first bank had27 eligible ordinary errors against31 required; the second had9
+eligible hard errors against11. No matcher relaxed, no fresh masks, model forwards
+or fits. Partial report/manifest locked at825aa92 for joint final judging after A
+locks. Historical feasibility does not falsify the support-exposure hypothesis.

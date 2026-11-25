@@ -34,8 +34,8 @@ The initial capacity failure remains unchanged.
 
 ## Scope
 
-Second and final paired round under the approved90-fit campaign. Design and
-reciprocal critique only until a common method/source/preflight release. Zero
+Second and final paired round under the approved90-fit campaign. The [final-round contract](../docs/SPARSE_ROUTE_DIAGNOSTIC_PROTOCOL.md) is frozen
+and additive A implementation released; numerical exposure awaits source/preflight. Zero
 new fits, compilers, weight changes or learning contracts. New unused corruption
 masks on familiar trained banks; no new independent fitted bank. Privileged target
 information is evaluator scaffolding and cannot earn ordinary capacity credit.
@@ -43,7 +43,7 @@ information is evaluator scaffolding and cannot earn ordinary capacity credit.
 ## Acceptance criteria
 
 - [x] Record an independent hypothesis before reciprocal critique.
-- [ ] Freeze method, query streams, controls, whole-bank/error/opportunity guards
+- [x] Freeze method, query streams, controls, whole-bank/error/opportunity guards
   and finite numerical reservation before implementation and exposure.
 - [ ] Verify no-write, unchanged checkpoint/table and matched participation.
 - [ ] Complete or preserve partial/stopped evidence; count all evaluation costs.
@@ -70,3 +70,10 @@ diagnostic selection, preserving their protocols and results.
 Independent proposal locked; reciprocal critique in progress. No new fitting,
 queries or model evaluation. Negative, low-opportunity or inconclusive results
 can complete the task with honest records and independent judgment.
+
+### Protocol milestone
+
+Independent proposal2bd50c3; reciprocal methodae81b39; old-array feasibility2b6010e
+passed all measurable opportunity floors using0fits/0forwards and0.155288CPU seconds.
+The unrelated-error and fresh-mask opportunities remain unknown. No new masks exposed.
+Max27,648 evaluations with0fits; one new diagnostic job follows source/check release.
