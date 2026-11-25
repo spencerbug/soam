@@ -34,7 +34,7 @@ One paired, nonspatial cue-completion experiment. The [owning study document](..
 
 ## Acceptance criteria
 
-- [ ] Freeze hypotheses, common task, mandatory controls and a finite, reviewable allocation.
+- [x] Freeze hypotheses, common task, mandatory controls and a finite, reviewable allocation.
 - [ ] Verify the source, execute the approved inventory or document the precise stopping condition.
 - [ ] Preserve costs, exposure, all outcome guards, independent adjudication and a scoped routing decision.
 
@@ -48,4 +48,4 @@ Measure cue quality, downstream retrieval, individual-item harms and commitments
 
 ## Completion record
 
-Study design started. There are zero fits, new exposures or running simulations. Judge stands by outside design. See the [owning checkpoint](../docs/SYMMETRIC_CUE_ASSIST.md) before resuming.
+The owner authorized one nonspatial cue-completion experiment, then approved 24 builds, 600 CPU seconds, 1,200 summed job-wall seconds, 2 GiB aggregate memory and 128 MiB artifacts after checking free disk space. Two Astra researchers committed independent proposals (42f0df5 and 3622667) and reciprocal reviews (de9947e and 447f562). Method and adjudication rules are frozen. The judge remains outside design. No numerical work or data exposure has occurred. Next complete the additive source freeze, verify the shared fixture, run each CPU track concurrently on the same four banks and lock both submissions for adjudication. [Protocol](../docs/SYMMETRIC_CUE_ASSIST.md) · [Resource ledger](../reports/cue-assist-campaign/ledger.json)
