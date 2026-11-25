@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Initial pair complete50fits; exact repeats and provenance audit passed; separate reports in progress; not yet judged",
+  "phase": "Both submissions locked; sequential integration then joint judge release",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -65,6 +65,33 @@
       "cpu_seconds": 0.07829,
       "wall_seconds": 1.0216764998622239,
       "peak_sampled_tree_rss_bytes": 24805376,
+      "status": "complete"
+    },
+    {
+      "id": "SM1-A-ANALYSIS-01",
+      "receipt": "../sparse-modulation-a/analysis-receipt.json",
+      "fits": 0,
+      "cpu_seconds": 0.150279,
+      "wall_seconds": 1.02952416613698,
+      "peak_sampled_tree_rss_bytes": 24543232,
+      "status": "complete"
+    },
+    {
+      "id": "SM1-B-ANALYSIS-01",
+      "receipt": "../sparse-modulation-b/analysis-01.json",
+      "fits": 0,
+      "cpu_seconds": 0.7222949999999999,
+      "wall_seconds": 1.0284812091849744,
+      "peak_sampled_tree_rss_bytes": 23199744,
+      "status": "complete"
+    },
+    {
+      "id": "SM1-B-ANALYSIS-02",
+      "receipt": "../sparse-modulation-b/analysis-02.json",
+      "fits": 0,
+      "cpu_seconds": 0.08759700000000001,
+      "wall_seconds": 1.028521749889478,
+      "peak_sampled_tree_rss_bytes": 23953408,
       "status": "complete"
     }
   ],
@@ -234,8 +261,8 @@
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
   },
-  "cumulative_cpu_seconds": 126.9421,
-  "cumulative_summed_job_wall_seconds": 128.6035488762427,
+  "cumulative_cpu_seconds": 127.902271,
+  "cumulative_summed_job_wall_seconds": 131.69007600145414,
   "preflight_results": {
     "A": {
       "byte_safety_factor": 2,
@@ -314,7 +341,7 @@
       "wall_seconds": 180,
       "memory_bytes": 1073741824,
       "artifact_bytes": 33554432,
-      "status": "released",
+      "status": "complete",
       "scope": "existing artifacts only; no new model forward/fitting; own numerical report script and receipt source retained; charge own track"
     },
     {
@@ -324,8 +351,19 @@
       "wall_seconds": 180,
       "memory_bytes": 1073741824,
       "artifact_bytes": 33554432,
-      "status": "released",
+      "status": "complete",
       "scope": "existing artifacts only; no new model forward/fitting; own numerical report script and receipt source retained; charge own track"
+    },
+    {
+      "id": "SM1-B-ANALYSIS-02",
+      "fits": 0,
+      "cpu_seconds": 5,
+      "wall_seconds": 15,
+      "memory_bytes": 268435456,
+      "artifact_bytes": 1048576,
+      "status": "complete",
+      "scope": "existing training/screen route arrays only; predeclared utilization and correct/error sharing summaries; no new model forward",
+      "charge": "within B original90CPU180wall analysis envelope, not additional ceiling"
     }
   ],
   "coordinator_audit_reservation": {
@@ -466,5 +504,34 @@
   "known_deviations": [
     "A reports sigmoid gate amplitudes not persisted; support/nonzero/service counts and causal probes archived. No uncounted replay to fill missing telemetry. Judge will assess scope."
   ],
-  "elapsed_campaign_seconds_at_initial_completion": 2696.708766
+  "elapsed_campaign_seconds_at_initial_completion": 2696.708766,
+  "submission_locks": {
+    "A": {
+      "commit": "874cac77709f500e9baf0ddbec0e1a586d06098b",
+      "report": "reports/sparse-modulation-a/report.md",
+      "report_sha256": "02e51283561584196b03306a1446212130d234746bb05bda21c623252bc48d9a",
+      "manifest": "reports/sparse-modulation-a/submission-lock.json",
+      "manifest_sha256": "793b540c05547c8d17efd7b1b2e5d17cdbfd5ebeabb530bb035af49c18f1f11e",
+      "files": 195
+    },
+    "B": {
+      "commit": "15c7146e9f2ff2bd18f042021785a68ec06e4240",
+      "report": "reports/sparse-modulation-b/report.md",
+      "report_sha256": "c99a64d8d835d546ffa8da130577debcbb4d61892c03f9984310bb2c278922e5",
+      "manifest": "reports/sparse-modulation-b/lock.json",
+      "manifest_sha256": "dff2f35a1bd39a86f6922b818e56f5d26c9764d0c541ba788cbd54c8e049228c",
+      "files": 187
+    }
+  },
+  "judge_reservation": {
+    "id": "SM1-JUDGE-VERIFY-01",
+    "status": "released_after_both_locks",
+    "fits": 0,
+    "cpu_seconds": 180,
+    "wall_seconds": 360,
+    "memory_bytes": 1073741824,
+    "artifact_bytes": 67108864,
+    "charge": "campaign verification reserve",
+    "scope": "Judge independently selects one consequential verification per track; inspect raw arrays/source or at most four frozen existing-evaluation replays of up to1536 cues each; no new fitting/tuning; one CPU thread; report code,exact command,receipt and limits. At most two substantive clarifications."
+  }
 }

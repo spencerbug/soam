@@ -72,43 +72,48 @@ activates this direction without revising completed protocols or gates.
 
 ## Campaign checkpoint
 
-- Objective/exclusions: matched-active sparse capacity and mechanistic attribution;
-  count full storage/work. No active sensing/grid/reference-frame integration,
-  online acquisition, confirmation or historical gate changes.
-- Phase: initial v1 methods frozen; additive implementation released. No new fit,
-  data-derived compiler or scientific corpus exposure. No numerical jobs active.
-- Authorities: [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md),
-  [ledger](../reports/sparse-modulation-campaign/ledger.json), A reviewed v1 plus
-  initializer supplement, B reviewed v1 plus release interfaces. Independent
-  proposals c873dd6/679d842 preceded reciprocal critique; methods4ad41f5/8485328
-  with supplements8decd4f/d22b7b8 are adopted. Source freeze follows implementation.
-- A/SOAM-118: learned cue addresses plus multiplicative recurrent modulation;
-  B/SOAM-119: training-derived competitive allocation versus local sparse supports.
- 64 selectable content indices;20 active memory/controller indices, split10/10
-  for A and4/16 for B. Ordinary controls and complete-cost differences are explicit.
-- Roles/worktrees: coordinator `codex/sparse-modulation-campaign`; A
-  `codex/sparse-modulation-a` in `../soam-sparse-a`; B
-  `codex/sparse-modulation-b` in `../soam-sparse-b`. Shared base138d931.
-  Separate Astra judge supplied public brief and withdrew from design. Qwen off.
-- Owner approved90 fresh fits,7200CPU/14400summed-wall seconds,2GiB aggregate
-  memory/1GiB artifacts,2 rounds/4 branches. Reserve9 fits/10% compute/artifacts.
-  Initial50 physical attempts: A24/B26; shared8 charged4 each => A20/B30.
-  Equal opportunity40.5 each, not equal consumption. Consumption currently zero.
-- Historical full suite would cost108 fits; no existing code edit is planned,
-  and no historical suite rerun has occurred. Run relevant new no-fit tests and
-  counted fixtures; existing-code changes require a new cost/scope reconciliation.
-- Source/data: roots25112501/02 selected, fixtures91/92 suffix, projections25112599;
- 25112503/04 reserved unexposed. No historical screen is unseen. Preserve all
-  old protocols, source/results/exposure and GCAP negative decisions.
-- Consequential collaboration: B's bypass critique added A's fitted controller-only
-  and clamp controls; A's utilization/lookup critique changed B's participation
-  accounting and compiler controls. Shared baseline source/data contracts agreed.
-- Next: implement isolated additive modules and tests; integrate shared source,
-  review invariants/fit inventory, reserve bounded no-fit checks and fixtures,
-  measure preflight then release concurrent CPU runs only if valid. Stop dependent
-  interpretation on invalid execution; no automatic recovery or unrecorded retries.
-- Judge: no submissions yet. Lock both full/partial reports before simultaneous
-  delivery; rubric in common contract. Follow-up selected only after adjudication.
+- Owner objective: test usable capacity in a larger sparse reservoir at matched
+  active retrieval population; distinguish modulation/allocation from ordinary
+  sparsity and count full storage/work. No sensing, grid codes, reference-frame
+  integration, online acquisition, confirmation or historical gate changes.
+- Current phase: initial pair complete; researchers preparing separate reports.
+  No simulation active. Both submissions must lock before judge receives them.
+- Frozen authorities: [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md),
+  A/B reviewed methods and supplements, [inventory](../reports/sparse-modulation-a/trial-inventory.json),
+  [cumulative ledger](../reports/sparse-modulation-campaign/ledger.json).
+  Source freeze5868107,26-file fingerprint `dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317`;
+  actual generating commits0911707(A)/788ae1b(B). Historical sources unchanged.
+- Hypotheses: A/SOAM-118 learned cue addresses plus multiplicative recurrence;
+  B/SOAM-119 competitive training-derived support allocation. Common64 content
+  reservoir,20 active memory/controller units (A10/10; B4/16). Primary and causal
+  guards fixed before fits; differing roles/bytes/work disclosed.
+- Execution:20 no-fit tests pass;50 attempts complete, none failed/stopped.
+ 36 scientific neural,2 fixture neural,2 exact neural repeats,10 compiler
+  attempts;4 BANK cells. Both neural and B compiler repeats exact. Shared8
+  neural controls executed once; charged fits A20/B30. Source/data/hash audit
+  passes284 trial files. No partial run awaits replacement.
+- Resources:90 approved fits,7200CPU/14400summed-wall seconds,2GiB aggregate
+  memory/1GiB artifacts,2 rounds/4 branches. Reserve9 fits/10%compute/artifacts;
+ 31 unreserved fits remain with equal per-track opportunity. Before report
+  analysis:126.9421CPU/128.603548summed-wall seconds,37,455,410raw archive bytes;
+  sampled concurrent peaks under0.7GiB. Zero-fit analysis reserved90CPU/180wall
+  per track; count actual receipts next. Ledger records elapsed campaign time.
+- Exposure: roots25112501/02 fully exposed development banks shared by tracks;
+  fixtures25112591/92 engineering only; projections25112599 fixed;25112503/04
+  remain unexposed. Historical screen reports remain exposed. No old budget transfer.
+- Roles: two Astra researchers, independent fresh-context judge outside design;
+  isolated `codex/sparse-modulation-a/b` worktrees. Main coordinates. Qwen off,
+  CPU float64 one thread each; no GPU workloads. No remote actions.
+- Consequential collaboration: B's bypass critique added A controller-only/clamp
+  controls; A's utilization/lookup critique strengthened B controls. B added
+  actual storage activity telemetry; coordinator required cache corpus/source
+  verification. No competitive held-out outcomes exchanged during fitting.
+- Known limitation: A omitted measured gate-amplitude arrays; activity/nonzero
+  counts, routes and causal probes remain. Disclose to judge; no unrecorded replay.
+- Next: integrate only after both reports/artifact manifests lock; independent
+  judge checks raw evidence separately then compares and supplies public follow-up
+  brief. No follow-up selected. Stop interpretation on invalid execution, count
+  failures, preserve partials; no automatic retries or unstated resource transfers.
 
 ## Completion record
 
