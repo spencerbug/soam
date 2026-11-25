@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Final diagnostic complete, no invalid cells; A reporting, B partial already locked; final joint judging next; no third round",
+  "phase": "Both final-round submissions locked; sequential integration and independent final judgment next; no third round",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -680,7 +680,15 @@
       "manifest_sha256": "6870f69d282ef08cf58fa3edf96098716b10883df663b8332a48708361416308",
       "status": "partial stop before new queries, await final joint adjudication"
     },
-    "A": null
+    "A": {
+      "commit": "e172a04a05721719c9d5da29fcd71bc55386d244",
+      "report": "reports/sparse-modulation-r2-a/report.md",
+      "report_sha256": "27e27628020755d7c50ed05731a6cad9c898067642da6ede7f47555116f82f54",
+      "manifest": "reports/sparse-modulation-r2-a/submission-lock.json",
+      "manifest_sha256": "68c94b337dd5c028f0f64f92596be9e6875cb7e0ecfbb12838d5a23911005cde",
+      "files": 59,
+      "status": "complete"
+    }
   },
   "followup_run_reservations": [
     {
@@ -719,5 +727,16 @@
     "scientific_new_masks_exposed": false,
     "new_tests_passed": 8
   },
-  "followup_archive_bytes": 7507798
+  "followup_archive_bytes": 7507798,
+  "final_judge_reservation": {
+    "id": "SM2-JUDGE-VERIFY-01",
+    "status": "released_after_both_locks",
+    "fits": 0,
+    "cpu_seconds": 180,
+    "wall_seconds": 360,
+    "memory_bytes": 1073741824,
+    "artifact_bytes": 67108864,
+    "scope": "Independent consequential raw check per final submission; A at most6 existing evaluation-cell replays of1536 queries, B old-array feasibility reconstruction only; no new masks/fits/tuning or matcher relaxation",
+    "charge": "verification reserve"
+  }
 }
