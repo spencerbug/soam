@@ -1,0 +1,88 @@
+{
+  "AI2-B-CHECK": {
+    "completed_utc": "2026-11-25T21:07:16Z",
+    "cpu_seconds": 1.2661,
+    "execution_wall_seconds": 2.060834167059511,
+    "id": "AI2-B-CHECK",
+    "number_of_raw_files": 6,
+    "outer_receipt_sha256": "1c13b0d19b5da8c9bdcbdc7ed16d0e976e84d4bcaa1bff6813daea117c6bf63a",
+    "peak_sampled_tree_rss_bytes": 319717376,
+    "phase_counts": {
+      "constructors": 2,
+      "counts": {
+        "branch": 4,
+        "diagonal": 4
+      },
+      "error": null,
+      "fits": 0,
+      "forwards": 8,
+      "process_cpu_seconds": 0.012921000000000071,
+      "status": "complete",
+      "wall_seconds": 0.022485290886834264
+    },
+    "raw_bytes": 3439,
+    "reservation": {
+      "cpu_seconds": 8.0,
+      "fits": 0,
+      "process_tree_bytes": 536870912,
+      "wall_seconds": 15.0
+    },
+    "returncode": 0,
+    "started_utc": "2026-11-25T21:07:14Z",
+    "status": "complete"
+  },
+  "AI2-B-CROSSOVER": {
+    "completed_utc": "2026-11-25T21:08:34Z",
+    "cpu_seconds": 8.256651999999999,
+    "execution_wall_seconds": 8.218793042004108,
+    "id": "AI2-B-CROSSOVER",
+    "number_of_raw_files": 11,
+    "outer_receipt_sha256": "89148ba84dfa6a6bc8b4d2f453512613e31d7649498ddff9fe2b1719bd60a9ee",
+    "peak_sampled_tree_rss_bytes": 317227008,
+    "phase_counts": {
+      "constructors": 4,
+      "counts": {
+        "251125101/C+": 1024,
+        "251125101/C-": 1024,
+        "251125101/E": 1024,
+        "251125101/G": 16,
+        "251125101/H+": 1024,
+        "251125101/H-": 1024,
+        "251125102/C+": 1024,
+        "251125102/C-": 1024,
+        "251125102/E": 1024,
+        "251125102/G": 16,
+        "251125102/H+": 1024,
+        "251125102/H-": 1024,
+        "251125103/C+": 1024,
+        "251125103/C-": 1024,
+        "251125103/E": 1024,
+        "251125103/G": 16,
+        "251125103/H+": 1024,
+        "251125103/H-": 1024,
+        "251125104/C+": 1024,
+        "251125104/C-": 1024,
+        "251125104/E": 1024,
+        "251125104/G": 16,
+        "251125104/H+": 1024,
+        "251125104/H-": 1024
+      },
+      "error": null,
+      "fits": 0,
+      "forwards": 20544,
+      "process_cpu_seconds": 7.038934,
+      "status": "complete",
+      "wall_seconds": 7.045180832967162
+    },
+    "raw_bytes": 4094780,
+    "reservation": {
+      "cpu_seconds": 82.0,
+      "fits": 0,
+      "process_tree_bytes": 1073741824,
+      "wall_seconds": 165.0
+    },
+    "returncode": 0,
+    "started_utc": "2026-11-25T21:08:26Z",
+    "status": "complete"
+  }
+}

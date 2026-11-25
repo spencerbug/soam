@@ -1,0 +1,52 @@
+{
+  "canonical_raw_manifest": "reports/associative-information-r2-b/raw-manifest.json",
+  "files": {
+    "reports/associative-information-r2-b/bank-results.json": {
+      "bytes": 100771,
+      "sha256": "99fc689aacf7d0cfa25c48b7b449687d06f8cbca148bb89dc491671df1c69c03"
+    },
+    "reports/associative-information-r2-b/commands-v2.md": {
+      "bytes": 4197,
+      "sha256": "218022db63a9066995c5205e62c4783973fb65b7c9c24e6a7c78214da7f852be"
+    },
+    "reports/associative-information-r2-b/execution-v1.json": {
+      "bytes": 1757,
+      "sha256": "37bb3d967fd4de2863ee38f2df6a0b7d14ccd0719aa9f8b26f3efb8dfb28f0ef"
+    },
+    "reports/associative-information-r2-b/independent-proposal.md": {
+      "bytes": 11291,
+      "sha256": "aad80165db15b1509456b2aa1c0d9380d17afd9ceb11895c4140364460a754bd"
+    },
+    "reports/associative-information-r2-b/key-results.md": {
+      "bytes": 4936,
+      "sha256": "503cecf2ae2f2fb4e58234bc536ca1c09b6253dd6877fbe1ebe528b7174378a4"
+    },
+    "reports/associative-information-r2-b/raw-manifest.json": {
+      "bytes": 2696,
+      "sha256": "c34a84e4bf1c9bb5118852620c2977860f91c69a896cc8df9b901ad82a8e74b9"
+    },
+    "reports/associative-information-r2-b/reciprocal-review.md": {
+      "bytes": 4118,
+      "sha256": "d0f1ed2b60255e89182ae47952610cbae59a8f4361c824bb53ba754f596951f2"
+    },
+    "reports/associative-information-r2-b/report.md": {
+      "bytes": 19409,
+      "sha256": "6a09fb0254ba2cba40575aec3b26ac6994680fe1c048b47cfbe359e088c26a66"
+    },
+    "reports/associative-information-r2-b/resource-receipts.json": {
+      "bytes": 2470,
+      "sha256": "8cb51fd847f230d8008acb3be9cc9cdd54af7b002a13039a5f4e49f7398bbf1b"
+    },
+    "reports/associative-information-r2-b/reviewed-method.md": {
+      "bytes": 12771,
+      "sha256": "48c44973c62e0c6a8588486b98099a8e5c1ed569c866cc3b2ecd89b1dfa3600e"
+    }
+  },
+  "generating_commit": "411851bcc3fcf26312bb126790aff72b6a52f5dd",
+  "implementation_commit": "8072f9c19507ae7681cf83e869ef8bcb4ab242c4",
+  "raw_bytes": 4098219,
+  "raw_file_count": 17,
+  "scope": "Complete second-round B report, compact sealed summaries and local raw artifact custody. No new scoring during report assembly.",
+  "ticket": "SOAM-126",
+  "unified_source_fingerprint": "92bf62831d96613d1ef52a6e0bbd14cd3210f5abd73694293fdcc3afc66e1209"
+}

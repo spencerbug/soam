@@ -1,0 +1,75 @@
+{
+  "canonical_repository_path": "runs/associative-information/R2-B",
+  "file_count": 17,
+  "files": {
+    "AI2-B-CHECK/attempt.json": {
+      "bytes": 223,
+      "sha256": "e23945e33b242586f857e303669d7167410b6a025f9cc12a0768003a6fd1eece"
+    },
+    "AI2-B-CHECK/constructed-custody/attempt.json": {
+      "bytes": 203,
+      "sha256": "5f3d4870214242a4a04979657cf451d9d2dcd50a29a815db5d183ea4a70f4422"
+    },
+    "AI2-B-CHECK/constructed-custody/bytes": {
+      "bytes": 3,
+      "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3"
+    },
+    "AI2-B-CHECK/constructed-custody/counts.npy": {
+      "bytes": 136,
+      "sha256": "fc44e6cab97678b988677b1e24dc073c80b029ccf6566c7bc1bd9ec1061a6106"
+    },
+    "AI2-B-CHECK/counts.npy": {
+      "bytes": 144,
+      "sha256": "a7a9b887002d6ea73bfc1997bf5d0577838df9ff1a5fa0f9d51ced915a111b5d"
+    },
+    "AI2-B-CHECK/job.json": {
+      "bytes": 2730,
+      "sha256": "6cc9a589e059baf330ed4cee76cc260e8800e0012b1e595968812d3c0450e21c"
+    },
+    "AI2-B-CROSSOVER/251125101.npz": {
+      "bytes": 951576,
+      "sha256": "c36c594b27b4c492d05c958fa033dd406e0eb29016702944759c5842fe260036"
+    },
+    "AI2-B-CROSSOVER/251125102.npz": {
+      "bytes": 950591,
+      "sha256": "f2c2f568bcffb8e15dfb0f46213c24b0bbf1c1d8eaac56fff369f2df4db2219d"
+    },
+    "AI2-B-CROSSOVER/251125103.npz": {
+      "bytes": 950859,
+      "sha256": "2c8b190c235c55bd5f23c6c8ebbf64a2761aea2e52bdfb088d0810a0ffb53a95"
+    },
+    "AI2-B-CROSSOVER/251125104.npz": {
+      "bytes": 950767,
+      "sha256": "0ce7d4034e9d3d13711167ed8fc892a4598b48669149a561180c066e34245e51"
+    },
+    "AI2-B-CROSSOVER/attempt.json": {
+      "bytes": 740,
+      "sha256": "b99286211d80a8570d69798d48b012c33ac7e3e6712318a53791b58ec8a02eed"
+    },
+    "AI2-B-CROSSOVER/counts.npy": {
+      "bytes": 320,
+      "sha256": "dc2d969784bfc0362ef53b9b4fb35d0dfb5be4e5c9260945d95c229f5f219ee9"
+    },
+    "AI2-B-CROSSOVER/diagonals.json": {
+      "bytes": 63,
+      "sha256": "b6b2c4a2adc8f3b2eb1c8a838a740b69d33d0efa8ed9a7a4a06ed35a0c835ba5"
+    },
+    "AI2-B-CROSSOVER/evidence-manifest.json": {
+      "bytes": 1080,
+      "sha256": "47d4fac452ccab15202c7b00b99824d9839f9edb3518595af4f96ce0cb8cf170"
+    },
+    "AI2-B-CROSSOVER/inputs.json": {
+      "bytes": 5675,
+      "sha256": "07483240f55b29a7df5d8dd77884358485ab35129e78620287c7b772857483bc"
+    },
+    "AI2-B-CROSSOVER/job.json": {
+      "bytes": 2742,
+      "sha256": "3a7d96a5f205d142657dc23b16bebe58eb72af8aad1aa24f04ab1c04deceee0c"
+    },
+    "AI2-B-CROSSOVER/summary.json": {
+      "bytes": 280367,
+      "sha256": "bcc7d2551458c673389d86b9fe153b9d3312ecdc1491b103389b8e5163a6c273"
+    }
+  },
+  "total_bytes": 4098219
+}
