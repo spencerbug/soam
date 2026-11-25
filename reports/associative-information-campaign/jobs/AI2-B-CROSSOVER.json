@@ -1,0 +1,119 @@
+{
+  "id": "AI2-B-CROSSOVER",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "soam.associative_information.pathway_b",
+    "--release",
+    "/Users/spencerneilan/workspace/soam/reports/associative-information-campaign/ai2-b-crossover-release.json",
+    "--output",
+    "/Users/spencerneilan/workspace/soam/runs/associative-information/R2-B/AI2-B-CROSSOVER"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-info-b",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 82.0,
+    "wall_seconds": 165.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T21:08:26Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        64411,
+        64412,
+        64413
+      ],
+      "rss_bytes": 24838144,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.019000875065103173
+    },
+    {
+      "pids": [
+        64411,
+        64412,
+        64432
+      ],
+      "rss_bytes": 310345728,
+      "cpu_seconds_snapshot": 1.01,
+      "cpu_percent_snapshot": 95.2,
+      "elapsed_seconds": 1.0456089170183986
+    },
+    {
+      "pids": [
+        64411,
+        64412,
+        64444
+      ],
+      "rss_bytes": 310820864,
+      "cpu_seconds_snapshot": 2.05,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 2.0741272498853505
+    },
+    {
+      "pids": [
+        64411,
+        64412,
+        64456
+      ],
+      "rss_bytes": 311590912,
+      "cpu_seconds_snapshot": 3.07,
+      "cpu_percent_snapshot": 98.6,
+      "elapsed_seconds": 3.101381874876097
+    },
+    {
+      "pids": [
+        64411,
+        64412,
+        64457
+      ],
+      "rss_bytes": 315146240,
+      "cpu_seconds_snapshot": 4.1,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 4.128149708965793
+    },
+    {
+      "pids": [
+        64411,
+        64412,
+        64469
+      ],
+      "rss_bytes": 316096512,
+      "cpu_seconds_snapshot": 5.13,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 5.155339916935191
+    },
+    {
+      "pids": [
+        64411,
+        64412,
+        64481
+      ],
+      "rss_bytes": 316178432,
+      "cpu_seconds_snapshot": 6.15,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 6.182206624886021
+    },
+    {
+      "pids": [
+        64411,
+        64412,
+        64495
+      ],
+      "rss_bytes": 317227008,
+      "cpu_seconds_snapshot": 7.18,
+      "cpu_percent_snapshot": 99.5,
+      "elapsed_seconds": 7.208321624901146
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 317227008,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 64412,
+  "supervisor_pid": 64411,
+  "returncode": 0,
+  "execution_wall_seconds": 8.218793042004108,
+  "cpu_seconds": 8.256651999999999,
+  "completed_utc": "2026-11-25T21:08:34Z"
+}

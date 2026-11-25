@@ -93,3 +93,7 @@ Round one: 54 acquisitions/fits, 13 constructed checks, exact repeats, locked su
 
 - R2 source: fingerprint92bf6283, 50 frozen files, A634852f/B411851b; prior R1 hashes unchanged. Static Ruff/ticket/diff checks passed. All five finite constructed tests passed (A1/B4, B8forwards),0fits. Exact per-job receipts retained.
 - R2 next action: execute AI2-A-WEIGHT and AI2-B-CROSSOVER concurrently under their registered CPU/float64/one-thread caps; raw outputs exclusive and original stores read-only. Both researchers hold source until completion. Lock both reports before final judge; no new branch follows this final round.
+
+- Final pair completed: A8192 original linear replay vectors and16384 alternative reads; B4160 archived diagonals exactly replayed before16384 mixed forwards. No failed/stopped jobs, no new fits. A scoped average gain misses joint/absolute guards; B controller-path localization passes four banks using privileged cues, absolute guards3/4. Ordinary baselines unchanged.
+- Cumulative numerical cost112.783440CPU seconds/122.378586 summed job-wall seconds,54fits; both source/check and scientific process receipts retained. Four initial roots remain exposed development only. Newraw footprint~4.5MiB; no GPU/local inference. Judge reserve remains0fits used.
+- Exact next: both researchers lock reports/full manifests, sequentially integrate, then give both together to the same impartial judge. No new diagnostics or third round authorized; any requested judge check uses a prospective bounded verification reservation.

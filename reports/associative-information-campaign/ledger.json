@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "round2 checks passed; paired read-only scientific jobs reserved",
+  "phase": "round2 complete; researcher reports/manifests pending joint lock",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -143,36 +143,27 @@
       "peak_sampled_tree_rss_bytes": 319717376,
       "fits": 0,
       "receipt": "reports/associative-information-campaign/jobs/AI2-B-CHECK.json"
-    }
-  ],
-  "active_trials": [
+    },
     {
       "id": "AI2-A-WEIGHT",
-      "status": "reserved",
+      "status": "complete",
+      "cpu_seconds": 1.5363490000000002,
+      "execution_wall_seconds": 2.0515954999718815,
+      "peak_sampled_tree_rss_bytes": 301481984,
       "fits": 0,
-      "reservation": {
-        "id": "AI2-A-WEIGHT",
-        "fits": 0,
-        "cpu_seconds": 30,
-        "wall_seconds": 60,
-        "memory_bytes": 1073741824,
-        "artifact_bytes": 4194304
-      }
+      "receipt": "reports/associative-information-campaign/jobs/AI2-A-WEIGHT.json"
     },
     {
       "id": "AI2-B-CROSSOVER",
-      "status": "reserved",
+      "status": "complete",
+      "cpu_seconds": 8.256651999999999,
+      "execution_wall_seconds": 8.218793042004108,
+      "peak_sampled_tree_rss_bytes": 317227008,
       "fits": 0,
-      "reservation": {
-        "id": "AI2-B-CROSSOVER",
-        "fits": 0,
-        "cpu_seconds": 82,
-        "wall_seconds": 165,
-        "memory_bytes": 1073741824,
-        "artifact_bytes": 16515072
-      }
+      "receipt": "reports/associative-information-campaign/jobs/AI2-B-CROSSOVER.json"
     }
   ],
+  "active_trials": [],
   "failed_trials": [],
   "fresh_corpus_exposure": [
     {
@@ -505,7 +496,7 @@
   },
   "next_round": {
     "scope": "Discriminate avoidable ordinary-access errors from residual cue-response/interference under unchanged storage/learning contracts",
-    "phase": "scientific jobs released after five constructed checks",
+    "phase": "round2 complete; researcher reports/manifests pending joint lock",
     "tickets": {
       "A": "SOAM-125",
       "B": "SOAM-126"
@@ -574,6 +565,34 @@
     "generating_commits": {
       "A": "634852f8e030239fa8b6e168a9a909c1d2b6fc11",
       "B": "411851bcc3fcf26312bb126790aff72b6a52f5dd"
+    },
+    "completed_jobs": [
+      "AI2-A-CHECK",
+      "AI2-B-CHECK",
+      "AI2-A-WEIGHT",
+      "AI2-B-CROSSOVER"
+    ],
+    "measured_summary": {
+      "A": "Squared weights improve exact recall on four banks; primary joint guards and usable recovery fail",
+      "B": "Controller-input privileged localization passes all four banks; absolute privileged usability3/4, ordinary ability unchanged"
+    },
+    "new_data_exposure": "No new roots/cues/masks/payloads; new fixed read-rule and mixed-path outputs on all four previously exposed roots",
+    "monitoring": {
+      "launch_utc": "2026-11-25T21:08Z",
+      "load": [
+        2.0,
+        2.22,
+        2.34
+      ],
+      "pressure_free_percentage": 90,
+      "recorded_thermal_warning": false,
+      "during_or_completion_load": [
+        1.98,
+        2.19,
+        2.32
+      ],
+      "aggregate_conservative_sampled_peak_bytes": 618708992,
+      "note": "Short runs completed before follow-up pressure command; both per-tree monitors sampled during execution. Sum of individual sampled peaks is conservative for observed overlap, not true peak."
     }
   }
 }
