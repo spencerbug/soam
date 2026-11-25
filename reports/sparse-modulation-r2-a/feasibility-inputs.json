@@ -1,0 +1,14 @@
+{
+  "feasibility.py": "0334ca515dbd1fc9e2d8d9c5252e7dc07698d542321b3cd73d9579e7cc3d4f95",
+  "feasibility-command.sh": "99f66914b7f84f10386bc0c9558354e42bb332e7d91f0c0cf1872afa36815777",
+  "reviewed-method.md": "10c5d5abfd73c97128dc2da7d80dee3e81c67e5834372e73f49f45087e0ab30d",
+  "../../scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+  "../sparse-modulation-a/archive/SM1-A-modulated-25112501-M24/training.npz": "58ae2ecee3f847d32d7583b294f1011b25952b803aaf5736edb261749462d0bc",
+  "../sparse-modulation-a/archive/SM1-A-modulated-25112501-M24/ordinary.npz": "979c5b9851333943cb271f59e0c1d6ad327d02a2eed4c6feac8e883117d9660f",
+  "../sparse-modulation-a/archive/SM1-A-modulated-25112502-M24/training.npz": "41f88ff718801fc8fade29f5c602de2113a6c80e292c5ac8faf90ee5d64e3169",
+  "../sparse-modulation-a/archive/SM1-A-modulated-25112502-M24/ordinary.npz": "b504f3c078b513021f0350bac803176979e268077947d33b2df0055808d9f1ce",
+  "../sparse-modulation-a/archive/SM1-A-ordinary_sparse-25112501-M24/training.npz": "72ac8063f0875a8f91624639c4b18573b12333efe3db1eba8de51edca5bc95a9",
+  "../sparse-modulation-a/archive/SM1-A-ordinary_sparse-25112501-M24/ordinary.npz": "ea18f9f2b649b140bdfb9994d99efc445b0b5c229dc2855ef45fbca5832303d3",
+  "../sparse-modulation-a/archive/SM1-A-ordinary_sparse-25112502-M24/training.npz": "e7ce925406ed65479d5e2f12024a5cf9e2ef44fbf905855b6a1050fa075b199a",
+  "../sparse-modulation-a/archive/SM1-A-ordinary_sparse-25112502-M24/ordinary.npz": "95670ef4a4ef68a9348631fb5850f2f93494000b3692f552aa8bf4de6ff95362"
+}
