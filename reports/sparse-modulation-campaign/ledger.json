@@ -1,14 +1,31 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Combined additive source frozen; bounded no-fit checks released",
+  "phase": "20 no-fit invariants passed; two bounded engineering fixture jobs released; scientific release pending measured costs",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
   "fit_attempts": 0,
   "scientific_fits": 0,
-  "numerical_jobs": [],
-  "fresh_corpus_exposure": [],
+  "numerical_jobs": [
+    {
+      "id": "SM1-CHECK-01",
+      "receipt": "check-01.json",
+      "fits": 0,
+      "cpu_seconds": 1.4804690000000003,
+      "wall_seconds": 2.063103625085205,
+      "peak_sampled_tree_rss_bytes": 263847936,
+      "status": "complete",
+      "tests_passed": 20
+    }
+  ],
+  "fresh_corpus_exposure": [
+    {
+      "root": 25112591,
+      "scope": "engineering no-fit data separation test, including fixture screen; never scientific",
+      "fits": 0
+    }
+  ],
   "reserved_ticket_ids": [
     118,
     119
@@ -110,7 +127,7 @@
   "preflight_reservations": [
     {
       "id": "SM1-CHECK-01",
-      "status": "released",
+      "status": "complete",
       "fits": 0,
       "cpu_seconds": 90,
       "wall_seconds": 180,
@@ -121,7 +138,7 @@
     },
     {
       "id": "SM1-A-FIXTURE-01",
-      "status": "reserved_not_started",
+      "status": "released",
       "fits": 1,
       "cpu_seconds": 120,
       "wall_seconds": 240,
@@ -132,7 +149,7 @@
     },
     {
       "id": "SM1-B-FIXTURE-01",
-      "status": "reserved_not_started",
+      "status": "released",
       "fits": 2,
       "cpu_seconds": 120,
       "wall_seconds": 240,
@@ -147,5 +164,7 @@
     "fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
-  }
+  },
+  "cumulative_cpu_seconds": 1.4804690000000003,
+  "cumulative_summed_job_wall_seconds": 2.063103625085205
 }
