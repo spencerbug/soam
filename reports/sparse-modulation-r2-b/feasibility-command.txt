@@ -1,0 +1,3 @@
+Existing B M24 arrays only. Zero new queries, forwards, fits or compiler solves.
+Working directory: /Users/spencerneilan/workspace/soam-sparse-b
+/Users/spencerneilan/workspace/soam/.venv/bin/python scripts/gcap_opt_job.py --id SM2-B-FEASIBILITY-01 --cwd /Users/spencerneilan/workspace/soam-sparse-b --receipt reports/sparse-modulation-r2-b/feasibility-receipt.json --fit-reservation 0 --cpu 5 --wall 15 --memory 268435456 -- /Users/spencerneilan/workspace/soam/.venv/bin/python reports/sparse-modulation-r2-b/feasibility.py
