@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "budget approved; additive implementation and reciprocal engineering review",
+  "phase": "integrated source frozen; two zero-fit check jobs reserved",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -44,7 +44,7 @@
     "B": "SOAM-124 neural storage/access diagnosis",
     "judge": "fresh Astra, outside design, both submissions together"
   },
-  "source_freeze": null,
+  "source_freeze": "reports/associative-information-campaign/source-freeze-v1.json",
   "consequential_collaboration": [
     "A/B align SDM and explicit paired-table cells atM16 on four common banks; A retains8/32 for reference curve while B retains complete matched neural controls at16",
     "A identified missing same-checkpoint route specificity: B adds cyclic wrong clean-route control before fitting;0additional fits,4096 finite forwards",
@@ -119,5 +119,30 @@
     "numerical_simulations_observed": 0,
     "qwen_inference_observed": false,
     "note": "Idle sidecar tool servers exist; no model runner or local inference. ps required sandbox escalation."
-  }
+  },
+  "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e",
+  "job_reservations": [
+    {
+      "id": "AI1-A-CHECK",
+      "track": "A",
+      "status": "reserved",
+      "fits": 0,
+      "cpu_seconds": 30,
+      "wall_seconds": 60,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 8388608,
+      "remaining_opportunity": "Initial research allocation, not verification reserve"
+    },
+    {
+      "id": "AI1-B-CHECK",
+      "track": "B",
+      "status": "reserved",
+      "fits": 0,
+      "cpu_seconds": 30,
+      "wall_seconds": 60,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 8388608,
+      "remaining_opportunity": "Initial research allocation, not verification reserve"
+    }
+  ]
 }
