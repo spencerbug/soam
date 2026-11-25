@@ -1,6 +1,6 @@
 # SOAM — Self-Organizing Attractor Memory
 
-**November25 next experiment selected:** [SOAM-122](tickets/SOAM-122-associative-information-campaign.md) starts established sparse-memory reference calibration followed by a random-payload storage/access comparison. Two independent research designs are being prepared; no numerical work released. [Owner selection](docs/requests/associative_information_2026_11_25.md).
+**November25 next experiment selected:** [SOAM-122](tickets/SOAM-122-associative-information-campaign.md) starts established sparse-memory reference calibration followed by a random-payload storage/access comparison. Independent methods are frozen and the fresh72-fit allocation is approved; additive implementation and source checks precede numerical release. [Owner selection](docs/requests/associative_information_2026_11_25.md).
 
 **November 25 sparse campaign complete:** [Two paired research rounds](reports/SPARSE_MODULATION_CAMPAIGN.md) used50/90 fits. Neither sparse candidate gained qualifying capacity over compact recurrence at20 active neurons. The final route-edit diagnostic harmed ordinary recall; the other proposal stopped at insufficient historical opportunity. [Independent final judgment](reports/sparse-modulation-campaign/judge-final.md). SOAM-117–121 are complete. Persistent storage/revision remains a proposed next owner decision; no new study, sensing or grid-code branch is selected.
 
@@ -63,7 +63,7 @@ Study B2 artifacts: [protocol](docs/STUDY_B2_PROTOCOL.md), [FILTER2 audit](repor
 
 ## Current milestone
 
-**Established-reference calibration selected:** SOAM-122–124 are designing the [information storage/access comparison](docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md). No new numerical work has started.
+**Established-reference calibration selected:** SOAM-122–124 are implementing the frozen [information storage/access comparison](docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md). No new numerical work has started.
 
 **Sparse campaign complete; next direction unselected:** [The report](reports/SPARSE_MODULATION_CAMPAIGN.md) preserves valid scoped negative capacity evidence, actual sparse retrieval, A's within-family gains, an informative negative route intervention and B's feasibility stop. Optimization, capacity ceilings and protection during persistent writes remain unresolved. [Judge's recommendation](reports/sparse-modulation-campaign/judge-final.md) concerns storage/revision before higher-level sensing. Historical gates are unchanged.
 

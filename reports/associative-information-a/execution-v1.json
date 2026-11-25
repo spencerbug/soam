@@ -1,0 +1,28 @@
+{
+  "study": "SOAM-123",
+  "phases": {
+    "check": {"tests": 8, "fits": 0, "model_forwards": 0, "acquired_pair_writes": 0,
+      "allowed_bank_generator_calls": [{"root": 251125191, "count": 1, "purpose": "shared data generator only, no acquired memory"}],
+      "synthetic_record_calls": 5, "synthetic_record_rows": 452, "weights_calls_on_literal_addresses": 2,
+      "literal_raw_counter_reads": 3, "literal_table_reads": 3, "literal_completion_oracle_terms": 16,
+      "paired_deterministic_coin_vectors": 2, "scientific_bank_queries": 0,
+      "test_file": "tests/test_associative_information_a.py"},
+    "fixture": {"fits": 1, "writes": 16, "reads": 16, "fixture_dense_vote_integrity_checks": 1},
+    "native": {"fits": 6, "writes": 606, "reads": 606, "native_dense_vote_audits": 6},
+    "bridge": {"fits": 25, "writes": 480, "reads": 31200, "scoring_only_cyclic_comparisons": 29120, "exact_repeats_included": 1}
+  },
+  "scientific_fit_source": "reports/associative-information-campaign/initial-inventory.json",
+  "aggregate_physical": 32, "charged_A": 28, "aggregate_writes": 1102, "aggregate_reads": 31822,
+  "file_roster_additions": [
+    "soam/associative_information/__init__.py", "soam/associative_information/data.py", "soam/associative_information/sdm.py",
+    "tests/test_associative_information_a.py", "reports/associative-information-a/execution-v1.json",
+    "reports/associative-information-a/commands-v1.md",
+    "reports/associative-information-a/independent-proposal.md", "reports/associative-information-a/reciprocal-review.md",
+    "reports/associative-information-a/reviewed-method.md", "docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
+    "reports/associative-information-campaign/initial-inventory.json", "scripts/gcap_opt_job.py", "pyproject.toml", "uv.lock",
+    "soam/__init__.py", "soam/capacity/__init__.py", "soam/capacity/runner.py", "soam/capacity/data.py",
+    "soam/capacity/models.py", "soam/capacity/engine.py"
+  ],
+  "remaining_source_files": "Coordinator adds B modules, command and methods and all transitive scientific imports, then computes common fingerprint.",
+  "static_review": "B confirmed Hamming/write/threshold/marginalization/custody semantics. Fixed incremental artifact cap; explicit native blank writes and native tie scope documented."
+}
