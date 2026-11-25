@@ -2,7 +2,7 @@
 schema_version: 2
 id: "SOAM-123"
 title: "Establish a competent sparse distributed memory reference"
-type: "research"
+type: "experiment"
 status: "in_progress"
 priority: "P0"
 recommended_thinking: "high"
@@ -10,7 +10,7 @@ milestone: "M1"
 work_packages: ["WP-01"]
 hypotheses: ["H1", "H5", "H6"]
 depends_on: ["SOAM-117"]
-labels: ["type:research", "priority:P0", "milestone:M1"]
+labels: ["type:experiment", "priority:P0", "milestone:M1"]
 assignees: []
 created: "2026-11-25"
 updated: "2026-11-25"

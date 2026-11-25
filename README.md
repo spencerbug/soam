@@ -63,6 +63,8 @@ Study B2 artifacts: [protocol](docs/STUDY_B2_PROTOCOL.md), [FILTER2 audit](repor
 
 ## Current milestone
 
+**Established-reference calibration selected:** SOAM-122–124 are designing the [information storage/access comparison](docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md). No new numerical work has started.
+
 **Sparse campaign complete; next direction unselected:** [The report](reports/SPARSE_MODULATION_CAMPAIGN.md) preserves valid scoped negative capacity evidence, actual sparse retrieval, A's within-family gains, an informative negative route intervention and B's feasibility stop. Optimization, capacity ceilings and protection during persistent writes remain unresolved. [Judge's recommendation](reports/sparse-modulation-campaign/judge-final.md) concerns storage/revision before higher-level sensing. Historical gates are unchanged.
 
 **E0-HOLD (SOAM-098–101) is complete:** longer stationary training reduces NAV32 drift substantially, but the declared joint fix fails on residual error and leaves recovery noninferiority unresolved. The [report](reports/STUDY_E0_HOLD.md) and [decision](reports/STUDY_E0_HOLD_DECISION.md) preserve the result; no successor is selected.

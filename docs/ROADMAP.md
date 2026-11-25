@@ -1,5 +1,7 @@
 # Work packages and completion criteria
 
+**November25 next selection:** [SOAM-122–124](../tickets/SOAM-122-associative-information-campaign.md) start established SDM reference calibration and a bounded independent random-payload storage/access diagnosis. [Owner selection](requests/associative_information_2026_11_25.md). Design only until the complete protocol, fresh allocation and preflight. The earlier proposed online-revision follow-up remains unselected; no sensing/grid-code branch activated.
+
 **November 25 sparse campaign complete:** [SOAM-117–121](../tickets/SOAM-117-sparse-modulation-campaign.md) close two paired rounds with50 fits and independent adjudication. [Report](../reports/SPARSE_MODULATION_CAMPAIGN.md): no qualifying-capacity advantage at20 active units; final A local-route repair negative against ordinary routing, B stopped before fresh queries for insufficient historical opportunity. The [judge](../reports/sparse-modulation-campaign/judge-final.md) recommends a separate owner decision on control of persistent storage/revision. No successor, allocation, larger roadmap branch or sensing task is activated.
 
 **November 25 owner clarification:** [Storage and organization before active sensing](requests/substrate_first_2026_11_25.md) is the current design direction. The proposed sensing follow-up below was never activated and is superseded as the next recommendation. Reference-frame world modelling remains a longer-term aim; the immediate question concerns control of memory through modulation. No new experiment or allocation is selected.
