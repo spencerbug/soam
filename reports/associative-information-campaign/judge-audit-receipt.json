@@ -1,0 +1,38 @@
+{
+  "id": "AI1-J-SEALED",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-B",
+    "reports/associative-information-campaign/judge-audit.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 30.0,
+    "wall_seconds": 60.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T20:43:25Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        55866,
+        55867,
+        55868
+      ],
+      "rss_bytes": 24838144,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.019699916942045093
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24838144,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 55867,
+  "supervisor_pid": 55866,
+  "returncode": 0,
+  "execution_wall_seconds": 1.030331791844219,
+  "cpu_seconds": 0.123706,
+  "completed_utc": "2026-11-25T20:43:26Z"
+}

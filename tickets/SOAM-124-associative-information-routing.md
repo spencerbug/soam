@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-124"
 title: "Diagnose sparse neural storage versus cue-driven access"
 type: "experiment"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "high"
 milestone: "M1"
@@ -44,8 +44,8 @@ independent adjudication; no follow-up is activated.
   accounting, finite inventory, stopping rules and source contracts.
 - [x] Obtain a fresh bounded allocation and pass required checks/resource preflight.
 - [x] Complete the finite inventory or preserve honest partial/stopped evidence.
-- [ ] Lock reports/artifacts and obtain independent joint judgment.
-- [ ] Record decision value, limitations, resources and publication-candidate notes.
+- [x] Lock reports/artifacts and obtain independent joint judgment.
+- [x] Record decision value, limitations, resources and publication-candidate notes.
 
 ## Metrics / evidence
 
@@ -61,4 +61,4 @@ capacity evidence. Its50/90 fits and unused resources remain historical.
 
 ## Completion record
 
-Initial execution and sealed analysis complete. See the locked [neural report](../reports/associative-information-b/report.md) and campaign ledger for source, seeds, costs and all outcomes. Independent judgment pending.
+Initial execution and sealed analysis complete. See the locked [neural report](../reports/associative-information-b/report.md) and campaign ledger for source, seeds, costs and all outcomes. Independent [round-one judgment](../reports/associative-information-campaign/judge-round1.md) is complete. Supplied-address achievability accepted in both equations; guarded test-time admission claim failed on3/4 banks. No modulation-specific benefit established. All scientific runs and exact repeat completed; 5 constructed tests and the finite sealed audit passed. Scientific source bfc09c08; canonical raw manifest and Publication candidate are in the locked report. No historical gate changed.

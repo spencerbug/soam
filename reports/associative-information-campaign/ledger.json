@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "independent judge selected raw checks for both tracks; protected verification reserved",
+  "phase": "round1 adjudicated; public brief released for independent final-round proposals only",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -115,6 +115,16 @@
         "A": 0.5,
         "B": 0.5
       }
+    },
+    {
+      "id": "AI1-J-SEALED",
+      "receipt": "reports/associative-information-campaign/judge-audit-receipt.json",
+      "fits": 0,
+      "pool": "verification",
+      "status": "complete",
+      "cpu_seconds": 0.123706,
+      "execution_wall_seconds": 1.030331791844219,
+      "peak_sampled_tree_rss_bytes": 24838144
     }
   ],
   "active_trials": [],
@@ -199,7 +209,11 @@
     "outside_design": true,
     "packet": "reports/associative-information-campaign/judge-packet.md",
     "clarification_rounds": 0,
-    "verification_plan": "Independent native gates/M32 raw vote decomposition and table decoding; B true payload/route/zero-input/donor/per-key guarded latch checks from sealed logits"
+    "verification_plan": "Independent native gates/M32 raw vote decomposition and table decoding; B true payload/route/zero-input/donor/per-key guarded latch checks from sealed logits",
+    "round1_report": "reports/associative-information-campaign/judge-round1.md",
+    "public_next_brief": "reports/associative-information-campaign/judge-next-competition.md",
+    "round1_complete": true,
+    "unresolved_objections": []
   },
   "common_protocol": "docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
   "reviewed_methods": {
@@ -226,8 +240,8 @@
   },
   "resource_consumption": {
     "fits": 54,
-    "numerical_cpu_seconds": 100.277965,
-    "summed_numerical_job_wall_seconds": 106.96557246032171,
+    "numerical_cpu_seconds": 100.401671,
+    "summed_numerical_job_wall_seconds": 107.99590425216593,
     "numerical_artifact_bytes": 0,
     "note": "Administrative/design documents exist; aggregate disk accounting will include them. No numerical job has run."
   },
@@ -248,25 +262,7 @@
     "note": "Idle sidecar tool servers exist; no model runner or local inference. ps required sandbox escalation."
   },
   "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e",
-  "job_reservations": [
-    {
-      "id": "AI1-J-SEALED",
-      "role": "independent judge",
-      "pool": "verification",
-      "status": "reserved",
-      "fits": 0,
-      "cpu_seconds": 30,
-      "wall_seconds": 60,
-      "memory_bytes": 1073741824,
-      "artifact_bytes": 8388608,
-      "script": "reports/associative-information-campaign/judge-audit.py",
-      "sha256": "4d0a41b5c539d3c9586991d831d636231023ad784b241932f991b916c06e4318",
-      "A_sealed_rows": 13086,
-      "B_sealed_rows": 24832,
-      "new_model_calls": 0,
-      "new_data": false
-    }
-  ],
+  "job_reservations": [],
   "engineering_exposure": [
     {
       "track": "A",
@@ -459,7 +455,21 @@
   "archive_custody": "reports/associative-information-campaign/archive-custody.json",
   "verification_consumption": {
     "fits": 0,
-    "cpu_seconds": 0,
-    "summed_job_wall_seconds": 0
+    "cpu_seconds": 0.123706,
+    "summed_job_wall_seconds": 1.030331791844219
+  },
+  "next_round": {
+    "scope": "Discriminate avoidable ordinary-access errors from residual cue-response/interference under unchanged storage/learning contracts",
+    "phase": "independent proposals only; no implementation/numerical release",
+    "tickets": {
+      "A": "SOAM-125",
+      "B": "SOAM-126"
+    },
+    "remaining_charged_fit_opportunity": {
+      "A": 4,
+      "B": 6
+    },
+    "protected_fit_reserve": 8,
+    "existing_exposure_preserved": true
   }
 }
