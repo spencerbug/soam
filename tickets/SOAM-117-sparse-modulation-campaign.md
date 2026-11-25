@@ -131,3 +131,7 @@ No fitting or corpus exposure has occurred.
 
 Owner approved90 fits; initial v1 contract adopted after reciprocal review.
 Implementation only is released. No scientific finding or fitting has occurred.
+
+### Source-freeze checkpoint
+
+Combined additive source5868107 / fingerprint `dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317`. All historical code/tests/dependency files unchanged. Initial inventory is [explicit](../reports/sparse-modulation-a/trial-inventory.json). Common scoring and descriptive plateau details are [frozen](../reports/sparse-modulation-a/scoring-and-implementation.md). B review added real training activity measurements. Twenty new no-fit checks released under SM1-CHECK-01 (0fits,90CPU/180wall seconds,1GiB memory); fixtures reserved but not yet released. Scientific roots remain unexposed.
