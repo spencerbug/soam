@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "native calibration passed; concurrent common comparison reserved",
+  "phase": "initial54 fits complete; finite sealed-evidence analyses before joint report lock",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -20,7 +20,7 @@
     "authorization_id": "AI-72-2026-11-25",
     "fits": 72
   },
-  "fit_attempts": 8,
+  "fit_attempts": 54,
   "numerical_jobs": [
     {
       "id": "AI1-A-CHECK",
@@ -66,6 +66,24 @@
       "cpu_seconds": 1.3164979999999997,
       "execution_wall_seconds": 2.053426125086844,
       "peak_sampled_tree_rss_bytes": 282787840
+    },
+    {
+      "id": "AI1-A-BRIDGE",
+      "receipt": "reports/associative-information-campaign/jobs/AI1-A-BRIDGE.json",
+      "fits": 25,
+      "status": "complete",
+      "cpu_seconds": 3.194116,
+      "execution_wall_seconds": 4.108593542128801,
+      "peak_sampled_tree_rss_bytes": 353484800
+    },
+    {
+      "id": "AI1-B-BRIDGE",
+      "receipt": "reports/associative-information-campaign/jobs/AI1-B-BRIDGE.json",
+      "fits": 21,
+      "status": "complete",
+      "cpu_seconds": 79.61184899999999,
+      "execution_wall_seconds": 79.22948437510058,
+      "peak_sampled_tree_rss_bytes": 361463808
     }
   ],
   "active_trials": [],
@@ -78,6 +96,25 @@
       ],
       "phase": "native calibration",
       "three_radii_paired_per_root": true,
+      "confirmation": false
+    },
+    {
+      "roots": [
+        251125101,
+        251125102,
+        251125103,
+        251125104
+      ],
+      "phase": "initial paired common task",
+      "A_loads": [
+        8,
+        16,
+        32
+      ],
+      "B_loads": [
+        16
+      ],
+      "paired_across_tracks": true,
       "confirmation": false
     }
   ],
@@ -154,9 +191,9 @@
     "projection": 251125199
   },
   "resource_consumption": {
-    "fits": 8,
-    "numerical_cpu_seconds": 7.516489999999999,
-    "summed_numerical_job_wall_seconds": 11.304645000956953,
+    "fits": 54,
+    "numerical_cpu_seconds": 90.32245499999999,
+    "summed_numerical_job_wall_seconds": 94.64272291818634,
     "numerical_artifact_bytes": 0,
     "note": "Administrative/design documents exist; aggregate disk accounting will include them. No numerical job has run."
   },
@@ -179,74 +216,18 @@
   "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e",
   "job_reservations": [
     {
-      "id": "AI1-A-BRIDGE",
-      "status": "reserved",
+      "id": "AI1-A-ANALYSIS",
       "track": "A",
-      "fits": 25,
-      "trial_ids": [
-        "AI1-A-C01-M08-SDM",
-        "AI1-A-C01-M08-TABLE",
-        "AI1-A-C01-M16-SDM",
-        "AI1-A-C01-M16-TABLE",
-        "AI1-A-C01-M32-SDM",
-        "AI1-A-C01-M32-TABLE",
-        "AI1-A-C02-M08-SDM",
-        "AI1-A-C02-M08-TABLE",
-        "AI1-A-C02-M16-SDM",
-        "AI1-A-C02-M16-TABLE",
-        "AI1-A-C02-M32-SDM",
-        "AI1-A-C02-M32-TABLE",
-        "AI1-A-C03-M08-SDM",
-        "AI1-A-C03-M08-TABLE",
-        "AI1-A-C03-M16-SDM",
-        "AI1-A-C03-M16-TABLE",
-        "AI1-A-C03-M32-SDM",
-        "AI1-A-C03-M32-TABLE",
-        "AI1-A-C04-M08-SDM",
-        "AI1-A-C04-M08-TABLE",
-        "AI1-A-C04-M16-SDM",
-        "AI1-A-C04-M16-TABLE",
-        "AI1-A-C04-M32-SDM",
-        "AI1-A-C04-M32-TABLE",
-        "AI1-A-REPEAT"
-      ],
-      "cpu_seconds": 150,
-      "wall_seconds": 300,
-      "memory_bytes": 1073741824,
-      "artifact_bytes": 33554432
-    },
-    {
-      "id": "AI1-B-BRIDGE",
       "status": "reserved",
-      "track": "B",
-      "fits": 21,
-      "trial_ids": [
-        "AI1-B-C01-M16-MOD-CUE",
-        "AI1-B-C01-M16-MOD-STABLE",
-        "AI1-B-C01-M16-SPARSE-CUE",
-        "AI1-B-C01-M16-SPARSE-STABLE",
-        "AI1-B-C01-M16-RNN20",
-        "AI1-B-C02-M16-MOD-CUE",
-        "AI1-B-C02-M16-MOD-STABLE",
-        "AI1-B-C02-M16-SPARSE-CUE",
-        "AI1-B-C02-M16-SPARSE-STABLE",
-        "AI1-B-C02-M16-RNN20",
-        "AI1-B-C03-M16-MOD-CUE",
-        "AI1-B-C03-M16-MOD-STABLE",
-        "AI1-B-C03-M16-SPARSE-CUE",
-        "AI1-B-C03-M16-SPARSE-STABLE",
-        "AI1-B-C03-M16-RNN20",
-        "AI1-B-C04-M16-MOD-CUE",
-        "AI1-B-C04-M16-MOD-STABLE",
-        "AI1-B-C04-M16-SPARSE-CUE",
-        "AI1-B-C04-M16-SPARSE-STABLE",
-        "AI1-B-C04-M16-RNN20",
-        "AI1-B-REPEAT"
-      ],
-      "cpu_seconds": 300,
-      "wall_seconds": 600,
+      "fits": 0,
+      "cpu_seconds": 30,
+      "wall_seconds": 60,
       "memory_bytes": 1073741824,
-      "artifact_bytes": 83886080
+      "artifact_bytes": 12582912,
+      "source_commit": "192e732",
+      "command": "python reports/associative-information-a/analyze_sealed.py",
+      "new_model_calls": 0,
+      "new_data": false
     }
   ],
   "engineering_exposure": [
@@ -285,13 +266,59 @@
   },
   "completed_trials": [
     "AI1-A-FIX",
-    "AI1-B-FIX",
     "AI1-A-N01-R43",
     "AI1-A-N01-R49",
     "AI1-A-N01-R55",
     "AI1-A-N02-R43",
     "AI1-A-N02-R49",
-    "AI1-A-N02-R55"
+    "AI1-A-N02-R55",
+    "AI1-A-C01-M08-SDM",
+    "AI1-A-C01-M08-TABLE",
+    "AI1-A-C01-M16-SDM",
+    "AI1-A-C01-M16-TABLE",
+    "AI1-A-C01-M32-SDM",
+    "AI1-A-C01-M32-TABLE",
+    "AI1-A-C02-M08-SDM",
+    "AI1-A-C02-M08-TABLE",
+    "AI1-A-C02-M16-SDM",
+    "AI1-A-C02-M16-TABLE",
+    "AI1-A-C02-M32-SDM",
+    "AI1-A-C02-M32-TABLE",
+    "AI1-A-C03-M08-SDM",
+    "AI1-A-C03-M08-TABLE",
+    "AI1-A-C03-M16-SDM",
+    "AI1-A-C03-M16-TABLE",
+    "AI1-A-C03-M32-SDM",
+    "AI1-A-C03-M32-TABLE",
+    "AI1-A-C04-M08-SDM",
+    "AI1-A-C04-M08-TABLE",
+    "AI1-A-C04-M16-SDM",
+    "AI1-A-C04-M16-TABLE",
+    "AI1-A-C04-M32-SDM",
+    "AI1-A-C04-M32-TABLE",
+    "AI1-A-REPEAT",
+    "AI1-B-FIX",
+    "AI1-B-C01-M16-MOD-CUE",
+    "AI1-B-C01-M16-MOD-STABLE",
+    "AI1-B-C01-M16-SPARSE-CUE",
+    "AI1-B-C01-M16-SPARSE-STABLE",
+    "AI1-B-C01-M16-RNN20",
+    "AI1-B-C02-M16-MOD-CUE",
+    "AI1-B-C02-M16-MOD-STABLE",
+    "AI1-B-C02-M16-SPARSE-CUE",
+    "AI1-B-C02-M16-SPARSE-STABLE",
+    "AI1-B-C02-M16-RNN20",
+    "AI1-B-C03-M16-MOD-CUE",
+    "AI1-B-C03-M16-MOD-STABLE",
+    "AI1-B-C03-M16-SPARSE-CUE",
+    "AI1-B-C03-M16-SPARSE-STABLE",
+    "AI1-B-C03-M16-RNN20",
+    "AI1-B-C04-M16-MOD-CUE",
+    "AI1-B-C04-M16-MOD-STABLE",
+    "AI1-B-C04-M16-SPARSE-CUE",
+    "AI1-B-C04-M16-SPARSE-STABLE",
+    "AI1-B-C04-M16-RNN20",
+    "AI1-B-REPEAT"
   ],
   "fixture_projections": {
     "A": {
@@ -358,5 +385,22 @@
     "limitation": "A Git clone alone does not contain raw arrays; canonical local runs retain full evidence",
     "preflight_B_bytes": 134691360,
     "preflight_A_bytes": 61656064
+  },
+  "initial_completed": {
+    "A_physical": 32,
+    "B_physical": 22,
+    "total": 54,
+    "A_charged": 28,
+    "B_charged": 26,
+    "research_fit_remaining": {
+      "A": 4,
+      "B": 6
+    },
+    "verification_fit_reserve_remaining": 8
+  },
+  "artifact_bytes_before_reporting": {
+    "A_raw": 3428200,
+    "B_raw": 45311297,
+    "total_raw": 48739497
   }
 }

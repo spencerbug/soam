@@ -1,0 +1,74 @@
+{
+  "id": "AI1-A-BRIDGE",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "soam.associative_information.sdm",
+    "bridge",
+    "--release",
+    "/Users/spencerneilan/workspace/soam/reports/associative-information-campaign/ai1-a-bridge-release.json"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-info-a",
+  "reservation": {
+    "fits": 25,
+    "cpu_seconds": 150.0,
+    "wall_seconds": 300.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T20:24:21Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        48412,
+        48480,
+        48481
+      ],
+      "rss_bytes": 23527424,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.01735837501473725
+    },
+    {
+      "pids": [
+        48412,
+        48480,
+        48485
+      ],
+      "rss_bytes": 319651840,
+      "cpu_seconds_snapshot": 0.99,
+      "cpu_percent_snapshot": 81.8,
+      "elapsed_seconds": 1.0357690830715
+    },
+    {
+      "pids": [
+        48412,
+        48480,
+        48573
+      ],
+      "rss_bytes": 342360064,
+      "cpu_seconds_snapshot": 1.95,
+      "cpu_percent_snapshot": 92.8,
+      "elapsed_seconds": 2.0668377080000937
+    },
+    {
+      "pids": [
+        48412,
+        48480,
+        48589
+      ],
+      "rss_bytes": 353484800,
+      "cpu_seconds_snapshot": 2.9299999999999997,
+      "cpu_percent_snapshot": 97.4,
+      "elapsed_seconds": 3.0978674171492457
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 353484800,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 48480,
+  "supervisor_pid": 48412,
+  "returncode": 0,
+  "execution_wall_seconds": 4.108593542128801,
+  "cpu_seconds": 3.194116,
+  "completed_utc": "2026-11-25T20:24:25Z"
+}

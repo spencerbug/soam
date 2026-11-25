@@ -68,7 +68,7 @@ Design started. No scientific result, fit or new corpus exposure.
   persistent random-payload storage from cue-driven access under explicit costs.
 - Roles: researcherA reference/ordinary sparse explanation; researcherB neural
   routing diagnosis; fresh Astra judge outside design. Selection precedes implementation.
-- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. Implementations ed749c6(A)/dd151ca(B) integrated and source frozen; 13 constructed checks and both counted fixtures passed; all six native calibration cells complete and gate passed; concurrent common jobs reserved.
+- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. Implementations ed749c6(A)/dd151ca(B) integrated and source frozen; 13 constructed checks and both counted fixtures passed; all six native calibration cells complete and gate passed; all54 initial acquisitions/fits and exact repeats complete; sealed analysis/reporting underway.
 - Scope exclusions: sensing, grid codes, reference frames, online revision, confirmation,
   architecture expansion, publication/push and all historical gate changes.
 - Approved fresh resources: up to72 total fits,8 verification reserve,1800CPU seconds,
@@ -80,9 +80,9 @@ Design started. No scientific result, fit or new corpus exposure.
   Ollama runner found. Qwen off; deterministic CPU float64 one Torch/BLAS thread each.
 - Starting source4cc832c, clean checkout. New isolated branches
   codex/associative-information-a/b; no conflicting writes.
-- Trials/exposure/cost:8 fits,5 complete numerical jobs;7.516490 CPU seconds/11.304645 summed wall seconds. Engineering roots191/192/7 and native roots111/112 exposed; common roots101–104 unexposed before bridge launch.
+- Trials/exposure/cost:54 fits,7 complete numerical jobs;90.322455 CPU seconds/94.642723 summed wall seconds. Four common roots101–104 now exposed across paired methods; initial tasks are development, not confirmation. Raw archives48,739,497 bytes before reporting.
 - Current aligned inventory:54 initial builds/fits, A32physical/B22physical;8 shared M16 SDM/table builds executed once and split costs, giving A28/B26 charged.10 research slots and8 verification slots remain under proposed72. Native calibration comes first; common task release depends on its frozen gate.
 - Collaboration: A prompted same-checkpoint wrong-clean-route control; B clarified reference fidelity and supplied-source distinctions; common data/scoring owned by A. Fresh Astra judge available and outside design.
 - Native result: center85/101 and90/101; narrow10/101 and9/101; wide0/101 both. Raw vote identities all exact; frozen practical/qualitative gates pass.
 - Artifact custody: repository README policy, one raw copy under runs/ after verified same-volume move; commit compact results/full hash manifests, not bulky raw Git blobs. B physical forecast now134691360bytes, within75% remaining guard. Git clone alone lacks raw arrays, local canonical artifacts remain available.
-- Next: execute exactly A25/B21 common acquisitions/fits concurrently with one thread/1GiB each, preserving shared data hashes and all failed attempts. Then reserve finite analysis, lock both reports together and release fresh impartial judge.
+- Next: run finite sealed-array analyses, lock both reports/full raw manifests, archive one canonical raw copy, integrate compact submissions sequentially, then release the fresh impartial judge. Remaining research opportunity A4/B6 fits plus8 protected verification attempts. No tuning/new data/model calls during report analysis.
