@@ -1,0 +1,1 @@
+{'valid': True, 'fits': 50, 'counts': {'A': {'fits': 24, 'scientific_neural': 22, 'bank': 4, 'compiler': 0}, 'B': {'fits': 26, 'scientific_neural': 14, 'bank': 0, 'compiler': 10}}, 'verified_artifact_files': 284, 'archive_bytes': {'A': 22242600, 'B': 15212810}}

@@ -1,12 +1,12 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Engineering preflight passed; initial paired CPU screen released under frozen inventory",
+  "phase": "Initial pair complete50fits; exact repeats and provenance audit passed; separate reports in progress; not yet judged",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
-  "fit_attempts": 3,
-  "scientific_fits": 0,
+  "fit_attempts": 50,
+  "scientific_fits": 36,
   "numerical_jobs": [
     {
       "id": "SM1-CHECK-01",
@@ -39,6 +39,33 @@
       "status": "complete",
       "source_commit": "788ae1b360353561dd718e4ae3afdb77aca50b8d",
       "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317"
+    },
+    {
+      "id": "SM1-A-SCREEN-01",
+      "receipt": "a-screen-01.json",
+      "fits": 23,
+      "cpu_seconds": 68.675433,
+      "wall_seconds": 67.90604329202324,
+      "peak_sampled_tree_rss_bytes": 348553216,
+      "status": "complete"
+    },
+    {
+      "id": "SM1-B-SCREEN-01",
+      "receipt": "b-screen-01.json",
+      "fits": 24,
+      "cpu_seconds": 49.257484999999996,
+      "wall_seconds": 49.344817500095814,
+      "peak_sampled_tree_rss_bytes": 346128384,
+      "status": "complete"
+    },
+    {
+      "id": "SM1-COORD-AUDIT-01",
+      "receipt": "audit-01.json",
+      "fits": 0,
+      "cpu_seconds": 0.07829,
+      "wall_seconds": 1.0216764998622239,
+      "peak_sampled_tree_rss_bytes": 24805376,
+      "status": "complete"
     }
   ],
   "fresh_corpus_exposure": [
@@ -56,6 +83,16 @@
       "root": 25112592,
       "scope": "engineering fixture train/validation/screen + fixed read-only probes; no tuning or scientific claim",
       "fits": 2
+    },
+    {
+      "root": 25112501,
+      "scope": "paired initial full training/validation/screen and frozen probes; screened development data permanently exposed",
+      "shared_between_tracks": true
+    },
+    {
+      "root": 25112502,
+      "scope": "paired initial full training/validation/screen and frozen probes; screened development data permanently exposed",
+      "shared_between_tracks": true
     }
   ],
   "reserved_ticket_ids": [
@@ -197,8 +234,8 @@
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
   },
-  "cumulative_cpu_seconds": 8.930892,
-  "cumulative_summed_job_wall_seconds": 10.331011584261432,
+  "cumulative_cpu_seconds": 126.9421,
+  "cumulative_summed_job_wall_seconds": 128.6035488762427,
   "preflight_results": {
     "A": {
       "byte_safety_factor": 2,
@@ -239,7 +276,7 @@
   "screen_reservations": [
     {
       "id": "SM1-A-SCREEN-01",
-      "status": "released",
+      "status": "complete",
       "fits": 23,
       "cpu_seconds": 600,
       "wall_seconds": 1200,
@@ -254,7 +291,7 @@
     },
     {
       "id": "SM1-B-SCREEN-01",
-      "status": "released",
+      "status": "complete",
       "fits": 24,
       "cpu_seconds": 600,
       "wall_seconds": 1200,
@@ -268,5 +305,166 @@
       "includes": "all original finite science cells, required probes and exact repeat; B compilation separately inventoried; no automatic retries"
     }
   ],
-  "elapsed_campaign_seconds_at_screen_release": 2415.596666
+  "elapsed_campaign_seconds_at_screen_release": 2415.596666,
+  "analysis_reservations": [
+    {
+      "id": "SM1-A-ANALYSIS-01",
+      "fits": 0,
+      "cpu_seconds": 90,
+      "wall_seconds": 180,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 33554432,
+      "status": "released",
+      "scope": "existing artifacts only; no new model forward/fitting; own numerical report script and receipt source retained; charge own track"
+    },
+    {
+      "id": "SM1-B-ANALYSIS-01",
+      "fits": 0,
+      "cpu_seconds": 90,
+      "wall_seconds": 180,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 33554432,
+      "status": "released",
+      "scope": "existing artifacts only; no new model forward/fitting; own numerical report script and receipt source retained; charge own track"
+    }
+  ],
+  "coordinator_audit_reservation": {
+    "id": "SM1-COORD-AUDIT-01",
+    "fits": 0,
+    "cpu_seconds": 30,
+    "wall_seconds": 60,
+    "memory_bytes": 1073741824,
+    "artifact_bytes": 16777216,
+    "status": "complete",
+    "charge": "half each track",
+    "scope": "source/artifact SHA/data contract/no-write receipt and fit inventory audit; no model forward"
+  },
+  "compiler_attempts": 10,
+  "engineering_neural_fixtures": 2,
+  "neural_repeats": 2,
+  "completed_trial_records": 54,
+  "failed_trials": [],
+  "active_trials": [],
+  "shared_control_reuse": [
+    {
+      "id": "SM1-A-BANK-25112501-M24",
+      "fits": 0,
+      "cpu_seconds": 0.038757000000000374,
+      "wall_seconds": 0.03875591605901718,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-BANK-25112501-M24"
+    },
+    {
+      "id": "SM1-A-BANK-25112501-M8",
+      "fits": 0,
+      "cpu_seconds": 0.014877999999999503,
+      "wall_seconds": 0.014885833021253347,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-BANK-25112501-M8"
+    },
+    {
+      "id": "SM1-A-BANK-25112502-M24",
+      "fits": 0,
+      "cpu_seconds": 0.03768399999999872,
+      "wall_seconds": 0.037683208007365465,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-BANK-25112502-M24"
+    },
+    {
+      "id": "SM1-A-BANK-25112502-M8",
+      "fits": 0,
+      "cpu_seconds": 0.013739000000001056,
+      "wall_seconds": 0.013738959096372128,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-BANK-25112502-M8"
+    },
+    {
+      "id": "SM1-A-FF20-25112501-M24",
+      "fits": 1,
+      "cpu_seconds": 0.46525299999999703,
+      "wall_seconds": 0.4657819999847561,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-FF20-25112501-M24"
+    },
+    {
+      "id": "SM1-A-FF20-25112501-M8",
+      "fits": 1,
+      "cpu_seconds": 0.39406999999999925,
+      "wall_seconds": 0.3940953752025962,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-FF20-25112501-M8"
+    },
+    {
+      "id": "SM1-A-FF20-25112502-M24",
+      "fits": 1,
+      "cpu_seconds": 0.45145000000000124,
+      "wall_seconds": 0.45335124991834164,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-FF20-25112502-M24"
+    },
+    {
+      "id": "SM1-A-FF20-25112502-M8",
+      "fits": 1,
+      "cpu_seconds": 0.39279100000000255,
+      "wall_seconds": 0.3927984170150012,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-FF20-25112502-M8"
+    },
+    {
+      "id": "SM1-A-RNN20-25112501-M24",
+      "fits": 1,
+      "cpu_seconds": 1.236470999999998,
+      "wall_seconds": 1.2367454580962658,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-RNN20-25112501-M24"
+    },
+    {
+      "id": "SM1-A-RNN20-25112501-M8",
+      "fits": 1,
+      "cpu_seconds": 1.0519850000000002,
+      "wall_seconds": 1.0529809999279678,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-RNN20-25112501-M8"
+    },
+    {
+      "id": "SM1-A-RNN20-25112502-M24",
+      "fits": 1,
+      "cpu_seconds": 1.2030930000000026,
+      "wall_seconds": 1.2031452499795705,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-RNN20-25112502-M24"
+    },
+    {
+      "id": "SM1-A-RNN20-25112502-M8",
+      "fits": 1,
+      "cpu_seconds": 1.0337229999999948,
+      "wall_seconds": 1.033814915921539,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-RNN20-25112502-M8"
+    }
+  ],
+  "charged_fit_consumption": {
+    "A": 20,
+    "B": 30
+  },
+  "archive_bytes_by_track": {
+    "A": 22242600,
+    "B": 15212810
+  },
+  "remaining_fits": {
+    "unreserved": 31,
+    "verification_reserved": 9
+  },
+  "source_and_data_audit": "initial-audit.json",
+  "consequential_collaboration": [
+    "Independent proposal commits preceded conference",
+    "B identified A controller/content bypass; added trained controller-only and clamp controls before fits",
+    "A identified B allocation lookup/utilization confounds; B added active controllers and compiler controls",
+    "B added real training participation telemetry on original forward pass",
+    "Coordinator caught compiler cache needing actual corpus/source identity; corrected before source freeze"
+  ],
+  "known_deviations": [
+    "A reports sigmoid gate amplitudes not persisted; support/nonzero/service counts and causal probes archived. No uncounted replay to fill missing telemetry. Judge will assess scope."
+  ],
+  "elapsed_campaign_seconds_at_initial_completion": 2696.708766
 }

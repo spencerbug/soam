@@ -1,0 +1,129 @@
+{
+  "valid": true,
+  "fits": 50,
+  "counts": {
+    "A": {
+      "fits": 24,
+      "scientific_neural": 22,
+      "bank": 4,
+      "compiler": 0
+    },
+    "B": {
+      "fits": 26,
+      "scientific_neural": 14,
+      "bank": 0,
+      "compiler": 10
+    }
+  },
+  "verified_artifact_files": 284,
+  "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+  "generating_commits": {
+    "A": "091170747736c2d9e92b65dc723bde7a431cde36",
+    "B": "788ae1b360353561dd718e4ae3afdb77aca50b8d"
+  },
+  "shared_controls": [
+    {
+      "id": "SM1-A-BANK-25112501-M24",
+      "fits": 0,
+      "cpu_seconds": 0.038757000000000374,
+      "wall_seconds": 0.03875591605901718,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-BANK-25112501-M24"
+    },
+    {
+      "id": "SM1-A-BANK-25112501-M8",
+      "fits": 0,
+      "cpu_seconds": 0.014877999999999503,
+      "wall_seconds": 0.014885833021253347,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-BANK-25112501-M8"
+    },
+    {
+      "id": "SM1-A-BANK-25112502-M24",
+      "fits": 0,
+      "cpu_seconds": 0.03768399999999872,
+      "wall_seconds": 0.037683208007365465,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-BANK-25112502-M24"
+    },
+    {
+      "id": "SM1-A-BANK-25112502-M8",
+      "fits": 0,
+      "cpu_seconds": 0.013739000000001056,
+      "wall_seconds": 0.013738959096372128,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-BANK-25112502-M8"
+    },
+    {
+      "id": "SM1-A-FF20-25112501-M24",
+      "fits": 1,
+      "cpu_seconds": 0.46525299999999703,
+      "wall_seconds": 0.4657819999847561,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-FF20-25112501-M24"
+    },
+    {
+      "id": "SM1-A-FF20-25112501-M8",
+      "fits": 1,
+      "cpu_seconds": 0.39406999999999925,
+      "wall_seconds": 0.3940953752025962,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-FF20-25112501-M8"
+    },
+    {
+      "id": "SM1-A-FF20-25112502-M24",
+      "fits": 1,
+      "cpu_seconds": 0.45145000000000124,
+      "wall_seconds": 0.45335124991834164,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-FF20-25112502-M24"
+    },
+    {
+      "id": "SM1-A-FF20-25112502-M8",
+      "fits": 1,
+      "cpu_seconds": 0.39279100000000255,
+      "wall_seconds": 0.3927984170150012,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-FF20-25112502-M8"
+    },
+    {
+      "id": "SM1-A-RNN20-25112501-M24",
+      "fits": 1,
+      "cpu_seconds": 1.236470999999998,
+      "wall_seconds": 1.2367454580962658,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-RNN20-25112501-M24"
+    },
+    {
+      "id": "SM1-A-RNN20-25112501-M8",
+      "fits": 1,
+      "cpu_seconds": 1.0519850000000002,
+      "wall_seconds": 1.0529809999279678,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-RNN20-25112501-M8"
+    },
+    {
+      "id": "SM1-A-RNN20-25112502-M24",
+      "fits": 1,
+      "cpu_seconds": 1.2030930000000026,
+      "wall_seconds": 1.2031452499795705,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-RNN20-25112502-M24"
+    },
+    {
+      "id": "SM1-A-RNN20-25112502-M8",
+      "fits": 1,
+      "cpu_seconds": 1.0337229999999948,
+      "wall_seconds": 1.033814915921539,
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "artifact_dir": "/Users/spencerneilan/workspace/soam-sparse-a/reports/sparse-modulation-a/archive/SM1-A-RNN20-25112502-M8"
+    }
+  ],
+  "shared_controls_cpu_to_charge_each": 3.1669469999999977,
+  "shared_controls_wall_to_charge_each": 3.168888791115023,
+  "archive_bytes": {
+    "A": 22242600,
+    "B": 15212810
+  },
+  "limitations": "Hash/source/data audit only. Scientist conclusions and independent judge checks pending; no independent empirical replication."
+}
