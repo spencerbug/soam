@@ -1,0 +1,334 @@
+[
+  {
+    "root": 25112501,
+    "matched_target_code_pairs_across_all_codes": 28,
+    "potentially_eligible_targets": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "observed_matched_pairs": 13,
+    "old_eligible_cues": 58,
+    "old_eligible_targets": 10,
+    "old_eligible_hard_cues": 26,
+    "old_eligible_ordinary_wrong": 27,
+    "old_eligible_hard_ordinary_wrong": 20,
+    "hard_target_ids": [
+      20,
+      14,
+      17,
+      6,
+      10,
+      3,
+      12,
+      21
+    ],
+    "counts_by_target": [
+      {
+        "target": 0,
+        "eligible": 1,
+        "eligible_wrong": 1
+      },
+      {
+        "target": 1,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 2,
+        "eligible": 7,
+        "eligible_wrong": 3
+      },
+      {
+        "target": 3,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 4,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 5,
+        "eligible": 11,
+        "eligible_wrong": 1
+      },
+      {
+        "target": 6,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 7,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 8,
+        "eligible": 11,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 9,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 10,
+        "eligible": 2,
+        "eligible_wrong": 2
+      },
+      {
+        "target": 11,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 12,
+        "eligible": 9,
+        "eligible_wrong": 3
+      },
+      {
+        "target": 13,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 14,
+        "eligible": 3,
+        "eligible_wrong": 3
+      },
+      {
+        "target": 15,
+        "eligible": 2,
+        "eligible_wrong": 2
+      },
+      {
+        "target": 16,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 17,
+        "eligible": 5,
+        "eligible_wrong": 5
+      },
+      {
+        "target": 18,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 19,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 20,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 21,
+        "eligible": 7,
+        "eligible_wrong": 7
+      },
+      {
+        "target": 22,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 23,
+        "eligible": 0,
+        "eligible_wrong": 0
+      }
+    ],
+    "old_primary_feasibility": false
+  },
+  {
+    "root": 25112502,
+    "matched_target_code_pairs_across_all_codes": 43,
+    "potentially_eligible_targets": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "observed_matched_pairs": 16,
+    "old_eligible_cues": 110,
+    "old_eligible_targets": 15,
+    "old_eligible_hard_cues": 18,
+    "old_eligible_ordinary_wrong": 40,
+    "old_eligible_hard_ordinary_wrong": 9,
+    "hard_target_ids": [
+      1,
+      4,
+      18,
+      2,
+      21,
+      0,
+      19,
+      7
+    ],
+    "counts_by_target": [
+      {
+        "target": 0,
+        "eligible": 6,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 1,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 2,
+        "eligible": 6,
+        "eligible_wrong": 6
+      },
+      {
+        "target": 3,
+        "eligible": 2,
+        "eligible_wrong": 2
+      },
+      {
+        "target": 4,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 5,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 6,
+        "eligible": 10,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 7,
+        "eligible": 3,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 8,
+        "eligible": 7,
+        "eligible_wrong": 3
+      },
+      {
+        "target": 9,
+        "eligible": 33,
+        "eligible_wrong": 6
+      },
+      {
+        "target": 10,
+        "eligible": 1,
+        "eligible_wrong": 1
+      },
+      {
+        "target": 11,
+        "eligible": 17,
+        "eligible_wrong": 4
+      },
+      {
+        "target": 12,
+        "eligible": 2,
+        "eligible_wrong": 2
+      },
+      {
+        "target": 13,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 14,
+        "eligible": 2,
+        "eligible_wrong": 2
+      },
+      {
+        "target": 15,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 16,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 17,
+        "eligible": 5,
+        "eligible_wrong": 5
+      },
+      {
+        "target": 18,
+        "eligible": 3,
+        "eligible_wrong": 3
+      },
+      {
+        "target": 19,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 20,
+        "eligible": 11,
+        "eligible_wrong": 4
+      },
+      {
+        "target": 21,
+        "eligible": 0,
+        "eligible_wrong": 0
+      },
+      {
+        "target": 22,
+        "eligible": 2,
+        "eligible_wrong": 2
+      },
+      {
+        "target": 23,
+        "eligible": 0,
+        "eligible_wrong": 0
+      }
+    ],
+    "old_primary_feasibility": false
+  }
+]

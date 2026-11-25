@@ -1,0 +1,46 @@
+{
+  "version": "sparse-route-diag-B-stopped-v1",
+  "status": "prospectively stopped at historical opportunity preflight",
+  "partial_report": "reports/sparse-modulation-r2-b/reviewed-disposition.md",
+  "proposal_commit": "9362c5f2a97a2835ed778f7ae4e29ca8f4084275",
+  "feasibility_registration_commit": "4f9dcf590f04abc6e0491afb4cd61c90b0f0d5f5",
+  "report_commit": "bb4ab51452b8cfae8576d80967c47814750267f3",
+  "physical_fits": 0,
+  "physical_model_forwards": 0,
+  "new_mask_exposures": 0,
+  "scope": "All files in B's final-round directory except this self-referential manifest. Historical source and input hashes are in feasibility-inputs.json.",
+  "files": {
+    "reports/sparse-modulation-r2-b/feasibility-command.txt": {
+      "bytes": 524,
+      "sha256": "b901861f38979ea453429678f8dde424f9a0eb797fdb98622c630e15bec1a32c"
+    },
+    "reports/sparse-modulation-r2-b/feasibility-inputs.json": {
+      "bytes": 1186,
+      "sha256": "34fa53056a1efdf79d4076676bac31c0416b30a4219feb978487bccd2c50d817"
+    },
+    "reports/sparse-modulation-r2-b/feasibility-receipt.json": {
+      "bytes": 1080,
+      "sha256": "fd7c9c1647ef6f0a8a9f8a3d77013d949a41dcf184da59277936aba87ec24a22"
+    },
+    "reports/sparse-modulation-r2-b/feasibility-receipt.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "reports/sparse-modulation-r2-b/feasibility-results.json": {
+      "bytes": 5747,
+      "sha256": "f5d2b2986739195793f2b863d6c8a615f845751d9177dd6d075dc38be92cf04c"
+    },
+    "reports/sparse-modulation-r2-b/feasibility.py": {
+      "bytes": 4040,
+      "sha256": "30b569839af91fb5d460f217683fec04a32e9b3a12d23a66397c193909fc524c"
+    },
+    "reports/sparse-modulation-r2-b/independent-proposal.md": {
+      "bytes": 10237,
+      "sha256": "3928d9ea4f0226b9238fc3b4e26ee4b49f8101b1563fe465af83ffdeb2486dec"
+    },
+    "reports/sparse-modulation-r2-b/reviewed-disposition.md": {
+      "bytes": 6521,
+      "sha256": "03ea38e8400a62c5578fca11e801a66b2c900475ab575ed5cae6a4e4aafa70ee"
+    }
+  }
+}

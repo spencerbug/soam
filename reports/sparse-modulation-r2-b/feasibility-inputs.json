@@ -1,0 +1,10 @@
+{
+  "reports/sparse-modulation-r2-b/independent-proposal.md": "3928d9ea4f0226b9238fc3b4e26ee4b49f8101b1563fe465af83ffdeb2486dec",
+  "reports/sparse-modulation-r2-b/feasibility.py": "30b569839af91fb5d460f217683fec04a32e9b3a12d23a66397c193909fc524c",
+  "reports/sparse-modulation-b/archive/SM1-B-B-competitive-25112501-M24/ordinary.npz": "1132158d9e56a59482d6a82ccbbb7aa9f02c7d06cbbe2f428b143f1b4614953c",
+  "reports/sparse-modulation-b/archive/SM1-B-B-competitive-25112501-M24/training.npz": "78e340f4b889287927b790d7f4b9c6f7b99f3bc895d2ae5ed2d55fb5cfcc7529",
+  "reports/sparse-modulation-b/archive/SM1-B-compile-competitive-25112501-M24/table.npy": "fea25d115ad892c68f239bc95e7a7919132c5f05001dcbb2e287060c029df4fc",
+  "reports/sparse-modulation-b/archive/SM1-B-B-competitive-25112502-M24/ordinary.npz": "c7dfa519e89c3825b749546784a21d25ffb8c981851d65e462baa030d5ff4eec",
+  "reports/sparse-modulation-b/archive/SM1-B-B-competitive-25112502-M24/training.npz": "1e2a1e77202395f92d883b199f4fcd41f0756fc08c1d0c8e67fd32f6e2d9acce",
+  "reports/sparse-modulation-b/archive/SM1-B-compile-competitive-25112502-M24/table.npy": "c89675f6725a1ab1bf88193feef55610084970e3da3ae98e7ce7506bfcd0807f"
+}
