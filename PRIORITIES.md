@@ -335,6 +335,8 @@ establish attraction, sharing, learning, composition, or neuroscientific validit
 
 | 122 | [SOAM-122: Calibrate associative information storage against an established sparse memory](tickets/SOAM-122-associative-information-campaign.md) | P0 | in_progress | M1 | xhigh | [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) |
 
-| 123 | [SOAM-123: Establish a competent sparse distributed memory reference](tickets/SOAM-123-associative-information-reference.md) | P0 | in_progress | M1 | high | [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) |
+| 123 | [SOAM-123: Establish a competent sparse distributed memory reference](tickets/SOAM-123-associative-information-reference.md) | P0 | done | M1 | high | [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) |
 
-| 124 | [SOAM-124: Diagnose sparse neural storage versus cue-driven access](tickets/SOAM-124-associative-information-routing.md) | P0 | in_progress | M1 | high | [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) |
+| 124 | [SOAM-124: Diagnose sparse neural storage versus cue-driven access](tickets/SOAM-124-associative-information-routing.md) | P0 | done | M1 | high | [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) |
+| 125 | [SOAM-125: Discriminate the remaining conventional-memory access limitation](tickets/SOAM-125-reference-access-followup.md) | P0 | in_progress | M1 | high | [SOAM-123](tickets/SOAM-123-associative-information-reference.md), [SOAM-124](tickets/SOAM-124-associative-information-routing.md) |
+| 126 | [SOAM-126: Discriminate the remaining neural cue-response limitation](tickets/SOAM-126-neural-access-followup.md) | P0 | in_progress | M1 | high | [SOAM-123](tickets/SOAM-123-associative-information-reference.md), [SOAM-124](tickets/SOAM-124-associative-information-routing.md) |

@@ -46,7 +46,7 @@ The initial reports and judgment own existing measurements. Remaining charged fi
 
 ## Dependencies
 
-SOAM-123/124 are complete with independent judgment. Their findings select this bounded question, not a successful mechanism. The owner authorized in-scope second-round selection/execution; no historical allocation transfers.
+SOAM-123 and SOAM-124 are complete with independent judgment. Their findings select this bounded question, not a successful mechanism. The owner authorized in-scope second-round selection/execution; no historical allocation transfers.
 
 ## Completion record
 
