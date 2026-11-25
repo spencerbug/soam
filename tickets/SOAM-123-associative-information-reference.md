@@ -34,15 +34,16 @@ Can a faithful sparse distributed memory establish usable random-payload storage
 ResearcherA owns reference fidelity, ordinary sparse-memory explanation and its declared track. Follow the [owner selection](../docs/requests/associative_information_2026_11_25.md).
 Methods v1 are frozen after independent proposals and reciprocal critique; additive
 implementation is released. The owner approved the fresh72-fit campaign allocation.
-No fitting, tests that fit, generated scientific data or model evaluation yet.
+The initial inventory is complete. Locked reports and canonical raw archives await
+independent adjudication; no follow-up is activated.
 
 ## Acceptance criteria
 
 - [x] Record distinct independent proposals before critique and implementation.
-- [ ] Freeze reference fidelity, common task, baselines, criteria, cost/exposure
+- [x] Freeze reference fidelity, common task, baselines, criteria, cost/exposure
   accounting, finite inventory, stopping rules and source contracts.
-- [ ] Obtain a fresh bounded allocation and pass required checks/resource preflight.
-- [ ] Complete the finite inventory or preserve honest partial/stopped evidence.
+- [x] Obtain a fresh bounded allocation and pass required checks/resource preflight.
+- [x] Complete the finite inventory or preserve honest partial/stopped evidence.
 - [ ] Lock reports/artifacts and obtain independent joint judgment.
 - [ ] Record decision value, limitations, resources and publication-candidate notes.
 
@@ -60,5 +61,4 @@ capacity evidence. Its50/90 fits and unused resources remain historical.
 
 ## Completion record
 
-Design/reciprocal method review complete; additive implementation underway. No
-scientific result, fit or new corpus exposure.
+Initial execution and sealed analysis complete. See the locked [reference report](../reports/associative-information-a/report.md) and campaign ledger for source, seeds, costs and all outcomes. Independent judgment pending.
