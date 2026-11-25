@@ -1,0 +1,49 @@
+{
+  "id": "SM2-A-CHECK-01",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-c",
+    "import sys, torch, pytest; torch.set_num_threads(1); torch.set_num_interop_threads(1); torch.use_deterministic_algorithms(True); sys.exit(pytest.main([\"-q\", \"tests/test_sparse_route_common.py\", \"tests/test_sparse_route_a.py\"]))"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-sparse-a",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 15.0,
+    "wall_seconds": 30.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T15:46:58Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        26902,
+        26904,
+        26905
+      ],
+      "rss_bytes": 24592384,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.01888687489554286
+    },
+    {
+      "pids": [
+        26902,
+        26904,
+        26910
+      ],
+      "rss_bytes": 322306048,
+      "cpu_seconds_snapshot": 0.9600000000000001,
+      "cpu_percent_snapshot": 89.60000000000001,
+      "elapsed_seconds": 1.0476127921137959
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 322306048,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 26904,
+  "supervisor_pid": 26902,
+  "returncode": 0,
+  "execution_wall_seconds": 2.058239709120244,
+  "cpu_seconds": 1.329652,
+  "completed_utc": "2026-11-25T15:47:01Z"
+}

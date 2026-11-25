@@ -1,0 +1,210 @@
+{
+  "actual_calls": 27648,
+  "cells": {
+    "SM2-A-25112501-BANK-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.02892200000000056,
+      "file_sha256": "3a0a0a3cbeb939e2121e886b1501e4deffaf34150977f0e123c61622ef969798",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "36d2151fd2bea8f19d3262404813919dcf78c31b0a0b9e74ed169e5155483e72",
+      "status": "complete"
+    },
+    "SM2-A-25112501-FF20-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.04595000000000038,
+      "file_sha256": "5fa2cc909b31b021f0577c1d6897a3caecbac8f23f803fdde8541df40c3aa61b",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "ade2cc8e62fa1860daa894f750cb8929d15917df186edb3d471c07249b027f3b",
+      "status": "complete"
+    },
+    "SM2-A-25112501-RNN20-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.18353399999999986,
+      "file_sha256": "504e77f1457349f23a055219792e21c5db4b5b606b177e31742685adebdbaed0",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "9ffcc9e86bd49b4dc961b53564bf8d97ce0b5ed69eea77fb421d353a13180636",
+      "status": "complete"
+    },
+    "SM2-A-25112501-modulated-compatible": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.46314900000000003,
+      "file_sha256": "c1504c53c6412c31ca97bd5f6c4d6b0ec6b3e223629c3b0e2e044b3d05f1bb3f",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "1a3ab27e8972a2342bbbe16e3962fa8b31ec3998e998b86eda143c4da46a1ac9",
+      "status": "complete"
+    },
+    "SM2-A-25112501-modulated-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 91201,
+      "cell_cpu": 0.5026059999999999,
+      "file_sha256": "ccc63125a821b621f8ef37d99fcbc367ae2d4625cf0a0eac0c32542fe0ff0793",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "1a3ab27e8972a2342bbbe16e3962fa8b31ec3998e998b86eda143c4da46a1ac9",
+      "status": "complete"
+    },
+    "SM2-A-25112501-modulated-unrelated": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.46179499999999996,
+      "file_sha256": "29f791911ec1763d87d4db87d79138c80802e29f4ec9f5378cee7384b2a81c25",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "1a3ab27e8972a2342bbbe16e3962fa8b31ec3998e998b86eda143c4da46a1ac9",
+      "status": "complete"
+    },
+    "SM2-A-25112501-ordinary_sparse-compatible": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.45009299999999985,
+      "file_sha256": "a8fa5fa15d07314a59a79130af9b60d8bd8f73986302fe87d1a02c430b0ed72b",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "6d98994bcb741924d99b6c888638f621adcce0ed5a26a8653f5572d80c748d81",
+      "status": "complete"
+    },
+    "SM2-A-25112501-ordinary_sparse-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 90483,
+      "cell_cpu": 0.47587400000000013,
+      "file_sha256": "40f78468526119cc8d07c83823596aaa9796e3b4c887d9cb91943ce746cc49eb",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "6d98994bcb741924d99b6c888638f621adcce0ed5a26a8653f5572d80c748d81",
+      "status": "complete"
+    },
+    "SM2-A-25112501-ordinary_sparse-unrelated": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.4528399999999997,
+      "file_sha256": "b925bdb251244cbfe0dcea65fc67003cdf6c17ce1d83b215976c5229ba0477eb",
+      "no_write": true,
+      "query_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+      "represented": 1536,
+      "selected_hash": "6d98994bcb741924d99b6c888638f621adcce0ed5a26a8653f5572d80c748d81",
+      "status": "complete"
+    },
+    "SM2-A-25112502-BANK-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.030770000000000408,
+      "file_sha256": "8551ad337191ca1ba355fa51ea0eea8e4f0ab31511f0feb9e7a006106c4aa009",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "9a2a29044010ec302d1fc9af40f726c2c87d7febfce72dd7ea370e2384d07ccb",
+      "status": "complete"
+    },
+    "SM2-A-25112502-FF20-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.048189999999999955,
+      "file_sha256": "7597cbdceb33d92e013d3c9979ff41bd37ff4e2c1851a24705f386aca3d769ed",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "235a0e83d91cb35c073ec0bf9a9e62f8575c0996d420557a0c5a5dfa59406cfd",
+      "status": "complete"
+    },
+    "SM2-A-25112502-RNN20-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.18902700000000028,
+      "file_sha256": "577291931fedf3b7af138068cf6fba9d5ffa4e7aad5254c9f1fd1652ef21a7d4",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "b195ed5ccc988ecbc0edd5d4fe45ec7c2bab02a5e313507cacd014a2abdacad3",
+      "status": "complete"
+    },
+    "SM2-A-25112502-modulated-compatible": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.4714930000000006,
+      "file_sha256": "63a63c3d0a404766eac5adf8cbec243ef17ca6fe4c19f8640897bf08272a6b02",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "add28e324caad7dec3e19f53946fc58e4901d58598080de459b254f00128f398",
+      "status": "complete"
+    },
+    "SM2-A-25112502-modulated-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 91325,
+      "cell_cpu": 0.5023039999999996,
+      "file_sha256": "b5a05b1f6d022da3cc6cc80ccaf8d8a3d59f6b70d3fba13eb8f1a281d7f2fcd0",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "add28e324caad7dec3e19f53946fc58e4901d58598080de459b254f00128f398",
+      "status": "complete"
+    },
+    "SM2-A-25112502-modulated-unrelated": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.46768199999999993,
+      "file_sha256": "158255b823012ba7f41892df3defb62ad1cf0ac212775aee136d79af4039f23d",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "add28e324caad7dec3e19f53946fc58e4901d58598080de459b254f00128f398",
+      "status": "complete"
+    },
+    "SM2-A-25112502-ordinary_sparse-compatible": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.4532309999999997,
+      "file_sha256": "ab862e4c82d7f1683db622b22c2f83361713e3ff6417ace136de69473ec2f08a",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "2731c88fd7f488d018f30f7153653a8a1eddcbc831cabb95efd73c557b67bbb0",
+      "status": "complete"
+    },
+    "SM2-A-25112502-ordinary_sparse-ordinary": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 90831,
+      "cell_cpu": 0.4764520000000001,
+      "file_sha256": "95ca650c081230554d67531b9825bca72f7818bc9099f0d22b58384f94530a4f",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "2731c88fd7f488d018f30f7153653a8a1eddcbc831cabb95efd73c557b67bbb0",
+      "status": "complete"
+    },
+    "SM2-A-25112502-ordinary_sparse-unrelated": {
+      "actual_calls": 1536,
+      "actual_rank_comparisons": 0,
+      "cell_cpu": 0.4515420000000008,
+      "file_sha256": "6f2a94be23749ec72af22105117c1f969eed3d77f36c2fb001518e0ad13b50cd",
+      "no_write": true,
+      "query_hash": "12e4e7e2846572f65c91d6fba1b83eac2383e6d3f18db7eea2ce8bcc24e5c0e3",
+      "represented": 1536,
+      "selected_hash": "2731c88fd7f488d018f30f7153653a8a1eddcbc831cabb95efd73c557b67bbb0",
+      "status": "complete"
+    }
+  },
+  "compilers": 0,
+  "cpu_seconds": 6.771355000000001,
+  "fits": 0,
+  "job": "SM2-A-DIAGNOSTIC-01",
+  "peak_process_rss": 328400896,
+  "status": "complete",
+  "wall_seconds": 6.778504374902695
+}

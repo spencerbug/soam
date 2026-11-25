@@ -1,0 +1,354 @@
+{
+  "bank_hash": "36d2151fd2bea8f19d3262404813919dcf78c31b0a0b9e74ed169e5155483e72",
+  "comparisons": {},
+  "conditions": {
+    "ordinary": {
+      "metrics": {
+        "bit_error": 0.025227864583333332,
+        "erased_errors": 439,
+        "exact_hits": 1221,
+        "exact_hits_per_target": [
+          46,
+          52,
+          54,
+          59,
+          60,
+          57,
+          41,
+          59,
+          52,
+          38,
+          55,
+          55,
+          54,
+          43,
+          40,
+          47,
+          58,
+          59,
+          49,
+          43,
+          56,
+          55,
+          49,
+          40
+        ],
+        "exact_recall": 0.794921875,
+        "identity_accuracy": 0.9934895833333334,
+        "identity_hits": 1526,
+        "mse": 0.07979352394124165,
+        "per_association_recall": [
+          0.71875,
+          0.8125,
+          0.84375,
+          0.921875,
+          0.9375,
+          0.890625,
+          0.640625,
+          0.921875,
+          0.8125,
+          0.59375,
+          0.859375,
+          0.859375,
+          0.84375,
+          0.671875,
+          0.625,
+          0.734375,
+          0.90625,
+          0.921875,
+          0.765625,
+          0.671875,
+          0.875,
+          0.859375,
+          0.765625,
+          0.625
+        ],
+        "qualifies": false,
+        "visible_errors": 181,
+        "worst_association_recall": 0.59375
+      },
+      "participation_min_max": {
+        "content_active": [
+          20,
+          20
+        ],
+        "content_nonzero": [
+          20,
+          20
+        ],
+        "controller_active": [
+          0,
+          0
+        ],
+        "controller_nonzero": [
+          0,
+          0
+        ]
+      },
+      "strata": {
+        "eligible": {
+          "erased": 439,
+          "exact": 1221,
+          "identity": 1526,
+          "n": 1536,
+          "visible": 181
+        },
+        "eligible_hard": {
+          "erased": 209,
+          "exact": 367,
+          "identity": 509,
+          "n": 512,
+          "visible": 74
+        },
+        "hard": {
+          "erased": 209,
+          "exact": 367,
+          "identity": 509,
+          "n": 512,
+          "visible": 74
+        },
+        "ineligible": {
+          "erased": 0,
+          "exact": 0,
+          "identity": 0,
+          "n": 0,
+          "visible": 0
+        },
+        "modulated_hard": {
+          "erased": 125,
+          "exact": 421,
+          "identity": 508,
+          "n": 512,
+          "visible": 62
+        },
+        "remaining": {
+          "erased": 230,
+          "exact": 854,
+          "identity": 1017,
+          "n": 1024,
+          "visible": 107
+        },
+        "target_00": {
+          "erased": 23,
+          "exact": 46,
+          "identity": 63,
+          "n": 64,
+          "visible": 8
+        },
+        "target_01": {
+          "erased": 16,
+          "exact": 52,
+          "identity": 64,
+          "n": 64,
+          "visible": 4
+        },
+        "target_02": {
+          "erased": 18,
+          "exact": 54,
+          "identity": 63,
+          "n": 64,
+          "visible": 11
+        },
+        "target_03": {
+          "erased": 7,
+          "exact": 59,
+          "identity": 64,
+          "n": 64,
+          "visible": 1
+        },
+        "target_04": {
+          "erased": 7,
+          "exact": 60,
+          "identity": 64,
+          "n": 64,
+          "visible": 1
+        },
+        "target_05": {
+          "erased": 12,
+          "exact": 57,
+          "identity": 63,
+          "n": 64,
+          "visible": 6
+        },
+        "target_06": {
+          "erased": 33,
+          "exact": 41,
+          "identity": 63,
+          "n": 64,
+          "visible": 16
+        },
+        "target_07": {
+          "erased": 7,
+          "exact": 59,
+          "identity": 64,
+          "n": 64,
+          "visible": 2
+        },
+        "target_08": {
+          "erased": 7,
+          "exact": 52,
+          "identity": 64,
+          "n": 64,
+          "visible": 9
+        },
+        "target_09": {
+          "erased": 40,
+          "exact": 38,
+          "identity": 62,
+          "n": 64,
+          "visible": 14
+        },
+        "target_10": {
+          "erased": 14,
+          "exact": 55,
+          "identity": 64,
+          "n": 64,
+          "visible": 2
+        },
+        "target_11": {
+          "erased": 12,
+          "exact": 55,
+          "identity": 64,
+          "n": 64,
+          "visible": 2
+        },
+        "target_12": {
+          "erased": 15,
+          "exact": 54,
+          "identity": 64,
+          "n": 64,
+          "visible": 7
+        },
+        "target_13": {
+          "erased": 34,
+          "exact": 43,
+          "identity": 64,
+          "n": 64,
+          "visible": 15
+        },
+        "target_14": {
+          "erased": 40,
+          "exact": 40,
+          "identity": 63,
+          "n": 64,
+          "visible": 14
+        },
+        "target_15": {
+          "erased": 21,
+          "exact": 47,
+          "identity": 64,
+          "n": 64,
+          "visible": 11
+        },
+        "target_16": {
+          "erased": 8,
+          "exact": 58,
+          "identity": 64,
+          "n": 64,
+          "visible": 1
+        },
+        "target_17": {
+          "erased": 4,
+          "exact": 59,
+          "identity": 63,
+          "n": 64,
+          "visible": 8
+        },
+        "target_18": {
+          "erased": 16,
+          "exact": 49,
+          "identity": 63,
+          "n": 64,
+          "visible": 9
+        },
+        "target_19": {
+          "erased": 22,
+          "exact": 43,
+          "identity": 64,
+          "n": 64,
+          "visible": 8
+        },
+        "target_20": {
+          "erased": 10,
+          "exact": 56,
+          "identity": 64,
+          "n": 64,
+          "visible": 2
+        },
+        "target_21": {
+          "erased": 11,
+          "exact": 55,
+          "identity": 64,
+          "n": 64,
+          "visible": 10
+        },
+        "target_22": {
+          "erased": 24,
+          "exact": 49,
+          "identity": 63,
+          "n": 64,
+          "visible": 13
+        },
+        "target_23": {
+          "erased": 38,
+          "exact": 40,
+          "identity": 64,
+          "n": 64,
+          "visible": 7
+        },
+        "whole": {
+          "erased": 439,
+          "exact": 1221,
+          "identity": 1526,
+          "n": 1536,
+          "visible": 181
+        }
+      }
+    }
+  },
+  "cpu_seconds": 0.19981400000000038,
+  "criteria": {},
+  "donor_summary": {},
+  "fresh_cue_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+  "hard_ids": [
+    1,
+    15,
+    9,
+    13,
+    23,
+    19,
+    22,
+    10
+  ],
+  "method": "RNN20",
+  "modulated_hard_ids": [
+    13,
+    8,
+    10,
+    4,
+    22,
+    0,
+    5,
+    17
+  ],
+  "ordinary_source": "archive/SM1-A-RNN20-25112501-M24",
+  "queries": 1536,
+  "resources": {
+    "adam_and_gradient_bytes": 18144,
+    "base_forward_macs_per_query": 5440,
+    "content_active": 20,
+    "controller_active": 0,
+    "deployment_bytes": 10368,
+    "output_coordinates": 16,
+    "persistent_bytes": 8608,
+    "retained_state_scalars": 20,
+    "route_index_bytes": 0,
+    "single_query_workspace_upper_bytes": 1600,
+    "state_bytes": 160,
+    "total_memory_neurons": 20,
+    "trainable_parameters": 756
+  },
+  "root": 25112501,
+  "selected_hash": "9ffcc9e86bd49b4dc961b53564bf8d97ce0b5ed69eea77fb421d353a13180636",
+  "selection": {}
+}
