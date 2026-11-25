@@ -1,0 +1,17 @@
+{
+  "campaign": "SOAM-122",
+  "track": "A",
+  "protocol_version": 2,
+  "releases": {
+    "AI2-A-CHECK": {"phase":"check","fits":0,"constructed_tests":1,"constructed_weight_queries":4,"vote_and_sign_vectors":12,"malformed_codes":1,"tie_average_cases":2,"guard_cases":4,"cpu_seconds":5,"wall_seconds":10,"memory_bytes":536870912,"artifact_bytes":1048576},
+    "AI2-A-WEIGHT": {"phase":"weight","fits":0,"roots":[251125101,251125102,251125103,251125104],"load":32,"queries":8192,"shell_vectors":32768,"linear_replays":8192,"alternative_read_vectors":16384,"reused_table_masked":8192,"reused_clean_per_method":128,"cpu_seconds":30,"wall_seconds":60,"memory_bytes":1073741824,"artifact_bytes":4194304}
+  },
+  "source_paths":[
+    "docs/ASSOCIATIVE_INFORMATION_ROUND2.md","docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
+    "reports/associative-information-r2-a/independent-proposal.md","reports/associative-information-r2-a/reviewed-method.md","reports/associative-information-r2-a/reciprocal-review.md","reports/associative-information-r2-a/execution-v2.json","reports/associative-information-r2-a/commands-v2.md",
+    "reports/associative-information-a/archive-manifest.json","reports/associative-information-campaign/archive-custody.json",
+    "soam/__init__.py","soam/associative_information/__init__.py","soam/associative_information/data.py","soam/associative_information/sdm.py","soam/associative_information/read_weight_a.py",
+    "soam/capacity/__init__.py","soam/capacity/data.py","soam/capacity/models.py","soam/capacity/engine.py","soam/capacity/runner.py",
+    "tests/test_associative_information_read_weight_a.py","scripts/gcap_opt_job.py","pyproject.toml","uv.lock"
+  ]
+}
