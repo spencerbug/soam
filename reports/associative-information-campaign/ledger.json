@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "round2 distinct pair selected; reciprocal critique, no implementation or numerical release",
+  "phase": "round2 methods frozen; additive implementation only",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -460,7 +460,7 @@
   },
   "next_round": {
     "scope": "Discriminate avoidable ordinary-access errors from residual cue-response/interference under unchanged storage/learning contracts",
-    "phase": "selected independent methods; reciprocal critique only",
+    "phase": "methods frozen; implementation authorized, numerical preflight pending",
     "tickets": {
       "A": "SOAM-125",
       "B": "SOAM-126"
@@ -480,6 +480,49 @@
       "B": "Privileged fixed-route controller versus content missing-input restoration"
     },
     "selection_reason": "Distinct read-only diagnoses of avoidable access errors under unchanged storage/learning contracts; outcomes could route evidence combination versus cue robustness. Neither promotes privileged results to ordinary capacity.",
-    "new_fits_proposed": 0
+    "new_fits_proposed": 0,
+    "protocol": "docs/ASSOCIATIVE_INFORMATION_ROUND2.md",
+    "reviewed_methods": {
+      "A": "29d3bffd5cbc065451888f69137442195eebc1b1",
+      "B": "4ca3a6ec95e7a9dc5d1e8376581e224375b76259"
+    },
+    "proposed_jobs": [
+      {
+        "id": "AI2-A-CHECK",
+        "fits": 0,
+        "cpu_seconds": 5,
+        "wall_seconds": 10,
+        "memory_bytes": 536870912,
+        "artifact_bytes": 1048576
+      },
+      {
+        "id": "AI2-B-CHECK",
+        "fits": 0,
+        "cpu_seconds": 8,
+        "wall_seconds": 15,
+        "memory_bytes": 536870912,
+        "artifact_bytes": 262144
+      },
+      {
+        "id": "AI2-A-WEIGHT",
+        "fits": 0,
+        "cpu_seconds": 30,
+        "wall_seconds": 60,
+        "memory_bytes": 1073741824,
+        "artifact_bytes": 4194304
+      },
+      {
+        "id": "AI2-B-CROSSOVER",
+        "fits": 0,
+        "cpu_seconds": 82,
+        "wall_seconds": 165,
+        "memory_bytes": 1073741824,
+        "artifact_bytes": 16515072
+      }
+    ],
+    "collaboration": [
+      "B prompts tie-stratified and tie-averaged evidence, difficult-key flat comparison and integer bounds in A",
+      "A prompts projected perturbation orientation, exact diagonal replay/call accounting and controller direct-readout alternative in B"
+    ]
   }
 }
