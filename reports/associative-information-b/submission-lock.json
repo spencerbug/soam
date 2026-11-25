@@ -1,0 +1,67 @@
+{
+  "analysis_commit": "efb39c2ff07c53cb9d33a380c269032e49508549",
+  "files": {
+    "reports/associative-information-b/analysis-command.txt": {
+      "bytes": 1381,
+      "sha256": "b684d8c27a6eeab72f21c4bf9fcf267bd34c811342b271aca997b0d91da80b1e"
+    },
+    "reports/associative-information-b/analysis/cell-outcomes.md": {
+      "bytes": 1749,
+      "sha256": "6a384c369526d471b216376caa875e70b6a6965c1734adef2c37757cec2e16d3"
+    },
+    "reports/associative-information-b/analysis/evidence.json": {
+      "bytes": 348937,
+      "sha256": "782146eef5be1b20f185ffe2fc6b3d116a3e62466d669afbfa47ca9d5009358a"
+    },
+    "reports/associative-information-b/analysis/raw-manifest.json": {
+      "bytes": 34639,
+      "sha256": "7ce50d277095b81dd5216d6a25f05bbeb7c9c5faeeeb9339a5dc729d28024a3a"
+    },
+    "reports/associative-information-b/analysis/validation-curves.png": {
+      "bytes": 152851,
+      "sha256": "8830c262e149a8e744128848474ba6703d57ed00c44c0dee813aa11b91566f65"
+    },
+    "reports/associative-information-b/analyze.py": {
+      "bytes": 21147,
+      "sha256": "619f071c675c14e0f3c4f29fc22d56b465ede489279db1b61b153621c933c706"
+    },
+    "reports/associative-information-b/commands-v1.md": {
+      "bytes": 4071,
+      "sha256": "a9baa49ef93c29675ce7e8293285aab83e30269b1e8fd13f866d7214aaae51eb"
+    },
+    "reports/associative-information-b/compact-receipts.json": {
+      "bytes": 1824,
+      "sha256": "167a2e0e3d68838705b1437d7d71e0bbc7d011242e01cc013ff03950f65db49e"
+    },
+    "reports/associative-information-b/execution-v1.json": {
+      "bytes": 1852,
+      "sha256": "bcdf410640681162bf24c26ae45f08ce58f65561ffb2ff340ba4115c2180a1fa"
+    },
+    "reports/associative-information-b/independent-proposal.md": {
+      "bytes": 21234,
+      "sha256": "176bac07ed85cd45f49aa1140df4101a1fdfb316a54283c949af16332fc86758"
+    },
+    "reports/associative-information-b/reciprocal-review.md": {
+      "bytes": 6334,
+      "sha256": "09a037b779dc19468ecf7ed939c733f8010567f55d1d0183aec5d650e4f35ea1"
+    },
+    "reports/associative-information-b/report.md": {
+      "bytes": 24046,
+      "sha256": "220a368b0ffb1bc128a2e16d35bb376ce0749a853c35f34bc8d3eb8e0f3eff1e"
+    },
+    "reports/associative-information-b/reviewed-method.md": {
+      "bytes": 16558,
+      "sha256": "dd48079e016c49e5fab1702a0725e9faf78850b59312bc6b187cfbf80e766c14"
+    }
+  },
+  "generating_commit": "6fb0c473ca1288098c70264d1ac2d76784da1c88",
+  "policy": "Original local arrays are retained in one canonical copy and excluded from Git. SHA256 per file in raw manifest. This submission lock excludes itself.",
+  "raw_bytes": 45311297,
+  "raw_file_count": 221,
+  "raw_manifest": "reports/associative-information-b/analysis/raw-manifest.json",
+  "raw_path": "runs/associative-information/B",
+  "report_commit": "035e61b29d9d4f9ae1934460d5dee7173ed263f5",
+  "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e",
+  "track": "B",
+  "version": "AI1-B-report-v1"
+}
