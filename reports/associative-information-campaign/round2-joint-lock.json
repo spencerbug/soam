@@ -1,0 +1,21 @@
+{
+  "status": "both locked; compact lock file hashes verified after sequential integration",
+  "tracks": {
+    "A": {
+      "commit": "e2561aa1b143b69e91c47a2800d3a3ea18f5a326",
+      "report_sha256": "d1df46aa60ac8b2697fe572491f7a4a17f29e5dd311da553cde9911ad2b2a357",
+      "raw_manifest_sha256": "764e83f0e38b7ee78135421a2044ec929ef64d299663223536705d0f397b896b",
+      "submission_lock_sha256": "b5827ed27b75a5a1c7df22c9a644af6e79c8e88db1cc582c534f3554fe469f39",
+      "path": "reports/associative-information-r2-a",
+      "canonical_raw": "runs/associative-information/R2-A"
+    },
+    "B": {
+      "commit": "9795632b2431b3baa4c9519c69b990fbb8b7a86c",
+      "report_sha256": "6a09fb0254ba2cba40575aec3b26ac6994680fe1c048b47cfbe359e088c26a66",
+      "raw_manifest_sha256": "c34a84e4bf1c9bb5118852620c2977860f91c69a896cc8df9b901ad82a8e74b9",
+      "submission_lock_sha256": "4f30051df2e23d8375c0e916a0ac854ceaec9ed955b07239d9ed79f3449a5d68",
+      "path": "reports/associative-information-r2-b",
+      "canonical_raw": "runs/associative-information/R2-B"
+    }
+  }
+}

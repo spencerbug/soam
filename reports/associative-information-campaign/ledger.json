@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "round2 complete; researcher reports/manifests pending joint lock",
+  "phase": "joint locked submissions ready for independent final judgment",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -249,7 +249,8 @@
     "round1_report": "reports/associative-information-campaign/judge-round1.md",
     "public_next_brief": "reports/associative-information-campaign/judge-next-competition.md",
     "round1_complete": true,
-    "unresolved_objections": []
+    "unresolved_objections": [],
+    "round2_packet": "reports/associative-information-campaign/judge-round2-packet.md"
   },
   "common_protocol": "docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
   "reviewed_methods": {
@@ -496,7 +497,7 @@
   },
   "next_round": {
     "scope": "Discriminate avoidable ordinary-access errors from residual cue-response/interference under unchanged storage/learning contracts",
-    "phase": "round2 complete; researcher reports/manifests pending joint lock",
+    "phase": "joint locked submissions ready for independent final judgment",
     "tickets": {
       "A": "SOAM-125",
       "B": "SOAM-126"
@@ -593,6 +594,93 @@
       ],
       "aggregate_conservative_sampled_peak_bytes": 618708992,
       "note": "Short runs completed before follow-up pressure command; both per-tree monitors sampled during execution. Sum of individual sampled peaks is conservative for observed overlap, not true peak."
+    },
+    "locked_submissions": {
+      "A": {
+        "commit": "e2561aa1b143b69e91c47a2800d3a3ea18f5a326",
+        "report_sha256": "d1df46aa60ac8b2697fe572491f7a4a17f29e5dd311da553cde9911ad2b2a357",
+        "raw_manifest_sha256": "764e83f0e38b7ee78135421a2044ec929ef64d299663223536705d0f397b896b",
+        "submission_lock_sha256": "b5827ed27b75a5a1c7df22c9a644af6e79c8e88db1cc582c534f3554fe469f39",
+        "path": "reports/associative-information-r2-a",
+        "canonical_raw": "runs/associative-information/R2-A"
+      },
+      "B": {
+        "commit": "9795632b2431b3baa4c9519c69b990fbb8b7a86c",
+        "report_sha256": "6a09fb0254ba2cba40575aec3b26ac6994680fe1c048b47cfbe359e088c26a66",
+        "raw_manifest_sha256": "c34a84e4bf1c9bb5118852620c2977860f91c69a896cc8df9b901ad82a8e74b9",
+        "submission_lock_sha256": "4f30051df2e23d8375c0e916a0ac854ceaec9ed955b07239d9ed79f3449a5d68",
+        "path": "reports/associative-information-r2-b",
+        "canonical_raw": "runs/associative-information/R2-B"
+      }
+    }
+  },
+  "cost_accounting": {
+    "shared_cell_physical_clocks": [
+      {
+        "root": 251125101,
+        "method": "sdm",
+        "cpu_seconds": 0.097499,
+        "execution_wall_seconds": 0.0975153751205653
+      },
+      {
+        "root": 251125101,
+        "method": "table",
+        "cpu_seconds": 0.020425000000000026,
+        "execution_wall_seconds": 0.020423959009349346
+      },
+      {
+        "root": 251125102,
+        "method": "sdm",
+        "cpu_seconds": 0.09426800000000002,
+        "execution_wall_seconds": 0.0942700831219554
+      },
+      {
+        "root": 251125102,
+        "method": "table",
+        "cpu_seconds": 0.019187999999999983,
+        "execution_wall_seconds": 0.019191334024071693
+      },
+      {
+        "root": 251125103,
+        "method": "sdm",
+        "cpu_seconds": 0.09434200000000015,
+        "execution_wall_seconds": 0.09434583387337625
+      },
+      {
+        "root": 251125103,
+        "method": "table",
+        "cpu_seconds": 0.018780999999999937,
+        "execution_wall_seconds": 0.01878079096786678
+      },
+      {
+        "root": 251125104,
+        "method": "sdm",
+        "cpu_seconds": 0.11042600000000036,
+        "execution_wall_seconds": 0.11048824992030859
+      },
+      {
+        "root": 251125104,
+        "method": "table",
+        "cpu_seconds": 0.027499000000000162,
+        "execution_wall_seconds": 0.02749841706827283
+      }
+    ],
+    "shared_cost_transfer_A_to_B": {
+      "cpu_seconds": 0.24121400000000032,
+      "summed_job_wall_seconds": 0.2412570215528831
+    },
+    "rule": "Half each shared cell measured CPU/wall transfers A to B; A retains shared-job overhead. Custody process split half. Verification charged centrally. No double counting.",
+    "charged_through_round2_science": {
+      "A": {
+        "fits": 28,
+        "cpu_seconds": 9.750525499999998,
+        "summed_job_wall_seconds": 15.678156125009991
+      },
+      "B": {
+        "fits": 26,
+        "cpu_seconds": 102.90920849999999,
+        "summed_job_wall_seconds": 105.67009796143975
+      }
     }
   }
 }
