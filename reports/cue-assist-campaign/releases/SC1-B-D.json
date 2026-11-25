@@ -1,0 +1,46 @@
+{
+  "campaign": "SOAM-127",
+  "job_id": "SC1-B-D",
+  "phase": "science",
+  "roots": [
+    "bank01",
+    "bank02",
+    "bank03",
+    "bank04"
+  ],
+  "generating_commit": "5fd0bfd8548c2439885c10d851cf5c19bdd1985d",
+  "source_hashes": {
+    "docs/SYMMETRIC_CUE_ASSIST.md": "a54e523c685bc2f210084dfd3ce734b1462c20b8798e4fc653d99353649e2cc9",
+    "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4",
+    "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+    "reports/cue-assist-b/proposal.md": "2dd25a00ce48ad4b80f9989d63edb1e860215bcb2efa9f01cc9cee40b6d33984",
+    "reports/cue-assist-b/reviewed-design.md": "5541cd9d1ddcac90112fc1253da2adeb794b4ec73150e755484c23348af07d39",
+    "soam/cue_assist_lookup.py": "dc4390210b03a3738c21f369f5d44ffa19107d519c65661a2887140b1fa3ace4",
+    "reports/cue-assist-b/execution.md": "4ccbc262041664de5be6618bf1fcf52c7eef3d6007f6e5d988ad5ba37d037ec4"
+  },
+  "source_fingerprint": "b448c5f1a15984be4c26bd280c4e4d0fde317ccbac14ffa1e9d7ff29824327ef",
+  "shared_dir": "/Users/spencerneilan/workspace/soam/reports/cue-assist-campaign/shared",
+  "output_dir": "/private/tmp/soam-cue-assist-b/reports/cue-assist-b/raw/SC1-B-D",
+  "shared_receipts": {
+    "bank01": "3d3e12ea5ce3bc0dd301f732a93499acc8a14b1efa210b67c34312bf1abf06aa",
+    "bank02": "674dbc691a5ca890c4012ccff17d67f815a7d0d784739c44d3a254f086d22cf2",
+    "bank03": "bc619b81907535770417863a9d1aa76754c068ba62ad90b66b99af745bbe47ae",
+    "bank04": "3221ced19c2f74070fb72b628491f8bb124b7509cf50bda4c8e91db86ec1a552"
+  },
+  "numerical_release": true,
+  "kind": "lookup",
+  "expected_worktree": "/private/tmp/soam-cue-assist-b",
+  "expected_python": "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+  "caps": {
+    "builds": 4,
+    "receiver_calls": 6144,
+    "lookup_scans": 3072,
+    "cpu_seconds": 100,
+    "wall_seconds": 200,
+    "rss_bytes": 1073741824,
+    "artifact_bytes": 12582912
+  }
+}

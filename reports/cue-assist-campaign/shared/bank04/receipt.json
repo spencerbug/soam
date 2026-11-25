@@ -1,0 +1,133 @@
+{
+ "acquisition_order": [
+  8,
+  1,
+  5,
+  9,
+  11,
+  3,
+  0,
+  4,
+  13,
+  7,
+  2,
+  15,
+  14,
+  6,
+  12,
+  10
+ ],
+ "array_hashes": {
+  "clean_codes": "529c9d86a1c5de0c56115fec6283972115b87094473b4f6daf3ef06b5f33c9e2",
+  "clean_logits": "8d82dc04de6083ce88bf46d5b5c2234aa3f411fdf054667bfa2d5d3ce6978c2f",
+  "decoder": "ee82c509f6e1c21b23f4a9bd8652a76b5022f4d4f6730d468b279f4c8590ed49",
+  "h": "017d39fadb068be8b392e827311ed41481b46b51b643bf0b580e80b6140ced08",
+  "mask": "cda18df2cfb6480c21699895066014091f59839fb467d0484c8aa6345fde8ee0",
+  "member": "de1c730dae863feeb5b4aec6dda538472767cb3f892a1af4d33ab3621a000b1b",
+  "payloads": "7fb2b7aabaf783af568758e2985888ab5d8a08801deb9a41107823b6356e9189",
+  "stratum": "9d572e7952530c7eb214dfe558c4a4efeb2bc2291c6302290f9e7180ca69f05f",
+  "twin_partner": "43e183cee7ba18a8e5d8fbaf6f9a92034779c078663177efa36450c34e1e1224",
+  "x": "c12c8063c259faeab0ee06ff79d798038ad0395af4f1853c8b67d4500caee2a1"
+ },
+ "artifacts": {
+  "acquisition.npz": {
+   "bytes": 482,
+   "sha256": "8634b100d674c151c86840b696c31aa0308d67bc18fd026ae97a82e53b9eab27"
+  },
+  "clean_logits.npy": {
+   "bytes": 4224,
+   "sha256": "ba5ab6f8082749f0e3b69de3a3784e213c6656f7850dc7b44beeaca7245efb2c"
+  },
+  "decoder.npy": {
+   "bytes": 16512,
+   "sha256": "cd2bdfd22f03a11fe204ebdb4fe3dadadc6726ece8cc9aea6b8ff11e9045c89b"
+  },
+  "evaluator.npz": {
+   "bytes": 1305,
+   "sha256": "5321681cdf232fc650bdd2b2bed2ffe86ce89a6aa1d567ad3830935a8b2b11fb"
+  },
+  "observations.npz": {
+   "bytes": 5883,
+   "sha256": "51d86b064a336e423e4e4c5b62cc420dee1fff2692319df78f37bdd55f7b0cc0"
+  }
+ },
+ "built_receivers": 1,
+ "clean_bindings": 32,
+ "clean_physical_reads": 16,
+ "common_module_sha256": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+ "contexts_per_row": 2,
+ "cpu_seconds": 0.008669000000000038,
+ "decoder_bytes": 16384,
+ "distinct_keys": 16,
+ "domain": "SOAM-127/cue-assist-v1",
+ "masked_training_views": 0,
+ "pair_proposals": 8,
+ "payload_proposals": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "phase": "science",
+ "root": "bank04",
+ "seed_namespaces": {
+  "acquisition_order": 8077540957614679397,
+  "keys_per_pair": [
+   11544647207993605929,
+   9422158252770407068,
+   12081700224605995629,
+   14891026856979823827,
+   2036726923483503601,
+   7393007094863370196,
+   18036150987957214876,
+   10044203759301381697
+  ],
+  "payloads_per_pair": [
+   3106922483549623977,
+   1268951733855887458,
+   17630558047398691961,
+   885962586654514319,
+   7374672436008459010,
+   12026517370710494935,
+   2094378794812773355,
+   13608006863521797634
+  ],
+  "unseen_masks_per_pair": [
+   5538831149072502592,
+   8086913295602158727,
+   8483482350638302078,
+   17557740873139495892,
+   6388376056944406384,
+   6801137530881720468,
+   12692518119284948235,
+   8691252633540942777
+  ]
+ },
+ "singular_values": [
+  8.927669598481703,
+  5.870309482603716,
+  5.473567015860293,
+  5.1808255795070135,
+  4.045686279948075,
+  3.982948622145944,
+  3.6486513000710543,
+  3.393838344348112,
+  2.4258609004086304,
+  2.3863083398019254,
+  2.052771029367526,
+  1.9148096706736428,
+  1.7286411517466722,
+  1.5311787888287807,
+  1.4663324024849036,
+  1.0151686228476828
+ ],
+ "source_commit": "5fd0bfd8548c2439885c10d851cf5c19bdd1985d",
+ "source_fingerprint": "dcbe2c731afc28bb8ce1fd9cace0a44dba0affb1ec32166e6c260b3d5b974b2b",
+ "status": "complete",
+ "unique_scored_rows": 384,
+ "wall_seconds": 0.0087120421230793
+}

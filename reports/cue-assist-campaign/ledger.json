@@ -1,8 +1,8 @@
 {
   "campaign": "SOAM-127",
-  "phase": "scientific protocol frozen; implementation and static preflight",
+  "phase": "both scientific jobs reserved on four clean-verified shared banks",
   "started_utc": "2026-11-25T23:45:37Z",
-  "numerical_budget_status": "owner approved after storage check; no job released",
+  "numerical_budget_status": "owner approved",
   "design_sources": {
     "baseline": "8fbe64e",
     "selection": "cc281e5",
@@ -11,13 +11,51 @@
     "critique_a": "de9947e760a79bb137750f1767aa5e57e966101d",
     "critique_b": "447f5629747465be03db2b42e6049e4c3bac6a13"
   },
-  "completed_numerical_jobs": [],
+  "completed_numerical_jobs": [
+    {
+      "job": "SC1-A-F",
+      "builds": 1,
+      "status": "complete",
+      "cpu_s": 1.167698,
+      "wall_s": 2.0605406248942018,
+      "sampled_peak_rss": 303661056
+    },
+    {
+      "job": "SC1-B-F",
+      "builds": 1,
+      "status": "complete",
+      "cpu_s": 1.138371,
+      "wall_s": 2.0605650001671165,
+      "sampled_peak_rss": 304037888
+    },
+    {
+      "job": "SC1-S-D",
+      "builds": 4,
+      "status": "complete",
+      "cpu_s": 1.020482,
+      "wall_s": 1.0304885827936232,
+      "sampled_peak_rss": 23363584
+    },
+    {
+      "job": "SC1-S-F",
+      "builds": 1,
+      "status": "complete",
+      "cpu_s": 1.292081,
+      "wall_s": 2.0545562501065433,
+      "sampled_peak_rss": 262324224
+    }
+  ],
   "active_numerical_jobs": [],
   "failed_numerical_jobs": [],
-  "fits_or_store_builds_consumed": 0,
-  "numerical_cpu_seconds_consumed": 0,
-  "summed_numerical_job_wall_seconds_consumed": 0,
-  "scientific_data_exposure": [],
+  "fits_or_store_builds_consumed": 7,
+  "numerical_cpu_seconds_consumed": 4.618632,
+  "summed_numerical_job_wall_seconds_consumed": 7.20615,
+  "scientific_data_exposure": [
+    "bank01",
+    "bank02",
+    "bank03",
+    "bank04"
+  ],
   "historical_allocation_transferred": 0,
   "qwen": "disabled",
   "gpu": "unused",
@@ -42,5 +80,7 @@
     "historical_runs_du": "7.4 GiB",
     "research_worktree_du_each": "5.7 MiB rounded",
     "existing_data_removed": false
-  }
+  },
+  "fixture_exposure": true,
+  "last_update_utc": "2026-11-25T23:57:16+00:00"
 }

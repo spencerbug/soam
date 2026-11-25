@@ -1,0 +1,42 @@
+{
+  "campaign": "SOAM-127",
+  "job_id": "SC1-A-D",
+  "phase": "science",
+  "roots": [
+    "bank01",
+    "bank02",
+    "bank03",
+    "bank04"
+  ],
+  "generating_commit": "e7e1e29046ba9be9d818e672207af7ff5f055f6b",
+  "source_hashes": {
+    "docs/SYMMETRIC_CUE_ASSIST.md": "a54e523c685bc2f210084dfd3ce734b1462c20b8798e4fc653d99353649e2cc9",
+    "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4",
+    "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+    "reports/cue-assist-a/proposal.md": "4f24b3d2cbb59d9f4e6ccd91e1dc139f6bcbd7dbf4b3fc717360633f4fc8fc3b",
+    "reports/cue-assist-a/execution.md": "bc45ee16b6693d75feb6683756276201ad294a489d6af1cda462219821b60d3f",
+    "reports/cue-assist-a/reconciliation.md": "cb5402d92979da4833fbc1999b1b6227c64dbd428ed9827e38f99786e36777c9",
+    "soam/cue_assist_hopfield.py": "445d393fe7f97466c62d0616fcf474d9d9c3e372c8d3282b2b761809a9e9ddbf"
+  },
+  "source_fingerprint": "6f6cd189cdd4af0568ff110018641c06197381363a6c85eeaabf0ffec10dd6eb",
+  "shared_dir": "/Users/spencerneilan/workspace/soam/reports/cue-assist-campaign/shared",
+  "output_dir": "/private/tmp/soam-cue-assist-a/reports/cue-assist-a/raw/SC1-A-D",
+  "shared_receipts": {
+    "bank01": "3d3e12ea5ce3bc0dd301f732a93499acc8a14b1efa210b67c34312bf1abf06aa",
+    "bank02": "674dbc691a5ca890c4012ccff17d67f815a7d0d784739c44d3a254f086d22cf2",
+    "bank03": "bc619b81907535770417863a9d1aa76754c068ba62ad90b66b99af745bbe47ae",
+    "bank04": "3221ced19c2f74070fb72b628491f8bb124b7509cf50bda4c8e91db86ec1a552"
+  },
+  "approved": true,
+  "track": "A",
+  "build_cap": 4,
+  "worktree": "/private/tmp/soam-cue-assist-a",
+  "python": "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+  "cpu_seconds": 100,
+  "wall_seconds": 200,
+  "memory_bytes": 1073741824,
+  "artifact_bytes": 12582912
+}
