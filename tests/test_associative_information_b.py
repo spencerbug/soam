@@ -74,6 +74,11 @@ def test_observed_actual_forward():
         _,_,_,g=forward(model,x[:1])
         assert g.shape==(1,12,10)
     assert fingerprint(model)==base
+    compact=build_model("RNN20",root,16,cfg,None)
+    with torch.no_grad():
+        _,_,compact_activity,compact_gains=forward(compact,x[:1])
+    assert np.all(compact_activity==np.array([20,0,20,0])) and compact_gains is None
+
 
 
 def test_participation_and_write_accounting():
@@ -97,10 +102,11 @@ def test_budget_custody_and_refusal(tmp_path):
     with pytest.raises(FileExistsError):
         create_attempt(tmp_path,row)
     budget=Counter(dest,{"clean":2},lambda:None)
-    budget.consume("clean",2)
+    budget.consume("clean",1)
+    budget.consume("clean",1)
     with pytest.raises(RuntimeError,match="budget"):
         budget.consume("clean",1)
-    assert budget.finish()=={"clean":[2,1]}
+    assert budget.finish()=={"clean":[2,2]}
     limits=call_limits({"updates":1200,"method":"mod_cue"})
     assert limits=={"train":38400,"validation":12800,"clean":16,"screen":1024,"clean_latch":1024,"cyclic_latch":1024}
     assert call_limits({"updates":50,"method":"mod_stable"})["validation"]==1024

@@ -130,14 +130,24 @@ def offpath_mask(param, active):
 @torch.no_grad()
 def validate(model, data, method, table, budget):
     before = fingerprint(model)
-    ids = data["identity"]
-    budget.consume("validation", len(ids))
-    logits, _, act, gains = forward(model, data["x"], route_for(method, table, ids))
-    loss = F.binary_cross_entropy_with_logits(logits, (data["y"]+1)/2).item()
-    exact = ((logits >= 0) == (data["y"] > 0)).all(dim=1).double().mean().item()
+    total_loss = 0.
+    correct = 0
+    activity_summary, gain_summary = [], []
+    for first in range(0, len(data["x"]), 128):
+        part = slice(first, first + 128)
+        ids = data["identity"][part]
+        budget.consume("validation", len(ids))
+        logits, _, activity, gains = forward(model, data["x"][part], route_for(method, table, ids))
+        labels = data["y"][part]
+        total_loss += float(F.binary_cross_entropy_with_logits(logits, (labels+1)/2, reduction="sum"))
+        correct += int(((logits >= 0) == (labels > 0)).all(dim=1).sum())
+        activity_summary.append(summaries(activity))
+        if gains is not None:
+            gain_summary.append(summaries(gains))
     if before != fingerprint(model):
         raise RuntimeError("Validation inference changed state")
-    return loss, exact, summaries(act), None if gains is None else summaries(gains)
+    return (total_loss/data["y"].numel(), correct/len(data["y"]), np.array(activity_summary),
+            np.array(gain_summary) if gain_summary else None)
 
 
 def fit(model, method, row, data, table, budget, dest):
@@ -150,6 +160,7 @@ def fit(model, method, row, data, table, budget, dest):
     history, train_gates, val_gates, val_activity = [], [], [], []
     draws_log, schedule, route_log, activity_log, unions, rank_cost = [], [], [], [], [], []
     gate_examples = {}
+    training_loss = []
     writes = defaultdict(lambda: [0,0])
     best_loss = math.inf
     best = None
@@ -177,6 +188,7 @@ def fit(model, method, row, data, table, budget, dest):
                     gate_examples[f"train_u{u}_first"] = gains[0].copy()
             per = F.binary_cross_entropy_with_logits(logits,(y+1)/2,reduction="none").mean(dim=1)
             loss = policy_objective(per,extra) + 1e-4*sum(p.square().sum() for p in model.parameters())/nparams
+            training_loss.append((float(per.detach().mean()), float(loss.detach())))
             if not torch.isfinite(loss):
                 raise FloatingPointError("Nonfinite objective")
             loss.backward()
@@ -208,7 +220,7 @@ def fit(model, method, row, data, table, budget, dest):
                 best = copy.deepcopy(model.state_dict())
     model.load_state_dict(best,strict=True)
     save_tensor(dest/"selected.pt",model.state_dict())
-    a = {"rows":np.asarray(schedule),"activity":np.asarray(activity_log),"val_activity":np.asarray(val_activity)}
+    a = {"sampled_payload_bce_and_objective":np.array(training_loss),"rows":np.asarray(schedule),"activity":np.asarray(activity_log),"val_activity":np.asarray(val_activity)}
     if draws_log:
         a["exploration"] = np.asarray(draws_log)
     if route_log:

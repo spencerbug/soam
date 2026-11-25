@@ -60,6 +60,13 @@ def verify_release(release, phase, root):
     subprocess.run(["git","diff","--exit-code","HEAD","--"],cwd=root,check=True,stdout=subprocess.DEVNULL)
     if phase=="bridge" and (release.get("native_gate_passed") is not True or not release.get("native_evidence_sha256")):
         raise ValueError("Native gate lacks coordinator release/evidence")
+    if phase == "bridge":
+        evidence = Path(release["native_evidence_path"])
+        if not evidence.is_absolute() or digest(evidence) != release["native_evidence_sha256"]:
+            raise ValueError("Verified native gate evidence file required")
+        native = text_json(evidence)
+        if native.get("passed") is not True or native["source_fingerprint"] != fingerprint:
+            raise ValueError("Native stage did not pass with the released source")
     return subprocess.check_output(["git","rev-parse","HEAD"],cwd=root,text=True).strip()
 
 
@@ -77,7 +84,8 @@ class Counter:
 
     def consume(self,mode,examples):
         i=self.index[mode]
-        if not isinstance(examples,int) or examples<=0 or self.count[i,0]+examples>self.limits[mode]:
+        batch_size = {"train": 32, "validation": 128}.get(mode, 1)
+        if not isinstance(examples,int) or examples != batch_size or self.count[i,0]+examples>self.limits[mode]:
             raise RuntimeError(f"Call budget exceeded: {mode}")
         if self.count[i,1]%32==0:
             self.check()

@@ -5,7 +5,7 @@
   "test_module": "tests/test_associative_information_b.py",
   "zero_fit_checks": [
     {"test": "test_preassigned_routes_and_privilege", "root": 7, "model_constructions": 0, "forward_calls": 0},
-    {"test": "test_observed_actual_forward", "root": 7, "projection_seed": 11, "model_constructions": 1, "forward_examples": [32,32,32,1], "forward_calls": 4, "optimizer_steps": 0},
+    {"test": "test_observed_actual_forward", "root": 7, "projection_seed": 11, "model_constructions": 2, "forward_examples": [32,32,32,1,1], "forward_calls": 5, "optimizer_steps": 0},
     {"test": "test_participation_and_write_accounting", "literal_arrays": true, "forward_calls": 0},
     {"test": "test_budget_custody_and_refusal", "literal_receipt_only": true, "forward_calls": 0},
     {"test": "test_payload_scores_and_repeat", "literal_arrays": true, "forward_calls": 0}
