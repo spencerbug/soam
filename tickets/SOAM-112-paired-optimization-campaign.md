@@ -13,7 +13,7 @@ depends_on: ["SOAM-111"]
 labels: ["type:research", "priority:P0", "milestone:M1"]
 assignees: []
 created: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-11-25"
 github_issue: null
 decision: null
 ---
@@ -99,9 +99,10 @@ extensions to completed GCAP-D1 fits or historical allocations.
   Both rounds valid; A policies informative negative, B policies fail joint rules,
   with stronger limited hard-subset evidence for final B. No deployment preference,
   no unresolved factual objection and no substantive clarification round.
-- **Exact next action / stopping:** campaign closed. Owner decision only on a new
-  competition testing history-sensitive retrieval after an executed informative
-  action, including conventional recurrent and explicit history-memory controls.
+- **Exact next action / stopping:** campaign closed. The [November 25 owner
+  clarification](../docs/requests/substrate_first_2026_11_25.md) supersedes the
+  proposed sensing follow-up. Next design discussion: control over information
+  storage and organization through modulation, before higher-level sensing tasks.
   No successor, confirmation, architectural/memory change, integration, publication,
   remote push or further fit is selected. A restart must preserve all exposure,
   source locks, costs and the completed two-round limit.
@@ -268,3 +269,12 @@ independent proposals, shared resource controls, adjudication and safe resumptio
 Future question/scope/budgets are explicit inputs; this does not renew GCAP-OPT
 or turn its historical 200-fit amendment into a new allocation. Documentation-only
 change; no new fits or scientific exposure. Local links and ticket validation pass.
+
+### November 25 owner direction correction
+
+The owner clarified that the recurrent substrate has not yet established control
+over storage and organization; active sensing is premature. The long-term aim is
+reference-frame world modelling from recurrent dynamics. Recorded the clarification
+and corrected current priorities, the checkpoint and reusable prompt. The judge's
+original report and all empirical findings remain unchanged. This is a scope
+clarification, not a new experiment, allocation or resumed campaign.

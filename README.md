@@ -1,5 +1,12 @@
 # SOAM — Self-Organizing Attractor Memory
 
+**November 25 direction clarification:** the owner prioritizes control over
+information storage and organization through modulation, building a recurrent
+substrate toward eventual reference-frame world modelling. Active sensing is
+premature for this question. [Owner clarification](docs/requests/substrate_first_2026_11_25.md)
+supersedes the campaign's proposed sensing follow-up; no new experiment or budget
+is selected.
+
 **November 24 paired optimization complete:** [GCAP-OPT](reports/GCAP_OPT_CAMPAIGN.md), SOAM-112–116, completed two paired Astra research rounds and independent adjudication. Decay, cue coverage, gradient projection and balanced replay all fail their two-bank joint criteria; GATE never qualifies at 32 associations, FF/BANK qualify throughout. Optimization adequacy and gated capacity remain unresolved. The judge helped frame the final competition and recommends closing this benchmark campaign. 179 fitting attempts, all four exact repeats pass, no successor selected. Completed GCAP-D1 remains unchanged.
 
 **November 24 GCAP-D1 complete:** [The first capacity development screen](reports/STUDY_GCAP_DEV.md) completes SOAM-109–111: 48 screen fits, eight lookup controls and an exact repeat. GATE passes eight associations but fails 32; larger recurrent/feedforward controls pass 32. No gated-capacity advantage is observed; 28/48 fits do not plateau. Cue-change failures expose a reset-versus-continuous-recall distinction. No confirmation, successor or integration gate is activated.
@@ -52,7 +59,7 @@ Study B2 artifacts: [protocol](docs/STUDY_B2_PROTOCOL.md), [FILTER2 audit](repor
 
 ## Current milestone
 
-**Paired optimization complete; direction decision next:** [SOAM-112–116](reports/GCAP_OPT_CAMPAIGN.md) finish the authorized two rounds. No tested optimization policy makes GATE usable at N=32/M=32. Conventional FF/BANK controls qualify, and the independent judge recommends a new question requiring useful history after an executed observation-gathering action. That task change requires owner direction and is not activated. AO-1, E0-HYS and historical integration gates remain unchanged. Publication-candidate notes are prepared; no publication is authorized.
+**Paired optimization complete; substrate question next:** [SOAM-112–116](reports/GCAP_OPT_CAMPAIGN.md) finish the authorized two rounds. No tested optimization policy makes GATE usable at N=32/M=32; conventional FF/BANK controls qualify. The [November 25 owner clarification](docs/requests/substrate_first_2026_11_25.md) keeps the next design discussion on control over storage and organization through modulation, ahead of sensing tasks. No new experiment or allocation is selected. AO-1, E0-HYS and historical integration gates remain unchanged. Publication-candidate notes are prepared; no publication is authorized.
 
 **E0-HOLD (SOAM-098–101) is complete:** longer stationary training reduces NAV32 drift substantially, but the declared joint fix fails on residual error and leaves recovery noninferiority unresolved. The [report](reports/STUDY_E0_HOLD.md) and [decision](reports/STUDY_E0_HOLD_DECISION.md) preserve the result; no successor is selected.
 

@@ -1,7 +1,7 @@
 # Reusable prompt: two researchers and an impartial judge
 
-Consolidated November 24, 2026 from the owner's paired-research instructions and
-subsequent clarifications. This is a reusable operating prompt, not a verbatim
+Consolidated November 24, 2026; updated November 25 with the owner's substrate-first
+clarification. This is a reusable operating prompt, not a verbatim
 transcript or an experimental protocol. It includes the judge's role in proposing
 the next competition and the owner's instruction to keep Qwen disabled for now.
 The [completed GCAP-OPT campaign](../reports/GCAP_OPT_CAMPAIGN.md) is an example,
@@ -56,6 +56,13 @@ Offline association recall can investigate a prerequisite without demonstrating
 action selection, learned organization or play. Do not replace the north star
 with benchmark optimization, or use it to activate the whole roadmap.
 
+Preserve the owner's selected level of the problem. A higher-level application
+closer to the north star is not automatically the next useful experiment. In the
+[November 25 clarification](requests/substrate_first_2026_11_25.md), control over
+information storage and organization through modulation comes before active
+sensing or reference-frame world-model integration. Test the selected substrate
+uncertainty directly; do not substitute a demonstration that merely uses memory.
+
 ## 2. Establish current state and select the pair
 
 Read current priorities, owning tickets, dependencies, relevant protocols and
@@ -101,6 +108,9 @@ proposals. The researchers design the methods; the coordinator selects and freez
 an authorized useful pair. The judge withdraws from those discussions until the
 next paired submission. A suggested competition does not authorize a task change,
 extra resources or another round beyond the owner-approved scope.
+The brief must stay at the selected level of the problem. If the question concerns
+storage and organization, an action/sensing task needs a specific justification
+and owner direction; sensorimotor relevance alone is insufficient.
 
 If the requested judge is unavailable, checkpoint and report the limitation.
 Do not replace impartial adjudication with researcher self-review or waive it.

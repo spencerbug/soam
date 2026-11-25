@@ -43,7 +43,7 @@
     "fit_attempts_remaining": 21,
     "remaining_followup_field_scope": "Historical availability afterR1;30 subsequently consumed inR2, leaving1 unreserved slot. No third round authorized."
   },
-  "next": "Owner decision only: authorize or decline a fresh competition on history-sensitive retrieval after an executed observation-gathering action, with conventional recurrence and explicit history-memory controls.",
+  "next": "Campaign complete. November25 owner clarification supersedes sensing follow-up: next design discussion concerns control over information storage and organization through modulation. No new experiment, learning contract, numerical allocation or resumed fitting selected.",
   "baseline_correction_fits": 1,
   "baseline_correction_receipt": "baseline-correction.json",
   "round_one_fixture_fits": 2,
@@ -461,5 +461,7 @@
   },
   "final_measured_cpu_seconds": 240.626425,
   "final_measured_summed_wall_seconds": 258.6111130822165,
-  "final_artifact_storage_charge_bytes": 329038309
+  "final_artifact_storage_charge_bytes": 329038309,
+  "historical_next_recommendation_2026_11_24": "Owner decision only: authorize or decline a fresh competition on history-sensitive retrieval after an executed observation-gathering action, with conventional recurrence and explicit history-memory controls.",
+  "owner_direction_update_2026_11_25": "../../docs/requests/substrate_first_2026_11_25.md"
 }

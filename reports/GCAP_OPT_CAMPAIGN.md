@@ -249,6 +249,12 @@ study. No full blog post has been prepared.
 
 ## Recommended next decision
 
+**Historical November 24 recommendation; superseded by the
+[November 25 owner clarification](../docs/requests/substrate_first_2026_11_25.md).**
+The owner prioritizes control over storage and organization through modulation
+before sensing tasks. The original judge's recommendation below remains preserved;
+it was not activated. Measured results and adjudication are unchanged.
+
 Authorize or decline a fresh competition asking whether retained history improves
 identification or prediction **after an executed observation-gathering action**
 when the current observation alone is ambiguous. Include competent conventional

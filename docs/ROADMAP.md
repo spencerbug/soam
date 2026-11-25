@@ -1,5 +1,7 @@
 # Work packages and completion criteria
 
+**November 25 owner clarification:** [Storage and organization before active sensing](requests/substrate_first_2026_11_25.md) is the current design direction. The proposed sensing follow-up below was never activated and is superseded as the next recommendation. Reference-frame world modelling remains a longer-term aim; the immediate question concerns control of memory through modulation. No new experiment or allocation is selected.
+
 **November 24 optimization campaign complete:** [GCAP-OPT](../reports/GCAP_OPT_CAMPAIGN.md), SOAM-112–116, closes two paired rounds after independent adjudication. Four bounded interventions fail their joint rules and GATE usability at 32; FF/BANK qualify throughout. Optimization adequacy and maximum capacity remain unresolved. A proposed competition on useful history after an executed observation-gathering action requires owner direction; no successor, confirmation or integration is activated.
 
 **November 24 GCAP-D1 complete:** [The first capacity development screen](../reports/STUDY_GCAP_DEV.md) completes SOAM-109–111: 48 screen fits, eight lookup controls and an exact repeat. GATE passes eight associations but fails 32; larger recurrent/feedforward controls pass 32. No gated-capacity advantage is observed; 28/48 fits do not plateau. Cue-change failures expose a reset-versus-continuous-recall distinction. No confirmation, successor or integration gate is activated.

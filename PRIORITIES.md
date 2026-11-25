@@ -1,6 +1,8 @@
 # Priority and milestone tracker
 
-**Current state — November 24:** [GCAP-OPT is complete](reports/GCAP_OPT_CAMPAIGN.md), SOAM-112–116 P0/done (112 xhigh; 113–116 high). Two Astra researchers and a separate Astra judge completed two paired rounds at N=32/M=32. Decay, cue coverage, gradient projection and balanced replay all fail their frozen two-bank joint rules; GATE never qualifies, FF/BANK qualify throughout. The judge supplied the public between-round brief and independently verified both locked pairs. Optimization adequacy/capacity remain unresolved. Campaign closed at 179/200 fitting attempts; Qwen remains disabled. The single next recommendation is an owner decision on history-sensitive retrieval after an executed observation-gathering action, with conventional/history-memory controls; no successor is activated. Historical GCAP-D1 and all gates remain intact.
+**Current direction — November 25:** [Owner clarification](docs/requests/substrate_first_2026_11_25.md) places control over information storage and organization through modulation before active sensing. The long-term aim is reference-frame world modelling built from a recurrent substrate. The judge's sensing recommendation remains historical and unactivated; the next design discussion must address the substrate question. No new architecture, learning contract, experiment or numerical budget is selected. Qwen remains disabled.
+
+**Completed campaign — November 24:** [GCAP-OPT is complete](reports/GCAP_OPT_CAMPAIGN.md), SOAM-112–116 P0/done (112 xhigh; 113–116 high). Two Astra researchers and a separate Astra judge completed two paired rounds at N=32/M=32. Decay, cue coverage, gradient projection and balanced replay all fail their frozen two-bank joint rules; GATE never qualifies, FF/BANK qualify throughout. The judge supplied the public between-round brief and independently verified both locked pairs. Optimization adequacy/capacity remain unresolved. Campaign closed at 179/200 fitting attempts; no successor is activated. Historical GCAP-D1 and all gates remain intact.
 
 **Completed predecessor — November 24:** [GCAP-D1](reports/STUDY_GCAP_DEV.md) is complete through SOAM-109–111. SOAM-109 is P0/done/proceed, xhigh, for development design; SOAM-110/111 are P0/done, high, for verified implementation and execution. All 48 screen fits, eight BANK cells and one exact repeat complete. GATE passes eight associations but fails 32; larger conventional controls pass 32. No gated-capacity advantage is observed, and 28/48 fits lack a training plateau. No confirmation, successor or broad scaling campaign is selected.
 
@@ -10,7 +12,7 @@
 
 **November 21 E0 complete:** [SOAM-094–097](tickets/SOAM-097-e0-decision.md) complete the bounded single-population pilot. NAV32 passes six of seven criteria, but 128-step stationary pose error is 13.86° [12.12,16.28], above the 5° target; width 4.16° exceeds the frozen 4° cap, so the joint result is **inconclusive**. All 58 scientific fits complete; 108 arrays and 29 tensors repeat exactly. [Report](reports/STUDY_E0.md); [scoped decision](reports/STUDY_E0_DECISION.md). No successor is selected; coupling/hierarchy and historical gates remain unchanged.
 
-Updated: 2026-11-24. The owner adopted the [v0.3 shared-population experiment
+Updated: 2026-11-25. The owner adopted the [v0.3 shared-population experiment
 platform scope](docs/RESEARCH_SPEC_V0_3.md). Overlapping neurons for features,
 relationships, and action relations are the preferred architecture hypothesis.
 Separated networks remain controls. The program also supports independent Hopfield
