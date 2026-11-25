@@ -4,7 +4,6 @@ import math
 import time
 from collections import defaultdict
 from contextlib import nullcontext
-from pathlib import Path
 
 import numpy as np
 import torch
@@ -225,6 +224,14 @@ def fit(model, method, row, data, table, budget, dest):
             "presentations":32*horizon,"array_hashes":{k:array_digest(v) for k,v in a.items()}}
 
 
+def intervention_route(method, mode, t, table, clean_routes):
+    if method.endswith("_stable"):
+        return table[[(t + int(mode == "wrong_stable")) % 16]]
+    if mode in ("clean_latch", "cyclic_latch"):
+        return clean_routes[[(t + int(mode == "cyclic_latch")) % 16]]
+    return None
+
+
 @torch.no_grad()
 def evaluate(model, method, mode, data, table, clean_routes, budget, dest):
     before=fingerprint(model)
@@ -236,11 +243,7 @@ def evaluate(model, method, mode, data, table, clean_routes, budget, dest):
     first=None
     for i,x in enumerate(data["x"]):
         t=int(data["identity"][i])
-        over=None
-        if method.endswith("_stable"):
-            over=table[[(t+int(mode=="wrong_stable"))%16]]
-        elif mode in ("clean_latch","cyclic_latch"):
-            over=clean_routes[[(t+int(mode=="cyclic_latch"))%16]]
+        over=intervention_route(method,mode,t,table,clean_routes)
         if mode=="zero":
             x=torch.zeros_like(x)
         budget.consume(mode,1)

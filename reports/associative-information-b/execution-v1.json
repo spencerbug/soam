@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "track": "B",
+  "projection_seed": 251125199,
+  "test_module": "tests/test_associative_information_b.py",
+  "zero_fit_checks": [
+    {"test": "test_preassigned_routes_and_privilege", "root": 7, "model_constructions": 0, "forward_calls": 0},
+    {"test": "test_observed_actual_forward", "root": 7, "projection_seed": 11, "model_constructions": 1, "forward_examples": [32,32,32,1], "forward_calls": 4, "optimizer_steps": 0},
+    {"test": "test_participation_and_write_accounting", "literal_arrays": true, "forward_calls": 0},
+    {"test": "test_budget_custody_and_refusal", "literal_receipt_only": true, "forward_calls": 0},
+    {"test": "test_payload_scores_and_repeat", "literal_arrays": true, "forward_calls": 0}
+  ],
+  "numerical_data_generation_during_checks": "No scientific keys, payload banks, masks or learned state. Constructed root 7 support sample and explicit literal bipolar input only.",
+  "b_fixture": {"id": "AI1-B-FIX", "root": 251125192, "updates": 50, "optimizer_presentations": 1600, "validation_examples": 1024, "scored_calls": 2080},
+  "b_science": {"roots": [251125101,251125102,251125103,251125104], "load": 16, "fits": 20, "updates_each": 1200, "scored_calls": 33152},
+  "b_repeat": {"id": "AI1-B-REPEAT", "root": 251125101, "updates": 1200, "scored_calls": 2080},
+  "cumulative_neural_attempts": 22,
+  "cumulative_optimizer_presentations": 808000,
+  "cumulative_validation_examples": 269824,
+  "cumulative_scored_calls": 37312,
+  "fitting_seeds": {
+    "new": "soam-info-v1 first8 bytes little endian modulo 2^63; use (root,B-presentations), (root,B-exploration), (root,stable-support,t); inputs use common domain",
+    "inherited": "Existing param/fixed_map exact sm-cap-v1 namespace, shared fresh numeric root and projection 251125199. Record historical parameter/projection seeds actually used."
+  }
+}
