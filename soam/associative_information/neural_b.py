@@ -13,7 +13,8 @@ from torch.overrides import TorchFunctionMode
 
 from soam.capacity.models import fingerprint
 from soam.capacity.runner import save_tensor
-from soam.sparse_modulation.common import policy_objective, seed as legacy_seed
+from soam.sparse_modulation.common import policy_objective
+from soam.sparse_modulation.common import seed as legacy_seed
 from soam.sparse_modulation.track_a import build_model
 
 from .data import array_digest, make_bank, records, score_payload, seed
@@ -291,7 +292,7 @@ def fit(model, method, row, data, table, budget, dest):
         "training_cpu_including_validation": time.process_time() - t0,
         "validation_cpu": validation_cpu,
         "writes_total_offpath": dict(writes),
-        "distinct_practice_rows_presented": int(len(np.unique(a["rows"]))),
+        "distinct_practice_rows_presented": len(np.unique(a["rows"])),
         "presentations": 32 * horizon,
         "array_hashes": {k: array_digest(v) for k, v in a.items()},
     }
