@@ -175,3 +175,12 @@ queries yet. No B opportunity transferred and no new architecture/learning contr
 ### Final diagnostic execution release
 
 A source dadfb4d,39-file fingerprint `01858632fa84865366ef5ec955094342f892314b6bf1450e21d02ebccb6debda`. Eight new no-fit tests pass (1.329652CPU/2.058240wall seconds;322,306,048B sampled tree). Existing measured replay plus explicit metadata allowance at2× projects49.20644CPU/66.955956wall seconds and28MiB artifacts, below the120CPU/240wall/32MiB job and remaining track allocation. CPU/memory headroom rechecked; no other numerical job or loaded Qwen model. SM2-A-DIAGNOSTIC-01 released once, max27,648 evaluations,0fits. B remains stopped. On completion lock A, integrate A/B partial submissions sequentially and request independent final judgment; no third round.
+
+### Final diagnostic completed; final submissions pending
+
+SM2-A-DIAGNOSTIC-01 completed all18conditions/27,648 actual evaluations,0fits.
+Outer receipt7.912838CPU/8.216449wall seconds;350,519,296B sampled peak. All source,
+no-write, route-shape and exact20-nonzero/serviced checks passed. New64-mask views
+for each of24 targets on roots25112501/02 now exposed; no new fitted bank. B
+remains stopped at old-array feasibility. A writes locked final report, then both
+partial/complete submissions are integrated and judged together. No third round.

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Final diagnostic invariant/resource preflight passed; sole A fresh-query job released; B remains locked partial stop",
+  "phase": "Final diagnostic complete, no invalid cells; A reporting, B partial already locked; final joint judging next; no third round",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -137,6 +137,17 @@
       "status": "complete",
       "tests_passed": 8,
       "charge": "A research allocation"
+    },
+    {
+      "id": "SM2-A-DIAGNOSTIC-01",
+      "receipt": "../sparse-modulation-r2-a/diagnostic-receipt.json",
+      "fits": 0,
+      "cpu_seconds": 7.912838000000001,
+      "wall_seconds": 8.216448792023584,
+      "peak_sampled_tree_rss_bytes": 350519296,
+      "status": "complete",
+      "actual_evaluations": 27648,
+      "charge": "A research allocation"
     }
   ],
   "fresh_corpus_exposure": [
@@ -164,6 +175,18 @@
       "root": 25112502,
       "scope": "paired initial full training/validation/screen and frozen probes; screened development data permanently exposed",
       "shared_between_tracks": true
+    },
+    {
+      "roots": [
+        25112501,
+        25112502
+      ],
+      "scope": "Final diagnostic:64 new screen-only erasure masks/target on familiar24-target banks; exclude old64 and train/validation pools",
+      "stream_seed": 25112577,
+      "namespace": "sm-route-diag-v1",
+      "actual_evaluations": 27648,
+      "new_fits": 0,
+      "new_independent_banks": 0
     }
   ],
   "reserved_ticket_ids": [
@@ -305,8 +328,8 @@
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
   },
-  "cumulative_cpu_seconds": 132.713682,
-  "cumulative_summed_job_wall_seconds": 139.91006508655846,
+  "cumulative_cpu_seconds": 140.62652,
+  "cumulative_summed_job_wall_seconds": 148.12651387858205,
   "preflight_results": {
     "A": {
       "byte_safety_factor": 2,
@@ -613,7 +636,7 @@
       "A": "A single target-associated historical content-index replacement can expose a stored solution beyond matched unrelated single-index disruption",
       "B": "A whole neighboring support with greater target-specific training exposure can expose a solution beyond globally/exact-overlap matched lesser-exposure support"
     },
-    "phase": "Common final-round contract frozen; A additive implementation released; B stopped before new queries",
+    "phase": "A complete18conditions/27648evaluations; final report pending. B locked partial stop.",
     "prospective_query_stream_seed": 25112577,
     "unexposed": true,
     "B_disposition": "Stop proposed neighboring-support diagnostic after old-data opportunity audit failed a practical floor on both roots; no new masks, no relaxed matcher. Theory remains unresolved.",
@@ -671,7 +694,7 @@
     },
     {
       "id": "SM2-A-DIAGNOSTIC-01",
-      "status": "released",
+      "status": "complete",
       "fits": 0,
       "max_evaluations": 27648,
       "cpu_seconds": 120,
@@ -695,5 +718,6 @@
     "projected_memory_bytes": 644612096,
     "scientific_new_masks_exposed": false,
     "new_tests_passed": 8
-  }
+  },
+  "followup_archive_bytes": 7507798
 }
