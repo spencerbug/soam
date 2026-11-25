@@ -32,12 +32,13 @@ The owner selects reference calibration followed by a random-payload comparison.
 ## Scope
 
 Coordinate two researcher tracks and independent judgment, preserving the substrate-first north star. Follow the [owner selection](../docs/requests/associative_information_2026_11_25.md).
-Only independent design and static/analytical review are released initially.
+Methods v1 are frozen after independent design and reciprocal review. Additive
+implementation is next; numerical execution awaits fresh allocation and source preflight.
 No fitting, tests that fit, generated scientific data or model evaluation yet.
 
 ## Acceptance criteria
 
-- [ ] Record distinct independent proposals before critique and implementation.
+- [x] Record distinct independent proposals before critique and implementation.
 - [ ] Freeze reference fidelity, common task, baselines, criteria, cost/exposure
   accounting, finite inventory, stopping rules and source contracts.
 - [ ] Obtain a fresh bounded allocation and pass required checks/resource preflight.
@@ -48,7 +49,7 @@ No fitting, tests that fit, generated scientific data or model evaluation yet.
 ## Metrics / evidence
 
 [Cumulative ledger](../reports/associative-information-campaign/ledger.json).
-Protocol and independent proposals pending. Every imported historical source stays
+[Protocol v1](../docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) and reviewed methods are locked. Every imported historical source stays
 unchanged; a full existing-code regression suite would cost108 fitting attempts
 and cannot be launched outside a declared fresh allocation.
 
@@ -67,7 +68,7 @@ Design started. No scientific result, fit or new corpus exposure.
   persistent random-payload storage from cue-driven access under explicit costs.
 - Roles: researcherA reference/ordinary sparse explanation; researcherB neural
   routing diagnosis; fresh Astra judge outside design. Selection precedes implementation.
-- Phase: independent proposals; no protocol, source freeze or numerical release yet.
+- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. No implementation/source freeze/numerical release.
 - Scope exclusions: sensing, grid codes, reference frames, online revision, confirmation,
   architecture expansion, publication/push and all historical gate changes.
 - Resource draft: up to72 total fits,8 verification reserve,1800CPU seconds,
@@ -81,5 +82,6 @@ Design started. No scientific result, fit or new corpus exposure.
 - Starting source4cc832c, clean checkout. New isolated branches
   codex/associative-information-a/b; no conflicting writes.
 - Trials/exposure/cost:0fits,0numericaljobs, no fresh scientific roots exposed.
-- Next: independent proposals and estimates, reciprocal critique, complete common
-  protocol/inventory and concrete resource decision before implementation/fitting.
+- Current aligned inventory:54 initial builds/fits, A32physical/B22physical;8 shared M16 SDM/table builds executed once and split costs, giving A28/B26 charged.10 research slots and8 verification slots remain under proposed72. Native calibration comes first; common task release depends on its frozen gate.
+- Collaboration: A prompted same-checkpoint wrong-clean-route control; B clarified reference fidelity and supplied-source distinctions; common data/scoring owned by A. Fresh Astra judge available and outside design.
+- Next: obtain fresh72-fit/1800-CPU-second/3600-wall-second/2GiB/512MiB approval, release additive implementation and reciprocal engineering review, freeze source/test inventory, then reserve fixtures. Native calibration precedes common-task release. No historical allocation transfers.

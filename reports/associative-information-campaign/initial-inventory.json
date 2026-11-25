@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "protocol": "docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
+  "numerical_release": false,
+  "root_namespace": "soam-info-v1",
+  "common_roots": [
+    251125101,
+    251125102,
+    251125103,
+    251125104
+  ],
+  "native_roots": [
+    251125111,
+    251125112
+  ],
+  "projection_seed": 251125199,
+  "trials": [
+    {
+      "id": "AI1-A-FIX",
+      "track": "A",
+      "phase": "fixture",
+      "root": 251125191,
+      "method": "native_sdm",
+      "load": 16,
+      "radius": 49,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-A-N01-R43",
+      "track": "A",
+      "phase": "native",
+      "root": 251125111,
+      "method": "native_sdm",
+      "load": 101,
+      "radius": 43,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-A-N01-R49",
+      "track": "A",
+      "phase": "native",
+      "root": 251125111,
+      "method": "native_sdm",
+      "load": 101,
+      "radius": 49,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-A-N01-R55",
+      "track": "A",
+      "phase": "native",
+      "root": 251125111,
+      "method": "native_sdm",
+      "load": 101,
+      "radius": 55,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-A-N02-R43",
+      "track": "A",
+      "phase": "native",
+      "root": 251125112,
+      "method": "native_sdm",
+      "load": 101,
+      "radius": 43,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-A-N02-R49",
+      "track": "A",
+      "phase": "native",
+      "root": 251125112,
+      "method": "native_sdm",
+      "load": 101,
+      "radius": 49,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-A-N02-R55",
+      "track": "A",
+      "phase": "native",
+      "root": 251125112,
+      "method": "native_sdm",
+      "load": 101,
+      "radius": 55,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-A-C01-M08-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "sdm",
+      "load": 8,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C01-M08-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "table",
+      "load": 8,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C01-M16-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "sdm",
+      "load": 16,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
+    },
+    {
+      "id": "AI1-A-C01-M16-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "table",
+      "load": 16,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
+    },
+    {
+      "id": "AI1-A-C01-M32-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "sdm",
+      "load": 32,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C01-M32-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "table",
+      "load": 32,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C02-M08-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "sdm",
+      "load": 8,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C02-M08-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "table",
+      "load": 8,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C02-M16-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "sdm",
+      "load": 16,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
+    },
+    {
+      "id": "AI1-A-C02-M16-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "table",
+      "load": 16,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
+    },
+    {
+      "id": "AI1-A-C02-M32-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "sdm",
+      "load": 32,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C02-M32-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "table",
+      "load": 32,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C03-M08-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "sdm",
+      "load": 8,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C03-M08-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "table",
+      "load": 8,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C03-M16-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "sdm",
+      "load": 16,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
+    },
+    {
+      "id": "AI1-A-C03-M16-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "table",
+      "load": 16,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
+    },
+    {
+      "id": "AI1-A-C03-M32-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "sdm",
+      "load": 32,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C03-M32-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "table",
+      "load": 32,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C04-M08-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "sdm",
+      "load": 8,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C04-M08-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "table",
+      "load": 8,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C04-M16-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "sdm",
+      "load": 16,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
+    },
+    {
+      "id": "AI1-A-C04-M16-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "table",
+      "load": 16,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
+    },
+    {
+      "id": "AI1-A-C04-M32-SDM",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "sdm",
+      "load": 32,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-C04-M32-TABLE",
+      "track": "A",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "table",
+      "load": 32,
+      "fit_cost": 1,
+      "cost_shares": {
+        "A": 1,
+        "B": 0
+      }
+    },
+    {
+      "id": "AI1-A-REPEAT",
+      "track": "A",
+      "phase": "repeat",
+      "root": 251125101,
+      "method": "sdm",
+      "load": 32,
+      "fit_cost": 1,
+      "repeats": "AI1-A-C01-M32-SDM"
+    },
+    {
+      "id": "AI1-B-FIX",
+      "track": "B",
+      "phase": "fixture",
+      "root": 251125192,
+      "method": "mod_stable",
+      "load": 16,
+      "updates": 50,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C01-M16-MOD-CUE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "mod_cue",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C01-M16-MOD-STABLE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "mod_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C01-M16-SPARSE-CUE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "sparse_cue",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C01-M16-SPARSE-STABLE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "sparse_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C01-M16-RNN20",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125101,
+      "method": "rnn20",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C02-M16-MOD-CUE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "mod_cue",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C02-M16-MOD-STABLE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "mod_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C02-M16-SPARSE-CUE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "sparse_cue",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C02-M16-SPARSE-STABLE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "sparse_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C02-M16-RNN20",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125102,
+      "method": "rnn20",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C03-M16-MOD-CUE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "mod_cue",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C03-M16-MOD-STABLE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "mod_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C03-M16-SPARSE-CUE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "sparse_cue",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C03-M16-SPARSE-STABLE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "sparse_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C03-M16-RNN20",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125103,
+      "method": "rnn20",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C04-M16-MOD-CUE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "mod_cue",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C04-M16-MOD-STABLE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "mod_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C04-M16-SPARSE-CUE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "sparse_cue",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C04-M16-SPARSE-STABLE",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "sparse_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-C04-M16-RNN20",
+      "track": "B",
+      "phase": "bridge",
+      "root": 251125104,
+      "method": "rnn20",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1
+    },
+    {
+      "id": "AI1-B-REPEAT",
+      "track": "B",
+      "phase": "repeat",
+      "root": 251125101,
+      "method": "mod_stable",
+      "load": 16,
+      "updates": 1200,
+      "fit_cost": 1,
+      "repeats": "AI1-B-C01-M16-MOD-STABLE"
+    }
+  ],
+  "expected_physical_attempts": 54,
+  "charged_fits": {
+    "A": 28,
+    "B": 26
+  },
+  "post_initial_research_fit_opportunity": {
+    "A": 4,
+    "B": 6
+  },
+  "verification_fit_reserve": 8,
+  "constructed_test_inventory": "Pending implementation review; must contain no fits or scientific-bank acquisition",
+  "native_gate_required_before_common_roots": true
+}

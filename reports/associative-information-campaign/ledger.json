@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "independent proposals; no numerical release",
+  "phase": "methods v1 frozen; fresh resource approval and additive implementation pending",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -42,6 +42,63 @@
     "judge": "fresh Astra, outside design, both submissions together"
   },
   "source_freeze": null,
-  "consequential_collaboration": [],
-  "baseline_policy": "Additive modules/tests only; historical source and verified checks reused. Full unchanged regression suite expects108 fits; do not run without budget."
+  "consequential_collaboration": [
+    "A/B align SDM and explicit paired-table cells atM16 on four common banks; A retains8/32 for reference curve while B retains complete matched neural controls at16",
+    "A identified missing same-checkpoint route specificity: B adds cyclic wrong clean-route control before fitting;0additional fits,4096 finite forwards",
+    "B separates native reference fidelity/published trend from custom11-word margin and calls16-bit erased adapter explicitly nonnative",
+    "A owns common data/splits/scoring; B owns neural telemetry and execution; original scientific source unchanged"
+  ],
+  "baseline_policy": "Additive modules/tests only; historical source and verified checks reused. Full unchanged regression suite expects108 fits; do not run without budget.",
+  "independent_proposals": {
+    "A": "c6aff283d5cafad642c983e3d1df6af7ed82e3ee",
+    "B": "c6692e68892d21ab7f2f9d7d588dfcedbb2d5117",
+    "independent_before_conference": true
+  },
+  "initial_inventory_draft": {
+    "A_physical": 32,
+    "B_physical": 22,
+    "total": 54,
+    "A_charged": 28,
+    "B_charged": 26,
+    "shared_builds_executed_once": 8,
+    "remaining_research_fits": 10,
+    "verification_reserved_fits": 8
+  },
+  "judge": {
+    "agent": "/root/judge_information",
+    "model": "gpt-6.2-astra",
+    "fresh_context": true,
+    "available": true,
+    "outside_design": true
+  },
+  "common_protocol": "docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
+  "reviewed_methods": {
+    "A": "7350aa75046957b7b37455c7a543d29dd11602bb",
+    "B": "d89f58efaa5282d27239af16b3d1997e9b0a72b5"
+  },
+  "initial_inventory": "reports/associative-information-campaign/initial-inventory.json",
+  "reserved_unexposed_roots": {
+    "common": [
+      251125101,
+      251125102,
+      251125103,
+      251125104
+    ],
+    "native": [
+      251125111,
+      251125112
+    ],
+    "fixtures": [
+      251125191,
+      251125192
+    ],
+    "projection": 251125199
+  },
+  "resource_consumption": {
+    "fits": 0,
+    "numerical_cpu_seconds": 0,
+    "summed_numerical_job_wall_seconds": 0,
+    "numerical_artifact_bytes": 0,
+    "note": "Administrative/design documents exist; aggregate disk accounting will include them. No numerical job has run."
+  }
 }
