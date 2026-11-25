@@ -12,6 +12,16 @@ The subsequent [scientific review](SCIENTIFIC_REVIEW_2026_11_05.md) sharpens thi
 rapid retained acquisition, and active disambiguation. It defines proposed numerical
 targets and RFC conventions; protocols still freeze actual trials before execution.
 
+## November 25 sparse active-population comparison
+
+The owner [selects sparse modulation](requests/sparse_modulation_2026_11_25.md)
+as the next investigation under SOAM-117. Usable capacity at a matched active
+population within a larger mostly inactive reservoir is the primary comparison;
+total neurons, parameters, stored bytes and controller/compute costs remain
+explicit. This selects fresh bounded design and experiments, not a capacity
+conclusion or a numerical allocation. Activity definitions and sparse controls
+must be frozen before fitting. Grid codes and active sensing remain later.
+
 ## November 24 usable-capacity objective
 
 The owner accepts usable association capacity at specified recall accuracy, cue

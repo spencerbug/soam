@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "campaign": "SOAM-117 sparse modulation",
+  "phase": "Design and analytical preflight; no numerical authorization or source release",
+  "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
+  "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
+  "started_utc": "2026-11-25T14:23:13Z",
+  "fit_attempts": 0,
+  "scientific_fits": 0,
+  "numerical_jobs": [],
+  "fresh_corpus_exposure": [],
+  "reserved_ticket_ids": [
+    118,
+    119
+  ],
+  "proposed_ceiling": {
+    "authorized": false,
+    "fits": 200,
+    "cpu_seconds": 7200,
+    "summed_job_wall_seconds": 14400,
+    "aggregate_memory_bytes": 2147483648,
+    "new_artifact_bytes": 1073741824,
+    "rounds": 2,
+    "branch_experiments": 4,
+    "verification_fraction": 0.1
+  },
+  "baseline_static_inventory": {
+    "expected_outermost_fit_attempts": 108,
+    "expected_test_cases": 372,
+    "executed": false,
+    "audit_commit": "4ef5edd1060de446b8fa70441140a7738b733d3e"
+  },
+  "hardware": {
+    "cpu_cores": 14,
+    "memory_bytes": 38654705664,
+    "load_average": [
+      6.7,
+      11.68,
+      15.32
+    ],
+    "free_disk_GiB_observed": 567,
+    "thermal_warnings_recorded": false,
+    "loaded_ollama_models": 0,
+    "qwen_enabled": false,
+    "gpu_trials_selected": false
+  },
+  "judge_brief": {
+    "path": "judge-opening-brief.md",
+    "sha256": "e3d23fc4b9e7037b7ccf43fc563ef98d0fa97806748e256cfc14b3fb79450e00",
+    "both_researchers_received_before_proposals": true
+  },
+  "limitations": "Read-only hardware/source audit and drafting have no numerical model telemetry. No new fitting or numerical probes. Historical179 attempts remain in the closed GCAP-OPT ledger, not a transfer of allocation."
+}
