@@ -1,0 +1,333 @@
+{
+  "bank_hash": "36d2151fd2bea8f19d3262404813919dcf78c31b0a0b9e74ed169e5155483e72",
+  "comparisons": {},
+  "conditions": {
+    "ordinary": {
+      "metrics": {
+        "bit_error": 0.0,
+        "erased_errors": 0,
+        "exact_hits": 1536,
+        "exact_hits_per_target": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "exact_recall": 1.0,
+        "identity_accuracy": 1.0,
+        "identity_hits": 1536,
+        "mse": 0.0,
+        "per_association_recall": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "qualifies": true,
+        "visible_errors": 0,
+        "worst_association_recall": 1.0
+      },
+      "participation_min_max": {},
+      "strata": {
+        "eligible": {
+          "erased": 0,
+          "exact": 1536,
+          "identity": 1536,
+          "n": 1536,
+          "visible": 0
+        },
+        "eligible_hard": {
+          "erased": 0,
+          "exact": 512,
+          "identity": 512,
+          "n": 512,
+          "visible": 0
+        },
+        "hard": {
+          "erased": 0,
+          "exact": 512,
+          "identity": 512,
+          "n": 512,
+          "visible": 0
+        },
+        "ineligible": {
+          "erased": 0,
+          "exact": 0,
+          "identity": 0,
+          "n": 0,
+          "visible": 0
+        },
+        "modulated_hard": {
+          "erased": 0,
+          "exact": 512,
+          "identity": 512,
+          "n": 512,
+          "visible": 0
+        },
+        "remaining": {
+          "erased": 0,
+          "exact": 1024,
+          "identity": 1024,
+          "n": 1024,
+          "visible": 0
+        },
+        "target_00": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_01": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_02": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_03": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_04": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_05": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_06": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_07": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_08": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_09": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_10": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_11": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_12": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_13": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_14": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_15": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_16": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_17": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_18": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_19": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_20": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_21": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_22": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "target_23": {
+          "erased": 0,
+          "exact": 64,
+          "identity": 64,
+          "n": 64,
+          "visible": 0
+        },
+        "whole": {
+          "erased": 0,
+          "exact": 1536,
+          "identity": 1536,
+          "n": 1536,
+          "visible": 0
+        }
+      }
+    }
+  },
+  "cpu_seconds": 0.03365299999999927,
+  "criteria": {},
+  "donor_summary": {},
+  "fresh_cue_hash": "b97f7d7485c53055008c4346a1c87677359a219b5a27a0c47570365920bcadc2",
+  "hard_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "method": "BANK",
+  "modulated_hard_ids": [
+    13,
+    8,
+    10,
+    4,
+    22,
+    0,
+    5,
+    17
+  ],
+  "ordinary_source": "archive/SM1-A-BANK-25112501-M24",
+  "queries": 1536,
+  "resources": {
+    "base_forward_macs_per_query": null,
+    "deployment_bytes": 10304,
+    "output_coordinates": 16,
+    "packed_bank_lower_bound_bytes": 48,
+    "persistent_bytes": 3072,
+    "retained_state_scalars": 0,
+    "state_bytes": 0,
+    "trainable_parameters": 0,
+    "visible_coordinate_comparisons_per_query": 288
+  },
+  "root": 25112501,
+  "selected_hash": "36d2151fd2bea8f19d3262404813919dcf78c31b0a0b9e74ed169e5155483e72",
+  "selection": {}
+}
