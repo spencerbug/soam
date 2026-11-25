@@ -39,7 +39,7 @@ No fitting, tests that fit, generated scientific data or model evaluation yet.
 ## Acceptance criteria
 
 - [x] Record distinct independent proposals before critique and implementation.
-- [ ] Freeze reference fidelity, common task, baselines, criteria, cost/exposure
+- [x] Freeze reference fidelity, common task, baselines, criteria, cost/exposure
   accounting, finite inventory, stopping rules and source contracts.
 - [ ] Obtain a fresh bounded allocation and pass required checks/resource preflight.
 - [ ] Complete the finite inventory or preserve honest partial/stopped evidence.
@@ -68,7 +68,7 @@ Design started. No scientific result, fit or new corpus exposure.
   persistent random-payload storage from cue-driven access under explicit costs.
 - Roles: researcherA reference/ordinary sparse explanation; researcherB neural
   routing diagnosis; fresh Astra judge outside design. Selection precedes implementation.
-- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. No implementation/source freeze/numerical release.
+- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. Implementations ed749c6(A)/dd151ca(B) integrated and source frozen; two zero-fit check jobs reserved.
 - Scope exclusions: sensing, grid codes, reference frames, online revision, confirmation,
   architecture expansion, publication/push and all historical gate changes.
 - Approved fresh resources: up to72 total fits,8 verification reserve,1800CPU seconds,
@@ -83,4 +83,4 @@ Design started. No scientific result, fit or new corpus exposure.
 - Trials/exposure/cost:0fits,0numericaljobs, no fresh scientific roots exposed.
 - Current aligned inventory:54 initial builds/fits, A32physical/B22physical;8 shared M16 SDM/table builds executed once and split costs, giving A28/B26 charged.10 research slots and8 verification slots remain under proposed72. Native calibration comes first; common task release depends on its frozen gate.
 - Collaboration: A prompted same-checkpoint wrong-clean-route control; B clarified reference fidelity and supplied-source distinctions; common data/scoring owned by A. Fresh Astra judge available and outside design.
-- Next: complete additive implementation and reciprocal engineering review, freeze source/test inventory, then reserve fixtures within the approved72-fit allocation. Native calibration precedes common-task release. No historical allocation transfers.
+- Next: synchronize frozen source to both isolated trees, run the two reserved zero-fit check jobs, reconcile receipts, then reserve one fixture each. Native calibration precedes common-task release. No historical allocation transfers.

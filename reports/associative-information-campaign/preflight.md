@@ -33,3 +33,14 @@ This record supports the owning protocol and ledger, not an additional approval 
   both worktrees, new source/tests/docs/tickets and attributable Git objects. Byte sizes
   and filesystem allocation are reported separately where relevant. Copies are not
   dismissed as free. No existing artifact is deleted to hide cost or exposure.
+
+## Source milestone
+
+A ed749c6 and B dd151ca are locked and integrated sequentially. Shared source
+fingerprint is bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e. Exact roster is source-freeze-v1.json.
+Reciprocal review and coordinator static review found no remaining release blocker.
+Ruff, ticket validator (125 tickets) and diff checks pass. The two initial check
+releases each reserve0 fits,30 CPU seconds,60 wall seconds,1GiB memory and8MiB
+artifacts; concurrent aggregate remains2GiB. These are reservations, not measured
+consumption. A has8 constructed tests; B5 tests/5 model forwards/98 examples.
+No scientific root has been generated. Existing source remains unchanged.
