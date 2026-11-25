@@ -567,7 +567,18 @@
     "selected_before_implementation": true,
     "question": "Can already learned weights recover the same partial cue with target-compatible alternative support beyond matched route disruption?",
     "scope": "Zero fits/recompilation; locked checkpoints; fresh unused masks in already trained banks; privileged information labeled; no capacity credit, new architecture/learning contract or sensing",
-    "independent_proposals_pending": true,
-    "numerical_release": false
+    "independent_proposals_pending": false,
+    "numerical_release": false,
+    "independent_proposal_commits": {
+      "A": "2bd50c3ed651551350e24ee76b3f4317596ca344",
+      "B": "9362c5f2a97a2835ed778f7ae4e29ca8f4084275"
+    },
+    "distinct_hypotheses": {
+      "A": "A single target-associated historical content-index replacement can expose a stored solution beyond matched unrelated single-index disruption",
+      "B": "A whole neighboring support with greater target-specific training exposure can expose a solution beyond globally/exact-overlap matched lesser-exposure support"
+    },
+    "phase": "Reciprocal critique; common count/streams/inventory and preflight pending",
+    "prospective_query_stream_seed": 25112577,
+    "unexposed": true
   }
 }

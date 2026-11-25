@@ -1,6 +1,6 @@
 # Priority and milestone tracker
 
-**Current selection — November 25:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md), P0/in_progress, xhigh, coordinates the owner-selected [sparse-modulation investigation](docs/requests/sparse_modulation_2026_11_25.md). Match active population within a larger sparse reservoir; separately count total neurons, persistent storage, controller activity and compute. The initial50-attempt pair is complete and independently judged: no capacity winner. SOAM-118/119 are P0/done, high. Second-round zero-fit route-accessibility design is selected from the judge’s public brief; no new diagnostic execution is released. Grid codes, active sensing and reference-frame integration remain later; Qwen stays disabled.
+**Current selection — November 25:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md), P0/in_progress, xhigh, coordinates the owner-selected [sparse-modulation investigation](docs/requests/sparse_modulation_2026_11_25.md). Match active population within a larger sparse reservoir; separately count total neurons, persistent storage, controller activity and compute. The initial50-attempt pair is complete and independently judged: no capacity winner. SOAM-118/119 are P0/done, high. SOAM-120/121 (P0/in_progress, high) own the second-round zero-fit route-accessibility design from the judge’s public brief; no new diagnostic execution is released. Grid codes, active sensing and reference-frame integration remain later; Qwen stays disabled.
 
 **Completed campaign — November 24:** [GCAP-OPT is complete](reports/GCAP_OPT_CAMPAIGN.md), SOAM-112–116 P0/done (112 xhigh; 113–116 high). Two Astra researchers and a separate Astra judge completed two paired rounds at N=32/M=32. Decay, cue coverage, gradient projection and balanced replay all fail their frozen two-bank joint rules; GATE never qualifies, FF/BANK qualify throughout. The judge supplied the public between-round brief and independently verified both locked pairs. Optimization adequacy/capacity remain unresolved. Campaign closed at 179/200 fitting attempts; no successor is activated. Historical GCAP-D1 and all gates remain intact.
 
@@ -321,6 +321,9 @@ Order is a preference within the selected path. It never schedules all alternati
 | 117 | [SOAM-117: Coordinate sparse-modulation capacity research at matched active population](tickets/SOAM-117-sparse-modulation-campaign.md) | P0 | in_progress | M1 | xhigh | [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md) |
 | 118 | [SOAM-118: Test learned cue addressing and sparse recurrent modulation](tickets/SOAM-118-sparse-modulation-a.md) | P0 | done | M1 | high | [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md) |
 | 119 | [SOAM-119: Test competitive sparse support allocation](tickets/SOAM-119-sparse-modulation-b.md) | P0 | done | M1 | high | [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md) |
+
+| 120 | [SOAM-120: Test local access repair in frozen sparse memory](tickets/SOAM-120-sparse-route-diagnostic-a.md) | P0 | in_progress | M1 | high | [SOAM-118](tickets/SOAM-118-sparse-modulation-a.md), [SOAM-119](tickets/SOAM-119-sparse-modulation-b.md) |
+| 121 | [SOAM-121: Test historical support exposure in frozen sparse memory](tickets/SOAM-121-sparse-route-diagnostic-b.md) | P0 | in_progress | M1 | high | [SOAM-118](tickets/SOAM-118-sparse-modulation-a.md), [SOAM-119](tickets/SOAM-119-sparse-modulation-b.md) |
 
 ## Housekeeping check
 
