@@ -1,0 +1,34 @@
+{
+  "protocol_version": 2,
+  "track": "B",
+  "jobs": {
+    "AI2-B-CHECK": {
+      "fits": 0, "forwards": 8, "constructors": 2,
+      "caps": {"cpu_seconds": 8, "wall_seconds": 15, "rss_bytes": 536870912, "artifact_bytes": 262144}
+    },
+    "AI2-B-CROSSOVER": {
+      "fits": 0, "forwards": 20544, "constructors": 4,
+      "caps": {"cpu_seconds": 82, "wall_seconds": 165, "rss_bytes": 1073741824, "artifact_bytes": 16515072}
+    }
+  },
+  "required_source_paths": [
+    "docs/ASSOCIATIVE_INFORMATION_ROUND2.md",
+    "docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
+    "reports/associative-information-r2-b/independent-proposal.md",
+    "reports/associative-information-r2-b/reciprocal-review.md",
+    "reports/associative-information-r2-b/reviewed-method.md",
+    "reports/associative-information-r2-b/execution-v1.json",
+    "reports/associative-information-r2-b/commands-v2.md",
+    "reports/associative-information-campaign/archive-custody.json",
+    "reports/associative-information-campaign/source-freeze-v1.json",
+    "reports/associative-information-b/analysis/raw-manifest.json",
+    "reports/associative-information-a/archive-manifest.json",
+    "soam/__init__.py", "soam/associative_information/__init__.py",
+    "soam/associative_information/data.py","soam/associative_information/neural_b.py",
+    "soam/associative_information/run_b.py","soam/associative_information/pathway_b.py",
+    "soam/capacity/__init__.py", "soam/capacity/data.py","soam/capacity/models.py",
+    "soam/capacity/engine.py","soam/capacity/runner.py",
+    "soam/sparse_modulation/__init__.py","soam/sparse_modulation/common.py","soam/sparse_modulation/track_a.py",
+    "tests/test_associative_information_pathway_b.py","scripts/gcap_opt_job.py","pyproject.toml","uv.lock"
+  ]
+}
