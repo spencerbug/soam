@@ -1,0 +1,133 @@
+{
+  "fits": 0,
+  "compilers": 0,
+  "max_forwards": 27648,
+  "cells": {
+    "SM2-A-25112501-modulated-ordinary": {
+      "root": 25112501,
+      "method": "modulated",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112501-modulated-compatible": {
+      "root": 25112501,
+      "method": "modulated",
+      "condition": "compatible",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112501-modulated-unrelated": {
+      "root": 25112501,
+      "method": "modulated",
+      "condition": "unrelated",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112501-ordinary_sparse-ordinary": {
+      "root": 25112501,
+      "method": "ordinary_sparse",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112501-ordinary_sparse-compatible": {
+      "root": 25112501,
+      "method": "ordinary_sparse",
+      "condition": "compatible",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112501-ordinary_sparse-unrelated": {
+      "root": 25112501,
+      "method": "ordinary_sparse",
+      "condition": "unrelated",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112501-RNN20-ordinary": {
+      "root": 25112501,
+      "method": "RNN20",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112501-FF20-ordinary": {
+      "root": 25112501,
+      "method": "FF20",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112501-BANK-ordinary": {
+      "root": 25112501,
+      "method": "BANK",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-modulated-ordinary": {
+      "root": 25112502,
+      "method": "modulated",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-modulated-compatible": {
+      "root": 25112502,
+      "method": "modulated",
+      "condition": "compatible",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-modulated-unrelated": {
+      "root": 25112502,
+      "method": "modulated",
+      "condition": "unrelated",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-ordinary_sparse-ordinary": {
+      "root": 25112502,
+      "method": "ordinary_sparse",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-ordinary_sparse-compatible": {
+      "root": 25112502,
+      "method": "ordinary_sparse",
+      "condition": "compatible",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-ordinary_sparse-unrelated": {
+      "root": 25112502,
+      "method": "ordinary_sparse",
+      "condition": "unrelated",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-RNN20-ordinary": {
+      "root": 25112502,
+      "method": "RNN20",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-FF20-ordinary": {
+      "root": 25112502,
+      "method": "FF20",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    },
+    "SM2-A-25112502-BANK-ordinary": {
+      "root": 25112502,
+      "method": "BANK",
+      "condition": "ordinary",
+      "represented": 1536,
+      "maximum_evaluations": 1536
+    }
+  }
+}
