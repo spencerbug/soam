@@ -1,0 +1,37 @@
+{
+  "id": "SM2-A-FEASIBILITY-01",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/sparse-modulation-r2-a/feasibility.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-sparse-a",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 5.0,
+    "wall_seconds": 15.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T15:37:13Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        23691,
+        23692,
+        23693
+      ],
+      "rss_bytes": 23707648,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.017140167066827416
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 23707648,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 23692,
+  "supervisor_pid": 23691,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0277572921477258,
+  "cpu_seconds": 0.15528799999999998,
+  "completed_utc": "2026-11-25T15:37:14Z"
+}

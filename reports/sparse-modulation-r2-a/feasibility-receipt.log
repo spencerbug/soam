@@ -1,0 +1,4 @@
+modulated 25112501 {'eligible': 1536, 'eligible_hard': 512, 'ordinary_wrong': 756, 'ordinary_wrong_hard': 315, 'hard_targets_with_ordinary_wrong': 8} True
+modulated 25112502 {'eligible': 1535, 'eligible_hard': 512, 'ordinary_wrong': 594, 'ordinary_wrong_hard': 278, 'hard_targets_with_ordinary_wrong': 8} True
+ordinary_sparse 25112501 {'eligible': 1536, 'eligible_hard': 512, 'ordinary_wrong': 803, 'ordinary_wrong_hard': 361, 'hard_targets_with_ordinary_wrong': 8} True
+ordinary_sparse 25112502 {'eligible': 1536, 'eligible_hard': 512, 'ordinary_wrong': 811, 'ordinary_wrong_hard': 364, 'hard_targets_with_ordinary_wrong': 8} True
