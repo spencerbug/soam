@@ -157,3 +157,32 @@ further substrate research. Cue robustness and useful organization remain candid
 requirements, not a selected method or successor experiment. No sensing, new learning
 contract, architecture, confirmation or third round is activated. Both bank103 examples
 in the publication note deserve presentation together with their controls and limits.
+
+## Final resources and local completion
+
+The fresh72-fit allocation closed with54 physical acquisitions/fits (charged A28/B26),
+18 unused attempts,18 passing constructed tests and two exact fitting repeats. All17
+registered numerical/audit jobs completed; none failed, restarted or stopped. Total
+CPU was **114.246720seconds**; summed job-wall was **125.459517seconds**, including
+verification and final custody. These include imports and process monitoring as
+recorded by each supervisor; ordinary administrative editing/review time is separate.
+The ledger records elapsed campaign time separately, approximately98minutes through
+closeout. Protected verification used0fits,1.280626CPU and3.087951wall seconds.
+
+Largest conservative sum of concurrent sampled tree peaks was714,948,608bytes
+(about.67GiB), under2GiB. The final audit verified461raw files totaling53,331,407logical
+bytes and both historical/final frozen source rosters. Attributable campaign files,
+retained checkout copies and new Git objects occupied64,008,192allocated bytes at the
+snapshot (about61MiB). Conservatively including *whole* isolated worktrees with their
+copied historical artifacts gave444,235,776bytes; adding1MiB for closeout records remains
+under512MiB. APFS sharing and missed RSS transients prevent an exact physical-memory
+or disk-extent claim. [Audited file inventory](associative-information-campaign/final-custody-audit.json)
+
+Source milestones: initial scientific lock6c78489; final method9d4a4a5;
+source/releasee9523d2; A's independently committed final submissione2561aa;
+B's9795632; joint submission36c53c7; final judge acceptance94ae6c1. Source-generating
+checkout identities differ from integration commits and are retained in each report.
+Ruff, diff checks and required ticket validation passed; full legacy108-fit suite was
+reused only as historical evidence for unchanged code. No remote push or publication.
+The [reusable two-researcher-plus-judge instructions](../docs/PAIRED_RESEARCH_PROMPT.md)
+remain in the repository, with the between-round public brief and Qwen suspension.

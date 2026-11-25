@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "final judgment complete; final custody/resource closure pending",
+  "phase": "complete; two rounds adjudicated, no successor selected",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -173,27 +173,23 @@
       "receipt": "reports/associative-information-campaign/judge-final-audit-receipt.json",
       "independent_neural_forwards": 256,
       "independent_SDM_read_vectors": 24576
-    }
-  ],
-  "active_trials": [
+    },
     {
       "id": "AI2-FINAL-CUSTODY",
-      "pool": "shared research administration",
+      "status": "complete",
+      "cpu_seconds": 0.30635999999999997,
+      "execution_wall_seconds": 1.023311333032325,
+      "peak_sampled_tree_rss_bytes": 24248320,
       "fits": 0,
-      "cpu_seconds": 5,
-      "wall_seconds": 10,
-      "memory_bytes": 268435456,
-      "artifact_bytes": 1048576,
-      "inventory": "Check50 final+31 original frozen-file hashes and461 canonical raw files; two whole-worktree metadata scans, changed-path/Git-object metadata; no model/scientific array calls",
-      "source": "reports/associative-information-campaign/final-custody-audit.py",
-      "source_sha256": "c51ed3a5f9b838a1824ce9e7173b820a18c40b6ed23db21a4acead26d850fbe4",
-      "status": "reserved",
+      "receipt": "reports/associative-information-campaign/jobs/AI2-FINAL-CUSTODY.json",
       "cost_shares": {
         "A": 0.5,
         "B": 0.5
-      }
+      },
+      "scope": "File/source/metadata audit, no scientific arrays or models"
     }
   ],
+  "active_trials": [],
   "failed_trials": [],
   "fresh_corpus_exposure": [
     {
@@ -533,7 +529,7 @@
   },
   "next_round": {
     "scope": "Discriminate avoidable ordinary-access errors from residual cue-response/interference under unchanged storage/learning contracts",
-    "phase": "joint locked submissions ready for independent final judgment",
+    "phase": "complete; final round closed",
     "tickets": {
       "A": "SOAM-125",
       "B": "SOAM-126"
@@ -705,18 +701,36 @@
       "cpu_seconds": 0.24121400000000032,
       "summed_job_wall_seconds": 0.2412570215528831
     },
-    "rule": "Half each shared cell measured CPU/wall transfers A to B; A retains shared-job overhead. Custody process split half. Verification charged centrally. No double counting.",
-    "charged_through_round2_science": {
+    "rule": "Half each shared cell measured CPU/wall transfers A to B; A retains shared-job overhead. Custody process split half. Verification charged centrally. No double counting. Final custody split half.",
+    "final_charged_totals": {
       "A": {
         "fits": 28,
-        "cpu_seconds": 9.750525499999998,
-        "summed_job_wall_seconds": 15.678156125009991
+        "cpu_seconds": 9.9037055,
+        "summed_job_wall_seconds": 16.189811791526154
       },
       "B": {
         "fits": 26,
-        "cpu_seconds": 102.90920849999999,
-        "summed_job_wall_seconds": 105.67009796143975
+        "cpu_seconds": 103.0623885,
+        "summed_job_wall_seconds": 106.18175362795591
       }
     }
-  }
+  },
+  "closed_utc": "2026-11-25T21:19:59Z",
+  "elapsed_campaign_seconds": 5861.097964,
+  "final_totals": {
+    "fits": 54,
+    "cpu_seconds": 114.24672,
+    "summed_job_wall_seconds": 125.45951687730849,
+    "numerical_and_metered_audit_jobs": 17,
+    "failed_or_stopped_jobs": 0,
+    "targeted_tests_passed": 18,
+    "full_fitting_repeats_exact": 2,
+    "conservative_sum_of_concurrent_sampled_tree_peaks_bytes": 714948608,
+    "memory_measurement_limit": "Sum of individual sampled peaks, not true continuous aggregate maximum; one-second sampling can miss transients",
+    "artifact_audit": "reports/associative-information-campaign/final-custody-audit.json",
+    "unused_fit_opportunities": 18,
+    "no_budget_transfer": true
+  },
+  "remaining_actions": "None in this campaign. Owner direction/new allocation required before a successor.",
+  "next_decision": "Specify a useful storage/organization benefit that ordinary neural controller access should provide over direct lookup before authorizing further substrate work."
 }

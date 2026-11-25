@@ -1,9 +1,11 @@
 # Conditional research paths
 
+**Current state — November25:** [The information campaign](../reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) is complete through SOAM-122–126 and independent judgment. No experimental successor is selected. The recommendation is an owner-level decision on the benefit ordinary neural controller access must provide over direct lookup; this does not activate a method, sensing, online revision or historical conditional tickets. Prior gates and dated routing records below remain preserved.
+
 **November 24 GCAP-D1 complete:** [The first capacity development screen](../reports/STUDY_GCAP_DEV.md) completes SOAM-109–111: 48 screen fits, eight lookup controls and an exact repeat. GATE passes eight associations but fails 32; larger recurrent/feedforward controls pass 32. No gated-capacity advantage is observed; 28/48 fits do not plateau. Cue-change failures expose a reset-versus-continuous-recall distinction. No confirmation, successor or integration gate is activated.
 
 
-**Current selection — November 23:** [SOAM-108](../tickets/SOAM-108-gated-assembly-direction-and-theory.md) freezes **gated assembly routing** and its [initial theory](GATED_ASSEMBLY_ROUTING_THEORY.md). The next selected task is [SOAM-109](../tickets/SOAM-109-gated-assembly-protocol.md), a complete new mechanism/protocol decision. SOAM-105–107 are unrun/unselected backlog. SOAM-103/104 and the exact AO-1 v1 protocol/manifest/audit remain preserved.
+**Historical selection — November 23:** [SOAM-108](../tickets/SOAM-108-gated-assembly-direction-and-theory.md) freezes **gated assembly routing** and its [initial theory](GATED_ASSEMBLY_ROUTING_THEORY.md). The next selected task is [SOAM-109](../tickets/SOAM-109-gated-assembly-protocol.md), a complete new mechanism/protocol decision. SOAM-105–107 are unrun/unselected backlog. SOAM-103/104 and the exact AO-1 v1 protocol/manifest/audit remain preserved.
 
 ## Current bounded organization branch
 

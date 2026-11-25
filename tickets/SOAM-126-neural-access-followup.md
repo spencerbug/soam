@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-126"
 title: "Discriminate the remaining neural cue-response limitation"
 type: "experiment"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "high"
 milestone: "M1"
@@ -30,15 +30,15 @@ Researcher B independently proposes the smallest follow-up to the public [judge 
 
 ## Scope
 
-The final paired round under [SOAM-122](SOAM-122-associative-information-campaign.md), within its existing allocation. Only independent design/static review is released initially. Preserve storage/learning contracts and all prior failures/exposure. No new architecture, learning contract, sensing, grid codes, confirmation or publication. Implementation and numerical calls require a reviewed frozen protocol and central inventory.
+The final paired round under [SOAM-122](SOAM-122-associative-information-campaign.md), within its existing allocation. The final frozen read-only investigation and independent adjudication are complete. Preserve storage/learning contracts and all prior failures/exposure. No new architecture, learning contract, sensing, grid codes, confirmation or publication. [Final protocol](../docs/ASSOCIATIVE_INFORMATION_ROUND2.md) and central releases preserve the exact completed inventory.
 
 ## Acceptance criteria
 
-- [ ] Record independent proposal before conference, then reciprocal critique and a distinct selected hypothesis.
-- [ ] Freeze decision value, controls, per-key guards, exposure, finite calls/fits and resource preflight.
-- [ ] Execute the authorized finite study or document a justified stop; preserve failures and source identity.
-- [ ] Lock full report and raw manifest for independent joint judgment.
-- [ ] Record north-star relevance, limitations, costs, tests/commits and publication candidate if substantive.
+- [x] Record independent proposal before conference, then reciprocal critique and a distinct selected hypothesis.
+- [x] Freeze decision value, controls, per-key guards, exposure, finite calls/fits and resource preflight.
+- [x] Execute the authorized finite study or document a justified stop; preserve failures and source identity.
+- [x] Lock full report and raw manifest for independent joint judgment.
+- [x] Record north-star relevance, limitations, costs, tests/commits and publication candidate if substantive.
 
 ## Metrics / evidence
 
@@ -50,4 +50,10 @@ SOAM-123 and SOAM-124 are complete with independent judgment. Their findings sel
 
 ## Completion record
 
-Independent proposal requested. No new source implementation, fit, query, stream or numerical evaluation released.
+Supported scoped privileged localization on4/4; absolute privileged usability3/4. Ordinary retrieval and modulation-specific benefit remain unproved.
+
+- Independent proposal and reciprocal review preceded method freeze9d4a4a5. All code additive; historical scientific source and gates unchanged.
+- Final report/submission committed independently at9795632: [report](../reports/associative-information-r2-b/report.md), [full raw manifest](../reports/associative-information-r2-b/raw-manifest.json). Generating source fingerprint92bf6283; full provenance/exposure/software and finite inventory in report.
+- Registered constructed checks and scientific job passed;0newfits, no failure/retry. Full legacy108-fit suite not rerun. Exact job costs and calls are in report and campaign ledger.
+- [Final independent judgment](../reports/associative-information-campaign/judge-final.md) inspected raw evidence and selected a consequential independent check for each track. No clarification or unresolved objection.
+- Publication candidate, stronger table alternative, supplied-versus-learned distinctions and north-star limitations recorded. Final round complete; no successor activated.

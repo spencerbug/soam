@@ -1,0 +1,38 @@
+{
+  "id": "AI2-FINAL-CUSTODY",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/associative-information-campaign/final-custody-audit.py",
+    "reports/associative-information-campaign/final-custody-audit.json"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 5.0,
+    "wall_seconds": 10.0,
+    "process_tree_bytes": 268435456
+  },
+  "started_utc": "2026-11-25T21:18:08Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        68130,
+        68131,
+        68132
+      ],
+      "rss_bytes": 24248320,
+      "cpu_seconds_snapshot": 0.04,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.02175758290104568
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24248320,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 68131,
+  "supervisor_pid": 68130,
+  "returncode": 0,
+  "execution_wall_seconds": 1.023311333032325,
+  "cpu_seconds": 0.30635999999999997,
+  "completed_utc": "2026-11-25T21:18:09Z"
+}
