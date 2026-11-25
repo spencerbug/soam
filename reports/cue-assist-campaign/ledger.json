@@ -1,0 +1,46 @@
+{
+  "campaign": "SOAM-127",
+  "phase": "scientific protocol frozen; implementation and static preflight",
+  "started_utc": "2026-11-25T23:45:37Z",
+  "numerical_budget_status": "owner approved after storage check; no job released",
+  "design_sources": {
+    "baseline": "8fbe64e",
+    "selection": "cc281e5",
+    "proposal_a": "42f0df510286534466a6d261300c5b5c2ccd3f0b",
+    "proposal_b": "36226675ab9549f3757df44c9944e2663d092161",
+    "critique_a": "de9947e760a79bb137750f1767aa5e57e966101d",
+    "critique_b": "447f5629747465be03db2b42e6049e4c3bac6a13"
+  },
+  "completed_numerical_jobs": [],
+  "active_numerical_jobs": [],
+  "failed_numerical_jobs": [],
+  "fits_or_store_builds_consumed": 0,
+  "numerical_cpu_seconds_consumed": 0,
+  "summed_numerical_job_wall_seconds_consumed": 0,
+  "scientific_data_exposure": [],
+  "historical_allocation_transferred": 0,
+  "qwen": "disabled",
+  "gpu": "unused",
+  "ceiling": {
+    "fits_or_store_builds": 24,
+    "cpu_seconds": 600,
+    "summed_job_wall_seconds": 1200,
+    "aggregate_experimental_memory_bytes": 2147483648,
+    "artifacts_bytes": 134217728
+  },
+  "inventory": {
+    "ordinary": "Four independent acquisition banks and one engineering fixture. Each builds one cue association matrix, one shared receiver and one exact sensory lookup, for 15 physical builds.",
+    "recovery": "Five slots maximum. Only after documented engineering failure and review. Count partial attempts and do not replace an unfavorable bank.",
+    "verification": "Four additional fits/builds reserved for adjudication or reproducibility. No tuning. Reserve 60 CPU seconds, 120 summed job-wall seconds and at least 13 MiB of artifact capacity.",
+    "opportunity": "Outside verification each researcher has 10 build credits, 270 CPU seconds, 540 summed job-wall seconds and 57 MiB of artifacts. Divide shared receiver costs equally and report physical executions once. At most one single-thread CPU process tree per researcher, up to 1 GiB each."
+  },
+  "disk_check": {
+    "utc": "2026-11-25T23:52:07Z",
+    "available_1024_byte_blocks": 593843016,
+    "same_data_volume": true,
+    "repo_du": "8.4 GiB",
+    "historical_runs_du": "7.4 GiB",
+    "research_worktree_du_each": "5.7 MiB rounded",
+    "existing_data_removed": false
+  }
+}
