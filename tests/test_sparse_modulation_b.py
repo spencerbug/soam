@@ -185,8 +185,8 @@ def test_cache_scope_binds_every_intended_input_and_compiler(tmp_path):
     }
     (tmp_path / "certificate.json").write_text(json.dumps(cert))
     assert verify_allocation_scope(tmp_path, target, train) == cert
-    for key in train:
-        mismatched = {**train, key: train[key] + 1}
+    for key, value in train.items():
+        mismatched = {**train, key: value + 1}
         with pytest.raises(ValueError, match="corpus/source"):
             verify_allocation_scope(tmp_path, target, mismatched)
     with pytest.raises(ValueError, match="corpus/source"):
