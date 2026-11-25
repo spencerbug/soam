@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Final round: A implementation after accepted historical feasibility; B locked partial stop; no new masks/evaluation yet",
+  "phase": "Final-round A source frozen; eight zero-fit checks released; fresh query execution still pending",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -532,7 +532,10 @@
     "B identified A controller/content bypass; added trained controller-only and clamp controls before fits",
     "A identified B allocation lookup/utilization confounds; B added active controllers and compiler controls",
     "B added real training participation telemetry on original forward pass",
-    "Coordinator caught compiler cache needing actual corpus/source identity; corrected before source freeze"
+    "Coordinator caught compiler cache needing actual corpus/source identity; corrected before source freeze",
+    "R2 B critique: donor multiset balance before eligibility does not imply balance after filtering; A freezes conditional exposure/age/norm summaries",
+    "R2 A critique: B must count attainable ordinary and matched-control errors plus distinct target/code assignments; B feasibility revealed insufficient opportunity and stopped",
+    "R2 B static review: enforce actual nonzero20, not just serviced20; distinguish cached rank metadata from actual executed ranking work before fresh-query release"
   ],
   "known_deviations": [
     "A reports sigmoid gate amplitudes not persisted; support/nonzero/service counts and causal probes archived. No uncounted replay to fill missing telemetry. Judge will assess scope."
@@ -648,7 +651,7 @@
   "followup_run_reservations": [
     {
       "id": "SM2-A-CHECK-01",
-      "status": "reserved_not_released",
+      "status": "released",
       "fits": 0,
       "cpu_seconds": 15,
       "wall_seconds": 30,
@@ -665,5 +668,11 @@
       "memory_bytes": 1073741824,
       "artifact_bytes": 33554432
     }
-  ]
+  ],
+  "followup_source_freeze": {
+    "A_commit": "dadfb4d7336758980e967b5fdb8d4fce60b914eb",
+    "source_files": 39,
+    "fingerprint": "01858632fa84865366ef5ec955094342f892314b6bf1450e21d02ebccb6debda",
+    "original_fitting_source_unchanged": true
+  }
 }

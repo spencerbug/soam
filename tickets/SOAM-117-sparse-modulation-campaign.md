@@ -78,8 +78,10 @@ activates this direction without revising completed protocols or gates.
   integration, online acquisition, confirmation or historical gate changes.
 - Current phase: initial pair judged complete; locked submissions integrated
   (97a5fea/9c5ee9f). No capacity winner; both positive-result replications closed.
-  Second/final round zero-fit route-accessibility design invited independently.
-  No simulation active and no new diagnostic execution released.
+  Second/final round: B stopped at historical feasibility and locked its partial
+  report; A passed old-array feasibility and is implementing the frozen
+  [local-route diagnostic](../docs/SPARSE_ROUTE_DIAGNOSTIC_PROTOCOL.md).
+  No simulation active and no fresh-query execution released.
 - Frozen authorities: [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md),
   A/B reviewed methods and supplements, [inventory](../reports/sparse-modulation-a/trial-inventory.json),
   [cumulative ledger](../reports/sparse-modulation-campaign/ledger.json).
@@ -113,11 +115,13 @@ activates this direction without revising completed protocols or gates.
   verification. No competitive held-out outcomes exchanged during fitting.
 - Known limitation: A omitted measured gate-amplitude arrays; activity/nonzero
   counts, routes and causal probes remain. Disclose to judge; no unrecorded replay.
-- Next: both researchers independently propose distinct diagnostics under the
-  [judge’s identical public brief](../reports/sparse-modulation-campaign/next-competition-brief.md),
-  then reciprocal critique, common freeze and bounded zero-fit execution if useful.
-  IDs120/121 reserved; fresh query streams not exposed. Judge withdraws from design. Stop interpretation on invalid execution, count
-  failures, preserve partials; no automatic retries or unstated resource transfers.
+- Next: A commits additive diagnostic source/tests, passes reserved checks and
+  resource/source preflight, then executes at most27,648 single-query evaluations
+  with no fitting or recompilation. B remains stopped, with its partial report
+  locked. No new masks have been exposed. Both final reports go to the same
+  independent judge together; this is the last round and no third is authorized.
+  Source/weights and initial results remain immutable. No automatic retries.
+
 
 ## Completion record
 
@@ -156,3 +160,14 @@ All50 fit attempts complete (36 scientific neural,2 fixture neural,2 neural repe
 ### Initial adjudication and routing
 
 [Independent judge](../reports/sparse-modulation-campaign/judge-initial.md) accepts valid scoped negative capacity evidence for both. A gains versus its own sparse control but fails against compact recurrence; B fails both tested loads and its placement margin is inconsistent. No winner, no claim against sparsity in general, and optimization remains unresolved. All four independent high-load replays match. No clarification rounds needed. The [public next brief](../reports/sparse-modulation-campaign/next-competition-brief.md) selects a smallest prospective zero-fit why-failed competition about useful alternative routes; it does not authorize ordinary capacity credit, learning changes or sensing. Both researchers receive it before independent proposals. No follow-up numerical exposure yet.
+
+### Final-round method release
+
+A reviewed methodae81b39 plus common contracte19deab adopts64 new unused masks per
+target, one matched single-slot intervention and exact whole-bank/hard-target
+criteria. Old-array check2b6010e found1,536/1,535 eligible candidate cues with756/594
+ordinary-error opportunities; unrelated-error opportunity remains unknown. B
+partial lock825aa92 records insufficient old-array opportunity,0fits/0forwards.
+The two preflights used0.236599CPU seconds total. A implementation only released;
+CHECK15CPU/30wall seconds and DIAGNOSTIC120CPU/240wall seconds reserved, no fresh
+queries yet. No B opportunity transferred and no new architecture/learning contract.
