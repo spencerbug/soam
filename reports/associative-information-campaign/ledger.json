@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "A submission locked; B sealed analysis reserved before joint judge packet",
+  "phase": "both submissions locked and sequentially integrated; canonical custody transfer reserved",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -93,6 +93,15 @@
       "cpu_seconds": 0.09251400000000001,
       "execution_wall_seconds": 1.0238389580044895,
       "peak_sampled_tree_rss_bytes": 23085056
+    },
+    {
+      "id": "AI1-B-ANALYSIS-01",
+      "receipt": "reports/associative-information-campaign/jobs/AI1-B-ANALYSIS-01.json",
+      "fits": 0,
+      "status": "complete",
+      "cpu_seconds": 9.739968999999999,
+      "execution_wall_seconds": 10.267984292004257,
+      "peak_sampled_tree_rss_bytes": 379043840
     }
   ],
   "active_trials": [],
@@ -201,8 +210,8 @@
   },
   "resource_consumption": {
     "fits": 54,
-    "numerical_cpu_seconds": 90.41496899999999,
-    "summed_numerical_job_wall_seconds": 95.66656187619083,
+    "numerical_cpu_seconds": 100.15493799999999,
+    "summed_numerical_job_wall_seconds": 105.93454616819508,
     "numerical_artifact_bytes": 0,
     "note": "Administrative/design documents exist; aggregate disk accounting will include them. No numerical job has run."
   },
@@ -225,25 +234,23 @@
   "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e",
   "job_reservations": [
     {
-      "id": "AI1-B-ANALYSIS-01",
-      "track": "B",
+      "id": "AI1-CUSTODY",
+      "role": "coordinator integration",
       "status": "reserved",
       "fits": 0,
-      "cpu_seconds": 30,
-      "wall_seconds": 60,
+      "cpu_seconds": 15,
+      "wall_seconds": 30,
       "memory_bytes": 1073741824,
-      "artifact_bytes": 12582912,
-      "source_commit": "efb39c2ff07c53cb9d33a380c269032e49508549",
-      "analysis_sha256": "619f071c675c14e0f3c4f29fc22d56b465ede489279db1b61b153621c933c706",
-      "inputs": "22 sealed B attempts +8 shared M16 references and native gate",
+      "artifact_bytes": 8388608,
+      "source": "reports/associative-information-campaign/relocate_archives.py",
+      "file_count": 436,
+      "raw_bytes": 48739497,
       "new_model_calls": 0,
       "new_data": false,
-      "outputs": [
-        "raw-manifest.json",
-        "evidence.json",
-        "cell-outcomes.md",
-        "validation-curves.png"
-      ]
+      "cost_shares": {
+        "A": 0.5,
+        "B": 0.5
+      }
     }
   ],
   "engineering_exposure": [
@@ -426,6 +433,13 @@
       "manifest_sha256": "2ccf969fb66a8c5066277d2a231fef074bdf383d42c598f40843f80ff74fc9ae",
       "raw_files": 215,
       "raw_bytes": 3428200
+    },
+    "B": {
+      "commit": "9df97ec737efd4b6432158682852a8414f7570ce",
+      "report_sha256": "220a368b0ffb1bc128a2e16d35bb376ce0749a853c35f34bc8d3eb8e0f3eff1e",
+      "manifest_sha256": "7ce50d277095b81dd5216d6a25f05bbeb7c9c5faeeeb9339a5dc729d28024a3a",
+      "raw_files": 221,
+      "raw_bytes": 45311297
     }
   }
 }

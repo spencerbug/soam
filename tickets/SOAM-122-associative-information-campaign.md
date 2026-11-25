@@ -68,7 +68,7 @@ Design started. No scientific result, fit or new corpus exposure.
   persistent random-payload storage from cue-driven access under explicit costs.
 - Roles: researcherA reference/ordinary sparse explanation; researcherB neural
   routing diagnosis; fresh Astra judge outside design. Selection precedes implementation.
-- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. Implementations ed749c6(A)/dd151ca(B) integrated and source frozen; 13 constructed checks and both counted fixtures passed; all six native calibration cells complete and gate passed; all54 initial acquisitions/fits and exact repeats complete; sealed analysis/reporting underway.
+- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. Implementations ed749c6(A)/dd151ca(B) integrated and source frozen; 13 constructed checks and both counted fixtures passed; all six native calibration cells complete and gate passed; all54 initial acquisitions/fits and exact repeats complete; both sealed analyses complete; both reports/manifests locked and sequentially integrated.
 - Scope exclusions: sensing, grid codes, reference frames, online revision, confirmation,
   architecture expansion, publication/push and all historical gate changes.
 - Approved fresh resources: up to72 total fits,8 verification reserve,1800CPU seconds,
@@ -85,4 +85,5 @@ Design started. No scientific result, fit or new corpus exposure.
 - Collaboration: A prompted same-checkpoint wrong-clean-route control; B clarified reference fidelity and supplied-source distinctions; common data/scoring owned by A. Fresh Astra judge available and outside design.
 - Native result: center85/101 and90/101; narrow10/101 and9/101; wide0/101 both. Raw vote identities all exact; frozen practical/qualitative gates pass.
 - Artifact custody: repository README policy, one raw copy under runs/ after verified same-volume move; commit compact results/full hash manifests, not bulky raw Git blobs. B physical forecast now134691360bytes, within75% remaining guard. Git clone alone lacks raw arrays, local canonical artifacts remain available.
-- Next: run finite sealed-array analyses, lock both reports/full raw manifests, archive one canonical raw copy, integrate compact submissions sequentially, then release the fresh impartial judge. Remaining research opportunity A4/B6 fits plus8 protected verification attempts. No tuning/new data/model calls during report analysis.
+- Locked submissions: A265a6fb and B9df97ec, report/manifest hashes in ledger. Both full raw archives remain intact; numerical total100.154938 CPU seconds/105.934546 summed job-wall seconds,54 fits.
+- Next: execute the registered same-volume hash-verified canonical custody transfer, then give the fresh judge both locked packets together. The judge chooses consequential checks independently before comparative assessment and a public next-round brief.
