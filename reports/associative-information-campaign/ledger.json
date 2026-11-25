@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "joint locked submissions ready for independent final judgment",
+  "phase": "final judgment; independently selected raw audit reserved",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -163,7 +163,32 @@
       "receipt": "reports/associative-information-campaign/jobs/AI2-B-CROSSOVER.json"
     }
   ],
-  "active_trials": [],
+  "active_trials": [
+    {
+      "id": "AI2-J-FINAL",
+      "pool": "verification",
+      "fits": 0,
+      "cpu_seconds": 18,
+      "wall_seconds": 35,
+      "memory_bytes": 536870912,
+      "artifact_bytes": 2097152,
+      "source": "reports/associative-information-campaign/judge-final-audit.py",
+      "source_sha256": "f42ed3fb89a865db281d93cb895c395efb7e8bae1882e4d51d23229556af0050",
+      "inventory": {
+        "A_geometry_rows": 8192,
+        "A_independent_read_vectors": 24576,
+        "B_scored_masked_rows": 24576,
+        "B_clean_rows": 64,
+        "B_logical_clean_comparisons": 4096,
+        "B_independent_numpy_neural_forwards": 256,
+        "B_loaded_tensor_checkpoints": 1,
+        "B_model_constructions": 0
+      },
+      "selected_by": "independent judge",
+      "no_retry": true,
+      "status": "reserved"
+    }
+  ],
   "failed_trials": [],
   "fresh_corpus_exposure": [
     {
@@ -250,7 +275,8 @@
     "public_next_brief": "reports/associative-information-campaign/judge-next-competition.md",
     "round1_complete": true,
     "unresolved_objections": [],
-    "round2_packet": "reports/associative-information-campaign/judge-round2-packet.md"
+    "round2_packet": "reports/associative-information-campaign/judge-round2-packet.md",
+    "final_audit_release": "reports/associative-information-campaign/judge-final-audit-release.json"
   },
   "common_protocol": "docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md",
   "reviewed_methods": {

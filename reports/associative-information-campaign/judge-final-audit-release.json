@@ -1,0 +1,24 @@
+{
+  "id": "AI2-J-FINAL",
+  "pool": "verification",
+  "fits": 0,
+  "cpu_seconds": 18,
+  "wall_seconds": 35,
+  "memory_bytes": 536870912,
+  "artifact_bytes": 2097152,
+  "source": "reports/associative-information-campaign/judge-final-audit.py",
+  "source_sha256": "f42ed3fb89a865db281d93cb895c395efb7e8bae1882e4d51d23229556af0050",
+  "inventory": {
+    "A_geometry_rows": 8192,
+    "A_independent_read_vectors": 24576,
+    "B_scored_masked_rows": 24576,
+    "B_clean_rows": 64,
+    "B_logical_clean_comparisons": 4096,
+    "B_independent_numpy_neural_forwards": 256,
+    "B_loaded_tensor_checkpoints": 1,
+    "B_model_constructions": 0
+  },
+  "selected_by": "independent judge",
+  "no_retry": true,
+  "status": "reserved"
+}
