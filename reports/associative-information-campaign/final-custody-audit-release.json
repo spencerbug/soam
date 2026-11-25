@@ -1,0 +1,17 @@
+{
+  "id": "AI2-FINAL-CUSTODY",
+  "pool": "shared research administration",
+  "fits": 0,
+  "cpu_seconds": 5,
+  "wall_seconds": 10,
+  "memory_bytes": 268435456,
+  "artifact_bytes": 1048576,
+  "inventory": "Check50 final+31 original frozen-file hashes and461 canonical raw files; two whole-worktree metadata scans, changed-path/Git-object metadata; no model/scientific array calls",
+  "source": "reports/associative-information-campaign/final-custody-audit.py",
+  "source_sha256": "c51ed3a5f9b838a1824ce9e7173b820a18c40b6ed23db21a4acead26d850fbe4",
+  "status": "reserved",
+  "cost_shares": {
+    "A": 0.5,
+    "B": 0.5
+  }
+}
