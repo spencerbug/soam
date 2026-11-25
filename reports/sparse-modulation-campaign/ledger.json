@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Both submissions locked; sequential integration then joint judge release",
+  "phase": "Both locked submissions integrated; independent judge reviewing raw evidence and choosing consequential checks; follow-up not selected",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -533,5 +533,9 @@
     "artifact_bytes": 67108864,
     "charge": "campaign verification reserve",
     "scope": "Judge independently selects one consequential verification per track; inspect raw arrays/source or at most four frozen existing-evaluation replays of up to1536 cues each; no new fitting/tuning; one CPU thread; report code,exact command,receipt and limits. At most two substantive clarifications."
+  },
+  "integration_commits": {
+    "A": "97a5fea",
+    "B": "9c5ee9f"
   }
 }

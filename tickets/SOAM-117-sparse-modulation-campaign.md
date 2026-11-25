@@ -76,8 +76,9 @@ activates this direction without revising completed protocols or gates.
   active retrieval population; distinguish modulation/allocation from ordinary
   sparsity and count full storage/work. No sensing, grid codes, reference-frame
   integration, online acquisition, confirmation or historical gate changes.
-- Current phase: initial pair complete; researchers preparing separate reports.
-  No simulation active. Both submissions must lock before judge receives them.
+- Current phase: initial pair complete; both submissions locked and sequentially
+  integrated (97a5fea/9c5ee9f). Independent judge is reviewing both together.
+  No simulation active; no follow-up selected.
 - Frozen authorities: [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md),
   A/B reviewed methods and supplements, [inventory](../reports/sparse-modulation-a/trial-inventory.json),
   [cumulative ledger](../reports/sparse-modulation-campaign/ledger.json).
@@ -94,10 +95,11 @@ activates this direction without revising completed protocols or gates.
   passes284 trial files. No partial run awaits replacement.
 - Resources:90 approved fits,7200CPU/14400summed-wall seconds,2GiB aggregate
   memory/1GiB artifacts,2 rounds/4 branches. Reserve9 fits/10%compute/artifacts;
- 31 unreserved fits remain with equal per-track opportunity. Before report
-  analysis:126.9421CPU/128.603548summed-wall seconds,37,455,410raw archive bytes;
-  sampled concurrent peaks under0.7GiB. Zero-fit analysis reserved90CPU/180wall
-  per track; count actual receipts next. Ledger records elapsed campaign time.
+ 31 unreserved fits remain with equal per-track opportunity. Including report
+  analysis:127.902271CPU/131.690076summed-wall seconds,37,455,410raw archive bytes;
+  sampled concurrent peaks under0.7GiB. Array-only analyses completed with0fits. Judge independently chooses checks
+  under180CPU/360wall seconds,1GiB/64MiB,0fits from verification reserve.
+  Ledger records elapsed campaign time.
 - Exposure: roots25112501/02 fully exposed development banks shared by tracks;
   fixtures25112591/92 engineering only; projections25112599 fixed;25112503/04
   remain unexposed. Historical screen reports remain exposed. No old budget transfer.
@@ -110,8 +112,7 @@ activates this direction without revising completed protocols or gates.
   verification. No competitive held-out outcomes exchanged during fitting.
 - Known limitation: A omitted measured gate-amplitude arrays; activity/nonzero
   counts, routes and causal probes remain. Disclose to judge; no unrecorded replay.
-- Next: integrate only after both reports/artifact manifests lock; independent
-  judge checks raw evidence separately then compares and supplies public follow-up
+- Next: independent judge checks raw evidence separately then compares and supplies public follow-up
   brief. No follow-up selected. Stop interpretation on invalid execution, count
   failures, preserve partials; no automatic retries or unstated resource transfers.
 
