@@ -1,7 +1,7 @@
 # Associative information campaign — protocol v1
 
 Owner: [SOAM-122](../tickets/SOAM-122-associative-information-campaign.md).
-Status: methods frozen November 25, 2026; resource approval and source preflight pending.
+Status: methods frozen and fresh resources approved November 25, 2026; source preflight pending.
 No numerical release. The [owner selection](requests/associative_information_2026_11_25.md)
 authorizes a competent sparse-memory reference followed by a bounded independent
 random-payload storage/access comparison. Independent proposals and reciprocal critique
@@ -209,9 +209,9 @@ are acquired. Actions, online retention during revision, discovered similarity g
 basin organization, compositional reuse and play remain untested. This calibration earns
 or rejects a storage/access prerequisite for later organization research.
 
-## Proposed fresh resources, not numerical authorization
+## Approved fresh resources; job release still requires preflight
 
-Propose at most72 fits total with8 reserved for verification/adjudication,1800 numerical
+Owner approved allocation AI-72-2026-11-25: at most72 fits total with8 reserved for verification/adjudication,1800 numerical
 CPU seconds,3600 summed numerical-job wall seconds,2GiB aggregate experimental memory
 (1GiB per concurrent track),512MiB new artifacts including retained copies. At most2
 rounds/4 investigations. Ten percent CPU/wall/artifacts reserved; remaining opportunity
@@ -230,7 +230,8 @@ Hardware startup14cores/36GiB with comfortable headroom; refresh before scientif
 [Static baseline audit](../reports/associative-information-campaign/baseline-and-scope-audit.md)
 requires additive implementation: full unchanged regression suite costs108 expected fits,
 which cannot silently enter this72-fit draft. No historical allocation transfers.
-Fresh resource decision follows the concrete protocol/inventory, before numerical work.
+The owner approved this concrete protocol/inventory budget in the current session;
+individual numerical jobs still require source checks and prospective reservations.
 
 Research opportunity after reserve is32 fits,810 CPU seconds,1620 summed wall seconds,
 230.4MiB artifacts per track, with shared costs split explicitly. Reserve is8 fits,
@@ -271,8 +272,7 @@ clarification rounds. Any new fit/tuning is a prospective follow-up, not clarifi
 ## Current status
 
 Independent design and reciprocal critique are complete; method v1 and trial identities
-are frozen. No source implementation, numerical reservation, empirical result or fresh
-corpus exposure yet. The coordinator will request only the fresh resource ceiling and
-can release additive implementation while that answer is pending. Fitting remains blocked
-on resource approval and measured preflight. Checkpoint and cumulative costs live in the
+are frozen, and the owner approved the fresh numerical ceiling. Additive implementation
+is released in isolated worktrees; no numerical reservation, empirical result or fresh
+corpus exposure yet. Fitting remains blocked on source checks and measured preflight. Checkpoint and cumulative costs live in the
 owning ticket and [ledger](../reports/associative-information-campaign/ledger.json).
