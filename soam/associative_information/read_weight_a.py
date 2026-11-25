@@ -92,6 +92,8 @@ def checked_release(r, phase):
     subprocess.run(
         ["git", "ls-files", "--error-unmatch", "--", *hashes], check=True, stdout=subprocess.DEVNULL
     )
+    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+    need(commit == r["generating_commit"], "Unreleased generating checkout")
     modules = {}
     for name, m in tuple(sys.modules.items()):
         if name == "soam" or name.startswith("soam."):
@@ -115,7 +117,7 @@ def checked_release(r, phase):
         "threads": torch.get_num_threads(),
         "interop": torch.get_num_interop_threads(),
         "deterministic": torch.are_deterministic_algorithms_enabled(),
-        "commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+        "commit": commit,
     }
 
 
@@ -504,7 +506,7 @@ def run(phase, release_path):
             time.process_time() - start_cpu <= r["cpu_seconds"]
             and time.monotonic() - start_wall <= r["wall_seconds"]
             and rss <= r["memory_bytes"]
-            and size + 1024 <= r["artifact_bytes"],
+            and size + 65536 <= r["artifact_bytes"],
             "Per-job budget exceeded",
         )
 
@@ -559,6 +561,15 @@ def run(phase, release_path):
             cpu_seconds=time.process_time() - start_cpu,
             wall_seconds=time.monotonic() - start_wall,
             process_highwater=rss_bytes(),
+        )
+        # Atomic replacement briefly keeps the old receipt and the complete new file.
+        prior_bytes = sum(p.stat().st_size for p in dest.iterdir() if p.is_file())
+        final_bytes = len(
+            (json.dumps(receipt, sort_keys=True, indent=2, allow_nan=False) + "\n").encode()
+        )
+        need(
+            prior_bytes + final_bytes <= r["artifact_bytes"],
+            "Final receipt exceeds artifact reservation",
         )
         save_json(dest / "attempt.json", receipt)
 
