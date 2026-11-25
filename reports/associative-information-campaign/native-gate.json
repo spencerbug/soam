@@ -1,0 +1,52 @@
+{
+  "banks": {
+    "251125111": {
+      "adequate": true,
+      "center_vs_flanks": {
+        "43": {
+          "losses": 1,
+          "repairs": 76
+        },
+        "55": {
+          "losses": 0,
+          "repairs": 85
+        }
+      },
+      "hits": {
+        "43": 10,
+        "49": 85,
+        "55": 0
+      },
+      "qualitative": true
+    },
+    "251125112": {
+      "adequate": true,
+      "center_vs_flanks": {
+        "43": {
+          "losses": 2,
+          "repairs": 83
+        },
+        "55": {
+          "losses": 0,
+          "repairs": 90
+        }
+      },
+      "hits": {
+        "43": 9,
+        "49": 90,
+        "55": 0
+      },
+      "qualitative": true
+    }
+  },
+  "cell_results_sha256": {
+    "AI1-A-N01-R43": "9082f583aa1b93c8b4bbf9d7e6243f169fc8bac8400741981063694b4657f729",
+    "AI1-A-N01-R49": "8e0464063710ef6907c0b45a3f145a950c8fcd25cd64816430236024f08d013f",
+    "AI1-A-N01-R55": "8b7c8416621a7db67b1f1c24fe17acd18045aebcc943f44d7167874886f122d8",
+    "AI1-A-N02-R43": "e38d5d9e34b011566e4222ba3be87a225f88e41832b0dab6caff8f108ad800bc",
+    "AI1-A-N02-R49": "95ce9a61ff043bb3d0bb7ab0ff6b3beb0480b8a54da5679f41a638cf5562d676",
+    "AI1-A-N02-R55": "b04c8120616a871bf30edad38b0b57235fbdcaf699eb881ff1f2015836949d48"
+  },
+  "passed": true,
+  "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e"
+}
