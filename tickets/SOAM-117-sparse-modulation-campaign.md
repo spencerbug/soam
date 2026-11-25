@@ -41,12 +41,13 @@ Two Astra researchers and one impartial Astra judge; CPU by default. Prepare a
 bounded paired capacity investigation and useful in-scope follow-up. Active
 population is primary; total memory/compute remain explicit. No sensing, grid
 codes, reference-frame integration, confirmation, remote push or publication.
-Fresh numerical allocation remains pending; design is authorized.
+Fresh90-fit allocation is approved; the frozen v1 contract releases additive
+implementation. Scientific fitting awaits source/invariant/resource preflight.
 
 ## Acceptance criteria
 
-- [ ] Independently propose distinct mechanisms, then critique and freeze the pair.
-- [ ] Define activity and full-cost accounting, mandatory controls, data/units,
+- [x] Independently propose distinct mechanisms, then critique and freeze the pair.
+- [x] Define activity and full-cost accounting, mandatory controls, data/units,
   finite inventory, criteria and recovery rules before implementation/fitting.
 - [ ] Obtain a fresh cumulative allocation after accounting for mandatory tests;
   pass baseline, source/invariant and resource preflight before scientific release.
@@ -60,8 +61,8 @@ Fresh numerical allocation remains pending; design is authorized.
 
 The [public judge brief](../reports/sparse-modulation-campaign/judge-opening-brief.md)
 frames fair evidence. [Cumulative ledger](../reports/sparse-modulation-campaign/ledger.json)
-records design status and allocation. Primary endpoint/guards and trial inventory
-are not frozen yet; no metric is silently inherited as a confirmed criterion.
+records design status and allocation. The [frozen v1 contract](../docs/SPARSE_MODULATION_CAMPAIGN.md) owns primary
+endpoint/guards and the finite initial inventory.
 
 ## Dependencies
 
@@ -71,40 +72,62 @@ activates this direction without revising completed protocols or gates.
 
 ## Campaign checkpoint
 
-- Objective: test usable storage in a larger sparse reservoir at matched active
-  population; retain full bytes/compute and distinguish learned modulation from
-  ordinary sparsity. Offline recall still leaves learned world organization and
-  action learning untested.
-- Phase: source/context/hardware audit, public judge brief delivered, independent
-  researcher proposals in preparation. No method, implementation or fitting release.
-- Coordinator branch `codex/sparse-modulation-campaign`; researchers
-  `codex/sparse-modulation-a` in `../soam-sparse-a` and
-  `codex/sparse-modulation-b` in `../soam-sparse-b`. Shared starting source
-  `138d931cb474340473795f1fdb7319b290cddfc2`.
-- Roles: existing Astra researcher A/B and separate fresh-context-initialized
-  Astra judge. Judge delivered the same brief and has withdrawn from method design.
-  No new agent roles or Qwen inference.
-- IDs118/119 reserved for initial tracks; reservation alone activates no trial.
-  Exact hypotheses, trial IDs, roots and source freeze remain pending.
-- Hardware:14 cores/36 GiB confirmed, load averages6.70/11.68/15.32 at first check;
-  no loaded Ollama model, no simulation process, no recorded thermal/performance
-  warning,567 GiB free disk. Recheck load/memory before any numerical release.
-- Resources: zero new numerical jobs/fits. Static audit expects108 fitting
-  attempts/372 test cases in the mandatory suite; no suite executed. Prospective
-  working envelope200 total fits,2 CPU-hours,4 summed execution-wall hours,
-  2 GiB experimental memory and1 GiB artifacts, at most2 rounds/4 experiments;
-  this is a proposal, not authorization. Reserve10% and split remaining
-  opportunity equally; exact inventory will accompany the owner resource request.
-- Exposure: previous reports remain exposed; no fresh corpus generated or inspected.
-- Collaboration: shared brief only; no researcher solutions shared before their
-  independent proposal commits. Engineering audits are bounded, read-only and
-  documentation-only. Full checks precede code edits under AGENTS.md.
-- Next: receive both proposals, reciprocal critique, resolve activity/control
-  feasibility, record selected pair and concrete resource request. No fitting
-  until fresh authorization and all pre-run prerequisites pass. Stop interpretation
-  on invalid execution; checkpoint on unavailable judge or missing allocation.
+- Objective/exclusions: matched-active sparse capacity and mechanistic attribution;
+  count full storage/work. No active sensing/grid/reference-frame integration,
+  online acquisition, confirmation or historical gate changes.
+- Phase: initial v1 methods frozen; additive implementation released. No new fit,
+  data-derived compiler or scientific corpus exposure. No numerical jobs active.
+- Authorities: [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md),
+  [ledger](../reports/sparse-modulation-campaign/ledger.json), A reviewed v1 plus
+  initializer supplement, B reviewed v1 plus release interfaces. Independent
+  proposals c873dd6/679d842 preceded reciprocal critique; methods4ad41f5/8485328
+  with supplements8decd4f/d22b7b8 are adopted. Source freeze follows implementation.
+- A/SOAM-118: learned cue addresses plus multiplicative recurrent modulation;
+  B/SOAM-119: training-derived competitive allocation versus local sparse supports.
+ 64 selectable content indices;20 active memory/controller indices, split10/10
+  for A and4/16 for B. Ordinary controls and complete-cost differences are explicit.
+- Roles/worktrees: coordinator `codex/sparse-modulation-campaign`; A
+  `codex/sparse-modulation-a` in `../soam-sparse-a`; B
+  `codex/sparse-modulation-b` in `../soam-sparse-b`. Shared base138d931.
+  Separate Astra judge supplied public brief and withdrew from design. Qwen off.
+- Owner approved90 fresh fits,7200CPU/14400summed-wall seconds,2GiB aggregate
+  memory/1GiB artifacts,2 rounds/4 branches. Reserve9 fits/10% compute/artifacts.
+  Initial50 physical attempts: A24/B26; shared8 charged4 each => A20/B30.
+  Equal opportunity40.5 each, not equal consumption. Consumption currently zero.
+- Historical full suite would cost108 fits; no existing code edit is planned,
+  and no historical suite rerun has occurred. Run relevant new no-fit tests and
+  counted fixtures; existing-code changes require a new cost/scope reconciliation.
+- Source/data: roots25112501/02 selected, fixtures91/92 suffix, projections25112599;
+ 25112503/04 reserved unexposed. No historical screen is unseen. Preserve all
+  old protocols, source/results/exposure and GCAP negative decisions.
+- Consequential collaboration: B's bypass critique added A's fitted controller-only
+  and clamp controls; A's utilization/lookup critique changed B's participation
+  accounting and compiler controls. Shared baseline source/data contracts agreed.
+- Next: implement isolated additive modules and tests; integrate shared source,
+  review invariants/fit inventory, reserve bounded no-fit checks and fixtures,
+  measure preflight then release concurrent CPU runs only if valid. Stop dependent
+  interpretation on invalid execution; no automatic recovery or unrecorded retries.
+- Judge: no submissions yet. Lock both full/partial reports before simultaneous
+  delivery; rubric in common contract. Follow-up selected only after adjudication.
 
 ## Completion record
 
 In progress. No empirical findings from this campaign. Documentation and analytical
 design do not establish sparse participation, capacity gains or learned organization.
+
+### Independent proposals and resource draft
+
+A `c873dd6` and B `679d842` independently committed proposals before exchange;
+both are now recorded in the main branch and reciprocal review is underway.
+The common draft targets64 content indices,20 active controller/content units
+and loads8/24, with different disclosed controller/content splits.
+[Allocation/protocol draft](../docs/SPARSE_MODULATION_CAMPAIGN.md) proposes90
+fresh fits with9 reserved for verification, conditional on additive implementation.
+The108-fit full historical suite is not rerun by habit; if existing-code changes
+become necessary its prerequisite cost requires a scope/resource revision.
+No fitting or corpus exposure has occurred.
+
+### Allocation and protocol milestone
+
+Owner approved90 fits; initial v1 contract adopted after reciprocal review.
+Implementation only is released. No scientific finding or fitting has occurred.

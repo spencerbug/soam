@@ -42,8 +42,9 @@ was supplied identically to both researchers before independent proposals. The
 judge then withdrew from method design. Qwen remains disabled. CPU float64,
 one Torch/BLAS thread per workload is the starting numerical contract.
 
-The owner selected experiments but did not specify a fresh numerical allocation.
-Design, analytical work and engineering inventory proceed. The coordinator will
-present the concrete protocol/inventory and fresh cumulative resource request
-before releasing any numerical fitting. This is not a request to reapprove the
-selected direction. No new fit, fixture or numerical probe has run.
+The owner subsequently approved the concrete90-fit campaign on November25:
+9 fits reserved for verification, at most2 paired rounds/4 experiments,7200 CPU
+seconds,14400 summed numerical-job wall seconds,2 GiB aggregate experimental
+memory and1 GiB new artifacts. The [frozen common contract](../SPARSE_MODULATION_CAMPAIGN.md)
+owns the selected methods and initial50-attempt inventory. Numerical fitting
+still requires source/invariant/resource preflight. No historical allocation transfers.

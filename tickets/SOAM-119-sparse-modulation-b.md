@@ -1,0 +1,67 @@
+---
+schema_version: 2
+id: "SOAM-119"
+title: "Test competitive sparse support allocation"
+type: "experiment"
+status: "in_progress"
+priority: "P0"
+recommended_thinking: "high"
+milestone: "M1"
+work_packages: ["WP-01"]
+hypotheses: ["H1", "H5", "H6"]
+depends_on: ["SOAM-112"]
+labels: ["type:experiment", "priority:P0", "milestone:M1"]
+assignees: []
+created: "2026-11-25"
+updated: "2026-11-25"
+github_issue: null
+decision: null
+---
+
+# SOAM-119: Test competitive sparse support allocation
+
+## Recommended thinking
+
+**high** — Implement a frozen sparse mechanism while auditing activity, supplied
+structure, data boundaries and competence of comparisons.
+
+## Problem / hypothesis
+
+Training-informed competitive assignment improves usable storage beyond local sparse allocation and a degree-preserving permutation.
+The owning [campaign](SOAM-117-sparse-modulation-campaign.md) preserves the
+substrate-first question and historical negative gates.
+
+## Scope
+
+Only track B initial experiment under the [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md)
+and [reviewed method](../reports/sparse-modulation-b/reviewed-protocol-v1.md).
+Additive implementation is released; fitting requires coordinator source and
+resource release. No online acquisition, sensing or reference frames.
+
+## Acceptance criteria
+
+- [ ] Implement exact declared equations and controls in isolated source.
+- [ ] Verify scientific invariants and counted fixture resource feasibility.
+- [ ] Complete finite inventory or preserve stopped/failed evidence and costs.
+- [ ] Commit and lock report, raw artifacts, source and exposure ledger.
+- [ ] Receive independent joint judging; record limitations and decision value.
+
+## Metrics / evidence
+
+Use the frozen per-root capacity guards, controls and causal probes. Two paired
+fresh roots25112501/02, loads8/24. CPU float64 one thread. Every neural/compiled
+fit, audit/evaluation, failed run, active state and persistent byte is accounted.
+Initial physical attempts: 26 (30 charged including shared-control credits).
+Reporting directory: `reports/sparse-modulation-b/`.
+
+## Dependencies
+
+[SOAM-112](SOAM-112-paired-optimization-campaign.md) is complete; no historical
+allocation transfers. The owning campaign enforces common body prerequisites.
+No later fork is activated by this ticket.
+
+## Completion record
+
+Initial protocol freeze reached; implementation pending. No numerical work,
+fresh data exposure or scientific result. Negative/inconclusive results may satisfy
+completion when their evidence, limitations and independent adjudication are recorded.

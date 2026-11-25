@@ -1,6 +1,6 @@
 # SOAM — Self-Organizing Attractor Memory
 
-**November 25 sparse modulation selected:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) investigates a larger mostly inactive memory reservoir at matched active population. Total memory, controller participation and compute stay explicit. Independent paired design is underway; a new protocol and fresh numerical allocation are pending. [Owner selection](docs/requests/sparse_modulation_2026_11_25.md).
+**November 25 sparse modulation selected:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) investigates a larger mostly inactive memory reservoir at matched active population. Total memory, controller participation and compute stay explicit. The owner approved90 fits; the initial paired protocol is frozen and additive implementation is underway before numerical preflight. [Owner selection](docs/requests/sparse_modulation_2026_11_25.md).
 
 **Earlier November 25 direction clarification:** the owner prioritizes control over
 information storage and organization through modulation, building a recurrent
@@ -61,7 +61,7 @@ Study B2 artifacts: [protocol](docs/STUDY_B2_PROTOCOL.md), [FILTER2 audit](repor
 
 ## Current milestone
 
-**Sparse modulation selected; design and resource preflight next:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) follows completed GCAP-OPT with a larger sparse reservoir at matched active population. Two independent researchers are preparing methods under a common judge brief. The protocol and fresh numerical allocation are pending; grid codes, sensing and integration remain later. Completed results and gates are preserved.
+**Sparse modulation selected; design and resource preflight next:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) follows completed GCAP-OPT with a larger sparse reservoir at matched active population. Two researchers are implementing the frozen methods under a common judge brief and approved90-fit envelope; grid codes, sensing and integration remain later. Completed results and gates are preserved.
 
 **E0-HOLD (SOAM-098–101) is complete:** longer stationary training reduces NAV32 drift substantially, but the declared joint fix fails on residual error and leaves recovery noninferiority unresolved. The [report](reports/STUDY_E0_HOLD.md) and [decision](reports/STUDY_E0_HOLD_DECISION.md) preserve the result; no successor is selected.
 

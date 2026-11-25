@@ -1,6 +1,6 @@
 # Priority and milestone tracker
 
-**Current selection — November 25:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md), P0/in_progress, xhigh, coordinates the owner-selected [sparse-modulation investigation](docs/requests/sparse_modulation_2026_11_25.md). Match active population within a larger sparse reservoir; separately count total neurons, persistent storage, controller activity and compute. Two Astra researchers prepare independent proposals under the judge's shared opening brief. No new fitting has started; a concrete fresh allocation and frozen protocol precede execution. Grid codes, active sensing and reference-frame integration remain later; Qwen stays disabled.
+**Current selection — November 25:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md), P0/in_progress, xhigh, coordinates the owner-selected [sparse-modulation investigation](docs/requests/sparse_modulation_2026_11_25.md). Match active population within a larger sparse reservoir; separately count total neurons, persistent storage, controller activity and compute. The owner approved90 fresh fits. Initial methods are frozen; SOAM-118/119 (P0/in_progress, high) implement additive tracks before source/resource preflight. No fitting has started. Grid codes, active sensing and reference-frame integration remain later; Qwen stays disabled.
 
 **Completed campaign — November 24:** [GCAP-OPT is complete](reports/GCAP_OPT_CAMPAIGN.md), SOAM-112–116 P0/done (112 xhigh; 113–116 high). Two Astra researchers and a separate Astra judge completed two paired rounds at N=32/M=32. Decay, cue coverage, gradient projection and balanced replay all fail their frozen two-bank joint rules; GATE never qualifies, FF/BANK qualify throughout. The judge supplied the public between-round brief and independently verified both locked pairs. Optimization adequacy/capacity remain unresolved. Campaign closed at 179/200 fitting attempts; no successor is activated. Historical GCAP-D1 and all gates remain intact.
 
@@ -319,6 +319,8 @@ Order is a preference within the selected path. It never schedules all alternati
 | 116 | [SOAM-116: Test balanced replay of hard associations](tickets/SOAM-116-balanced-replay-repair.md) | P0 | done | M1 | high | [SOAM-113](tickets/SOAM-113-late-rate-calibration.md), [SOAM-114](tickets/SOAM-114-cue-coverage-calibration.md) |
 
 | 117 | [SOAM-117: Coordinate sparse-modulation capacity research at matched active population](tickets/SOAM-117-sparse-modulation-campaign.md) | P0 | in_progress | M1 | xhigh | [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md) |
+| 118 | [SOAM-118: Test learned cue addressing and sparse recurrent modulation](tickets/SOAM-118-sparse-modulation-a.md) | P0 | in_progress | M1 | high | [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md) |
+| 119 | [SOAM-119: Test competitive sparse support allocation](tickets/SOAM-119-sparse-modulation-b.md) | P0 | in_progress | M1 | high | [SOAM-112](tickets/SOAM-112-paired-optimization-campaign.md) |
 
 ## Housekeeping check
 

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Design and analytical preflight; no numerical authorization or source release",
+  "phase": "Initial protocol v1 frozen; additive implementation released; no numerical fitting release",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -13,22 +13,13 @@
     118,
     119
   ],
-  "proposed_ceiling": {
-    "authorized": false,
-    "fits": 200,
-    "cpu_seconds": 7200,
-    "summed_job_wall_seconds": 14400,
-    "aggregate_memory_bytes": 2147483648,
-    "new_artifact_bytes": 1073741824,
-    "rounds": 2,
-    "branch_experiments": 4,
-    "verification_fraction": 0.1
-  },
   "baseline_static_inventory": {
     "expected_outermost_fit_attempts": 108,
     "expected_test_cases": 372,
     "executed": false,
-    "audit_commit": "4ef5edd1060de446b8fa70441140a7738b733d3e"
+    "audit_commit": "4ef5edd1060de446b8fa70441140a7738b733d3e",
+    "rerun_planned": false,
+    "condition": "Required before modifying existing code. Both designs are additive; reuse verified historical checks, run relevant new tests/fixtures. Stop for revised scope/resources if an existing-code edit becomes necessary."
   },
   "hardware": {
     "cpu_cores": 14,
@@ -49,5 +40,57 @@
     "sha256": "e3d23fc4b9e7037b7ccf43fc563ef98d0fa97806748e256cfc14b3fb79450e00",
     "both_researchers_received_before_proposals": true
   },
-  "limitations": "Read-only hardware/source audit and drafting have no numerical model telemetry. No new fitting or numerical probes. Historical179 attempts remain in the closed GCAP-OPT ledger, not a transfer of allocation."
+  "limitations": "Read-only hardware/source audit and drafting have no numerical model telemetry. No new fitting or numerical probes. Historical179 attempts remain in the closed GCAP-OPT ledger, not a transfer of allocation.",
+  "initial_proposals": {
+    "A": "c873dd6bb83f10e15f5543e1b8ba8737eaf5cf21",
+    "B": "679d842ed8d649ec3f3aa9615ff612ccc9a3bf69",
+    "independent_before_conference": true
+  },
+  "common_design_draft": {
+    "content_reservoir": 64,
+    "active_memory_and_controller_units": 20,
+    "loads": [
+      8,
+      24
+    ],
+    "A_controller_content": [
+      10,
+      10
+    ],
+    "B_controller_content": [
+      4,
+      16
+    ],
+    "frozen": true,
+    "protocol": "docs/SPARSE_MODULATION_CAMPAIGN.md"
+  },
+  "allocation": {
+    "authorized": true,
+    "fits": 90,
+    "cpu_seconds": 7200,
+    "summed_job_wall_seconds": 14400,
+    "aggregate_memory_bytes": 2147483648,
+    "new_artifact_bytes": 1073741824,
+    "rounds": 2,
+    "branch_experiments": 4,
+    "verification_fraction": 0.1,
+    "verification_fit_reserve": 9,
+    "authorization": "Owner reply: Approve the 90-fit campaign, 2026-11-25"
+  },
+  "method_commits": {
+    "A": "4ad41f5 + 8decd4f",
+    "B": "8485328 + d22b7b8"
+  },
+  "initial_fit_reservation": {
+    "physical_total": 50,
+    "A_physical": 24,
+    "B_physical": 26,
+    "A_charged": 20,
+    "B_charged": 30,
+    "shared_physical": 8
+  },
+  "remaining_unreserved_fits_after_initial": 31,
+  "verification_reserve": 9,
+  "implementation_released": true,
+  "scientific_execution_released": false
 }
