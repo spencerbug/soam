@@ -1,0 +1,1 @@
+{'fits': 50, 'completed_numerical_jobs_before_this_audit': 15, 'cpu_seconds_before_this_audit': 144.62594600000003, 'summed_wall_seconds_before_this_audit': 152.23940529464744, 'conservative_retained_footprint_bytes': 175444164, 'limits_pass': True}

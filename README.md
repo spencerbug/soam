@@ -1,6 +1,6 @@
 # SOAM — Self-Organizing Attractor Memory
 
-**November 25 sparse initial pair judged:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) completed50 attempts at matched20 active memory/controller neurons. Neither sparse candidate earned a qualifying-capacity advantage over compact recurrence. [Independent assessment](reports/sparse-modulation-campaign/judge-initial.md). A second-round zero-fit route-accessibility diagnostic is in design; no new execution released. [Owner selection](docs/requests/sparse_modulation_2026_11_25.md).
+**November 25 sparse campaign complete:** [Two paired research rounds](reports/SPARSE_MODULATION_CAMPAIGN.md) used50/90 fits. Neither sparse candidate gained qualifying capacity over compact recurrence at20 active neurons. The final route-edit diagnostic harmed ordinary recall; the other proposal stopped at insufficient historical opportunity. [Independent final judgment](reports/sparse-modulation-campaign/judge-final.md). SOAM-117–121 are complete. Persistent storage/revision remains a proposed next owner decision; no new study, sensing or grid-code branch is selected.
 
 **Earlier November 25 direction clarification:** the owner prioritizes control over
 information storage and organization through modulation, building a recurrent
@@ -61,7 +61,7 @@ Study B2 artifacts: [protocol](docs/STUDY_B2_PROTOCOL.md), [FILTER2 audit](repor
 
 ## Current milestone
 
-**Sparse initial pair complete; zero-fit diagnosis next:** The two independent reports and judge preserve valid scoped negative capacity evidence, verified hard sparse participation, and unresolved fitting/organization limits. [Judge and next-competition brief](reports/sparse-modulation-campaign/next-competition-brief.md). Grid codes, sensing and integration remain later; historical gates are unchanged.
+**Sparse campaign complete; next direction unselected:** [The report](reports/SPARSE_MODULATION_CAMPAIGN.md) preserves valid scoped negative capacity evidence, actual sparse retrieval, A's within-family gains, an informative negative route intervention and B's feasibility stop. Optimization, capacity ceilings and protection during persistent writes remain unresolved. [Judge's recommendation](reports/sparse-modulation-campaign/judge-final.md) concerns storage/revision before higher-level sensing. Historical gates are unchanged.
 
 **E0-HOLD (SOAM-098–101) is complete:** longer stationary training reduces NAV32 drift substantially, but the declared joint fix fails on residual error and leaves recovery noninferiority unresolved. The [report](reports/STUDY_E0_HOLD.md) and [decision](reports/STUDY_E0_HOLD_DECISION.md) preserve the result; no successor is selected.
 

@@ -1,0 +1,47 @@
+{
+  "fits": 50,
+  "initial_attempts": {
+    "A": 24,
+    "B": 26
+  },
+  "charged_research_resources": {
+    "A": {
+      "fits": 20,
+      "cpu_seconds": 79.57913450000001,
+      "wall_seconds": 82.74740868981462
+    },
+    "B": {
+      "fits": 30,
+      "cpu_seconds": 57.8022255,
+      "wall_seconds": 61.272887854720466
+    }
+  },
+  "verification_resources_before_this_audit": {
+    "cpu_seconds": 7.244586,
+    "wall_seconds": 8.219108750112355
+  },
+  "completed_numerical_jobs_before_this_audit": 15,
+  "cpu_seconds_before_this_audit": 144.62594600000003,
+  "summed_wall_seconds_before_this_audit": 152.23940529464744,
+  "retained_working_files": {
+    "/Users/spencerneilan/workspace/soam": {
+      "files": 510,
+      "logical_file_bytes": 46790198
+    },
+    "/Users/spencerneilan/workspace/soam-sparse-a": {
+      "files": 491,
+      "logical_file_bytes": 46643012
+    },
+    "/Users/spencerneilan/workspace/soam-sparse-b": {
+      "files": 430,
+      "logical_file_bytes": 38940570
+    }
+  },
+  "new_reachable_git_objects": 810,
+  "new_git_object_uncompressed_bytes": 43070384,
+  "conservative_retained_footprint_bytes": 175444164,
+  "audit_revision": "f755145f24f1753cd6bf5ae117f30e484fc28270",
+  "source_check": "",
+  "limits_pass": true,
+  "limitations": "Footprint includes three working copies and uncompressed unique new Git objects (conservative overcount versus compressed/COW physical blocks), scoped experiment/source/test caches at this revision. Excludes unchanged historical checkout content and unknown OS caches. Audit receipt and final small closing documents/commit occur after this cutoff. Supervisor CPU/wall includes descendants; administrative planning/editing time is separate elapsed campaign time. RSS sampled every1s may miss peaks; sum of track peaks is conservative, not physical core isolation."
+}

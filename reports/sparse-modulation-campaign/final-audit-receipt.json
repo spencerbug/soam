@@ -1,0 +1,37 @@
+{
+  "id": "SM-FINAL-AUDIT-01",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/sparse-modulation-campaign/audit_budget.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 30.0,
+    "wall_seconds": 60.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T16:00:30Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        29456,
+        29457,
+        29458
+      ],
+      "rss_bytes": 24133632,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.01963383285328746
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24133632,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 29457,
+  "supervisor_pid": 29456,
+  "returncode": 0,
+  "execution_wall_seconds": 1.028404708020389,
+  "cpu_seconds": 0.159276,
+  "completed_utc": "2026-11-25T16:00:31Z"
+}

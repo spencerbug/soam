@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Both rounds independently adjudicated; final accounting and documentation closeout, no new experiment selected",
+  "phase": "Complete: both rounds judged; all numerical jobs reconciled; no successor selected",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -160,6 +160,17 @@
       "existing_cue_evaluations": 9216,
       "B_model_forwards": 0,
       "charge": "verification reserve"
+    },
+    {
+      "id": "SM-FINAL-AUDIT-01",
+      "receipt": "final-audit-receipt.json",
+      "fits": 0,
+      "cpu_seconds": 0.159276,
+      "wall_seconds": 1.028404708020389,
+      "peak_sampled_tree_rss_bytes": 24133632,
+      "status": "complete",
+      "charge": "verification reserve",
+      "model_forwards": 0
     }
   ],
   "fresh_corpus_exposure": [
@@ -232,7 +243,7 @@
     "sha256": "e3d23fc4b9e7037b7ccf43fc563ef98d0fa97806748e256cfc14b3fb79450e00",
     "both_researchers_received_before_proposals": true
   },
-  "limitations": "Read-only hardware/source audit and drafting have no numerical model telemetry. No new fitting or numerical probes. Historical179 attempts remain in the closed GCAP-OPT ledger, not a transfer of allocation.",
+  "limitations": "Two development roots; no architectural capacity ceiling or optimization-adequacy result; retrieval width matched, not training participation or total storage/compute. One-second RSS may miss peaks and double-count shared pages. Concurrent timing is not uncontended latency. Numerical receipts exclude design/reading/writing. Historical179 attempts remain in closed GCAP-OPT ledger; no resource transfer.",
   "initial_proposals": {
     "A": "c873dd6bb83f10e15f5543e1b8ba8737eaf5cf21",
     "B": "679d842ed8d649ec3f3aa9615ff612ccc9a3bf69",
@@ -283,8 +294,8 @@
   },
   "remaining_unreserved_fits_after_initial": 31,
   "verification_reserve": 9,
-  "implementation_released": true,
-  "scientific_execution_released": true,
+  "implementation_released": false,
+  "scientific_execution_released": false,
   "hardware_refresh": {
     "utc": "2026-11-25T14:49:34Z",
     "load_average": [
@@ -340,8 +351,8 @@
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
   },
-  "cumulative_cpu_seconds": 144.625946,
-  "cumulative_summed_job_wall_seconds": 152.23940529464744,
+  "cumulative_cpu_seconds": 144.785222,
+  "cumulative_summed_job_wall_seconds": 153.26781000266783,
   "preflight_results": {
     "A": {
       "byte_safety_factor": 2,
@@ -584,7 +595,7 @@
     "R2 B static review: enforce actual nonzero20, not just serviced20; distinguish cached rank metadata from actual executed ranking work before fresh-query release"
   ],
   "known_deviations": [
-    "A reports sigmoid gate amplitudes not persisted; support/nonzero/service counts and causal probes archived. No uncounted replay to fill missing telemetry. Judge will assess scope."
+    "A sigmoid amplitude arrays omitted; hard support/nonzero/service counts and causal probes archived. Judge accepts scoped capacity comparison; actual amplitude variation and gain-mechanism attribution remain unsupported. No retrospective filling of missing telemetry."
   ],
   "elapsed_campaign_seconds_at_initial_completion": 2696.708766,
   "submission_locks": {
@@ -620,7 +631,7 @@
     "A": "97a5fea",
     "B": "9c5ee9f"
   },
-  "judge_verification": "Four frozen high-load candidate ordinary replays, one per candidate/root, exactly match logits/routes/activity. Independently reconstructed raw scores,prefix/causal,Jaccard,code-only bounds and repeat artifacts. Assessment/next brief pending.",
+  "judge_verification": "Four frozen high-load ordinary replays exactly match all logits/routes/activity; raw scores, guards and repeat artifacts independently checked; initial assessment accepted.",
   "judge_assessment": {
     "report": "judge-initial.md",
     "public_next_brief": "next-competition-brief.md",
@@ -631,15 +642,15 @@
     "remaining_objection": "Optimization adequacy and architectural capacity remain unresolved"
   },
   "rounds": {
-    "initial": "complete, judged",
-    "followup": "independent design invited, zero-fit route accessibility only"
+    "initial": "complete, judged; scoped negative capacity evidence for both",
+    "followup": "complete, judged; A informative negative; B prospective feasibility stop"
   },
   "followup_selection": {
     "selected_before_implementation": true,
     "question": "Can already learned weights recover the same partial cue with target-compatible alternative support beyond matched route disruption?",
     "scope": "Zero fits/recompilation; locked checkpoints; fresh unused masks in already trained banks; privileged information labeled; no capacity credit, new architecture/learning contract or sensing",
     "independent_proposals_pending": false,
-    "numerical_release": true,
+    "numerical_release": false,
     "independent_proposal_commits": {
       "A": "2bd50c3ed651551350e24ee76b3f4317596ca344",
       "B": "9362c5f2a97a2835ed778f7ae4e29ca8f4084275"
@@ -648,9 +659,9 @@
       "A": "A single target-associated historical content-index replacement can expose a stored solution beyond matched unrelated single-index disruption",
       "B": "A whole neighboring support with greater target-specific training exposure can expose a solution beyond globally/exact-overlap matched lesser-exposure support"
     },
-    "phase": "A complete18conditions/27648evaluations; final report pending. B locked partial stop.",
+    "phase": "Complete and jointly adjudicated; A executed, B stopped before fresh queries",
     "prospective_query_stream_seed": 25112577,
-    "unexposed": true,
+    "unexposed": false,
     "B_disposition": "Stop proposed neighboring-support diagnostic after old-data opportunity audit failed a practical floor on both roots; no new masks, no relaxed matcher. Theory remains unresolved.",
     "A_reciprocal_commit": "ae81b39168971a5b7a97b0efc5895f446acbe91f",
     "protocol": "docs/SPARSE_ROUTE_DIAGNOSTIC_PROTOCOL.md",
@@ -690,7 +701,7 @@
       "report_sha256": "03ea38e8400a62c5578fca11e801a66b2c900475ab575ed5cae6a4e4aafa70ee",
       "manifest": "reports/sparse-modulation-r2-b/submission-lock.json",
       "manifest_sha256": "6870f69d282ef08cf58fa3edf96098716b10883df663b8332a48708361416308",
-      "status": "partial stop before new queries, await final joint adjudication"
+      "status": "partial stop independently judged; no fresh queries"
     },
     "A": {
       "commit": "e172a04a05721719c9d5da29fcd71bc55386d244",
@@ -699,7 +710,7 @@
       "manifest": "reports/sparse-modulation-r2-a/submission-lock.json",
       "manifest_sha256": "68c94b337dd5c028f0f64f92596be9e6875cb7e0ecfbb12838d5a23911005cde",
       "files": 59,
-      "status": "complete"
+      "status": "complete, independently judged"
     }
   },
   "followup_run_reservations": [
@@ -769,6 +780,54 @@
     "artifact_bytes": 16777216,
     "charge": "verification reserve",
     "scope": "Receipt/inventory/source-diff and retained filesystem/Git object accounting only; no model evaluations",
-    "status": "released"
+    "status": "complete"
+  },
+  "closed_checkpoint_utc": "2026-11-25T16:08:46Z",
+  "elapsed_campaign_seconds_at_closeout": 6333.0,
+  "numerical_work_completed_utc": "2026-11-25T16:00:31Z",
+  "resource_closeout": {
+    "completed_numerical_jobs": 16,
+    "charged_research_resources": {
+      "A": {
+        "fits": 20,
+        "cpu_seconds": 79.57913450000001,
+        "wall_seconds": 82.74740868981462
+      },
+      "B": {
+        "fits": 30,
+        "cpu_seconds": 57.8022255,
+        "wall_seconds": 61.272887854720466
+      }
+    },
+    "verification_resources": {
+      "fits": 0,
+      "cpu_seconds": 7.403862,
+      "summed_wall_seconds": 9.247513458132744
+    },
+    "unused_fits": 40,
+    "unused_verification_fits": 9,
+    "raw_archive_bytes": 44963208,
+    "retained_footprint_at_audit_bytes": 175444164,
+    "footprint_audit": "final-resource-audit.json",
+    "footprint_cutoff_revision": "f755145f24f1753cd6bf5ae117f30e484fc28270",
+    "footprint_limitations": "Footprint includes three working copies and uncompressed unique new Git objects (conservative overcount versus compressed/COW physical blocks), scoped experiment/source/test caches at this revision. Excludes unchanged historical checkout content and unknown OS caches. Audit receipt and final small closing documents/commit occur after this cutoff. Supervisor CPU/wall includes descendants; administrative planning/editing time is separate elapsed campaign time. RSS sampled every1s may miss peaks; sum of track peaks is conservative, not physical core isolation.",
+    "max_concurrent_sampled_tree_peak_sum_bytes": 694681600,
+    "active_numerical_processes_at_closeout": 0,
+    "new_work_selected": false
+  },
+  "followup_integration_commits": {
+    "A": "ca64af9",
+    "B": "22de92c"
+  },
+  "campaign_report": "reports/SPARSE_MODULATION_CAMPAIGN.md",
+  "next_action": "Owner direction only: whether to prioritize separately scoped persistent storage/revision; no further numerical execution, new protocol or allocation selected. Preserve unused resources and unexposed roots.",
+  "administrative_validation": {
+    "ticket_command": "UV_CACHE_DIR=/private/tmp/soam-uv-cache uv run python scripts/check_tickets.py",
+    "tickets_validated": 122,
+    "github_templates_validated": 2,
+    "local_report_and_closed_ticket_links_resolved": 55,
+    "git_diff_check": "pass",
+    "ledger_receipts": "16 unique complete numerical jobs;50 attempts;no active or unreconciled trial",
+    "new_model_fits_or_forwards": 0
   }
 }
