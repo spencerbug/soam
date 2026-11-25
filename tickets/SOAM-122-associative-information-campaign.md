@@ -32,16 +32,14 @@ The owner selects reference calibration followed by a random-payload comparison.
 ## Scope
 
 Coordinate two researcher tracks and independent judgment, preserving the substrate-first north star. Follow the [owner selection](../docs/requests/associative_information_2026_11_25.md).
-Methods v1 are frozen after independent design and reciprocal review. Additive
-implementation is next; fresh numerical allocation is approved and execution awaits source preflight.
-No fitting, tests that fit, generated scientific data or model evaluation yet.
+Round one is complete and independently adjudicated. The final pair is selected for reciprocal critique: fixed-support SDM vote combination and privileged fixed-route neural input-path localization. No round-two implementation or numerical execution is released yet.
 
 ## Acceptance criteria
 
 - [x] Record distinct independent proposals before critique and implementation.
 - [x] Freeze reference fidelity, common task, baselines, criteria, cost/exposure
   accounting, finite inventory, stopping rules and source contracts.
-- [ ] Obtain a fresh bounded allocation and pass required checks/resource preflight.
+- [x] Obtain a fresh bounded allocation and pass required checks/resource preflight.
 - [ ] Complete the finite inventory or preserve honest partial/stopped evidence.
 - [ ] Lock reports/artifacts and obtain independent joint judgment.
 - [ ] Record decision value, limitations, resources and publication-candidate notes.
@@ -60,7 +58,7 @@ capacity evidence. Its50/90 fits and unused resources remain historical.
 
 ## Completion record
 
-Design started. No scientific result, fit or new corpus exposure.
+Round one: 54 acquisitions/fits, 13 constructed checks, exact repeats, locked submissions and independent raw-evidence judgment complete. See authoritative ledger and judge-round1.md; final-round results remain pending.
 
 ## Campaign checkpoint
 
@@ -89,4 +87,5 @@ Design started. No scientific result, fit or new corpus exposure.
 - Canonical custody complete:436 raw files/48,739,497bytes verified before and after same-volume relocation; original worktree paths remain aliases.
 - Judge: both executions valid; A native/access findings accepted and M32 forecast negative; B supplied-address achievability accepted, modulation-specific benefit unsupported and all-four guarded admission negative. Ordinary M16 table4/4, SDM3/4, neural0/4. No forced winner;0 clarification rounds. See judge-round1.md/public brief.
 - Routing: select the final bounded paired question from the public brief: avoidable ordinary access versus residual cue-response/interference under unchanged storage/learning contracts. SOAM-125/126 own independent proposals; no methods, new roots or numerical calls selected yet.
-- Next: receive independent committed proposals, assess decision value and distinctness, allow reciprocal critique, then freeze the smallest useful pair (or stop a track that cannot change a decision). Remaining A4/B6 fit opportunity and8 protected verification attempts; no budget extension.
+- Final-round selection before implementation: A2f52600 tests squared versus linear/flat votes on identical positive SDM supports; Ba053485 tests correct versus antithetic missing-input restoration in controller/content paths on the fixed clean route. Both are zero-fit, read-only development diagnostics on exposed banks. Distinct hypotheses; no new storage or learning contract.
+- Next: reciprocal critique, then freeze methods/finite calls/resource releases, additive implementation and verification. No numerical work yet. Remaining A4/B6 fit opportunity and8 protected verification attempts; no budget extension.

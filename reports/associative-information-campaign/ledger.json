@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "round1 adjudicated; public brief released for independent final-round proposals only",
+  "phase": "round2 distinct pair selected; reciprocal critique, no implementation or numerical release",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -460,7 +460,7 @@
   },
   "next_round": {
     "scope": "Discriminate avoidable ordinary-access errors from residual cue-response/interference under unchanged storage/learning contracts",
-    "phase": "independent proposals only; no implementation/numerical release",
+    "phase": "selected independent methods; reciprocal critique only",
     "tickets": {
       "A": "SOAM-125",
       "B": "SOAM-126"
@@ -470,6 +470,16 @@
       "B": 6
     },
     "protected_fit_reserve": 8,
-    "existing_exposure_preserved": true
+    "existing_exposure_preserved": true,
+    "independent_proposals": {
+      "A": "2f52600ab9f2bae46aa2ea08b65e2771456bd20c",
+      "B": "a053485d9d8d050a5e071754e4e902a32a5bd73c"
+    },
+    "selection": {
+      "A": "Ordinary fixed-support SDM vote concentration versus linear and flat weights",
+      "B": "Privileged fixed-route controller versus content missing-input restoration"
+    },
+    "selection_reason": "Distinct read-only diagnoses of avoidable access errors under unchanged storage/learning contracts; outcomes could route evidence combination versus cue robustness. Neither promotes privileged results to ordinary capacity.",
+    "new_fits_proposed": 0
   }
 }
