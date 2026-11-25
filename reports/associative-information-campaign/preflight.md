@@ -56,3 +56,9 @@ This is not a performance claim. Engineering exposure is recorded in the ledger.
 One fixture per track now reserved: A15CPU/30wall seconds, B60CPU/120wall; each
 1GiB process-tree cap, one thread. Tests/fixture consumption uses initial research
 allocation and does not draw on the adjudication reserve.
+
+## Counted fixtures
+
+Both fixtures completed: A1 acquisition/16 writes/16 reads/one dense oracle; B1fit/50 updates/1600 practice presentations/1024 validation examples/2080 scored calls. A no-write and dense-vote identity pass; B exact route/activity/gain/no-write checks pass with complete counters. Total campaign2 fits,6.199992CPU seconds and9.251219 summed wall seconds.
+
+A measured2x remaining projection95.172 CPU seconds/95.379 wall seconds and40,684,544 archive bytes. Counting three physical archive equivalents gives122,053,632 bytes, below its conservative75% remaining artifact guard. B2x projection230.994 CPU/234.176wall and113,719,840 singlearchive bytes. Its multi-copy/Git forecast remains unresolved; no common scientific release. The six native A calibration cells are reserved30CPU/60wall seconds,1GiB memory,8MiB artifacts,6fits.

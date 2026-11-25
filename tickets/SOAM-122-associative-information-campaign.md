@@ -68,7 +68,7 @@ Design started. No scientific result, fit or new corpus exposure.
   persistent random-payload storage from cue-driven access under explicit costs.
 - Roles: researcherA reference/ordinary sparse explanation; researcherB neural
   routing diagnosis; fresh Astra judge outside design. Selection precedes implementation.
-- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. Implementations ed749c6(A)/dd151ca(B) integrated and source frozen; 13 constructed checks passed; one counted fixture per track reserved.
+- Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. Implementations ed749c6(A)/dd151ca(B) integrated and source frozen; 13 constructed checks and both counted fixtures passed; six native calibration cells reserved.
 - Scope exclusions: sensing, grid codes, reference frames, online revision, confirmation,
   architecture expansion, publication/push and all historical gate changes.
 - Approved fresh resources: up to72 total fits,8 verification reserve,1800CPU seconds,
@@ -80,7 +80,7 @@ Design started. No scientific result, fit or new corpus exposure.
   Ollama runner found. Qwen off; deterministic CPU float64 one Torch/BLAS thread each.
 - Starting source4cc832c, clean checkout. New isolated branches
   codex/associative-information-a/b; no conflicting writes.
-- Trials/exposure/cost:0 fits,2 completed zero-fit jobs;2.554528 CPU seconds/4.114304 summed wall seconds. Engineering-only roots191/7 exposed as recorded; no scientific roots exposed.
+- Trials/exposure/cost:2 fits,4 complete numerical jobs;6.199992 CPU seconds/9.251219 summed wall seconds. Fixture/test roots191/192/7 exposed; no scientific root exposed yet.
 - Current aligned inventory:54 initial builds/fits, A32physical/B22physical;8 shared M16 SDM/table builds executed once and split costs, giving A28/B26 charged.10 research slots and8 verification slots remain under proposed72. Native calibration comes first; common task release depends on its frozen gate.
 - Collaboration: A prompted same-checkpoint wrong-clean-route control; B clarified reference fidelity and supplied-source distinctions; common data/scoring owned by A. Fresh Astra judge available and outside design.
-- Next: execute AI1-A-FIX/AI1-B-FIX concurrently under the two explicit reservations, reconcile costs and conservative forecasts, then release native calibration only if preflight passes. Native calibration precedes common-task release. No historical allocation transfers.
+- Next: run exactly six native A cells; preserve raw evidence and stop common exposure if the frozen native gate fails. Before any common release also resolve B physical artifact projection, then permit concurrent A/B CPU jobs only within all guards.

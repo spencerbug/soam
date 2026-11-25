@@ -1,0 +1,65 @@
+{
+  "id": "AI1-B-FIXTURE",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "soam.associative_information.run_b",
+    "fixture",
+    "--output",
+    "reports/associative-information-b/archive",
+    "--release",
+    "/Users/spencerneilan/workspace/soam/reports/associative-information-campaign/ai1-b-fixture-release.json"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-info-b",
+  "reservation": {
+    "fits": 1,
+    "cpu_seconds": 60.0,
+    "wall_seconds": 120.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T20:17:37Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        46393,
+        46508,
+        46509
+      ],
+      "rss_bytes": 23756800,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 8.4,
+      "elapsed_seconds": 0.018530749948695302
+    },
+    {
+      "pids": [
+        46393,
+        46508,
+        46547
+      ],
+      "rss_bytes": 315998208,
+      "cpu_seconds_snapshot": 0.99,
+      "cpu_percent_snapshot": 82.19999999999999,
+      "elapsed_seconds": 1.0396239168476313
+    },
+    {
+      "pids": [
+        46393,
+        46508,
+        46562
+      ],
+      "rss_bytes": 319930368,
+      "cpu_seconds_snapshot": 2.01,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 2.0666023339144886
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 319930368,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 46508,
+  "supervisor_pid": 46393,
+  "returncode": 0,
+  "execution_wall_seconds": 3.0772527088411152,
+  "cpu_seconds": 2.482436,
+  "completed_utc": "2026-11-25T20:17:40Z"
+}

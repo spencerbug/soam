@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "13 constructed checks passed; one counted fixture per track reserved",
+  "phase": "both fixtures complete; native six-cell calibration reserved; common release pending native and physical artifact forecast",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -20,7 +20,7 @@
     "authorization_id": "AI-72-2026-11-25",
     "fits": 72
   },
-  "fit_attempts": 0,
+  "fit_attempts": 2,
   "numerical_jobs": [
     {
       "id": "AI1-A-CHECK",
@@ -32,6 +32,15 @@
       "peak_sampled_tree_rss_bytes": 264404992
     },
     {
+      "id": "AI1-A-FIXTURE",
+      "receipt": "reports/associative-information-campaign/jobs/AI1-A-FIXTURE.json",
+      "fits": 1,
+      "status": "complete",
+      "cpu_seconds": 1.163028,
+      "execution_wall_seconds": 2.0596619171556085,
+      "peak_sampled_tree_rss_bytes": 301088768
+    },
+    {
       "id": "AI1-B-CHECK",
       "receipt": "reports/associative-information-campaign/jobs/AI1-B-CHECK.json",
       "fits": 0,
@@ -39,6 +48,15 @@
       "cpu_seconds": 1.249475,
       "execution_wall_seconds": 2.05897920881398,
       "peak_sampled_tree_rss_bytes": 323682304
+    },
+    {
+      "id": "AI1-B-FIXTURE",
+      "receipt": "reports/associative-information-campaign/jobs/AI1-B-FIXTURE.json",
+      "fits": 1,
+      "status": "complete",
+      "cpu_seconds": 2.482436,
+      "execution_wall_seconds": 3.0772527088411152,
+      "peak_sampled_tree_rss_bytes": 319930368
     }
   ],
   "active_trials": [],
@@ -117,9 +135,9 @@
     "projection": 251125199
   },
   "resource_consumption": {
-    "fits": 0,
-    "numerical_cpu_seconds": 2.5545279999999995,
-    "summed_numerical_job_wall_seconds": 4.114304249873385,
+    "fits": 2,
+    "numerical_cpu_seconds": 6.199992,
+    "summed_numerical_job_wall_seconds": 9.251218875870109,
     "numerical_artifact_bytes": 0,
     "note": "Administrative/design documents exist; aggregate disk accounting will include them. No numerical job has run."
   },
@@ -142,30 +160,22 @@
   "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e",
   "job_reservations": [
     {
-      "id": "AI1-A-FIXTURE",
-      "track": "A",
+      "id": "AI1-A-NATIVE",
       "status": "reserved",
-      "fits": 1,
+      "track": "A",
+      "fits": 6,
       "trial_ids": [
-        "AI1-A-FIX"
+        "AI1-A-N01-R43",
+        "AI1-A-N01-R49",
+        "AI1-A-N01-R55",
+        "AI1-A-N02-R43",
+        "AI1-A-N02-R49",
+        "AI1-A-N02-R55"
       ],
-      "cpu_seconds": 15,
-      "wall_seconds": 30,
+      "cpu_seconds": 30,
+      "wall_seconds": 60,
       "memory_bytes": 1073741824,
       "artifact_bytes": 8388608
-    },
-    {
-      "id": "AI1-B-FIXTURE",
-      "track": "B",
-      "status": "reserved",
-      "fits": 1,
-      "trial_ids": [
-        "AI1-B-FIX"
-      ],
-      "cpu_seconds": 60,
-      "wall_seconds": 120,
-      "memory_bytes": 1073741824,
-      "artifact_bytes": 16777216
     }
   ],
   "engineering_exposure": [
@@ -181,6 +191,12 @@
       "projection_seed": 11,
       "type": "literal inputs, supplied support sample and two untrained models; 5 forwards/98 examples",
       "scientific": false
+    },
+    {
+      "track": "B",
+      "root": 251125192,
+      "type": "50-update neural fixture,16 stored associations",
+      "scientific": false
     }
   ],
   "tests": {
@@ -195,5 +211,42 @@
       "forward_examples": 98
     },
     "full_historical_suite": "Not rerun; unchanged verified code reused as frozen"
+  },
+  "completed_trials": [
+    "AI1-A-FIX",
+    "AI1-B-FIX"
+  ],
+  "fixture_projections": {
+    "A": {
+      "limits_75pct": {
+        "bytes": 157267161.0,
+        "cpu": 606.5134282500001,
+        "wall": 1213.4497007503523
+      },
+      "note": "External coordinator additionally applies actual remaining track totals, concurrent memory, release caps and cumulative physical artifact accounting.",
+      "passed_internal": true,
+      "projected_artifact_bytes": 40684544,
+      "projected_cpu": 95.171964,
+      "projected_wall": 95.37870470832569,
+      "safety_factor": 2
+    },
+    "B": {
+      "bytes": 113719840,
+      "cpu": 230.99422499999997,
+      "passed_internal": true,
+      "rank_factor": 1.5,
+      "remaining_limits75": {
+        "bytes": 156891940.5,
+        "cpu": 605.55426975,
+        "wall": 1212.4332469374058
+      },
+      "safety_factor": 2,
+      "scope": "Model phase forecast; coordinator additionally reconciles supervisor, checks, and full remaining trial allocation.",
+      "wall": 234.17636749373756
+    }
+  },
+  "artifact_forecast_status": {
+    "A": "2x full remaining archive projection times3 private/main/Git copies=122053632 bytes; fits remaining75% guard",
+    "B": "Singlearchive2x projection113719840 bytes; physical retention/Git forecast under review before common science"
   }
 }
