@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-118"
 title: "Test learned cue addressing and sparse recurrent modulation"
 type: "experiment"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "high"
 milestone: "M1"
@@ -40,11 +40,11 @@ resource release. No online acquisition, sensing or reference frames.
 
 ## Acceptance criteria
 
-- [ ] Implement exact declared equations and controls in isolated source.
-- [ ] Verify scientific invariants and counted fixture resource feasibility.
-- [ ] Complete finite inventory or preserve stopped/failed evidence and costs.
-- [ ] Commit and lock report, raw artifacts, source and exposure ledger.
-- [ ] Receive independent joint judging; record limitations and decision value.
+- [x] Implement exact declared equations and controls in isolated source.
+- [x] Verify scientific invariants and counted fixture resource feasibility.
+- [x] Complete finite inventory or preserve stopped/failed evidence and costs.
+- [x] Commit and lock report, raw artifacts, source and exposure ledger.
+- [x] Receive independent joint judging; record limitations and decision value.
 
 ## Metrics / evidence
 
@@ -62,6 +62,16 @@ No later fork is activated by this ticket.
 
 ## Completion record
 
-Initial protocol freeze reached; implementation pending. No numerical work,
-fresh data exposure or scientific result. Negative/inconclusive results may satisfy
-completion when their evidence, limitations and independent adjudication are recorded.
+Complete with informative negative evidence for the frozen capacity claim, accepted
+by the [independent initial judge](../reports/sparse-modulation-campaign/judge-initial.md).
+[Locked report](../reports/sparse-modulation-a/report.md) and its raw archive retain
+all outcomes, controls, resource/exposure receipts and exact repeat results.
+20 new no-fit tests passed under SM1-CHECK-01. Initial pair used50 attempts with
+no failures; this track physically used24, charged20.
+Source fingerprint `dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317`,
+scientific roots25112501/02, CPU float64 one thread. Independent judge replayed
+both high-load selected checkpoints and recomputed raw metric/guard evidence.
+Conditional positive-result replication is closed. The judge's zero-fit diagnostic
+brief may inform a separately frozen follow-up; this completed protocol is unchanged.
+No sensing, grid codes, online acquisition or learned organization is established.
+Publication-candidate limitations and remaining optimization uncertainty are in the report.

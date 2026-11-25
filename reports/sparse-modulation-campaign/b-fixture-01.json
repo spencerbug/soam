@@ -1,0 +1,74 @@
+{
+  "id": "SM1-B-FIXTURE-01",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "soam.sparse_modulation.track_b",
+    "fixture",
+    "--output",
+    "reports/sparse-modulation-b/archive"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-sparse-b",
+  "reservation": {
+    "fits": 2,
+    "cpu_seconds": 120.0,
+    "wall_seconds": 240.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T15:01:58Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        10675,
+        10678,
+        10679
+      ],
+      "rss_bytes": 24985600,
+      "cpu_seconds_snapshot": 0.04,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.02647599996998906
+    },
+    {
+      "pids": [
+        10675,
+        10678,
+        10697
+      ],
+      "rss_bytes": 319324160,
+      "cpu_seconds_snapshot": 1.03,
+      "cpu_percent_snapshot": 83.4,
+      "elapsed_seconds": 1.0546868341043591
+    },
+    {
+      "pids": [
+        10675,
+        10678,
+        10717
+      ],
+      "rss_bytes": 339116032,
+      "cpu_seconds_snapshot": 2.0599999999999996,
+      "cpu_percent_snapshot": 98.8,
+      "elapsed_seconds": 2.088122167158872
+    },
+    {
+      "pids": [
+        10675,
+        10678,
+        10740
+      ],
+      "rss_bytes": 342556672,
+      "cpu_seconds_snapshot": 3.09,
+      "cpu_percent_snapshot": 99.0,
+      "elapsed_seconds": 3.119016333948821
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 342556672,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 10678,
+  "supervisor_pid": 10675,
+  "returncode": 0,
+  "execution_wall_seconds": 4.132013792172074,
+  "cpu_seconds": 3.707211,
+  "completed_utc": "2026-11-25T15:02:02Z"
+}

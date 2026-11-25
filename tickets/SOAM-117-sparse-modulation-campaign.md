@@ -72,43 +72,52 @@ activates this direction without revising completed protocols or gates.
 
 ## Campaign checkpoint
 
-- Objective/exclusions: matched-active sparse capacity and mechanistic attribution;
-  count full storage/work. No active sensing/grid/reference-frame integration,
-  online acquisition, confirmation or historical gate changes.
-- Phase: initial v1 methods frozen; additive implementation released. No new fit,
-  data-derived compiler or scientific corpus exposure. No numerical jobs active.
-- Authorities: [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md),
-  [ledger](../reports/sparse-modulation-campaign/ledger.json), A reviewed v1 plus
-  initializer supplement, B reviewed v1 plus release interfaces. Independent
-  proposals c873dd6/679d842 preceded reciprocal critique; methods4ad41f5/8485328
-  with supplements8decd4f/d22b7b8 are adopted. Source freeze follows implementation.
-- A/SOAM-118: learned cue addresses plus multiplicative recurrent modulation;
-  B/SOAM-119: training-derived competitive allocation versus local sparse supports.
- 64 selectable content indices;20 active memory/controller indices, split10/10
-  for A and4/16 for B. Ordinary controls and complete-cost differences are explicit.
-- Roles/worktrees: coordinator `codex/sparse-modulation-campaign`; A
-  `codex/sparse-modulation-a` in `../soam-sparse-a`; B
-  `codex/sparse-modulation-b` in `../soam-sparse-b`. Shared base138d931.
-  Separate Astra judge supplied public brief and withdrew from design. Qwen off.
-- Owner approved90 fresh fits,7200CPU/14400summed-wall seconds,2GiB aggregate
-  memory/1GiB artifacts,2 rounds/4 branches. Reserve9 fits/10% compute/artifacts.
-  Initial50 physical attempts: A24/B26; shared8 charged4 each => A20/B30.
-  Equal opportunity40.5 each, not equal consumption. Consumption currently zero.
-- Historical full suite would cost108 fits; no existing code edit is planned,
-  and no historical suite rerun has occurred. Run relevant new no-fit tests and
-  counted fixtures; existing-code changes require a new cost/scope reconciliation.
-- Source/data: roots25112501/02 selected, fixtures91/92 suffix, projections25112599;
- 25112503/04 reserved unexposed. No historical screen is unseen. Preserve all
-  old protocols, source/results/exposure and GCAP negative decisions.
-- Consequential collaboration: B's bypass critique added A's fitted controller-only
-  and clamp controls; A's utilization/lookup critique changed B's participation
-  accounting and compiler controls. Shared baseline source/data contracts agreed.
-- Next: implement isolated additive modules and tests; integrate shared source,
-  review invariants/fit inventory, reserve bounded no-fit checks and fixtures,
-  measure preflight then release concurrent CPU runs only if valid. Stop dependent
-  interpretation on invalid execution; no automatic recovery or unrecorded retries.
-- Judge: no submissions yet. Lock both full/partial reports before simultaneous
-  delivery; rubric in common contract. Follow-up selected only after adjudication.
+- Owner objective: test usable capacity in a larger sparse reservoir at matched
+  active retrieval population; distinguish modulation/allocation from ordinary
+  sparsity and count full storage/work. No sensing, grid codes, reference-frame
+  integration, online acquisition, confirmation or historical gate changes.
+- Current phase: initial pair judged complete; locked submissions integrated
+  (97a5fea/9c5ee9f). No capacity winner; both positive-result replications closed.
+  Second/final round zero-fit route-accessibility design invited independently.
+  No simulation active and no new diagnostic execution released.
+- Frozen authorities: [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md),
+  A/B reviewed methods and supplements, [inventory](../reports/sparse-modulation-a/trial-inventory.json),
+  [cumulative ledger](../reports/sparse-modulation-campaign/ledger.json).
+  Source freeze5868107,26-file fingerprint `dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317`;
+  actual generating commits0911707(A)/788ae1b(B). Historical sources unchanged.
+- Hypotheses: A/SOAM-118 learned cue addresses plus multiplicative recurrence;
+  B/SOAM-119 competitive training-derived support allocation. Common64 content
+  reservoir,20 active memory/controller units (A10/10; B4/16). Primary and causal
+  guards fixed before fits; differing roles/bytes/work disclosed.
+- Execution:20 no-fit tests pass;50 attempts complete, none failed/stopped.
+ 36 scientific neural,2 fixture neural,2 exact neural repeats,10 compiler
+  attempts;4 BANK cells. Both neural and B compiler repeats exact. Shared8
+  neural controls executed once; charged fits A20/B30. Source/data/hash audit
+  passes284 trial files. No partial run awaits replacement.
+- Resources:90 approved fits,7200CPU/14400summed-wall seconds,2GiB aggregate
+  memory/1GiB artifacts,2 rounds/4 branches. Reserve9 fits/10%compute/artifacts;
+ 31 unreserved fits remain with equal per-track opportunity. Including report
+  analysis:131.147431CPU/135.796294summed-wall seconds,37,455,410raw archive bytes;
+  sampled concurrent peaks under0.7GiB. Array-only analyses completed with0fits. Judge independently chooses checks
+  under180CPU/360wall seconds,1GiB/64MiB,0fits from verification reserve.
+  Ledger records elapsed campaign time.
+- Exposure: roots25112501/02 fully exposed development banks shared by tracks;
+  fixtures25112591/92 engineering only; projections25112599 fixed;25112503/04
+  remain unexposed. Historical screen reports remain exposed. No old budget transfer.
+- Roles: two Astra researchers, independent fresh-context judge outside design;
+  isolated `codex/sparse-modulation-a/b` worktrees. Main coordinates. Qwen off,
+  CPU float64 one thread each; no GPU workloads. No remote actions.
+- Consequential collaboration: B's bypass critique added A controller-only/clamp
+  controls; A's utilization/lookup critique strengthened B controls. B added
+  actual storage activity telemetry; coordinator required cache corpus/source
+  verification. No competitive held-out outcomes exchanged during fitting.
+- Known limitation: A omitted measured gate-amplitude arrays; activity/nonzero
+  counts, routes and causal probes remain. Disclose to judge; no unrecorded replay.
+- Next: both researchers independently propose distinct diagnostics under the
+  [judge’s identical public brief](../reports/sparse-modulation-campaign/next-competition-brief.md),
+  then reciprocal critique, common freeze and bounded zero-fit execution if useful.
+  IDs120/121 reserved; fresh query streams not exposed. Judge withdraws from design. Stop interpretation on invalid execution, count
+  failures, preserve partials; no automatic retries or unstated resource transfers.
 
 ## Completion record
 
@@ -135,3 +144,15 @@ Implementation only is released. No scientific finding or fitting has occurred.
 ### Source-freeze checkpoint
 
 Combined additive source5868107 / fingerprint `dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317`. All historical code/tests/dependency files unchanged. Initial inventory is [explicit](../reports/sparse-modulation-a/trial-inventory.json). Common scoring and descriptive plateau details are [frozen](../reports/sparse-modulation-a/scoring-and-implementation.md). B review added real training activity measurements. Twenty new no-fit checks released under SM1-CHECK-01 (0fits,90CPU/180wall seconds,1GiB memory); fixtures reserved but not yet released. Scientific roots remain unexposed.
+
+### Initial screen release
+
+20 no-fit checks and both engineering fixtures pass, no method changes. Three attempts consumed (A1 neural; B1 compiler+1 neural), 8.930892CPU seconds and10.331012 summed job-wall seconds externally measured. Concurrent sampled process-tree peak upper sum687,243,264 bytes; pressure/headroom checks pass, Qwen unloaded. At2× measured cost the remaining initial pair projects379.819CPU seconds and106.775MB artifacts. Reserved SM1-A-SCREEN-01 (23 fits) and SM1-B-SCREEN-01 (24 fits), each max600CPU/1200wall seconds,1GiB RSS/128MiB artifacts, one Torch/BLAS thread. No numerical adjustment from fixture scores. Scientific roots25112501/02 now released; every trial/failed run counts. Next: concurrent screens, independent reports and joint judging; stop/reconcile any invalid execution before replacements.
+
+### Initial pair completed; submissions pending
+
+All50 fit attempts complete (36 scientific neural,2 fixture neural,2 neural repeats,10 compiler attempts); four BANK cells add no fits. Both neural and B compiler exact repeats pass;284 archived files verified by [coordinator audit](../reports/sparse-modulation-campaign/initial-audit.json). Sources/data match for all12 shared controls. Charged fit useA20/B30;31 unreserved +9 verification remain. External cumulative numericalCPU126.9421seconds / summed wall128.603548seconds before report analysis; raw archivesA22,242,600/B15,212,810bytes. One-thread concurrent jobs had ~0.7GiB aggregate sampled peaks and sufficient laptop headroom. Roots25112501/02 fully exposed;03/04 remain unexposed. Zero-fit analysis jobs reserve90CPU/180wall seconds each over existing arrays. A disclosed omitted amplitude telemetry; actual active/nonzero counts and causal probes are retained. No models replayed to fill omission. Next: lock independent reports/manifests, then judge both together with raw checks and public next-competition brief. No follow-up selected.
+
+### Initial adjudication and routing
+
+[Independent judge](../reports/sparse-modulation-campaign/judge-initial.md) accepts valid scoped negative capacity evidence for both. A gains versus its own sparse control but fails against compact recurrence; B fails both tested loads and its placement margin is inconsistent. No winner, no claim against sparsity in general, and optimization remains unresolved. All four independent high-load replays match. No clarification rounds needed. The [public next brief](../reports/sparse-modulation-campaign/next-competition-brief.md) selects a smallest prospective zero-fit why-failed competition about useful alternative routes; it does not authorize ordinary capacity credit, learning changes or sensing. Both researchers receive it before independent proposals. No follow-up numerical exposure yet.
