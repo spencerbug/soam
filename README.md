@@ -173,6 +173,12 @@ uv run python scripts/check_reproduction.py runs/substrate runs/my-repeat
 
 ## Research discipline
 
+The [reusable two-researcher + judge prompt](docs/PAIRED_RESEARCH_PROMPT.md) captures
+the independent proposals, reciprocal critique, bounded concurrent CPU execution,
+paired adjudication and judge-proposed next competition workflow. Invoke it with
+an authorized question and fresh cumulative allocation; completed campaigns do
+not restart through reuse. Qwen remains disabled under the current owner instruction.
+
 Ordinary RNNs here are baselines. Bounded activity does not establish attractor
 recovery; shared weights do not establish reusable primitives. H1 remains
 provisional until prediction, switching, stability, and budget comparisons are

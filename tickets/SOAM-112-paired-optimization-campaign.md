@@ -258,3 +258,13 @@ support does not overcome its first-root whole-bank and worst-target failures;
 A's whole-bank and mechanism signature fail both roots. Close all four optimization
 tracks. The integrated final report and cumulative ledger are the current record;
 earlier phase checkpoints below/above retain their historical meaning.
+
+### Reusable instructions captured
+
+At the owner's November 24 request, consolidated the workflow in
+[docs/PAIRED_RESEARCH_PROMPT.md](../docs/PAIRED_RESEARCH_PROMPT.md), linked from
+README. It includes the judge's between-round competition brief, Qwen disabled,
+independent proposals, shared resource controls, adjudication and safe resumption.
+Future question/scope/budgets are explicit inputs; this does not renew GCAP-OPT
+or turn its historical 200-fit amendment into a new allocation. Documentation-only
+change; no new fits or scientific exposure. Local links and ticket validation pass.
