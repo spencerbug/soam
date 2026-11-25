@@ -129,7 +129,7 @@ IDs are thematic provenance groups, not sequential dates or compulsory stages fo
 
 ## Execution paths and dependency changes
 
-Current completed path: **SOAM-108 → SOAM-109 → SOAM-110 → SOAM-111**, followed by the completed owner-authorized paired campaign **SOAM-112–116**. No completed run is resumed. Both adjudications preserve the failure to qualify GATE and unresolved optimization adequacy; no successor is selected.
+Historical completed path: **SOAM-108 → SOAM-109 → SOAM-110 → SOAM-111**, followed by the completed owner-authorized paired campaign **SOAM-112–116**. No completed run is resumed. Both adjudications preserve the failure to qualify GATE and unresolved optimization adequacy. The subsequent owner selection activates SOAM-117–119 sparse-modulation work under its fresh contract.
 
 Historical November 23 path: **SOAM-108 → SOAM-109**. SOAM-108 is done/proceed for direction and initial theory; SOAM-109 is the sole active protocol-design task. Its November 23 consistency review established readiness; work started from pushed checkpoint `2cdceb9`: first resolve mechanism feasibility, memory semantics and the causal claim, then freeze a pilot only if justified. A supported revise/stop needs no fabricated empirical protocol. The earlier **SOAM-103 → SOAM-104 → SOAM-105 → SOAM-106 → SOAM-107** path is preserved but unselected before implementation. A new complete protocol is required before a gated harness or scientific fitting. Lean is optional; E0-HYS is unselected and SOAM-042/043 integration gates are unchanged.
 

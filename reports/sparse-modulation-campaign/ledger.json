@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Initial protocol v1 frozen; additive implementation released; no numerical fitting release",
+  "phase": "Combined additive source frozen; bounded no-fit checks released",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -92,5 +92,60 @@
   "remaining_unreserved_fits_after_initial": 31,
   "verification_reserve": 9,
   "implementation_released": true,
-  "scientific_execution_released": false
+  "scientific_execution_released": false,
+  "hardware_refresh": {
+    "utc": "2026-11-25T14:49:34Z",
+    "load_average": [
+      23.05,
+      20.15,
+      19.07
+    ],
+    "cpu_idle_percent_snapshot": 63.6,
+    "memory_pressure_free_percent": 89,
+    "thermal_warning": false,
+    "swap_used_MiB": 3653.12,
+    "new_simulations_running": 0,
+    "notes": "High load averages alone do not show saturation. Recheck CPU idle and pressure at release; no inference loaded; preserve one-thread jobs and headroom. Memory free percentage is memory_pressure output, not unused physical RAM."
+  },
+  "preflight_reservations": [
+    {
+      "id": "SM1-CHECK-01",
+      "status": "released",
+      "fits": 0,
+      "cpu_seconds": 90,
+      "wall_seconds": 180,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 16777216,
+      "charge": "split equally A/B",
+      "scope": "Three new sparse test modules only; fixed synthetic/algebra checks, no training/data compiler. Coordinator release after combined source commit; CPU float64 one Torch/BLAS thread."
+    },
+    {
+      "id": "SM1-A-FIXTURE-01",
+      "status": "reserved_not_started",
+      "fits": 1,
+      "cpu_seconds": 120,
+      "wall_seconds": 240,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 20971520,
+      "root": 25112591,
+      "scope": "50 updates plus frozen candidate evaluations; no tuning"
+    },
+    {
+      "id": "SM1-B-FIXTURE-01",
+      "status": "reserved_not_started",
+      "fits": 2,
+      "cpu_seconds": 120,
+      "wall_seconds": 240,
+      "memory_bytes": 1073741824,
+      "artifact_bytes": 20971520,
+      "root": 25112592,
+      "scope": "one compilation and50 neural updates plus frozen candidate evaluations; no tuning"
+    }
+  ],
+  "source_freeze": {
+    "commit": "58681075116a989452ec093de1e50c2441aee451",
+    "fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+    "source_roster": "soam/sparse_modulation/common.py:source_identity",
+    "historical_sources_unchanged": true
+  }
 }
