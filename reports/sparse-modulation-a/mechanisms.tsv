@@ -1,0 +1,13 @@
+root	load	mode	probe_hits	drop_from_ordinary	fraction_changed_sets	mean_nonzero_content
+25112501	8	content_clamp	319	193	0.0	0.0
+25112501	8	readout_suppression	320	192	0.0	10.0
+25112501	8	route_derangement	459	53	1.0	10.0
+25112501	24	content_clamp	150	630	0.0	0.0
+25112501	24	readout_suppression	160	620	0.0	10.0
+25112501	24	route_derangement	393	387	1.0	10.0
+25112502	8	content_clamp	191	321	0.0	0.0
+25112502	8	readout_suppression	191	321	0.0	10.0
+25112502	8	route_derangement	449	63	1.0	10.0
+25112502	24	content_clamp	281	660	0.0	0.0
+25112502	24	readout_suppression	256	685	0.0	10.0
+25112502	24	route_derangement	562	379	1.0	10.0

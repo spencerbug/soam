@@ -1,0 +1,175 @@
+{
+  "version": "sparse-mod-b-v1",
+  "status": "frozen_method_pre_execution",
+  "independent_proposal_commit": "679d842ed8d649ec3f3aa9615ff612ccc9a3bf69",
+  "active_budget": 20,
+  "content_reservoir": 64,
+  "active_content": 16,
+  "separate_active_controller_neurons": 4,
+  "whole_physical_neuron_count": 68,
+  "inactive_content_neurons": 48,
+  "controller_updates_per_settling_step": 4,
+  "content_updates_per_settling_step": 16,
+  "loads": [
+    8,
+    24
+  ],
+  "paired_independent_roots": 2,
+  "science_root_ids": [
+    25112501,
+    25112502
+  ],
+  "fixture_root_id": 25112592,
+  "optional_followup_root_id": 25112503,
+  "dimension": 16,
+  "minimum_hamming": 6,
+  "erased_bits": 4,
+  "mask_pools": [
+    600,
+    600,
+    620
+  ],
+  "corrupt_cues_per_target": {
+    "train": 32,
+    "validation": 32,
+    "screen": 64
+  },
+  "include_clean_training_record": true,
+  "settling_steps": 12,
+  "step": 0.5,
+  "initial_fit": {
+    "optimizer": "Adam",
+    "learning_rate": 0.01,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08,
+    "clip": 1.0,
+    "regularization": 0.0001,
+    "batch": 32,
+    "steps": 1200,
+    "validation_every": 50,
+    "include_zero": true,
+    "selection": "earliest lowest validation BCE"
+  },
+  "compiled_allocator": {
+    "address_bits": 4,
+    "codes": 16,
+    "selected_per_code": 16,
+    "competitive_memberships_per_neuron": 4,
+    "variance_floor": 0.01,
+    "score_multiplier": 1000000,
+    "round": "nearest-even",
+    "allocation": "integral maximum-weight b-matching",
+    "control_local": "independent top16 per code, low index first on ties",
+    "permutation": "single independently seeded column permutation fit fresh recurrence",
+    "bit_weights": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "score_quantization": "nearest-even on score times 1000000"
+  },
+  "r1_specialized_neural_fits": {
+    "competitive": 4,
+    "local": 4,
+    "permutation": 4,
+    "compiled_feedforward_high_load_only": 2
+  },
+  "r1_separate_compiler_fits": {
+    "scientific_competitive": 4,
+    "scientific_local": 4,
+    "fixture_competitive": 1,
+    "repeat_competitive": 1
+  },
+  "r1_fixtures": 1,
+  "r1_repeats": 1,
+  "r1_physical_fit_and_builds": 26,
+  "r1_shared_fit_charge": 4,
+  "r1_total_charge": 30,
+  "conditional_r2_charge_ceiling": 5,
+  "total_branch_charge_ceiling": 35,
+  "automatic_retries": 0,
+  "absolute_guards": {
+    "exact_min": 0.95,
+    "identity_min": 0.95,
+    "ber_max": 0.01,
+    "minimum_correct_per_target_of_64": 58
+  },
+  "relative_guards": {
+    "high_load_min_gain_vs_compact_local_each": 0.02,
+    "high_load_max_worst_decline_vs_compact_local": 0,
+    "high_load_max_ber_increase_vs_compact_local": 0,
+    "high_load_min_gain_vs_permutation": 0.02,
+    "maximum_prefix_exact_decline": 0.02,
+    "minimum_full_minus_controller_input_only_for_content_claim": 0.02
+  },
+  "primary_positive_tested_load_difference": 16,
+  "primary_positive_difference_per_active_neuron": 0.8,
+  "training_only_geometry": "Address features, code alphabet and cardinality constraints supplied. Code memberships use training targets/observations only. No per-association test lookup.",
+  "scientific_environment": {
+    "device": "cpu",
+    "dtype": "float64",
+    "torch_threads": 1,
+    "torch_interop_threads": 1,
+    "blas_threads": 1,
+    "qwen_enabled": false
+  },
+  "r1_budget_proposal": {
+    "cpu_seconds": 600,
+    "summed_wall_seconds": 1200,
+    "concurrent_process_tree_bytes": 1073741824,
+    "artifact_bytes": 104857600
+  },
+  "release_requires": [
+    "frozen source and fresh-root inventory",
+    "passing bounded no-fit checks",
+    "counted fixture matching frozen source and baseline",
+    "separate coordinator scientific release"
+  ],
+  "track": "B",
+  "roots": [
+    25112501,
+    25112502
+  ],
+  "fixture_root": 25112592,
+  "fixture_updates": 50,
+  "repeat_root": 25112501,
+  "projection_seed": 25112599,
+  "unexposed_reserve_roots": [
+    25112503,
+    25112504
+  ],
+  "model_names": [
+    "B-competitive",
+    "B-local",
+    "B-permuted",
+    "B-route-ff"
+  ],
+  "diagnostics": [
+    "code_only",
+    "controller_input_only",
+    "code_shift"
+  ],
+  "root_source": "sm-cap-v1",
+  "activity": {
+    "active_memory_neurons": 20,
+    "physical_content_neurons": 64,
+    "separate_controller_neurons": 4,
+    "active_content": 16,
+    "simultaneous_output_logits": 16,
+    "full_recurrent_steps": 12,
+    "report_serviced_and_nonzero_separately": true,
+    "off_support_transmission": 0
+  },
+  "compiler_fit_counts": {
+    "fixture": 1,
+    "competitive_scientific": 4,
+    "local_scientific": 4,
+    "repeat": 1
+  },
+  "source_methods": {
+    "compiler": "soam/sparse_modulation/compiler_b.py",
+    "model": "soam/sparse_modulation/track_b.py"
+  }
+}
