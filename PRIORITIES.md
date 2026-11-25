@@ -1,6 +1,8 @@
 # Priority and milestone tracker
 
-**Current status — November 25:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md), P0/done, xhigh, closes the owner-selected [sparse-modulation campaign](reports/SPARSE_MODULATION_CAMPAIGN.md). SOAM-118–121 are P0/done, high. Two rounds used50/90 fits; neither initial candidate earned a qualifying-capacity advantage at20 active units. Final A route repair was negative against ordinary routing; B stopped at historical feasibility. [Independent final judgment](reports/sparse-modulation-campaign/judge-final.md) recommends an owner decision on persistent storage/revision, without selecting a mechanism, new allocation or experiment. No primary successor is active. Grid codes, active sensing and reference-frame integration remain later; Qwen stays disabled.
+**Current selection — November25:** [SOAM-122](tickets/SOAM-122-associative-information-campaign.md), P0/in_progress, xhigh, coordinates established sparse-memory calibration and independent random-payload storage/access diagnosis. SOAM-123/124 are P0/in_progress, high, for independent design; no numerical allocation or execution released. Qwen remains off; no sensing/grid-code/online-revision branch selected. [Owner request](docs/requests/associative_information_2026_11_25.md).
+
+**Completed campaign — November 25:** [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md), P0/done, xhigh, closes the owner-selected [sparse-modulation campaign](reports/SPARSE_MODULATION_CAMPAIGN.md). SOAM-118–121 are P0/done, high. Two rounds used50/90 fits; neither initial candidate earned a qualifying-capacity advantage at20 active units. Final A route repair was negative against ordinary routing; B stopped at historical feasibility. [Independent final judgment](reports/sparse-modulation-campaign/judge-final.md) recommends an owner decision on persistent storage/revision, without selecting a mechanism, new allocation or experiment. No primary successor is active. Grid codes, active sensing and reference-frame integration remain later; Qwen stays disabled.
 
 **Completed campaign — November 24:** [GCAP-OPT is complete](reports/GCAP_OPT_CAMPAIGN.md), SOAM-112–116 P0/done (112 xhigh; 113–116 high). Two Astra researchers and a separate Astra judge completed two paired rounds at N=32/M=32. Decay, cue coverage, gradient projection and balanced replay all fail their frozen two-bank joint rules; GATE never qualifies, FF/BANK qualify throughout. The judge supplied the public between-round brief and independently verified both locked pairs. Optimization adequacy/capacity remain unresolved. Campaign closed at 179/200 fitting attempts; no successor is activated. Historical GCAP-D1 and all gates remain intact.
 
@@ -330,3 +332,9 @@ Order is a preference within the selected path. It never schedules all alternati
 Run `uv run python scripts/check_tickets.py` before finishing ticket changes.
 No remote issues are created by this tracker. Documents and software tests do not
 establish attraction, sharing, learning, composition, or neuroscientific validity.
+
+| 122 | [SOAM-122: Calibrate associative information storage against an established sparse memory](tickets/SOAM-122-associative-information-campaign.md) | P0 | in_progress | M1 | xhigh | [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) |
+
+| 123 | [SOAM-123: Establish a competent sparse distributed memory reference](tickets/SOAM-123-associative-information-reference.md) | P0 | in_progress | M1 | high | [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) |
+
+| 124 | [SOAM-124: Diagnose sparse neural storage versus cue-driven access](tickets/SOAM-124-associative-information-routing.md) | P0 | in_progress | M1 | high | [SOAM-117](tickets/SOAM-117-sparse-modulation-campaign.md) |

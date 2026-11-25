@@ -1,5 +1,7 @@
 # SOAM — Self-Organizing Attractor Memory
 
+**November25 next experiment selected:** [SOAM-122](tickets/SOAM-122-associative-information-campaign.md) starts established sparse-memory reference calibration followed by a random-payload storage/access comparison. Two independent research designs are being prepared; no numerical work released. [Owner selection](docs/requests/associative_information_2026_11_25.md).
+
 **November 25 sparse campaign complete:** [Two paired research rounds](reports/SPARSE_MODULATION_CAMPAIGN.md) used50/90 fits. Neither sparse candidate gained qualifying capacity over compact recurrence at20 active neurons. The final route-edit diagnostic harmed ordinary recall; the other proposal stopped at insufficient historical opportunity. [Independent final judgment](reports/sparse-modulation-campaign/judge-final.md). SOAM-117–121 are complete. Persistent storage/revision remains a proposed next owner decision; no new study, sensing or grid-code branch is selected.
 
 **Earlier November 25 direction clarification:** the owner prioritizes control over

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "campaign": "SOAM-122 associative information",
+  "starting_source": "4cc832c",
+  "started_utc": "2026-11-25T19:42:18Z",
+  "phase": "independent proposals; no numerical release",
+  "scope_authorized": true,
+  "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
+  "allocation": {
+    "authorized": false,
+    "proposed_fits": 72,
+    "verification_fit_reserve": 8,
+    "cpu_seconds": 1800,
+    "summed_job_wall_seconds": 3600,
+    "aggregate_memory_bytes": 2147483648,
+    "new_artifact_bytes": 536870912,
+    "rounds": 2,
+    "branch_experiments": 4
+  },
+  "fit_attempts": 0,
+  "numerical_jobs": [],
+  "active_trials": [],
+  "failed_trials": [],
+  "fresh_corpus_exposure": [],
+  "qwen_enabled": false,
+  "gpu_selected": false,
+  "hardware": {
+    "cpu_cores": 14,
+    "memory_bytes": 38654705664,
+    "load_average": [
+      2.65,
+      2.38,
+      2.31
+    ],
+    "pressure_free_percentage": 90,
+    "free_disk_GiB": 567,
+    "thermal_warnings_recorded": false
+  },
+  "roles": {
+    "A": "SOAM-123 established sparse-memory reference",
+    "B": "SOAM-124 neural storage/access diagnosis",
+    "judge": "fresh Astra, outside design, both submissions together"
+  },
+  "source_freeze": null,
+  "consequential_collaboration": [],
+  "baseline_policy": "Additive modules/tests only; historical source and verified checks reused. Full unchanged regression suite expects108 fits; do not run without budget."
+}
