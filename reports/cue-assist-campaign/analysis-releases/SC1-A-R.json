@@ -1,0 +1,15 @@
+{
+  "id": "SC1-A-R",
+  "phase": "postprocessing",
+  "release": true,
+  "fits": 0,
+  "new_model_calls": 0,
+  "root_count": 4,
+  "cpu_seconds": 25,
+  "wall_seconds": 50,
+  "memory_bytes": 1073741824,
+  "artifact_bytes": 1048576,
+  "input_rule": "Read the existing shared inputs, sealed arms and receipts once per root, for table/curve, per-item and paired guard summaries. No source mutation or fitting. Write report and lock only in owning worktree.",
+  "worktree": "/private/tmp/soam-cue-assist-a",
+  "supervisor_receipt": "/Users/spencerneilan/workspace/soam/reports/cue-assist-campaign/jobs/SC1-A-R.json"
+}

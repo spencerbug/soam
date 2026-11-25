@@ -1,0 +1,14 @@
+# Joint evidence packet for SOAM-127
+
+The owner wants to know whether adding a symmetric cue memory prepares a partial observation well enough to improve retrieval by a second stage. The two tracks used a shared clean-trained, context-conditioned decoder. Earlier ordinary sensory evidence can matter; some balanced twin pairs are intrinsically indistinguishable. This single nonspatial experiment tests cue completion. The separate question of a recurrent contextual receiver and spatial tracking is outside its evidence.
+
+Review both payloads after the joint lock. The protocol is frozen at 3f416fd, implementation and per-job sources are fingerprinted in the releases at bd48447. The paired study at four independent banks has no confirmation or latency claim. No new tuning is available.
+
+* [Frozen hypotheses, comparisons and integer guards](../../docs/SYMMETRIC_CUE_ASSIST.md)
+* [Preflight and booked resources](preflight.md) and [cumulative receipts](ledger.json)
+* [Submission I](../cue-assist-a/report.md) and [submission II](../cue-assist-b/report.md)
+* [Acquisition and evaluator arrays](shared), [release fingerprints](releases), [supervisor receipts](jobs), [first raw submission](../cue-assist-a/raw), [second raw submission](../cue-assist-b/raw)
+
+Assess each locked submission separately before comparing. Inspect raw evidence and independently select a consequential verification check for **each**. The reserve allows a bounded read-only audit of the fixed saved arrays, up to one pass across the complete evidence per check. If helpful, the judge can also re-evaluate already acquired stores for at most 64 fixed sensory inputs per track, with up to six sweeps for the symmetric model, up to 64 full lookup scans and 256 physical two-context decoder reads total. Count every such call. Zero fitting or tuning in the audit. A new fit would require a prospective decision outside this audit. The aggregate audit allowance is 60 CPU seconds, 120 summed wall seconds, 1 GiB process-tree memory and at most 13 MiB new artifacts. Book a specific zero-fit job before execution. Identify the limits of every check. Up to two substantive clarification rounds can be recorded with both parties visible.
+
+Apply the same rubric separately to execution validity, support for the stated claim, comparison fairness and competence, decision value and north-star relevance, resource efficiency, and reproducibility and limitations. Distinguish ordinary observable evidence, supplied structure, learned persistent state and evaluator-only truth. Preserve legitimate evidence of benefit at one stage even if a stronger practical comparator wins. State the main alternative explanation and how far the small bank sample supports any negative result. Then give the comparative conclusion and suggest the smallest decision-relevant question for a potential next competition. The owner selected one experiment; any successor remains a proposal.
