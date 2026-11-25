@@ -1,0 +1,70 @@
+{
+  "id": "SM2-JUDGE-VERIFY-01",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/sparse-modulation-campaign/judge-final/verify.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 180.0,
+    "wall_seconds": 360.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T15:55:54Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        28948,
+        28949,
+        28950
+      ],
+      "rss_bytes": 23838720,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.02022637496702373
+    },
+    {
+      "pids": [
+        28948,
+        28949,
+        28952
+      ],
+      "rss_bytes": 319913984,
+      "cpu_seconds_snapshot": 1.05,
+      "cpu_percent_snapshot": 98.5,
+      "elapsed_seconds": 1.0478703749831766
+    },
+    {
+      "pids": [
+        28948,
+        28949,
+        28963
+      ],
+      "rss_bytes": 321404928,
+      "cpu_seconds_snapshot": 2.0799999999999996,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 2.07501291600056
+    },
+    {
+      "pids": [
+        28948,
+        28949,
+        28975
+      ],
+      "rss_bytes": 328040448,
+      "cpu_seconds_snapshot": 3.11,
+      "cpu_percent_snapshot": 100.0,
+      "elapsed_seconds": 3.102209541015327
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 328040448,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 28949,
+  "supervisor_pid": 28948,
+  "returncode": 0,
+  "execution_wall_seconds": 4.112891416065395,
+  "cpu_seconds": 3.9994259999999997,
+  "completed_utc": "2026-11-25T15:55:58Z"
+}
