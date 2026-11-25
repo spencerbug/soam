@@ -93,6 +93,92 @@ Documentation-only clarification: no new fitting, simulation or data exposure;
 Qwen remains disabled. Completed protocols, locked submissions, raw artifacts,
 judge reports and resource consumption remain intact.
 
+## Evidence review: compartmentalization, capacity and biology
+
+The owner subsequently asked whether a modulation network should segment content
+populations into useful memory groups, why it did not outperform a similarly sized
+ordinary network, and whether content-addressable geometry on recurrent dynamics
+is biologically plausible. The following is coordinator analysis, not a new owner
+instruction, frozen mechanism or empirical result.
+
+**Measured comparison.** In [GCAP-D1](../../reports/STUDY_GCAP_DEV.md), N=32/M=32
+GATE had 32 content/modulation pairs, 64 retained scalars and 1,584 trainable
+parameters; it failed the joint recall guards on both roots. The ordinary 64-state
+RNN2 passed both with 5,200 trainable parameters. Counted deployment tensor upper
+bytes were 59,008 versus 57,472. The equal-parameter 32-state RNN also failed both.
+Thus there was no observed practical advantage for allocating the additional
+state to modulation, but this was not simultaneously an exact parameter/state/
+compute match. Optimization adequacy and maximum capacity remain unresolved.
+
+**Mechanism gaps, not proven causes of failure.** The measured GATE mean openness
+was .9225–.99985 over the initial screen. This is not evidence of the proposed
+selective compartmentalization, though a mean alone cannot establish gate
+irrelevance. The implementation's effective content coupling is
+`diag(g) W diag(g)`: two open groups still exchange through their cross weights;
+closing a group attenuates its internal supporting recurrence too. Context-specific
+subnetwork selection remains possible, but independent compartment boundaries
+among simultaneously open units are not supplied by that factor alone.
+
+Supervised recall training did not explicitly test selective persistent updates
+or learned protection under sequential acquisition. Gates influence gradients
+indirectly, so it would be wrong to claim they cannot affect storage. The random,
+distance-separated pattern bank had no designed compositional or geometric
+structure. It tested a useful recall prerequisite, not discovery of similarity
+groups. Similarity can support sharing or require separation depending on which
+distinctions matter. A basin is a region of network state space, not a neuron
+population; grouping units does not itself prove useful basin organization. At a
+fixed input/context, merging two required identities into one complete attracting
+state cannot preserve their distinct deterministic readouts. The actual screen
+tested finite cue-supported settling, not a complete map of autonomous basins.
+
+**Closest computational precedent.** Podlaski, Agnes and Vogels (2025),
+[context-dependent neuronal and synaptic gating](https://doi.org/10.1103/PhysRevX.15.011057),
+report analytical/simulation capacity and accessibility benefits. Context-specific
+assignments and gating rules are part of the model; the result does not establish
+unsupervised discovery of those rules by our coupled fields. Context selection,
+gate storage and reduced simultaneously accessible memories must be counted in
+any comparison. This is a reason to examine the missing learning/selection
+contract, not to claim our candidate already inherits the result.
+
+**Biological evidence relevant to the mechanism.** These are observations in
+particular circuits/tasks, not a complete biological algorithm:
+
+- [Cichon and Gan, 2015](https://pubmed.ncbi.nlm.nih.gov/25822789/): different motor
+  tasks induced plasticity-related calcium spikes on different dendritic branches
+  in mice. Disrupting somatostatin interneurons increased branch overlap and
+  interference. This supports studying compartmentalized plasticity, beyond
+  modulation of retrieval activity alone.
+- [McHugh et al., 2007](https://pubmed.ncbi.nlm.nih.gov/17556551/): disrupting
+  dentate-gyrus NMDA receptors impaired discrimination of similar contexts.
+  [Nakazawa et al., 2002](https://pubmed.ncbi.nlm.nih.gov/12040087/): CA3 receptor
+  deletion impaired later recall with incomplete cues. The latter manipulation
+  spans learning and recall and does not isolate a retrieval-only mechanism.
+- [Park et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27187069/): experimentally
+  changing excitability biased neuronal recruitment to a memory trace.
+  [Cai et al., 2016](https://doi.org/10.1038/nature17955): overlapping ensembles
+  linked temporally nearby contextual memories. Separation and useful overlap
+  are both relevant; indiscriminate isolation is not the sole biological strategy.
+- [Gardner et al., 2022](https://www.nature.com/articles/s41586-021-04268-7):
+  grid-cell population activity had toroidal topology consistent with continuous
+  attractor models. [Yartsev and Ulanovsky, 2013](https://pubmed.ncbi.nlm.nih.gov/23599496/)
+  recorded volumetric position coding in flying bats. These support neural
+  spatial representation, not a universal point-cloud storage mechanism or proof
+  that the same circuit learns all geometry from scratch.
+
+The brain-as-3D-scanner description is a functional analogy. These results do not
+identify all neural memory with literal geometric coordinates stored in synapses.
+Learned synaptic connections, transient population activity and inferred spatial
+relationships are different explanatory levels.
+
+**Working interpretation.** The strongest candidate gap is the coordination of
+allocation, persistent plasticity and later retrieval, together with the task's
+required sharing/separation structure. This is a hypothesis, alongside inadequate
+optimization and an unsuitable gating parameterization. It does not establish
+that an extra plasticity gate is necessary or sufficient. Before selecting another
+optimizer or a sensing task, a prospective mechanism analysis should distinguish
+whether useful organization is expressible, learnable and retrievable under the
+same full resource/information accounting. No new fits or protocol are authorized.
+
 ## Follow-up discussion: what the capacity result says about compartmentalization
 
 The owner asked whether the modulation network failed to earn a storage advantage
