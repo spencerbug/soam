@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "initial54 fits complete; finite sealed-evidence analyses before joint report lock",
+  "phase": "A submission locked; B sealed analysis reserved before joint judge packet",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -84,6 +84,15 @@
       "cpu_seconds": 79.61184899999999,
       "execution_wall_seconds": 79.22948437510058,
       "peak_sampled_tree_rss_bytes": 361463808
+    },
+    {
+      "id": "AI1-A-ANALYSIS",
+      "receipt": "reports/associative-information-campaign/jobs/AI1-A-ANALYSIS.json",
+      "fits": 0,
+      "status": "complete",
+      "cpu_seconds": 0.09251400000000001,
+      "execution_wall_seconds": 1.0238389580044895,
+      "peak_sampled_tree_rss_bytes": 23085056
     }
   ],
   "active_trials": [],
@@ -192,8 +201,8 @@
   },
   "resource_consumption": {
     "fits": 54,
-    "numerical_cpu_seconds": 90.32245499999999,
-    "summed_numerical_job_wall_seconds": 94.64272291818634,
+    "numerical_cpu_seconds": 90.41496899999999,
+    "summed_numerical_job_wall_seconds": 95.66656187619083,
     "numerical_artifact_bytes": 0,
     "note": "Administrative/design documents exist; aggregate disk accounting will include them. No numerical job has run."
   },
@@ -216,18 +225,25 @@
   "source_fingerprint": "bfc09c08e7a428c48a73767da348f0d39e5bd4ba8659d1541ff9adeb6798651e",
   "job_reservations": [
     {
-      "id": "AI1-A-ANALYSIS",
-      "track": "A",
+      "id": "AI1-B-ANALYSIS-01",
+      "track": "B",
       "status": "reserved",
       "fits": 0,
       "cpu_seconds": 30,
       "wall_seconds": 60,
       "memory_bytes": 1073741824,
       "artifact_bytes": 12582912,
-      "source_commit": "192e732",
-      "command": "python reports/associative-information-a/analyze_sealed.py",
+      "source_commit": "efb39c2ff07c53cb9d33a380c269032e49508549",
+      "analysis_sha256": "619f071c675c14e0f3c4f29fc22d56b465ede489279db1b61b153621c933c706",
+      "inputs": "22 sealed B attempts +8 shared M16 references and native gate",
       "new_model_calls": 0,
-      "new_data": false
+      "new_data": false,
+      "outputs": [
+        "raw-manifest.json",
+        "evidence.json",
+        "cell-outcomes.md",
+        "validation-curves.png"
+      ]
     }
   ],
   "engineering_exposure": [
@@ -402,5 +418,14 @@
     "A_raw": 3428200,
     "B_raw": 45311297,
     "total_raw": 48739497
+  },
+  "locked_submissions": {
+    "A": {
+      "commit": "265a6fbc194f23766fd04cf7237422c794128023",
+      "report_sha256": "8d2ca286ca8a833a47e8e5cb272b5fff9289fa8a4db4af161cf357473c89eae6",
+      "manifest_sha256": "2ccf969fb66a8c5066277d2a231fef074bdf383d42c598f40843f80ff74fc9ae",
+      "raw_files": 215,
+      "raw_bytes": 3428200
+    }
   }
 }

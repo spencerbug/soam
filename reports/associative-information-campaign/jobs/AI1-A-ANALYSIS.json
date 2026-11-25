@@ -1,0 +1,37 @@
+{
+  "id": "AI1-A-ANALYSIS",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/associative-information-a/analyze_sealed.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam-info-a",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 30.0,
+    "wall_seconds": 60.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-25T20:27:55Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        51555,
+        51623,
+        51624
+      ],
+      "rss_bytes": 23085056,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 6.7,
+      "elapsed_seconds": 0.017028167145326734
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 23085056,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 51623,
+  "supervisor_pid": 51555,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0238389580044895,
+  "cpu_seconds": 0.09251400000000001,
+  "completed_utc": "2026-11-25T20:27:56Z"
+}
