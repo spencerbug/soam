@@ -1,6 +1,6 @@
 # Work packages and completion criteria
 
-**November 25 sparse-modulation selection:** [SOAM-117](../tickets/SOAM-117-sparse-modulation-campaign.md) now owns paired design for usable capacity at matched active population in a larger mostly inactive reservoir. The owner selected this substrate experiment direction; fresh protocol, activity/accounting definitions and numerical allocation precede fitting. Earlier sensing recommendations remain unactivated.
+**November 25 sparse-modulation selection:** [SOAM-117](../tickets/SOAM-117-sparse-modulation-campaign.md) now owns paired design for usable capacity at matched active population in a larger mostly inactive reservoir. The owner selected this substrate experiment direction; the initial contract and90-fit envelope are frozen, and implementation/resource preflight precede fitting. Earlier sensing recommendations remain unactivated.
 
 **November 25 owner clarification:** [Storage and organization before active sensing](requests/substrate_first_2026_11_25.md) is the current design direction. The proposed sensing follow-up below was never activated and is superseded as the next recommendation. Reference-frame world modelling remains a longer-term aim; the immediate question concerns control of memory through modulation. No new experiment or allocation is selected.
 

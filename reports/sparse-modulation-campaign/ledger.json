@@ -92,5 +92,19 @@
   "remaining_unreserved_fits_after_initial": 31,
   "verification_reserve": 9,
   "implementation_released": true,
-  "scientific_execution_released": false
+  "scientific_execution_released": false,
+  "hardware_refresh": {
+    "utc": "2026-11-25T14:49:34Z",
+    "load_average": [
+      23.05,
+      20.15,
+      19.07
+    ],
+    "cpu_idle_percent_snapshot": 63.6,
+    "memory_pressure_free_percent": 89,
+    "thermal_warning": false,
+    "swap_used_MiB": 3653.12,
+    "new_simulations_running": 0,
+    "notes": "High load averages alone do not show saturation. Recheck CPU idle and pressure at release; no inference loaded; preserve one-thread jobs and headroom. Memory free percentage is memory_pressure output, not unused physical RAM."
+  }
 }
