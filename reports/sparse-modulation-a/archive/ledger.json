@@ -1,0 +1,1042 @@
+{
+  "config": {
+    "bit_error_ceiling": 0.01,
+    "cue_counts": {
+      "screen": 64,
+      "train": 32,
+      "validation": 32
+    },
+    "dimension": 16,
+    "erased": 4,
+    "fixture_root": 25112591,
+    "fixture_updates": 50,
+    "loads": [
+      8,
+      24
+    ],
+    "mask_pool_sizes": [
+      600,
+      600,
+      620
+    ],
+    "max_pattern_proposals": 100000,
+    "minimum_hamming": 6,
+    "minimum_updates": 200,
+    "plateau_absolute_loss": 0.0001,
+    "plateau_accuracy": 0.01,
+    "plateau_checkpoints": 3,
+    "plateau_relative_loss": 0.01,
+    "projection_seed": 25112599,
+    "recall_target": 0.95,
+    "roots": [
+      25112501,
+      25112502
+    ],
+    "worst_association_target": 0.9
+  },
+  "inventory": [
+    {
+      "allocation_id": null,
+      "id": "SM1-A-fixture-modulated-25112591-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "modulated",
+      "phase": "fixture",
+      "root": 25112591,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-modulated-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-ordinary_sparse-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-frozen_address-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-RNN20-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-FF20-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-BANK-25112501-M8",
+      "kind": "bank",
+      "load": 8,
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-modulated-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-ordinary_sparse-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-frozen_address-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-controller_only-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "controller_only",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-RNN20-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-FF20-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-BANK-25112501-M24",
+      "kind": "bank",
+      "load": 24,
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112501,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-modulated-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-ordinary_sparse-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-frozen_address-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-RNN20-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-FF20-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-BANK-25112502-M8",
+      "kind": "bank",
+      "load": 8,
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-modulated-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-ordinary_sparse-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-frozen_address-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-controller_only-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "controller_only",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-RNN20-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-FF20-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-BANK-25112502-M24",
+      "kind": "bank",
+      "load": 24,
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112502,
+      "track": "A"
+    },
+    {
+      "allocation_id": null,
+      "id": "SM1-A-repeat-modulated-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "modulated",
+      "phase": "repeat",
+      "root": 25112501,
+      "track": "A"
+    }
+  ],
+  "manifest": {
+    "active_content": 10,
+    "active_controller": 10,
+    "automatic_retries": 0,
+    "batch_size": 32,
+    "charged": 20,
+    "content_total": 64,
+    "controller_total": 10,
+    "fixture_root": 25112591,
+    "fixture_updates": 50,
+    "high_load_only": [
+      "controller_only"
+    ],
+    "initial_physical_fit_attempts": 24,
+    "loads": [
+      8,
+      24
+    ],
+    "params_candidate": 6920,
+    "policies": [
+      "modulated",
+      "ordinary_sparse",
+      "frozen_address"
+    ],
+    "projection_seed": 25112599,
+    "repeat_root": 25112501,
+    "roots": [
+      25112501,
+      25112502
+    ],
+    "scientific_training_updates": 1200,
+    "shared": [
+      "RNN20",
+      "FF20",
+      "BANK"
+    ],
+    "track": "A",
+    "version": "sm-cap-a-v1"
+  },
+  "preflight": {
+    "byte_safety_factor": 2,
+    "limits": {
+      "bytes": 155436526.5,
+      "cpu": 2427.4640385000002,
+      "wall": 4858.124866124941
+    },
+    "passed": true,
+    "projected_bytes": 70270840,
+    "projected_cpu": 248.7109069999999,
+    "projected_wall": 249.5808413531965,
+    "time_safety_factor": 2,
+    "used_archive_bytes": 2466498
+  },
+  "repeat_neural": true,
+  "sessions": [
+    {
+      "archive_bytes": 2466498,
+      "cpu_seconds": 3.382428,
+      "end_utc": "2026-11-25T15:02:01.828083+00:00",
+      "peak_rss_bytes": 322125824,
+      "phase": "fixture",
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "started_utc": "2026-11-25T15:01:59.326011+00:00",
+      "status": "complete",
+      "wall_seconds": 2.5019320000428706
+    },
+    {
+      "archive_bytes": 22242546,
+      "cpu_seconds": 67.210617,
+      "end_utc": "2026-11-25T15:04:54.304382+00:00",
+      "peak_rss_bytes": 325582848,
+      "phase": "screen",
+      "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+      "started_utc": "2026-11-25T15:03:47.910838+00:00",
+      "status": "complete",
+      "wall_seconds": 66.39302808302455
+    }
+  ],
+  "source": {
+    "commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+    "deterministic": true,
+    "device": "cpu",
+    "dtype": "float64",
+    "fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+    "hashes": {
+      "docs/SPARSE_MODULATION_CAMPAIGN.md": "4668b2be90edeb0b3e07ec786b67b11ae5114bd88999d4bedb724e2b230dc237",
+      "docs/protocols/gated_capacity_dev_v1.json": "3aacc11daf5dfe2ad01652a60792d41db0d5d4bb4ea3572038b33ff5fb1f958e",
+      "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+      "reports/sparse-modulation-a/manifest.json": "a51c72f09a29832e6145eb91b14d35847b21ed3b45b6a1de2c2d48ac2262e050",
+      "reports/sparse-modulation-a/preimplementation-contract.md": "751df078e295350b4b00bc01d2472ac3872ddb9d99824c3573993f3c89fd4dbb",
+      "reports/sparse-modulation-a/reviewed-protocol-v1.md": "3022a7efdf43941ed16d7fdae59b95ffea815d058987614d22bc78775e001598",
+      "reports/sparse-modulation-a/scoring-and-implementation.md": "2f90344301066b4efdfde8f4d1686d3dbc407527765deb2b545b288c1b8d6186",
+      "reports/sparse-modulation-a/trial-inventory.json": "2e6f523e010a0b2586ba7d47ce85f59227d7d7f7527f729bbfd00f570c1fee07",
+      "reports/sparse-modulation-b/manifest-v1.json": "82f58d023aca39a8a8a4099ded083d877ea56246bd3d1f1c8f9e5bf7c79b03e0",
+      "reports/sparse-modulation-b/release-notes-v1.md": "85016a14d5a396fde5007604be254f10b3b6adc56b1b9a8351d98afbe11861f7",
+      "reports/sparse-modulation-b/reviewed-protocol-v1.md": "5b7e6b21ffacfc6d13bf663f3242941c7f599d40337027681c897eec48e84737",
+      "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "soam/capacity/__init__.py": "e4e8e10ab1c4b29b3f67c38cba5f09688442a269b4972b816c57af3d5f8a4a71",
+      "soam/capacity/data.py": "dc3bde08cc1cf8b72ad38eff80c21fae995bbe57606521ec080f1e6b6c1bc302",
+      "soam/capacity/engine.py": "5b3521a81147666a1150ad25f708ece5d6d53938eb7de1ac3b4f07389767baac",
+      "soam/capacity/models.py": "c8e5184c846ff9cfbe9b8201457c366f9fe5ab1804479bfd83d2553c7873144a",
+      "soam/capacity/runner.py": "68ce9b7f30b3d3dec0fcab898d436c2a6100572c7c7e09cbbb8e315ed33de270",
+      "soam/sparse_modulation/__init__.py": "e50467da4ff52d38149497a50fa04ad698197ce37c0a455ce4757ecdebb5d43b",
+      "soam/sparse_modulation/common.py": "e90be4eaceb5589766521a1094b1967cd6036fb2f5c60859b9f8f49c8cfe32a4",
+      "soam/sparse_modulation/compiler_b.py": "4d24038f006be2e26ea86466fed8b889a51997db6f6c199b5259afd740facb56",
+      "soam/sparse_modulation/track_a.py": "bb4adf3f0681261f9d64b9eda85d088aefe4eb1e9b27aef156e0f71442aa93ec",
+      "soam/sparse_modulation/track_b.py": "a7336289a91786dae99773dea3fd46435cd4fdd0f866da1ee6e7f9aff28320a3",
+      "tests/test_sparse_modulation_a.py": "31b3d7ad2304a69f5f6f6e0aa5c228830d22f4dd5024d3a926ad0b469287941c",
+      "tests/test_sparse_modulation_b.py": "326736b2a9c17a35046cb7e219920219b23d0e1e24f0c50b05ac3676c9be2d71",
+      "tests/test_sparse_modulation_common.py": "38d9982d3948eedba64946bb2c57cc68d08f56282302493fe3d6a4554e5c6dca",
+      "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+    },
+    "interop_threads": 1,
+    "numpy": "2.5.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.13",
+    "thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "threads": 1,
+    "torch": "2.14.1"
+  },
+  "track": "A",
+  "trials": {
+    "SM1-A-BANK-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "ordinary.npz": "eb572332530da7e4e903aff280e82d291a444eb07ce9dd04ff3507d2eebdffc8",
+        "result.json": "dc9fc8f28c0503ee3db4d9ad53a864a505d3df0d95725d5e0f636821a0494d5b"
+      },
+      "end_utc": "2026-11-25T15:04:18.314988+00:00",
+      "id": "SM1-A-BANK-25112501-M24",
+      "kind": "bank",
+      "load": 24,
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:18.275378+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-BANK-25112501-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "ordinary.npz": "fba4b9cb93183847bd371a57debfd3a6ff72c0311b1d723be523d29c874c7ee9",
+        "result.json": "939ddac4ca3ace9c5e0b5dfde406d1f81b93d4c36b5cd51bfc33947fca5e7a7a"
+      },
+      "end_utc": "2026-11-25T15:04:00.774823+00:00",
+      "id": "SM1-A-BANK-25112501-M8",
+      "kind": "bank",
+      "load": 8,
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:00.759229+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-BANK-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "ordinary.npz": "3274688d9c5886bf7288031565e83af5828a28494d9e74713a994020306251ca",
+        "result.json": "e65175dbe63509ae02fffe9ba47f18696930a97d9b0d60c6aee880951b1d6709"
+      },
+      "end_utc": "2026-11-25T15:04:48.400793+00:00",
+      "id": "SM1-A-BANK-25112502-M24",
+      "kind": "bank",
+      "load": 24,
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:48.362201+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-BANK-25112502-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "ordinary.npz": "77cf25bb7b120c3526f0082ad077a81e629a4a3bebfa8256ce4a77f38ff170e1",
+        "result.json": "d59f24d200cd4ad51296df989f3c8cb53c0e67cac2abc6c7894aca6d142faacc"
+      },
+      "end_utc": "2026-11-25T15:04:31.117441+00:00",
+      "id": "SM1-A-BANK-25112502-M8",
+      "kind": "bank",
+      "load": 8,
+      "method": "BANK",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:31.102911+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-FF20-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "df642af98894c28eb388efa87aaca9314489dc068d9917433d220a7d0eacbdb0",
+        "ordinary.npz": "279692e8cc442746020d0b3ce8fad2a87668c66a355f5a3e604dfa54b86ef79e",
+        "result.json": "6d05afd6b66ffb6060cc915e3126d46a77d2ab82790e3ca092baa0fcc0ae75d5",
+        "selected.pt": "13774afeaaee65bca7e3d67d2d85a3f3a175040df7bbc88759fecd514cfcd801",
+        "training.npz": "03bd447226cd3d34a0af65b038cea222274f05d8b15845208188b981cc95d057"
+      },
+      "end_utc": "2026-11-25T15:04:18.272550+00:00",
+      "id": "SM1-A-FF20-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:17.805651+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-FF20-25112501-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "4dcd4a191d1e5db777be1219a84b33e2a71af1a2e7b76a0c1aeb12f03c8c7c51",
+        "ordinary.npz": "87a104d28fadd3f0875035e9b95249bbbfb4a3fc9be5ccad9ced37014f833171",
+        "result.json": "820fcc1206ac2dc2dd585ca34872153bb74dba4907a175eb53193a68bc7a50c7",
+        "selected.pt": "b7f758ef98a26bcb81686c9d616070c838d297b9e61479db6e4266bc42951163",
+        "training.npz": "9f13eb202a85c532e48750c301555aec1a7879d004f03f6a20d2beec6b026af8"
+      },
+      "end_utc": "2026-11-25T15:04:00.757044+00:00",
+      "id": "SM1-A-FF20-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:00.362101+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-FF20-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "316f6409d9e1c44a68c4c53dc4e9f3c0d206e67252d98322190112b6ee6a8717",
+        "ordinary.npz": "fbbe769722835e2c42601dff75fdfc1fa9c12d41326b2e7fd870c4b27a86c344",
+        "result.json": "4cef48a935564f7c77732574980d69cf8722e74825b54d6c7d0361e964d74f91",
+        "selected.pt": "2d47762404647757b2f563410076034e6775e43ddb035fa2349897884d32d081",
+        "training.npz": "b7d26699fe1e00924d75b8d44cb27f7a982dc3813bb14ac29975d072e2defeec"
+      },
+      "end_utc": "2026-11-25T15:04:48.358329+00:00",
+      "id": "SM1-A-FF20-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:47.903855+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-FF20-25112502-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "0721a9846ffae5446a6ed228bc93409ba313325704c781d464285b405f7a068d",
+        "ordinary.npz": "10437a3d861bb553b8c7dcd6444c6bd90dbef33c45a83dbb85349f667642db69",
+        "result.json": "01dc6beea33c112df87420c7a05d22a965b20567c98e1359dd6dec00ef1f361e",
+        "selected.pt": "7353ee03eea319a8b0824837c2bbb4c032d0cec074838712dbf8975bc58204c1",
+        "training.npz": "f8bd53762316d0a18c370f4f1f4aa559cc42afa6e0ea0474eff5671c65ffebf5"
+      },
+      "end_utc": "2026-11-25T15:04:31.099735+00:00",
+      "id": "SM1-A-FF20-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "FF20",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:30.705948+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-RNN20-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "6dfac8598d316c02d7489f63d99d0819ff4fd3e204ebd6935540ef30c962da16",
+        "ordinary.npz": "8ce7e50e2cb22db7a44113dc3f294b8f84947217c3e8aa36d1580786c603b2be",
+        "result.json": "af3cb6c149ea3964e3290ab375d51e1f6a142f03ce394fc58a2d4db06269de64",
+        "selected.pt": "f23a837164198d5d0d93c3971b062bb3e0eee009782fafdd66ebd1cb4b75c53c",
+        "training.npz": "e1c235842212138eac0b1762ae2b987d9e1ba67ccaad6016d602750de89fa4d9"
+      },
+      "end_utc": "2026-11-25T15:04:17.802324+00:00",
+      "id": "SM1-A-RNN20-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:16.564390+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-RNN20-25112501-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "4e36c5c44329a205f72268fa6d92460b50ec5dcae43ed1b41e988b24386aff7b",
+        "ordinary.npz": "384c6aeabb5a1a66067fbea233a5224361d7477df760633c9870aee3669b12ad",
+        "result.json": "94fa1b049c2dae5fa13c443006ea9abb69eef5ea0bb81f25649d21c9c53299fc",
+        "selected.pt": "c2eb2439892f585d87ffb3cbed42b22696f94ba1f2f1fb1b059c02b0877b7cb8",
+        "training.npz": "4cf0307ac584639791c4068eea3b1a6d393afea8155f5166bdcbe6077ce39950"
+      },
+      "end_utc": "2026-11-25T15:04:00.359960+00:00",
+      "id": "SM1-A-RNN20-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:59.306141+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-RNN20-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "55f204efe183f484bdb763f828b1f0a5b8b3c93f2abd5cf49bb389fdd6d8fb99",
+        "ordinary.npz": "c42d2dfc7859e0aa6b933f00631bf72836152d326f9ba11469c554029272c8fe",
+        "result.json": "ae97393295e180cd1aeafa94cb509839de1cbd6231fb902abdca7ca1ae1bac66",
+        "selected.pt": "4d194acc8d306ea7d6e1e6a6092a816a93067fdd29f2a1303402f80cd5ce89d8",
+        "training.npz": "3a3f7791e4f92f3cc6670691922e0c4cfb249b17ec18e42ae68e46e17a760276"
+      },
+      "end_utc": "2026-11-25T15:04:47.899742+00:00",
+      "id": "SM1-A-RNN20-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:46.695394+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-RNN20-25112502-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "d9786e629df60b8ca27fc91f8f03d2bffb66cd4ad9a27efbda8b66ea03918b60",
+        "ordinary.npz": "eed2b61726586d00c0ad83e06d32ac8aca9a28e0d5681b3fec8b8d192437e4f3",
+        "result.json": "da31b4e50f53549356a5309c1e2539def55dd311ecda1e6b82614f17d4e0fdb8",
+        "selected.pt": "375e6eb771e0626e6397c9da914d3713cb0f912aa742db0187c006267405379c",
+        "training.npz": "a03f96d83d1a6db647fa713d13cfc4bfa553bf6a0f6968be8f442dd0a2119b2d"
+      },
+      "end_utc": "2026-11-25T15:04:30.702764+00:00",
+      "id": "SM1-A-RNN20-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "RNN20",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:29.667936+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-controller_only-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "d5afaf56c9b05b1028b93df768dd58937c77ed2433cd010fb0aef00fc283ae87",
+        "ordinary.npz": "e88add25979e93eba6c7d9b700e315230bbfea3a1590ad003c3f1054f477b74c",
+        "result.json": "54a7ea7df4e279f66510c6325da255056a15a4968b7b87cbb607aa6293d42907",
+        "selected.pt": "a05605dc735211f30c9bff18d54b226a94ef2f5bfb08ebf3356ce3b83a903711",
+        "training.npz": "ca9a4a04f4ac54936d1affa1eccc5ec121e04c128bf6709ee9a4897467330c1a"
+      },
+      "end_utc": "2026-11-25T15:04:16.561519+00:00",
+      "id": "SM1-A-controller_only-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "controller_only",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:15.105497+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-controller_only-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "5a9ed6934263353b305f0094cbf7705a538d20a665137c222adc145ff3ec3640",
+        "ordinary.npz": "2d132b0b4fdb3a175a36ba2f30db5d55e1a5400e91d7a2492439610107091505",
+        "result.json": "879d4c80cd7502c649e302eeaf4980eeb3f43ca9ac12fde877f7fa5c92f6d92c",
+        "selected.pt": "03232cb6f6ab5442282708ed5db918e4a676c48d1eaeaf64c4cb5a83fba17c15",
+        "training.npz": "eea76cb68658d7caed9572acbcf24894983e07cffece579f28491e411eb2db33"
+      },
+      "end_utc": "2026-11-25T15:04:46.691767+00:00",
+      "id": "SM1-A-controller_only-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "controller_only",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:45.267287+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-fixture-modulated-25112591-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "77aa2842b270c8a1e25375d7c901d199e9e77a54a39af6fe407ad2e590bc0acf",
+        "content_clamp.npz": "649e4cbc6bd30a3a027259f3d285d835801b04d261ee11b87e1f0b38ff0381a3",
+        "ordinary.npz": "cb7f89ddfce7644b07c5e12cd9048ddca2b280d74aa63b106bfe7b690ef967ab",
+        "readout_suppression.npz": "0fe0945f692a106c7e0f5d953d1571062c1b33642db8779a929f6db2a3724a22",
+        "result.json": "b96447a13d83b86e730c55873a7de08605d6f618e3ae0a4c6124853f2a91e11c",
+        "route_derangement.npz": "81e63e747cfe7ed9ee7d659f4ba26a96a00227d78e2960b70ccc32c1ca6e27ad",
+        "selected.pt": "8a07dd59d8a8cd4700aa5218b3592e31aad5661130f262c1f0642c556bc5c218",
+        "training.npz": "a0042ee14091ccc0c351ced1dcb77928a25b2ee62a7f06cbb17d90e665ccbcc8"
+      },
+      "end_utc": "2026-11-25T15:02:01.824455+00:00",
+      "id": "SM1-A-fixture-modulated-25112591-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "modulated",
+      "phase": "fixture",
+      "root": 25112591,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:01:59.327215+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-frozen_address-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "1cd5d26e9c254f6774cddc1996b5f6c27f968a08e31b695d1907f873fbc778f0",
+        "ordinary.npz": "6ffb9581d0ae6632b63cd62dd3084bfaf71e8d8e51efd89208e9f74d6f06a259",
+        "result.json": "9963d2d089b41c24ce6bea216b8efd2681f700c457c851aba5970b4b475991ed",
+        "selected.pt": "4306b0f666f098747e3ab0922c1ef20edd9ec7db434f0c157cec35b022bb49d8",
+        "training.npz": "1cb24c170b680c11bd84e70e06c8ca3ba9c9f1cdd7e1841d5c4e090ddf4919e9"
+      },
+      "end_utc": "2026-11-25T15:04:15.102397+00:00",
+      "id": "SM1-A-frozen_address-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:10.858469+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-frozen_address-25112501-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "38ef7f0ccbd691b6a0ab5f96fc72900a0e586c64ca8806787cb6c930334c9429",
+        "ordinary.npz": "edee6b6503492fe6b34a76899fce8f6e2bcbc9e58e63f4ac9635daa6c8b96abc",
+        "result.json": "a62701b98f6720fe87edd55cf3f666bc825e6694d31101abf98a8276b02398d1",
+        "selected.pt": "97941a1b985b504608059cf369698bddc3fd93706b0628d23e68721dc0802f63",
+        "training.npz": "012b309ae5b7d0faea0496bb96dbb482bc1d4eb2e3607943e004b42778a32d0e"
+      },
+      "end_utc": "2026-11-25T15:03:59.303738+00:00",
+      "id": "SM1-A-frozen_address-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:55.706887+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-frozen_address-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "37638e9503b6cfb38146707d81cd77f98951e99939b7aea31bebcb6dd537eed3",
+        "ordinary.npz": "c39735d9344d451611ef237e453c49a816dbe86b45bc07e8f7a60d126d3f4268",
+        "result.json": "da8ecfb40d9fc2d743a1ac864c1c90033718e7d4496d711348987a339f48a154",
+        "selected.pt": "dad78bdeb28813bd59b2ebcf778ce71db0d0c64644e2802fa7cf32ccfd03ae02",
+        "training.npz": "fe7a6cc29c7c6f2ca76b99d1ac4b1f09d805b4ad1bb23952002deec35bb7ff70"
+      },
+      "end_utc": "2026-11-25T15:04:45.263690+00:00",
+      "id": "SM1-A-frozen_address-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:41.121693+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-frozen_address-25112502-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "0e1398930e607b608ba03636d4a7bbd9390cd8503c83c947ae9dcfc08c8bc8c9",
+        "ordinary.npz": "cf148592080c279741d645e6effa2522c8303a53275aab9d0aea6e9662bc0006",
+        "result.json": "41305bd78d790fd783b88b6fd67aff543df13addcc9e14bf8a56a7542b2706d9",
+        "selected.pt": "05a917778d7817b0d34e72776bcb1c294ebf79099bed17aaafdc71be32b24b06",
+        "training.npz": "38c329d4f0b58f45cdbbba334c9013d93dfaef872f11fdef517548e00097fbcb"
+      },
+      "end_utc": "2026-11-25T15:04:29.664736+00:00",
+      "id": "SM1-A-frozen_address-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "frozen_address",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:26.051694+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-modulated-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "48c212122be8742053e52522e38d063079e1bb2026fdde0d4b60f391141316f1",
+        "content_clamp.npz": "6f40bde17eb6c3d6d18a976bcf58bf01d21b7870f45f9dc5d20b5df354ed888d",
+        "ordinary.npz": "979c5b9851333943cb271f59e0c1d6ad327d02a2eed4c6feac8e883117d9660f",
+        "readout_suppression.npz": "20f6a6a4d36b467bb274c69fd56aad04b3d7f89620fa5ae84817b84a2439a113",
+        "result.json": "6e7d097ff39051603d1d47a00b95a1054e021325602d270b7c9ce8ba45588049",
+        "route_derangement.npz": "7008e8a3880817f4f70bb2ece2a2924f283f6c85e538778e3af28a26f978e42c",
+        "selected.pt": "9bca604ecf4d2ac3faafa4c808170bbfdd2cc640a3cf41857089a3950ebfc52d",
+        "training.npz": "58ae2ecee3f847d32d7583b294f1011b25952b803aaf5736edb261749462d0bc"
+      },
+      "end_utc": "2026-11-25T15:04:06.723177+00:00",
+      "id": "SM1-A-modulated-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:00.776855+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-modulated-25112501-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "b9061c8ab589f9f6f8948be21a6f1aa783a298997cf392e70c78d7bffb52e74c",
+        "content_clamp.npz": "7e4643a320911993c919b4683606fed84c7fe983289f0e187f11f6392102d735",
+        "ordinary.npz": "a214a04c714c5079bf92dd8619194d927a1fb1a63d706b8715753eb7629c52bb",
+        "readout_suppression.npz": "40ecde409edd2fb72b4536bce83a1e2ee5eb710c1514daa726ab7bf3a920d684",
+        "result.json": "c1aba8a8b55b5967fff3cfae9d74f51ddee4d17930d6f941f425a701d8d18236",
+        "route_derangement.npz": "d2bcd52286f0e2510c1b5152b562c2a1bae44ac6a1995f20be6329e7395d5ab6",
+        "selected.pt": "f005832b042ff9fb11aed3e02aca151ed47f8d931d626dde0143caa10635cc5a",
+        "training.npz": "aa092f4c7bbf7abc0fca5e696b27bd583d7f32f1883577d6f28a17586a707204"
+      },
+      "end_utc": "2026-11-25T15:03:52.173076+00:00",
+      "id": "SM1-A-modulated-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:47.912257+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-modulated-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "232817dfa4b83ea58d4860acaafa3e20fa1776bd97bfe0e0333051140c3b9028",
+        "content_clamp.npz": "9e449bae1467ae229c1a2ec6d6920a0a9f50fe730227cf4a64e76d6dc2b1464f",
+        "ordinary.npz": "b504f3c078b513021f0350bac803176979e268077947d33b2df0055808d9f1ce",
+        "readout_suppression.npz": "4b9baec6fb6968f670e7796c0eb3fa9c4fd9f9e46af1b0c5195b48cf4a3572d2",
+        "result.json": "4f91a9859e3b7d89211c81f5453f3d2d2ae476755d16f9ac886e42de46e4a24c",
+        "route_derangement.npz": "24bb106e20bc948a34bbc32d0c556b88915eaba3e9da21d6d2c3c0979aa330af",
+        "selected.pt": "d9faf5ad701ab86da7d7138b44f78a336da7a51a1c8ad97d6bd1f824df117973",
+        "training.npz": "41f88ff718801fc8fade29f5c602de2113a6c80e292c5ac8faf90ee5d64e3169"
+      },
+      "end_utc": "2026-11-25T15:04:37.044771+00:00",
+      "id": "SM1-A-modulated-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:31.120228+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-modulated-25112502-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "915ea230917e8604b277f2bc69d11d5afc9a98552b5128d6e1cca6b69521b8f5",
+        "content_clamp.npz": "9b7c7cae28e09e1e8af4df4afca5ae56000471a0bef94285f9b0516b7db0c14d",
+        "ordinary.npz": "fcb9ac7b6db81b2f247ebb771ccfe8b2fc1d92daf1e67ff193817caf496b09b2",
+        "readout_suppression.npz": "1534efc9fb4c520c0f5405c352926f769d8032a66401b78acf081033beb28317",
+        "result.json": "5604a894cf0a1f3cc6cc4fc5d871aaada43152409438cdc022201781fb24ed55",
+        "route_derangement.npz": "35dc824a77bdb4eac4e863260c094f9cfac937ff0e41b6974657255c18f0a133",
+        "selected.pt": "7cb34007e5dc0ef40cc956507d093700c95aaed06419c806a8ab4b4ef0564321",
+        "training.npz": "6124ffbbebdad9eb211c3e96825dc52cf3a67642a2b46914d169113d40dc8b31"
+      },
+      "end_utc": "2026-11-25T15:04:22.516467+00:00",
+      "id": "SM1-A-modulated-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "modulated",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:18.317428+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-ordinary_sparse-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "6f0d4908704d9d6cfdfdaaf8cc593a46797e813389c2ac229b7ce21979fc0632",
+        "ordinary.npz": "ea18f9f2b649b140bdfb9994d99efc445b0b5c229dc2855ef45fbca5832303d3",
+        "result.json": "9794ffd015c0ebcc45b10bdf917683b3ab2fce106ed24ad14137adb06baf537a",
+        "selected.pt": "efcfb12c2150e343d23446f6f3b4c885ce2ea9b935362f319c079f3f765e0345",
+        "training.npz": "72ac8063f0875a8f91624639c4b18573b12333efe3db1eba8de51edca5bc95a9"
+      },
+      "end_utc": "2026-11-25T15:04:10.855480+00:00",
+      "id": "SM1-A-ordinary_sparse-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:06.726571+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-ordinary_sparse-25112501-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "58c19b334abf25c8d415eb026c725ff16430a3f2ff403a7ef68889a895a54b38",
+        "ordinary.npz": "0ede978ec2321346aa64ea1dcbe58b40eb84ea3a0c4104cfb14fd84678bc0f9a",
+        "result.json": "e60c7332879d76410d1a95f902fa25948aed61eb1c9667b2a519f7584155024e",
+        "selected.pt": "b083da755d5967b1e90f1d9c78d49c8526ef7f1bcab86b3a0abc052163a35c6f",
+        "training.npz": "693e9fd6cb861410f197e0fa9176f7100f175f13a2b87d3b62d04b197760be07"
+      },
+      "end_utc": "2026-11-25T15:03:55.704464+00:00",
+      "id": "SM1-A-ordinary_sparse-25112501-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:03:52.175597+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-ordinary_sparse-25112502-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "7b6adab6a751f93cd1a69fe3b6b896b97339327b7527cb54e1046e8258cfee13",
+        "ordinary.npz": "95670ef4a4ef68a9348631fb5850f2f93494000b3692f552aa8bf4de6ff95362",
+        "result.json": "9eaeea0f9c370e4464612740509c1bb03e83c8958f5a902ecf28032836142e5f",
+        "selected.pt": "41fd146af60aa5277662110660f2bb39f1a339c80d44850b53942867e2aa06e6",
+        "training.npz": "e7ce925406ed65479d5e2f12024a5cf9e2ef44fbf905855b6a1050fa075b199a"
+      },
+      "end_utc": "2026-11-25T15:04:41.118114+00:00",
+      "id": "SM1-A-ordinary_sparse-25112502-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:37.049413+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-ordinary_sparse-25112502-M8": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "fd6823cb1e50bceaf75ca9e68b6ae69dffb40d1785152d1c2a1c832484c44fd3",
+        "ordinary.npz": "f764f07ba6295271401e5342ea9560a0c758509fee92c4eba1d9e75b23c4eda3",
+        "result.json": "c55dea1f626c82bba941bda43fa713c2ccf25205448c27d65bd5088cb2f06e55",
+        "selected.pt": "be58ba1874dd30d7f8c1b86b2095c16d50fd1e748224fa1674b419137d6c10cd",
+        "training.npz": "4fbbc77ed94ab91e0370b6e62027f8a503cc71050f747a141c02e63b9f42b288"
+      },
+      "end_utc": "2026-11-25T15:04:26.048554+00:00",
+      "id": "SM1-A-ordinary_sparse-25112502-M8",
+      "kind": "neural",
+      "load": 8,
+      "method": "ordinary_sparse",
+      "phase": "screen",
+      "root": 25112502,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:22.520536+00:00",
+      "status": "complete",
+      "track": "A"
+    },
+    "SM1-A-repeat-modulated-25112501-M24": {
+      "allocation_id": null,
+      "artifacts": {
+        "checkpoint.pt": "48c212122be8742053e52522e38d063079e1bb2026fdde0d4b60f391141316f1",
+        "content_clamp.npz": "6f40bde17eb6c3d6d18a976bcf58bf01d21b7870f45f9dc5d20b5df354ed888d",
+        "ordinary.npz": "979c5b9851333943cb271f59e0c1d6ad327d02a2eed4c6feac8e883117d9660f",
+        "readout_suppression.npz": "20f6a6a4d36b467bb274c69fd56aad04b3d7f89620fa5ae84817b84a2439a113",
+        "result.json": "a6def708543e9fba5df16fd385696a09f3aae5ee0c3fbe01a42e4747396c3c43",
+        "route_derangement.npz": "7008e8a3880817f4f70bb2ece2a2924f283f6c85e538778e3af28a26f978e42c",
+        "selected.pt": "9bca604ecf4d2ac3faafa4c808170bbfdd2cc640a3cf41857089a3950ebfc52d",
+        "training.npz": "58ae2ecee3f847d32d7583b294f1011b25952b803aaf5736edb261749462d0bc"
+      },
+      "end_utc": "2026-11-25T15:04:54.299688+00:00",
+      "id": "SM1-A-repeat-modulated-25112501-M24",
+      "kind": "neural",
+      "load": 24,
+      "method": "modulated",
+      "phase": "repeat",
+      "root": 25112501,
+      "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+      "start_utc": "2026-11-25T15:04:48.405256+00:00",
+      "status": "complete",
+      "track": "A"
+    }
+  }
+}

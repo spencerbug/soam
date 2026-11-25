@@ -1,0 +1,9 @@
+{
+  "version":"sm-cap-a-v1","track":"A","roots":[25112501,25112502],"loads":[8,24],
+  "fixture_root":25112591,"fixture_updates":50,"repeat_root":25112501,
+  "projection_seed":25112599,"policies":["modulated","ordinary_sparse","frozen_address"],
+  "high_load_only":["controller_only"],"shared":["RNN20","FF20","BANK"],
+  "active_content":10,"active_controller":10,"controller_total":10,"content_total":64,
+  "params_candidate":6920,"initial_physical_fit_attempts":24,"charged":20,
+  "scientific_training_updates":1200,"batch_size":32,"automatic_retries":0
+}

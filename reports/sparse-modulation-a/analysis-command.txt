@@ -1,0 +1,2 @@
+SM1-A-ANALYSIS-01, single execution, 0 fits, 90 CPU s, 180 wall s, 1 GiB peak process tree, 32 MiB new artifacts. Read only A archive. No corpus generation, model construction or evaluation. From A worktree:
+/Users/spencerneilan/workspace/soam/.venv/bin/python scripts/gcap_opt_job.py --id SM1-A-ANALYSIS-01 --cwd /Users/spencerneilan/workspace/soam-sparse-a --receipt reports/sparse-modulation-a/analysis-receipt.json --fit-reservation 0 --cpu 90 --wall 180 --memory 1073741824 -- /Users/spencerneilan/workspace/soam/.venv/bin/python reports/sparse-modulation-a/analyze.py

@@ -1,0 +1,13 @@
+root	method	own8_hits	prefix8_hits	repairs	losses	net	guard
+25112501	modulated	512	249	0	263	-263	False
+25112501	ordinary_sparse	508	232	2	278	-276	False
+25112501	frozen_address	509	224	3	288	-285	False
+25112501	RNN20	511	435	0	76	-76	False
+25112501	FF20	512	428	0	84	-84	False
+25112501	BANK	512	512	0	0	0	True
+25112502	modulated	512	357	0	155	-155	False
+25112502	ordinary_sparse	511	273	1	239	-238	False
+25112502	frozen_address	501	289	4	216	-212	False
+25112502	RNN20	509	434	3	78	-75	False
+25112502	FF20	512	443	0	69	-69	False
+25112502	BANK	512	512	0	0	0	True

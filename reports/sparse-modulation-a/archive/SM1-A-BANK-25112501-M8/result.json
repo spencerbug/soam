@@ -1,0 +1,123 @@
+{
+  "allocation": null,
+  "cell": {
+    "allocation_id": null,
+    "id": "SM1-A-BANK-25112501-M8",
+    "kind": "bank",
+    "load": 8,
+    "method": "BANK",
+    "phase": "screen",
+    "root": 25112501,
+    "track": "A"
+  },
+  "cpu_seconds": 0.014877999999999503,
+  "evaluation_cpu_seconds": 0.01360299999999981,
+  "evaluation_mode_cpu": {
+    "ordinary": 0.01360099999999953
+  },
+  "evaluation_wall_seconds": 0.01360174990259111,
+  "evaluations": {
+    "ordinary": {
+      "bank_hash": "f4dd4996b4b2e0fd379fdd5b1be395830fd3a1dae5b4b31a4eb9fb442800c7db",
+      "batch_size": 1,
+      "no_write": true,
+      "parameter_hash": "f4dd4996b4b2e0fd379fdd5b1be395830fd3a1dae5b4b31a4eb9fb442800c7db",
+      "queries": 512,
+      "scores": {
+        "bit_error": 0.0,
+        "erased_errors": 0,
+        "exact_hits": 512,
+        "exact_hits_per_target": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "exact_recall": 1.0,
+        "identity_accuracy": 1.0,
+        "identity_hits": 512,
+        "mse": 0.0,
+        "per_association_recall": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "qualifies": true,
+        "visible_errors": 0,
+        "worst_association_recall": 1.0
+      },
+      "screen_cues_hash": "27600c7e572a65cd0d1c1583b00768ddff1a2187a40eac496b89141dffb4c110"
+    }
+  },
+  "fit": null,
+  "peak_rss_bytes": 302661632,
+  "resources": {
+    "base_forward_macs_per_query": null,
+    "deployment_bytes": 3776,
+    "output_coordinates": 16,
+    "packed_bank_lower_bound_bytes": 16,
+    "persistent_bytes": 1024,
+    "retained_state_scalars": 0,
+    "state_bytes": 0,
+    "trainable_parameters": 0,
+    "visible_coordinate_comparisons_per_query": 96
+  },
+  "source_commit": "091170747736c2d9e92b65dc723bde7a431cde36",
+  "source_fingerprint": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+  "streams": {
+    "bank": 2767204276019841001,
+    "mask_partitions": [
+      6562388992433578118,
+      5405764875439465431,
+      1761788818875200407,
+      5816589453173410601,
+      3799531055949520523,
+      7429639173119129774,
+      1496364179783058751,
+      4315915097868710611
+    ],
+    "masks": {
+      "screen": [
+        8681246499430817849,
+        7057372174757508073,
+        4459918820985314400,
+        921330084789939469,
+        1456901320075265818,
+        7167872213687956393,
+        1012037933863035717,
+        2502205340673794769
+      ],
+      "train": [
+        3564341418297003074,
+        1147164034999522273,
+        4540953767706004869,
+        8013331740794516291,
+        4282519390975172412,
+        6558871082916623444,
+        4588964391198448136,
+        3980720957650410153
+      ],
+      "validation": [
+        2707904688396449388,
+        3343678119877479538,
+        8332114517317713173,
+        8253994827431571315,
+        6434402986109262411,
+        1967207611385514987,
+        8251280536746829701,
+        4202152072699938319
+      ]
+    },
+    "projector": 25112599
+  },
+  "wall_seconds": 0.014885833021253347
+}
