@@ -1,7 +1,7 @@
 {
   "version": 1,
   "campaign": "SOAM-117 sparse modulation",
-  "phase": "Both locked submissions integrated; independent judge reviewing raw evidence and choosing consequential checks; follow-up not selected",
+  "phase": "Initial pair judged; positive-result replications closed; second/final round zero-fit diagnostic independent design selected, no numerical release",
   "owner_selection": "docs/requests/sparse_modulation_2026_11_25.md",
   "starting_source": "138d931cb474340473795f1fdb7319b290cddfc2",
   "started_utc": "2026-11-25T14:23:13Z",
@@ -93,6 +93,17 @@
       "wall_seconds": 1.028521749889478,
       "peak_sampled_tree_rss_bytes": 23953408,
       "status": "complete"
+    },
+    {
+      "id": "SM1-JUDGE-VERIFY-01",
+      "receipt": "judge/verification-receipt.json",
+      "fits": 0,
+      "cpu_seconds": 3.24516,
+      "wall_seconds": 4.10621733404696,
+      "peak_sampled_tree_rss_bytes": 321208320,
+      "status": "complete",
+      "charge": "verification reserve",
+      "existing_cue_evaluations": 6144
     }
   ],
   "fresh_corpus_exposure": [
@@ -123,8 +134,8 @@
     }
   ],
   "reserved_ticket_ids": [
-    118,
-    119
+    120,
+    121
   ],
   "baseline_static_inventory": {
     "expected_outermost_fit_attempts": 108,
@@ -261,8 +272,8 @@
     "source_roster": "soam/sparse_modulation/common.py:source_identity",
     "historical_sources_unchanged": true
   },
-  "cumulative_cpu_seconds": 127.902271,
-  "cumulative_summed_job_wall_seconds": 131.69007600145414,
+  "cumulative_cpu_seconds": 131.14743099999998,
+  "cumulative_summed_job_wall_seconds": 135.7962933355011,
   "preflight_results": {
     "A": {
       "byte_safety_factor": 2,
@@ -525,7 +536,7 @@
   },
   "judge_reservation": {
     "id": "SM1-JUDGE-VERIFY-01",
-    "status": "released_after_both_locks",
+    "status": "complete",
     "fits": 0,
     "cpu_seconds": 180,
     "wall_seconds": 360,
@@ -537,5 +548,26 @@
   "integration_commits": {
     "A": "97a5fea",
     "B": "9c5ee9f"
+  },
+  "judge_verification": "Four frozen high-load candidate ordinary replays, one per candidate/root, exactly match logits/routes/activity. Independently reconstructed raw scores,prefix/causal,Jaccard,code-only bounds and repeat artifacts. Assessment/next brief pending.",
+  "judge_assessment": {
+    "report": "judge-initial.md",
+    "public_next_brief": "next-competition-brief.md",
+    "A": "Valid scoped negative capacity; within-family modulation advantage; amplitude telemetry limits gain mechanism claim",
+    "B": "Valid informative negative capacity and inconsistent placement benefit",
+    "comparison": "No justified capacity winner",
+    "clarification_rounds": 0,
+    "remaining_objection": "Optimization adequacy and architectural capacity remain unresolved"
+  },
+  "rounds": {
+    "initial": "complete, judged",
+    "followup": "independent design invited, zero-fit route accessibility only"
+  },
+  "followup_selection": {
+    "selected_before_implementation": true,
+    "question": "Can already learned weights recover the same partial cue with target-compatible alternative support beyond matched route disruption?",
+    "scope": "Zero fits/recompilation; locked checkpoints; fresh unused masks in already trained banks; privileged information labeled; no capacity credit, new architecture/learning contract or sensing",
+    "independent_proposals_pending": true,
+    "numerical_release": false
   }
 }

@@ -76,9 +76,10 @@ activates this direction without revising completed protocols or gates.
   active retrieval population; distinguish modulation/allocation from ordinary
   sparsity and count full storage/work. No sensing, grid codes, reference-frame
   integration, online acquisition, confirmation or historical gate changes.
-- Current phase: initial pair complete; both submissions locked and sequentially
-  integrated (97a5fea/9c5ee9f). Independent judge is reviewing both together.
-  No simulation active; no follow-up selected.
+- Current phase: initial pair judged complete; locked submissions integrated
+  (97a5fea/9c5ee9f). No capacity winner; both positive-result replications closed.
+  Second/final round zero-fit route-accessibility design invited independently.
+  No simulation active and no new diagnostic execution released.
 - Frozen authorities: [common contract](../docs/SPARSE_MODULATION_CAMPAIGN.md),
   A/B reviewed methods and supplements, [inventory](../reports/sparse-modulation-a/trial-inventory.json),
   [cumulative ledger](../reports/sparse-modulation-campaign/ledger.json).
@@ -96,7 +97,7 @@ activates this direction without revising completed protocols or gates.
 - Resources:90 approved fits,7200CPU/14400summed-wall seconds,2GiB aggregate
   memory/1GiB artifacts,2 rounds/4 branches. Reserve9 fits/10%compute/artifacts;
  31 unreserved fits remain with equal per-track opportunity. Including report
-  analysis:127.902271CPU/131.690076summed-wall seconds,37,455,410raw archive bytes;
+  analysis:131.147431CPU/135.796294summed-wall seconds,37,455,410raw archive bytes;
   sampled concurrent peaks under0.7GiB. Array-only analyses completed with0fits. Judge independently chooses checks
   under180CPU/360wall seconds,1GiB/64MiB,0fits from verification reserve.
   Ledger records elapsed campaign time.
@@ -112,8 +113,10 @@ activates this direction without revising completed protocols or gates.
   verification. No competitive held-out outcomes exchanged during fitting.
 - Known limitation: A omitted measured gate-amplitude arrays; activity/nonzero
   counts, routes and causal probes remain. Disclose to judge; no unrecorded replay.
-- Next: independent judge checks raw evidence separately then compares and supplies public follow-up
-  brief. No follow-up selected. Stop interpretation on invalid execution, count
+- Next: both researchers independently propose distinct diagnostics under the
+  [judge’s identical public brief](../reports/sparse-modulation-campaign/next-competition-brief.md),
+  then reciprocal critique, common freeze and bounded zero-fit execution if useful.
+  IDs120/121 reserved; fresh query streams not exposed. Judge withdraws from design. Stop interpretation on invalid execution, count
   failures, preserve partials; no automatic retries or unstated resource transfers.
 
 ## Completion record
@@ -149,3 +152,7 @@ Combined additive source5868107 / fingerprint `dc659e6916287b00ad8101994b0305b36
 ### Initial pair completed; submissions pending
 
 All50 fit attempts complete (36 scientific neural,2 fixture neural,2 neural repeats,10 compiler attempts); four BANK cells add no fits. Both neural and B compiler exact repeats pass;284 archived files verified by [coordinator audit](../reports/sparse-modulation-campaign/initial-audit.json). Sources/data match for all12 shared controls. Charged fit useA20/B30;31 unreserved +9 verification remain. External cumulative numericalCPU126.9421seconds / summed wall128.603548seconds before report analysis; raw archivesA22,242,600/B15,212,810bytes. One-thread concurrent jobs had ~0.7GiB aggregate sampled peaks and sufficient laptop headroom. Roots25112501/02 fully exposed;03/04 remain unexposed. Zero-fit analysis jobs reserve90CPU/180wall seconds each over existing arrays. A disclosed omitted amplitude telemetry; actual active/nonzero counts and causal probes are retained. No models replayed to fill omission. Next: lock independent reports/manifests, then judge both together with raw checks and public next-competition brief. No follow-up selected.
+
+### Initial adjudication and routing
+
+[Independent judge](../reports/sparse-modulation-campaign/judge-initial.md) accepts valid scoped negative capacity evidence for both. A gains versus its own sparse control but fails against compact recurrence; B fails both tested loads and its placement margin is inconsistent. No winner, no claim against sparsity in general, and optimization remains unresolved. All four independent high-load replays match. No clarification rounds needed. The [public next brief](../reports/sparse-modulation-campaign/next-competition-brief.md) selects a smallest prospective zero-fit why-failed competition about useful alternative routes; it does not authorize ordinary capacity credit, learning changes or sensing. Both researchers receive it before independent proposals. No follow-up numerical exposure yet.

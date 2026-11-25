@@ -1,0 +1,847 @@
+{
+  "source": "dc659e6916287b00ad8101994b0305b36ea604625f35b2f4324f74311e57f317",
+  "commits": {
+    "A": "091170747736c2d9e92b65dc723bde7a431cde36",
+    "B": "788ae1b360353561dd718e4ae3afdb77aca50b8d"
+  },
+  "fits": 0,
+  "repeat_file_counts": {
+    "SM1-A-repeat-modulated-25112501-M24": 7,
+    "SM1-B-repeat-B-competitive-25112501-M24": 7,
+    "SM1-B-repeat-compile-competitive-25112501-M24": 2
+  },
+  "replayed": [
+    "SM1-A-modulated-25112501-M24",
+    "SM1-B-B-competitive-25112501-M24",
+    "SM1-A-modulated-25112502-M24",
+    "SM1-B-B-competitive-25112502-M24"
+  ],
+  "roots": {
+    "25112501": {
+      "scores": {
+        "24-BANK": {
+          "ordinary": {
+            "exact": 1536,
+            "identity": 1536,
+            "worst": 64,
+            "erased": 0,
+            "visible": 0,
+            "qualifies": true
+          }
+        },
+        "8-BANK": {
+          "ordinary": {
+            "exact": 512,
+            "identity": 512,
+            "worst": 64,
+            "erased": 0,
+            "visible": 0,
+            "qualifies": true
+          }
+        },
+        "24-FF20": {
+          "ordinary": {
+            "exact": 1269,
+            "identity": 1536,
+            "worst": 41,
+            "erased": 311,
+            "visible": 11,
+            "qualifies": false
+          }
+        },
+        "8-FF20": {
+          "ordinary": {
+            "exact": 512,
+            "identity": 512,
+            "worst": 64,
+            "erased": 0,
+            "visible": 0,
+            "qualifies": true
+          }
+        },
+        "24-RNN20": {
+          "ordinary": {
+            "exact": 1255,
+            "identity": 1524,
+            "worst": 43,
+            "erased": 371,
+            "visible": 147,
+            "qualifies": false
+          }
+        },
+        "8-RNN20": {
+          "ordinary": {
+            "exact": 511,
+            "identity": 512,
+            "worst": 63,
+            "erased": 3,
+            "visible": 2,
+            "qualifies": true
+          }
+        },
+        "24-controller_only": {
+          "ordinary": {
+            "exact": 816,
+            "identity": 1515,
+            "worst": 1,
+            "erased": 672,
+            "visible": 547,
+            "qualifies": false
+          }
+        },
+        "24-frozen_address": {
+          "ordinary": {
+            "exact": 777,
+            "identity": 1495,
+            "worst": 21,
+            "erased": 631,
+            "visible": 741,
+            "qualifies": false
+          }
+        },
+        "8-frozen_address": {
+          "ordinary": {
+            "exact": 509,
+            "identity": 512,
+            "worst": 63,
+            "erased": 2,
+            "visible": 4,
+            "qualifies": true
+          }
+        },
+        "24-modulated": {
+          "content_clamp": {
+            "exact": 150,
+            "identity": 1481,
+            "worst": 0,
+            "erased": 1091,
+            "visible": 1715,
+            "qualifies": false
+          },
+          "ordinary": {
+            "exact": 780,
+            "identity": 1514,
+            "worst": 19,
+            "erased": 666,
+            "visible": 616,
+            "qualifies": false,
+            "content_width": 10,
+            "controller_width": 10,
+            "screen_content_union": 57,
+            "route_jaccard_same_other": [
+              0.1385615563631549,
+              0.11774001338370906
+            ]
+          },
+          "readout_suppression": {
+            "exact": 160,
+            "identity": 1485,
+            "worst": 0,
+            "erased": 1066,
+            "visible": 1740,
+            "qualifies": false
+          },
+          "route_derangement": {
+            "exact": 393,
+            "identity": 1436,
+            "worst": 0,
+            "erased": 1103,
+            "visible": 1317,
+            "qualifies": false
+          }
+        },
+        "8-modulated": {
+          "content_clamp": {
+            "exact": 319,
+            "identity": 512,
+            "worst": 0,
+            "erased": 64,
+            "visible": 231,
+            "qualifies": false
+          },
+          "ordinary": {
+            "exact": 512,
+            "identity": 512,
+            "worst": 64,
+            "erased": 0,
+            "visible": 0,
+            "qualifies": true,
+            "content_width": 10,
+            "controller_width": 10,
+            "screen_content_union": 49
+          },
+          "readout_suppression": {
+            "exact": 320,
+            "identity": 512,
+            "worst": 0,
+            "erased": 82,
+            "visible": 275,
+            "qualifies": false
+          },
+          "route_derangement": {
+            "exact": 459,
+            "identity": 511,
+            "worst": 42,
+            "erased": 18,
+            "visible": 48,
+            "qualifies": false
+          }
+        },
+        "24-ordinary_sparse": {
+          "ordinary": {
+            "exact": 733,
+            "identity": 1488,
+            "worst": 8,
+            "erased": 731,
+            "visible": 721,
+            "qualifies": false
+          }
+        },
+        "8-ordinary_sparse": {
+          "ordinary": {
+            "exact": 508,
+            "identity": 512,
+            "worst": 61,
+            "erased": 4,
+            "visible": 3,
+            "qualifies": true
+          }
+        },
+        "24-B-competitive": {
+          "code_only": {
+            "exact": 72,
+            "identity": 198,
+            "worst": 0,
+            "erased": 2949,
+            "visible": 7741,
+            "qualifies": false
+          },
+          "code_shift": {
+            "exact": 250,
+            "identity": 600,
+            "worst": 0,
+            "erased": 2425,
+            "visible": 4496,
+            "qualifies": false
+          },
+          "controller_input_only": {
+            "exact": 85,
+            "identity": 289,
+            "worst": 0,
+            "erased": 2743,
+            "visible": 7379,
+            "qualifies": false
+          },
+          "ordinary": {
+            "exact": 1218,
+            "identity": 1390,
+            "worst": 36,
+            "erased": 443,
+            "visible": 763,
+            "qualifies": false,
+            "content_width": 16,
+            "controller_width": 4,
+            "screen_content_union": 64,
+            "oracle_code_ceiling_hits": 568
+          }
+        },
+        "8-B-competitive": {
+          "code_only": {
+            "exact": 160,
+            "identity": 230,
+            "worst": 0,
+            "erased": 560,
+            "visible": 1494,
+            "qualifies": false
+          },
+          "code_shift": {
+            "exact": 81,
+            "identity": 193,
+            "worst": 0,
+            "erased": 834,
+            "visible": 1934,
+            "qualifies": false
+          },
+          "controller_input_only": {
+            "exact": 224,
+            "identity": 276,
+            "worst": 0,
+            "erased": 454,
+            "visible": 1219,
+            "qualifies": false
+          },
+          "ordinary": {
+            "exact": 478,
+            "identity": 485,
+            "worst": 51,
+            "erased": 73,
+            "visible": 143,
+            "qualifies": false,
+            "content_width": 16,
+            "controller_width": 4,
+            "screen_content_union": 64
+          }
+        },
+        "24-B-local": {
+          "ordinary": {
+            "exact": 1111,
+            "identity": 1362,
+            "worst": 30,
+            "erased": 586,
+            "visible": 870,
+            "qualifies": false
+          }
+        },
+        "8-B-local": {
+          "ordinary": {
+            "exact": 478,
+            "identity": 486,
+            "worst": 52,
+            "erased": 72,
+            "visible": 144,
+            "qualifies": false
+          }
+        },
+        "24-B-permuted": {
+          "ordinary": {
+            "exact": 1173,
+            "identity": 1378,
+            "worst": 36,
+            "erased": 504,
+            "visible": 875,
+            "qualifies": false
+          }
+        },
+        "8-B-permuted": {
+          "ordinary": {
+            "exact": 477,
+            "identity": 481,
+            "worst": 48,
+            "erased": 77,
+            "visible": 155,
+            "qualifies": false
+          }
+        },
+        "24-B-route-ff": {
+          "ordinary": {
+            "exact": 1256,
+            "identity": 1508,
+            "worst": 40,
+            "erased": 365,
+            "visible": 225,
+            "qualifies": false
+          }
+        }
+      },
+      "paired": {
+        "modulated": {
+          "ordinary_sparse": {
+            "candidate_repairs": 377,
+            "candidate_losses": 330,
+            "net": 47
+          },
+          "frozen_address": {
+            "candidate_repairs": 376,
+            "candidate_losses": 373,
+            "net": 3
+          },
+          "controller_only": {
+            "candidate_repairs": 363,
+            "candidate_losses": 399,
+            "net": -36
+          },
+          "RNN20": {
+            "candidate_repairs": 137,
+            "candidate_losses": 612,
+            "net": -475
+          },
+          "FF20": {
+            "candidate_repairs": 119,
+            "candidate_losses": 608,
+            "net": -489
+          },
+          "content_clamp": {
+            "candidate_repairs": 694,
+            "candidate_losses": 64,
+            "net": 630
+          },
+          "readout_suppression": {
+            "candidate_repairs": 689,
+            "candidate_losses": 69,
+            "net": 620
+          },
+          "route_derangement": {
+            "candidate_repairs": 552,
+            "candidate_losses": 165,
+            "net": 387
+          },
+          "prefix_M8": {
+            "candidate_repairs": 0,
+            "candidate_losses": 263,
+            "net": -263
+          }
+        },
+        "B-competitive": {
+          "B-local": {
+            "candidate_repairs": 174,
+            "candidate_losses": 67,
+            "net": 107
+          },
+          "B-permuted": {
+            "candidate_repairs": 137,
+            "candidate_losses": 92,
+            "net": 45
+          },
+          "B-route-ff": {
+            "candidate_repairs": 96,
+            "candidate_losses": 134,
+            "net": -38
+          },
+          "RNN20": {
+            "candidate_repairs": 216,
+            "candidate_losses": 253,
+            "net": -37
+          },
+          "FF20": {
+            "candidate_repairs": 232,
+            "candidate_losses": 283,
+            "net": -51
+          },
+          "code_only": {
+            "candidate_repairs": 1146,
+            "candidate_losses": 0,
+            "net": 1146
+          },
+          "code_shift": {
+            "candidate_repairs": 1032,
+            "candidate_losses": 64,
+            "net": 968
+          },
+          "controller_input_only": {
+            "candidate_repairs": 1137,
+            "candidate_losses": 4,
+            "net": 1133
+          },
+          "prefix_M8": {
+            "candidate_repairs": 3,
+            "candidate_losses": 45,
+            "net": -42
+          }
+        }
+      }
+    },
+    "25112502": {
+      "scores": {
+        "24-BANK": {
+          "ordinary": {
+            "exact": 1536,
+            "identity": 1536,
+            "worst": 64,
+            "erased": 0,
+            "visible": 0,
+            "qualifies": true
+          }
+        },
+        "8-BANK": {
+          "ordinary": {
+            "exact": 512,
+            "identity": 512,
+            "worst": 64,
+            "erased": 0,
+            "visible": 0,
+            "qualifies": true
+          }
+        },
+        "24-FF20": {
+          "ordinary": {
+            "exact": 1306,
+            "identity": 1536,
+            "worst": 44,
+            "erased": 264,
+            "visible": 8,
+            "qualifies": false
+          }
+        },
+        "8-FF20": {
+          "ordinary": {
+            "exact": 512,
+            "identity": 512,
+            "worst": 64,
+            "erased": 0,
+            "visible": 0,
+            "qualifies": true
+          }
+        },
+        "24-RNN20": {
+          "ordinary": {
+            "exact": 1326,
+            "identity": 1518,
+            "worst": 42,
+            "erased": 333,
+            "visible": 152,
+            "qualifies": false
+          }
+        },
+        "8-RNN20": {
+          "ordinary": {
+            "exact": 509,
+            "identity": 511,
+            "worst": 62,
+            "erased": 5,
+            "visible": 6,
+            "qualifies": true
+          }
+        },
+        "24-controller_only": {
+          "ordinary": {
+            "exact": 1108,
+            "identity": 1498,
+            "worst": 24,
+            "erased": 494,
+            "visible": 371,
+            "qualifies": false
+          }
+        },
+        "24-frozen_address": {
+          "ordinary": {
+            "exact": 858,
+            "identity": 1508,
+            "worst": 21,
+            "erased": 603,
+            "visible": 617,
+            "qualifies": false
+          }
+        },
+        "8-frozen_address": {
+          "ordinary": {
+            "exact": 501,
+            "identity": 512,
+            "worst": 59,
+            "erased": 4,
+            "visible": 9,
+            "qualifies": true
+          }
+        },
+        "24-modulated": {
+          "content_clamp": {
+            "exact": 281,
+            "identity": 1446,
+            "worst": 0,
+            "erased": 917,
+            "visible": 1754,
+            "qualifies": false
+          },
+          "ordinary": {
+            "exact": 941,
+            "identity": 1506,
+            "worst": 22,
+            "erased": 458,
+            "visible": 528,
+            "qualifies": false,
+            "content_width": 10,
+            "controller_width": 10,
+            "screen_content_union": 58,
+            "route_jaccard_same_other": [
+              0.13443492130914206,
+              0.11820399156120988
+            ]
+          },
+          "readout_suppression": {
+            "exact": 256,
+            "identity": 1432,
+            "worst": 0,
+            "erased": 918,
+            "visible": 1870,
+            "qualifies": false
+          },
+          "route_derangement": {
+            "exact": 562,
+            "identity": 1483,
+            "worst": 4,
+            "erased": 769,
+            "visible": 1080,
+            "qualifies": false
+          }
+        },
+        "8-modulated": {
+          "content_clamp": {
+            "exact": 191,
+            "identity": 512,
+            "worst": 0,
+            "erased": 106,
+            "visible": 370,
+            "qualifies": false
+          },
+          "ordinary": {
+            "exact": 512,
+            "identity": 512,
+            "worst": 64,
+            "erased": 0,
+            "visible": 0,
+            "qualifies": true,
+            "content_width": 10,
+            "controller_width": 10,
+            "screen_content_union": 48
+          },
+          "readout_suppression": {
+            "exact": 191,
+            "identity": 512,
+            "worst": 0,
+            "erased": 101,
+            "visible": 373,
+            "qualifies": false
+          },
+          "route_derangement": {
+            "exact": 449,
+            "identity": 512,
+            "worst": 33,
+            "erased": 23,
+            "visible": 63,
+            "qualifies": false
+          }
+        },
+        "24-ordinary_sparse": {
+          "ordinary": {
+            "exact": 725,
+            "identity": 1497,
+            "worst": 10,
+            "erased": 658,
+            "visible": 732,
+            "qualifies": false
+          }
+        },
+        "8-ordinary_sparse": {
+          "ordinary": {
+            "exact": 511,
+            "identity": 512,
+            "worst": 63,
+            "erased": 0,
+            "visible": 1,
+            "qualifies": true
+          }
+        },
+        "24-B-competitive": {
+          "code_only": {
+            "exact": 49,
+            "identity": 253,
+            "worst": 0,
+            "erased": 2793,
+            "visible": 6968,
+            "qualifies": false
+          },
+          "code_shift": {
+            "exact": 436,
+            "identity": 746,
+            "worst": 0,
+            "erased": 2084,
+            "visible": 3580,
+            "qualifies": false
+          },
+          "controller_input_only": {
+            "exact": 136,
+            "identity": 348,
+            "worst": 0,
+            "erased": 2520,
+            "visible": 6537,
+            "qualifies": false
+          },
+          "ordinary": {
+            "exact": 1225,
+            "identity": 1398,
+            "worst": 37,
+            "erased": 449,
+            "visible": 647,
+            "qualifies": false,
+            "content_width": 16,
+            "controller_width": 4,
+            "screen_content_union": 64,
+            "oracle_code_ceiling_hits": 478
+          }
+        },
+        "8-B-competitive": {
+          "code_only": {
+            "exact": 151,
+            "identity": 151,
+            "worst": 0,
+            "erased": 692,
+            "visible": 1961,
+            "qualifies": false
+          },
+          "code_shift": {
+            "exact": 188,
+            "identity": 274,
+            "worst": 0,
+            "erased": 627,
+            "visible": 1338,
+            "qualifies": false
+          },
+          "controller_input_only": {
+            "exact": 192,
+            "identity": 236,
+            "worst": 5,
+            "erased": 532,
+            "visible": 1511,
+            "qualifies": false
+          },
+          "ordinary": {
+            "exact": 480,
+            "identity": 493,
+            "worst": 53,
+            "erased": 52,
+            "visible": 101,
+            "qualifies": false,
+            "content_width": 16,
+            "controller_width": 4,
+            "screen_content_union": 64
+          }
+        },
+        "24-B-local": {
+          "ordinary": {
+            "exact": 1205,
+            "identity": 1388,
+            "worst": 34,
+            "erased": 501,
+            "visible": 683,
+            "qualifies": false
+          }
+        },
+        "8-B-local": {
+          "ordinary": {
+            "exact": 490,
+            "identity": 498,
+            "worst": 57,
+            "erased": 40,
+            "visible": 68,
+            "qualifies": false
+          }
+        },
+        "24-B-permuted": {
+          "ordinary": {
+            "exact": 1236,
+            "identity": 1371,
+            "worst": 33,
+            "erased": 466,
+            "visible": 754,
+            "qualifies": false
+          }
+        },
+        "8-B-permuted": {
+          "ordinary": {
+            "exact": 480,
+            "identity": 485,
+            "worst": 54,
+            "erased": 68,
+            "visible": 120,
+            "qualifies": false
+          }
+        },
+        "24-B-route-ff": {
+          "ordinary": {
+            "exact": 1288,
+            "identity": 1513,
+            "worst": 45,
+            "erased": 330,
+            "visible": 156,
+            "qualifies": false
+          }
+        }
+      },
+      "paired": {
+        "modulated": {
+          "ordinary_sparse": {
+            "candidate_repairs": 458,
+            "candidate_losses": 242,
+            "net": 216
+          },
+          "frozen_address": {
+            "candidate_repairs": 401,
+            "candidate_losses": 318,
+            "net": 83
+          },
+          "controller_only": {
+            "candidate_repairs": 255,
+            "candidate_losses": 422,
+            "net": -167
+          },
+          "RNN20": {
+            "candidate_repairs": 114,
+            "candidate_losses": 499,
+            "net": -385
+          },
+          "FF20": {
+            "candidate_repairs": 130,
+            "candidate_losses": 495,
+            "net": -365
+          },
+          "content_clamp": {
+            "candidate_repairs": 718,
+            "candidate_losses": 58,
+            "net": 660
+          },
+          "readout_suppression": {
+            "candidate_repairs": 732,
+            "candidate_losses": 47,
+            "net": 685
+          },
+          "route_derangement": {
+            "candidate_repairs": 552,
+            "candidate_losses": 173,
+            "net": 379
+          },
+          "prefix_M8": {
+            "candidate_repairs": 0,
+            "candidate_losses": 155,
+            "net": -155
+          }
+        },
+        "B-competitive": {
+          "B-local": {
+            "candidate_repairs": 129,
+            "candidate_losses": 109,
+            "net": 20
+          },
+          "B-permuted": {
+            "candidate_repairs": 109,
+            "candidate_losses": 120,
+            "net": -11
+          },
+          "B-route-ff": {
+            "candidate_repairs": 100,
+            "candidate_losses": 163,
+            "net": -63
+          },
+          "RNN20": {
+            "candidate_repairs": 173,
+            "candidate_losses": 274,
+            "net": -101
+          },
+          "FF20": {
+            "candidate_repairs": 166,
+            "candidate_losses": 247,
+            "net": -81
+          },
+          "code_only": {
+            "candidate_repairs": 1177,
+            "candidate_losses": 1,
+            "net": 1176
+          },
+          "code_shift": {
+            "candidate_repairs": 861,
+            "candidate_losses": 72,
+            "net": 789
+          },
+          "controller_input_only": {
+            "candidate_repairs": 1095,
+            "candidate_losses": 6,
+            "net": 1089
+          },
+          "prefix_M8": {
+            "candidate_repairs": 1,
+            "candidate_losses": 98,
+            "net": -97
+          }
+        }
+      }
+    }
+  }
+}
