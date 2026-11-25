@@ -3,11 +3,11 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "methods v1 frozen; fresh resource approval and additive implementation pending",
+  "phase": "budget approved; additive implementation and reciprocal engineering review",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
-    "authorized": false,
+    "authorized": true,
     "proposed_fits": 72,
     "verification_fit_reserve": 8,
     "cpu_seconds": 1800,
@@ -15,7 +15,10 @@
     "aggregate_memory_bytes": 2147483648,
     "new_artifact_bytes": 536870912,
     "rounds": 2,
-    "branch_experiments": 4
+    "branch_experiments": 4,
+    "authorization": "Owner approved the 72-fit allocation in response to call_481f5807b6734db9abed0da1b48f6a91 on 2026-11-25",
+    "authorization_id": "AI-72-2026-11-25",
+    "fits": 72
   },
   "fit_attempts": 0,
   "numerical_jobs": [],
@@ -100,5 +103,21 @@
     "summed_numerical_job_wall_seconds": 0,
     "numerical_artifact_bytes": 0,
     "note": "Administrative/design documents exist; aggregate disk accounting will include them. No numerical job has run."
+  },
+  "hardware_refresh": {
+    "local_time": "2026-11-25 14:02 CST",
+    "cpu_cores": 14,
+    "memory_bytes": 38654705664,
+    "load_average": [
+      1.83,
+      2.34,
+      2.47
+    ],
+    "pressure_free_percentage": 90,
+    "free_disk_GiB": 566,
+    "thermal_warnings_recorded": false,
+    "numerical_simulations_observed": 0,
+    "qwen_inference_observed": false,
+    "note": "Idle sidecar tool servers exist; no model runner or local inference. ps required sandbox escalation."
   }
 }

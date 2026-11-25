@@ -32,12 +32,13 @@ Can a faithful sparse distributed memory establish usable random-payload storage
 ## Scope
 
 ResearcherA owns reference fidelity, ordinary sparse-memory explanation and its declared track. Follow the [owner selection](../docs/requests/associative_information_2026_11_25.md).
-Only independent design and static/analytical review are released initially.
+Methods v1 are frozen after independent proposals and reciprocal critique; additive
+implementation is released. The owner approved the fresh72-fit campaign allocation.
 No fitting, tests that fit, generated scientific data or model evaluation yet.
 
 ## Acceptance criteria
 
-- [ ] Record distinct independent proposals before critique and implementation.
+- [x] Record distinct independent proposals before critique and implementation.
 - [ ] Freeze reference fidelity, common task, baselines, criteria, cost/exposure
   accounting, finite inventory, stopping rules and source contracts.
 - [ ] Obtain a fresh bounded allocation and pass required checks/resource preflight.
@@ -48,7 +49,7 @@ No fitting, tests that fit, generated scientific data or model evaluation yet.
 ## Metrics / evidence
 
 [Cumulative ledger](../reports/associative-information-campaign/ledger.json).
-Protocol and independent proposals pending. Every imported historical source stays
+[Protocol v1](../docs/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) and reviewed method are frozen. Every imported historical source stays
 unchanged; a full existing-code regression suite would cost108 fitting attempts
 and cannot be launched outside a declared fresh allocation.
 
@@ -59,4 +60,5 @@ capacity evidence. Its50/90 fits and unused resources remain historical.
 
 ## Completion record
 
-Design started. No scientific result, fit or new corpus exposure.
+Design/reciprocal method review complete; additive implementation underway. No
+scientific result, fit or new corpus exposure.
