@@ -33,7 +33,7 @@ The owner selects reference calibration followed by a random-payload comparison.
 
 Coordinate two researcher tracks and independent judgment, preserving the substrate-first north star. Follow the [owner selection](../docs/requests/associative_information_2026_11_25.md).
 Methods v1 are frozen after independent design and reciprocal review. Additive
-implementation is next; numerical execution awaits fresh allocation and source preflight.
+implementation is next; fresh numerical allocation is approved and execution awaits source preflight.
 No fitting, tests that fit, generated scientific data or model evaluation yet.
 
 ## Acceptance criteria
@@ -71,10 +71,9 @@ Design started. No scientific result, fit or new corpus exposure.
 - Phase: independent proposals c6aff28(A)/c6692e6(B), reviewed methods7350aa7(A)/d89f58e(B), and common protocol v1 frozen. No implementation/source freeze/numerical release.
 - Scope exclusions: sensing, grid codes, reference frames, online revision, confirmation,
   architecture expansion, publication/push and all historical gate changes.
-- Resource draft: up to72 total fits,8 verification reserve,1800CPU seconds,
+- Approved fresh resources: up to72 total fits,8 verification reserve,1800CPU seconds,
   3600 summed numerical-wall seconds,2GiB aggregate experimental memory and512MiB
-  artifacts; at most2 paired rounds/4 investigations. This is not yet an approved
-  numerical allocation. Equal research opportunity, initial inventory must preserve
+  artifacts; at most2 paired rounds/4 investigations. Owner approval AI-72-2026-11-25 is recorded in the ledger. Equal research opportunity, initial inventory must preserve
   useful follow-up resources. No historical budget transfer.
 - Hardware startup:14 cores/36GiB, load2.65/2.38/2.31, memory_pressure90% reported
   free capacity, no recorded thermal warning,567GiB free disk. No simulation or loaded
@@ -84,4 +83,4 @@ Design started. No scientific result, fit or new corpus exposure.
 - Trials/exposure/cost:0fits,0numericaljobs, no fresh scientific roots exposed.
 - Current aligned inventory:54 initial builds/fits, A32physical/B22physical;8 shared M16 SDM/table builds executed once and split costs, giving A28/B26 charged.10 research slots and8 verification slots remain under proposed72. Native calibration comes first; common task release depends on its frozen gate.
 - Collaboration: A prompted same-checkpoint wrong-clean-route control; B clarified reference fidelity and supplied-source distinctions; common data/scoring owned by A. Fresh Astra judge available and outside design.
-- Next: obtain fresh72-fit/1800-CPU-second/3600-wall-second/2GiB/512MiB approval, release additive implementation and reciprocal engineering review, freeze source/test inventory, then reserve fixtures. Native calibration precedes common-task release. No historical allocation transfers.
+- Next: complete additive implementation and reciprocal engineering review, freeze source/test inventory, then reserve fixtures within the approved72-fit allocation. Native calibration precedes common-task release. No historical allocation transfers.
