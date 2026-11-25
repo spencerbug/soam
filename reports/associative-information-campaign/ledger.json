@@ -3,7 +3,7 @@
   "campaign": "SOAM-122 associative information",
   "starting_source": "4cc832c",
   "started_utc": "2026-11-25T19:42:18Z",
-  "phase": "round2 methods frozen; additive implementation only",
+  "phase": "round2 source frozen; constructed checks released",
   "scope_authorized": true,
   "scope_authorization": "Owner: That\u2019s a good correction. With that start the next experiment",
   "allocation": {
@@ -127,7 +127,34 @@
       "peak_sampled_tree_rss_bytes": 24838144
     }
   ],
-  "active_trials": [],
+  "active_trials": [
+    {
+      "id": "AI2-A-CHECK",
+      "status": "reserved",
+      "fits": 0,
+      "reservation": {
+        "id": "AI2-A-CHECK",
+        "fits": 0,
+        "cpu_seconds": 5,
+        "wall_seconds": 10,
+        "memory_bytes": 536870912,
+        "artifact_bytes": 1048576
+      }
+    },
+    {
+      "id": "AI2-B-CHECK",
+      "status": "reserved",
+      "fits": 0,
+      "reservation": {
+        "id": "AI2-B-CHECK",
+        "fits": 0,
+        "cpu_seconds": 8,
+        "wall_seconds": 15,
+        "memory_bytes": 536870912,
+        "artifact_bytes": 262144
+      }
+    }
+  ],
   "failed_trials": [],
   "fresh_corpus_exposure": [
     {
@@ -460,7 +487,7 @@
   },
   "next_round": {
     "scope": "Discriminate avoidable ordinary-access errors from residual cue-response/interference under unchanged storage/learning contracts",
-    "phase": "methods frozen; implementation authorized, numerical preflight pending",
+    "phase": "constructed checks released; scientific calls not yet released",
     "tickets": {
       "A": "SOAM-125",
       "B": "SOAM-126"
@@ -523,6 +550,12 @@
     "collaboration": [
       "B prompts tie-stratified and tie-averaged evidence, difficult-key flat comparison and integer bounds in A",
       "A prompts projected perturbation orientation, exact diagonal replay/call accounting and controller direct-readout alternative in B"
-    ]
+    ],
+    "source_freeze": "reports/associative-information-campaign/source-freeze-v2.json",
+    "source_fingerprint": "92bf62831d96613d1ef52a6e0bbd14cd3210f5abd73694293fdcc3afc66e1209",
+    "generating_commits": {
+      "A": "634852f8e030239fa8b6e168a9a909c1d2b6fc11",
+      "B": "411851bcc3fcf26312bb126790aff72b6a52f5dd"
+    }
   }
 }
