@@ -45,18 +45,25 @@ def trajectory(w, initial, itinerary):
     state = initial.copy()
     before = symbols(state).tolist()
     visits = []
+    energy_change = 0.0
     for sweep in range(2):
         for group in itinerary:
             fields = read_fields(w, state, group)
             old = int(state[group].argmax()) + 1 if state[group].any() else 0
             new = step(fields, old)
             if new != old:
+                old_field = fields[old - 1] if old else 0.0
+                new_field = fields[new - 1]
+                require(new_field > 0 and new_field > old_field, "non-descending PB1 transition")
+                energy_change -= float(new_field - old_field)
                 state[group] = 0
                 state[group, new - 1] = 1
             visits.append([sweep, group, old, new, fields.tolist()])
     final = symbols(state).tolist()
     require(all(before[g] == final[g] for g in GROUPS if g not in itinerary), "clamp changed")
-    return {"start": before, "visits": visits, "terminal": final}
+    return {"start": before, "visits": visits, "terminal": final,
+            "last_sweep_unchanged": all(old == new for sweep, _, old, new, _ in visits if sweep == 1),
+            "energy_change_from_field_gains": energy_change}
 
 
 def probe_member(w, clean, distinguishing):
@@ -112,7 +119,7 @@ def validate(w, keys, twins):
 
 
 def reduce_member(member, distinguishing):
-    rows = [r for r in member["coordinates"] if r["distinguishing"] == distinguishing]
+    rows = [r for r in member["coordinates"] if distinguishing is None or r["distinguishing"] == distinguishing]
     return {"strict": sum(r["erased_outcome"] == "strict_restoration" for r in rows),
             "min_margin": min(r["margin"] for r in rows)}
 
@@ -132,9 +139,9 @@ def diagnose(arrays):
             data = probe_member(w, keys[member], diff)
             members[member] = data
             summary[member] = {"fixed": data["fixed"], "distinguishing": reduce_member(data, True),
-                               "shared": reduce_member(data, False)}
+                               "shared": reduce_member(data, False), "all": reduce_member(data, None)}
         worst = {kind: {metric: min(s[kind][metric] for s in summary.values())
-                        for metric in ("strict", "min_margin")} for kind in ("distinguishing", "shared")}
+                        for metric in ("strict", "min_margin")} for kind in ("distinguishing", "shared", "all")}
         robust = all(s["fixed"] for s in summary.values()) and worst["distinguishing"]["strict"] == 4 and worst["shared"]["strict"] == 12
         pairs.append({"members": [first, twin], "distinguishing": diff, "summary": summary,
                       "worse_member_values": worst, "robust": robust,

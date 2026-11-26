@@ -31,4 +31,6 @@ def test_transition_matches_pb1_visits_from_identical_seeded_states():
         for sweep, group, old, new, fields in actual["visits"]:
             np.testing.assert_array_equal(fields, archived_rule["visit_fields"][lane, sweep, group])
             assert archived_rule["visit"][lane, sweep, group] == (new if old != new else 0)
+        assert actual["last_sweep_unchanged"] == (archived_rule["visit"][lane, 1, order] == 0).all()
+        assert actual["energy_change_from_field_gains"] == archived_rule["energy"][lane, -1] - archived_rule["energy"][lane, 0]
         assert actual["terminal"] == archived_rule["states"][lane, -1].tolist()

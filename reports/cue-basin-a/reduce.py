@@ -11,8 +11,8 @@ from pathlib import Path
 def summarize(raw_dir):
     lines = ["# Local stability of the archived PB1 twins", "",
              "Each bank contains eight twin pairs. Rows show the strict singleton repair counts of each twin, grouped by distinguishing (D) and shared (S) coordinates. Minimum margins include the inactive competitor. Clean fixed requires zero changes under both visit orders.", "",
-             "| Bank | Twins | Clean fixed | D (of 4 each) | S (of 12 each) | Min D margin | Min S margin |",
-             "|---|---|---|---|---|---|---|"]
+             "| Bank | Twins | Clean fixed | D (of 4 each) | S (of 12 each) | All (of 16 each) | Min D margin | Min S margin | Min all margin |",
+             "|---|---|---|---|---|---|---|---|---|"]
     witness = []
     totals = []
     seals = {}
@@ -31,7 +31,7 @@ def summarize(raw_dir):
             summary = [p["summary"][str(m)] for m in twins]
             cells = [root, "/".join(map(str, twins)), "/".join("yes" if s["fixed"] else "no" for s in summary)]
             for metric in ("strict", "min_margin"):
-                for kind in ("distinguishing", "shared"):
+                for kind in ("distinguishing", "shared", "all"):
                     cells.append("/".join(str(s[kind][metric]) for s in summary))
             lines.append("| " + " | ".join(cells) + " |")
             for m in twins:
@@ -44,6 +44,13 @@ def summarize(raw_dir):
                   "|---|---:|---:|---:|"])
     for row in totals:
         lines.append("| " + " | ".join(map(str, row)) + " |")
+    lines.extend(["", "## Leave-one-bank-out prevalence", "",
+                  "Each cell gives the number of remaining banks with at least seven of eight qualifying pairs.", "",
+                  "| Omitted bank | Robust | Distinguishing failure | Shared-only failure |", "|---|---:|---:|---:|"])
+    for omitted in totals:
+        others = [r for r in totals if r[0] != omitted[0]]
+        counts = [sum(r[i] >= 7 for r in others) for i in range(1,4)]
+        lines.append("| " + " | ".join(map(str, [omitted[0], *counts])) + " |")
     trace = min(witness, key=lambda x: x[0])[1]
     lines.extend(["", "## Replayable coordinate witness", "",
                   f"Bank {trace['bank']}, twin pair {trace['pair']}, member {trace['member']}, zero-based group {trace['group']}. The stored symbol is {trace['stored']}. The inactive field and four symbol fields are {trace['fields']}. The strongest competitors are {trace['best_competitors']}, giving a signed margin of {trace['margin']}. The clean local transition is {trace['clean_coordinate']} and the singleton erasure produces {trace['erased_outcome']}. The trace JSON contains both ordered visits and the fifteen clamped coordinates in the initial state.",
