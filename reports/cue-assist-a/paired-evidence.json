@@ -1,0 +1,8945 @@
+{
+ "banks": {
+  "bank01": {
+   "bit_key_guards": false,
+   "both_positive": false,
+   "counts": [
+    1,
+    768,
+    1536,
+    8894
+   ],
+   "curves": {
+    "union": {
+     "0": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1104,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 42,
+        "unresolved_groups": 12,
+        "wrong_or_unresolved_groups": 165
+       },
+       {
+        "exact_cues": 44,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 165
+       },
+       {
+        "exact_cues": 44,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 165
+       },
+       {
+        "exact_cues": 44,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 165
+       },
+       {
+        "exact_cues": 44,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 165
+       },
+       {
+        "exact_cues": 44,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 165
+       }
+      ],
+      "same_first_terminal_cue": 108,
+      "sweep_histogram": [
+       0,
+       0,
+       108,
+       20,
+       0,
+       0,
+       0
+      ]
+     },
+     "1": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1124,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 40,
+        "unresolved_groups": 8,
+        "wrong_or_unresolved_groups": 164
+       },
+       {
+        "exact_cues": 43,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 168
+       },
+       {
+        "exact_cues": 43,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 169
+       },
+       {
+        "exact_cues": 43,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 169
+       },
+       {
+        "exact_cues": 43,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 169
+       },
+       {
+        "exact_cues": 43,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 169
+       }
+      ],
+      "same_first_terminal_cue": 104,
+      "sweep_histogram": [
+       0,
+       0,
+       104,
+       23,
+       1,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1152,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 16,
+        "wrong_or_unresolved_groups": 272
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 272
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 272
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 272
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 272
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 272
+       }
+      ],
+      "same_first_terminal_cue": 96,
+      "sweep_histogram": [
+       0,
+       0,
+       96,
+       32,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "x": {
+     "0": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1770,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 33,
+        "unresolved_groups": 10,
+        "wrong_or_unresolved_groups": 166
+       },
+       {
+        "exact_cues": 42,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 175
+       },
+       {
+        "exact_cues": 42,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 176
+       },
+       {
+        "exact_cues": 42,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 176
+       },
+       {
+        "exact_cues": 42,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 176
+       },
+       {
+        "exact_cues": 42,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 176
+       }
+      ],
+      "same_first_terminal_cue": 90,
+      "sweep_histogram": [
+       0,
+       0,
+       90,
+       37,
+       1,
+       0,
+       0
+      ]
+     },
+     "1": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1872,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 21,
+        "unresolved_groups": 12,
+        "wrong_or_unresolved_groups": 266
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 272
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 276
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 276
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 276
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 276
+       }
+      ],
+      "same_first_terminal_cue": 82,
+      "sweep_histogram": [
+       0,
+       0,
+       82,
+       36,
+       10,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1872,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 21,
+        "unresolved_groups": 12,
+        "wrong_or_unresolved_groups": 266
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 272
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 276
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 276
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 276
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 276
+       }
+      ],
+      "same_first_terminal_cue": 82,
+      "sweep_histogram": [
+       0,
+       0,
+       82,
+       36,
+       10,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "guards": {
+    "one_union": {
+     "adverse_keys": {
+      "current": [
+       6,
+       10,
+       14
+      ],
+      "history": [
+       3,
+       10,
+       13,
+       14
+      ]
+     },
+     "at_least_13": false,
+     "history_net": -14,
+     "nonincreasing_bits": {
+      "current": false,
+      "history": false
+     },
+     "positive": false,
+     "worst_key_delta": {
+      "current": -2,
+      "history": -6
+     }
+    },
+    "raw_union": {
+     "adverse_keys": {
+      "current": [
+       3,
+       10
+      ],
+      "history": [
+       6,
+       9,
+       10
+      ]
+     },
+     "at_least_13": true,
+     "history_net": 79,
+     "nonincreasing_bits": {
+      "current": false,
+      "history": false
+     },
+     "positive": true,
+     "worst_key_delta": {
+      "current": -6,
+      "history": -6
+     }
+    }
+   },
+   "pairs": {
+    "full_x": {
+     "current": {
+      "bit_error_delta": -25,
+      "both_wrong": 110,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       0,
+       2,
+       2,
+       0,
+       2,
+       0,
+       -1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       2,
+       2,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 1,
+      "net": 5,
+      "opportunities": 116,
+      "repairs": 6
+     },
+     "history": {
+      "bit_error_delta": -357,
+      "both_wrong": 106,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        4
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        4,
+        4
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       6,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       4,
+       2,
+       4,
+       0,
+       0,
+       0,
+       0,
+       10,
+       8,
+       8
+      ],
+      "by_member_repairs": [
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       4,
+       8,
+       4,
+       0,
+       0,
+       0,
+       0,
+       10,
+       8,
+       8
+      ],
+      "losses": 6,
+      "net": 48,
+      "opportunities": 160,
+      "repairs": 54
+     },
+     "neither": {
+      "bit_error_delta": -12,
+      "both_wrong": 152,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -4,
+        -4
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        4
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8
+      ],
+      "losses": 8,
+      "net": 0,
+      "opportunities": 160,
+      "repairs": 8
+     }
+    },
+    "kv_union": {
+     "current": {
+      "bit_error_delta": 550,
+      "both_wrong": 0,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        -5
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        -7,
+        -7
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       6,
+       0,
+       16,
+       0,
+       0,
+       13,
+       4,
+       14,
+       16,
+       16,
+       0,
+       16,
+       4,
+       6,
+       0
+      ],
+      "by_member_net": [
+       0,
+       -6,
+       0,
+       -16,
+       0,
+       0,
+       -13,
+       -4,
+       -14,
+       -16,
+       -16,
+       0,
+       -16,
+       -4,
+       -6,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 111,
+      "net": -111,
+      "opportunities": 0,
+      "repairs": 0
+     },
+     "history": {
+      "bit_error_delta": 583,
+      "both_wrong": 0,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        -4
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        -6,
+        -6
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        -4,
+        -4
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       4,
+       0,
+       16,
+       0,
+       0,
+       12,
+       6,
+       12,
+       16,
+       16,
+       0,
+       16,
+       6,
+       8,
+       0
+      ],
+      "by_member_net": [
+       0,
+       -4,
+       0,
+       -16,
+       0,
+       0,
+       -12,
+       -6,
+       -12,
+       -16,
+       -16,
+       0,
+       -16,
+       -6,
+       -8,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 112,
+      "net": -112,
+      "opportunities": 0,
+      "repairs": 0
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 160,
+      "by_member_context_net": [
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       16,
+       0,
+       16,
+       0,
+       16,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       0,
+       0,
+       0,
+       16
+      ],
+      "by_member_repairs": [
+       16,
+       0,
+       16,
+       0,
+       16,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       0,
+       0,
+       0,
+       16
+      ],
+      "losses": 0,
+      "net": 96,
+      "opportunities": 256,
+      "repairs": 96
+     }
+    },
+    "one_union": {
+     "current": {
+      "bit_error_delta": 65,
+      "both_wrong": 102,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       2,
+       2,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       -1,
+       0,
+       2,
+       -2,
+       1,
+       0,
+       0,
+       -2,
+       0,
+       0,
+       -1,
+       -2,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ],
+      "losses": 9,
+      "net": -5,
+      "opportunities": 106,
+      "repairs": 4
+     },
+     "history": {
+      "bit_error_delta": 98,
+      "both_wrong": 96,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       0,
+       0,
+       6,
+       4,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       -2,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       -4,
+       0,
+       0,
+       -6,
+       -4,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 16,
+      "net": -14,
+      "opportunities": 98,
+      "repairs": 2
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 144,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -16,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 16,
+      "net": -16,
+      "opportunities": 144,
+      "repairs": 0
+     }
+    },
+    "raw_union": {
+     "current": {
+      "bit_error_delta": 146,
+      "both_wrong": 88,
+      "by_member_context_net": [
+       [
+        7,
+        8
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        4,
+        8
+       ],
+       [
+        -4,
+        -2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        5,
+        2
+       ],
+       [
+        -3,
+        2
+       ],
+       [
+        2,
+        5
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        -4
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        -1,
+        0
+       ],
+       [
+        6,
+        1
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        4,
+        4
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       1,
+       0,
+       6,
+       0,
+       0,
+       3,
+       1,
+       3,
+       0,
+       6,
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "by_member_net": [
+       15,
+       5,
+       12,
+       -6,
+       12,
+       7,
+       -1,
+       7,
+       -1,
+       0,
+       -6,
+       13,
+       -1,
+       7,
+       9,
+       8
+      ],
+      "by_member_repairs": [
+       15,
+       6,
+       12,
+       0,
+       12,
+       7,
+       2,
+       8,
+       2,
+       0,
+       0,
+       13,
+       0,
+       8,
+       10,
+       8
+      ],
+      "losses": 23,
+      "net": 80,
+      "opportunities": 191,
+      "repairs": 103
+     },
+     "history": {
+      "bit_error_delta": 145,
+      "both_wrong": 86,
+      "by_member_context_net": [
+       [
+        8,
+        5
+       ],
+       [
+        3,
+        5
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        -1,
+        0
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        -3,
+        -1
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        -2,
+        -3
+       ],
+       [
+        -1,
+        -5
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        3
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       5,
+       2,
+       2,
+       5,
+       6,
+       0,
+       1,
+       1,
+       2,
+       0
+      ],
+      "by_member_net": [
+       13,
+       8,
+       15,
+       -1,
+       12,
+       10,
+       -4,
+       7,
+       2,
+       -5,
+       -6,
+       11,
+       -1,
+       5,
+       4,
+       9
+      ],
+      "by_member_repairs": [
+       13,
+       9,
+       15,
+       0,
+       12,
+       10,
+       1,
+       9,
+       4,
+       0,
+       0,
+       11,
+       0,
+       6,
+       6,
+       9
+      ],
+      "losses": 26,
+      "net": 79,
+      "opportunities": 191,
+      "repairs": 105
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 160,
+      "by_member_context_net": [
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       16,
+       0,
+       16,
+       0,
+       16,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       0,
+       0,
+       0,
+       16
+      ],
+      "by_member_repairs": [
+       16,
+       0,
+       16,
+       0,
+       16,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       0,
+       0,
+       0,
+       16
+      ],
+      "losses": 0,
+      "net": 96,
+      "opportunities": 256,
+      "repairs": 96
+     }
+    }
+   },
+   "panel": {
+    "kv_union": {
+     "current": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "history": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 928,
+      "committed_wrong_missing": 0,
+      "exact": 0,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "kv_x": {
+     "current": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 928,
+      "committed_wrong_missing": 0,
+      "exact": 0,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 928,
+      "committed_wrong_missing": 0,
+      "exact": 0,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "ph_full_union": {
+     "current": {
+      "abstained": 166,
+      "accepted": 90,
+      "accepted_wrong": 2,
+      "bit_errors": 550,
+      "committed_wrong_missing": 164,
+      "exact": 145,
+      "exact_cue_rows": 44,
+      "wrong_among_accepted": 0.022222222222222223,
+      "wrong_missing_groups": 165
+     },
+     "history": {
+      "abstained": 167,
+      "accepted": 89,
+      "accepted_wrong": 3,
+      "bit_errors": 583,
+      "committed_wrong_missing": 169,
+      "exact": 144,
+      "exact_cue_rows": 43,
+      "wrong_among_accepted": 0.033707865168539325,
+      "wrong_missing_groups": 169
+     },
+     "neither": {
+      "abstained": 160,
+      "accepted": 96,
+      "accepted_wrong": 48,
+      "bit_errors": 928,
+      "committed_wrong_missing": 272,
+      "exact": 96,
+      "exact_cue_rows": 24,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 272
+     }
+    },
+    "ph_full_x": {
+     "current": {
+      "abstained": 170,
+      "accepted": 86,
+      "accepted_wrong": 2,
+      "bit_errors": 575,
+      "committed_wrong_missing": 175,
+      "exact": 140,
+      "exact_cue_rows": 42,
+      "wrong_among_accepted": 0.023255813953488372,
+      "wrong_missing_groups": 176
+     },
+     "history": {
+      "abstained": 160,
+      "accepted": 96,
+      "accepted_wrong": 48,
+      "bit_errors": 940,
+      "committed_wrong_missing": 276,
+      "exact": 96,
+      "exact_cue_rows": 24,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 276
+     },
+     "neither": {
+      "abstained": 160,
+      "accepted": 96,
+      "accepted_wrong": 48,
+      "bit_errors": 940,
+      "committed_wrong_missing": 276,
+      "exact": 96,
+      "exact_cue_rows": 24,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 276
+     }
+    },
+    "ph_one_union": {
+     "current": {
+      "abstained": 168,
+      "accepted": 88,
+      "accepted_wrong": 2,
+      "bit_errors": 485,
+      "committed_wrong_missing": 153,
+      "exact": 150,
+      "exact_cue_rows": 42,
+      "wrong_among_accepted": 0.022727272727272728,
+      "wrong_missing_groups": 165
+     },
+     "history": {
+      "abstained": 169,
+      "accepted": 87,
+      "accepted_wrong": 3,
+      "bit_errors": 485,
+      "committed_wrong_missing": 156,
+      "exact": 158,
+      "exact_cue_rows": 40,
+      "wrong_among_accepted": 0.034482758620689655,
+      "wrong_missing_groups": 164
+     },
+     "neither": {
+      "abstained": 160,
+      "accepted": 96,
+      "accepted_wrong": 48,
+      "bit_errors": 928,
+      "committed_wrong_missing": 256,
+      "exact": 112,
+      "exact_cue_rows": 16,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 272
+     }
+    },
+    "ph_one_x": {
+     "current": {
+      "abstained": 185,
+      "accepted": 71,
+      "accepted_wrong": 1,
+      "bit_errors": 433,
+      "committed_wrong_missing": 156,
+      "exact": 153,
+      "exact_cue_rows": 33,
+      "wrong_among_accepted": 0.014084507042253521,
+      "wrong_missing_groups": 166
+     },
+     "history": {
+      "abstained": 160,
+      "accepted": 96,
+      "accepted_wrong": 48,
+      "bit_errors": 928,
+      "committed_wrong_missing": 254,
+      "exact": 99,
+      "exact_cue_rows": 21,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 266
+     },
+     "neither": {
+      "abstained": 160,
+      "accepted": 96,
+      "accepted_wrong": 48,
+      "bit_errors": 928,
+      "committed_wrong_missing": 254,
+      "exact": 99,
+      "exact_cue_rows": 21,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 266
+     }
+    },
+    "raw_union": {
+     "current": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 404,
+      "committed_wrong_missing": 0,
+      "exact": 65,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 438,
+      "committed_wrong_missing": 0,
+      "exact": 65,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 928,
+      "committed_wrong_missing": 0,
+      "exact": 0,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "raw_x": {
+     "current": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 584,
+      "committed_wrong_missing": 0,
+      "exact": 26,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 964,
+      "committed_wrong_missing": 0,
+      "exact": 3,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 964,
+      "committed_wrong_missing": 0,
+      "exact": 3,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     }
+    }
+   },
+   "practical": {
+    "current": {
+     "accepted_wrong": true,
+     "coverage": false
+    },
+    "history": {
+     "accepted_wrong": true,
+     "coverage": false
+    },
+    "neither": {
+     "accepted_wrong": false,
+     "coverage": null
+    }
+   },
+   "same_margin": false,
+   "source_receipt": "3d3e12ea5ce3bc0dd301f732a93499acc8a14b1efa210b67c34312bf1abf06aa"
+  },
+  "bank02": {
+   "bit_key_guards": false,
+   "both_positive": true,
+   "counts": [
+    1,
+    768,
+    1536,
+    8276
+   ],
+   "curves": {
+    "union": {
+     "0": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1112,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 36,
+        "unresolved_groups": 19,
+        "wrong_or_unresolved_groups": 160
+       },
+       {
+        "exact_cues": 38,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 158
+       },
+       {
+        "exact_cues": 38,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 159
+       },
+       {
+        "exact_cues": 38,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 159
+       },
+       {
+        "exact_cues": 38,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 159
+       },
+       {
+        "exact_cues": 38,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 159
+       }
+      ],
+      "same_first_terminal_cue": 107,
+      "sweep_histogram": [
+       0,
+       0,
+       107,
+       20,
+       1,
+       0,
+       0
+      ]
+     },
+     "1": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1100,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 37,
+        "unresolved_groups": 12,
+        "wrong_or_unresolved_groups": 155
+       },
+       {
+        "exact_cues": 39,
+        "unresolved_groups": 4,
+        "wrong_or_unresolved_groups": 150
+       },
+       {
+        "exact_cues": 39,
+        "unresolved_groups": 4,
+        "wrong_or_unresolved_groups": 150
+       },
+       {
+        "exact_cues": 39,
+        "unresolved_groups": 4,
+        "wrong_or_unresolved_groups": 150
+       },
+       {
+        "exact_cues": 39,
+        "unresolved_groups": 4,
+        "wrong_or_unresolved_groups": 150
+       },
+       {
+        "exact_cues": 39,
+        "unresolved_groups": 4,
+        "wrong_or_unresolved_groups": 150
+       }
+      ],
+      "same_first_terminal_cue": 109,
+      "sweep_histogram": [
+       0,
+       0,
+       109,
+       19,
+       0,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1024,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       }
+      ],
+      "same_first_terminal_cue": 128,
+      "sweep_histogram": [
+       0,
+       0,
+       128,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "x": {
+     "0": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1728,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 30,
+        "unresolved_groups": 16,
+        "wrong_or_unresolved_groups": 159
+       },
+       {
+        "exact_cues": 40,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 151
+       },
+       {
+        "exact_cues": 40,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 149
+       },
+       {
+        "exact_cues": 40,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 149
+       },
+       {
+        "exact_cues": 40,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 149
+       },
+       {
+        "exact_cues": 40,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 149
+       }
+      ],
+      "same_first_terminal_cue": 98,
+      "sweep_histogram": [
+       0,
+       0,
+       98,
+       28,
+       2,
+       0,
+       0
+      ]
+     },
+     "1": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1656,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 18,
+        "unresolved_groups": 12,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       }
+      ],
+      "same_first_terminal_cue": 108,
+      "sweep_histogram": [
+       0,
+       0,
+       108,
+       20,
+       0,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1656,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 18,
+        "unresolved_groups": 12,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       },
+       {
+        "exact_cues": 20,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 256
+       }
+      ],
+      "same_first_terminal_cue": 108,
+      "sweep_histogram": [
+       0,
+       0,
+       108,
+       20,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "guards": {
+    "one_union": {
+     "adverse_keys": {
+      "current": [
+       0,
+       8,
+       12,
+       13
+      ],
+      "history": [
+       0,
+       10
+      ]
+     },
+     "at_least_13": false,
+     "history_net": 1,
+     "nonincreasing_bits": {
+      "current": false,
+      "history": true
+     },
+     "positive": true,
+     "worst_key_delta": {
+      "current": -3,
+      "history": -2
+     }
+    },
+    "raw_union": {
+     "adverse_keys": {
+      "current": [
+       5,
+       6,
+       8,
+       12
+      ],
+      "history": [
+       5,
+       6,
+       8,
+       12
+      ]
+     },
+     "at_least_13": true,
+     "history_net": 81,
+     "nonincreasing_bits": {
+      "current": false,
+      "history": false
+     },
+     "positive": true,
+     "worst_key_delta": {
+      "current": -6,
+      "history": -5
+     }
+    }
+   },
+   "pairs": {
+    "full_x": {
+     "current": {
+      "bit_error_delta": 59,
+      "both_wrong": 109,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       2,
+       0,
+       0,
+       0,
+       4,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -2,
+       -2,
+       0,
+       0,
+       0,
+       -4,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 8,
+      "net": -8,
+      "opportunities": 109,
+      "repairs": 0
+     },
+     "history": {
+      "bit_error_delta": -554,
+      "both_wrong": 107,
+      "by_member_context_net": [
+       [
+        6,
+        3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        5
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       9,
+       0,
+       2,
+       0,
+       12,
+       0,
+       5,
+       -2,
+       3,
+       10,
+       6,
+       4,
+       0,
+       8,
+       6,
+       1
+      ],
+      "by_member_repairs": [
+       9,
+       0,
+       2,
+       0,
+       12,
+       0,
+       5,
+       0,
+       3,
+       10,
+       6,
+       6,
+       0,
+       8,
+       6,
+       1
+      ],
+      "losses": 4,
+      "net": 64,
+      "opportunities": 175,
+      "repairs": 68
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 170,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -7,
+        -7
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       14,
+       0,
+       0,
+       0,
+       6,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       2,
+       0,
+       -2,
+       0,
+       0,
+       -14,
+       0,
+       0,
+       0,
+       -6,
+       0,
+       3,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       3,
+       0,
+       0
+      ],
+      "losses": 22,
+      "net": -17,
+      "opportunities": 175,
+      "repairs": 5
+     }
+    },
+    "kv_union": {
+     "current": {
+      "bit_error_delta": 564,
+      "both_wrong": 0,
+      "by_member_context_net": [
+       [
+        -3,
+        -6
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -7,
+        -6
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        -5,
+        -7
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -1,
+        -6
+       ],
+       [
+        -6,
+        -6
+       ],
+       [
+        -6,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       9,
+       0,
+       0,
+       0,
+       4,
+       16,
+       13,
+       2,
+       12,
+       10,
+       6,
+       4,
+       16,
+       7,
+       12,
+       6
+      ],
+      "by_member_net": [
+       -9,
+       0,
+       0,
+       0,
+       -4,
+       -16,
+       -13,
+       -2,
+       -12,
+       -10,
+       -6,
+       -4,
+       -16,
+       -7,
+       -12,
+       -6
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 117,
+      "net": -117,
+      "opportunities": 0,
+      "repairs": 0
+     },
+     "history": {
+      "bit_error_delta": 502,
+      "both_wrong": 0,
+      "by_member_context_net": [
+       [
+        -2,
+        -5
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -7,
+        -4
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        -6,
+        -7
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        0,
+        -3
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        -7,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       7,
+       0,
+       0,
+       0,
+       2,
+       16,
+       11,
+       4,
+       13,
+       6,
+       10,
+       6,
+       16,
+       3,
+       10,
+       7
+      ],
+      "by_member_net": [
+       -7,
+       0,
+       0,
+       0,
+       -2,
+       -16,
+       -11,
+       -4,
+       -13,
+       -6,
+       -10,
+       -6,
+       -16,
+       -3,
+       -10,
+       -7
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 111,
+      "net": -111,
+      "opportunities": 0,
+      "repairs": 0
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 184,
+      "by_member_context_net": [
+       [
+        0,
+        -8
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        8
+       ]
+      ],
+      "by_member_losses": [
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       -8,
+       16,
+       16,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       8
+      ],
+      "by_member_repairs": [
+       0,
+       16,
+       16,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       8
+      ],
+      "losses": 8,
+      "net": 56,
+      "opportunities": 248,
+      "repairs": 64
+     }
+    },
+    "one_union": {
+     "current": {
+      "bit_error_delta": 69,
+      "both_wrong": 107,
+      "by_member_context_net": [
+       [
+        -1,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        -2
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       3,
+       0,
+       0,
+       0,
+       2,
+       2,
+       0,
+       0
+      ],
+      "by_member_net": [
+       -3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -3,
+       0,
+       0,
+       0,
+       -2,
+       -2,
+       2,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0
+      ],
+      "losses": 10,
+      "net": -8,
+      "opportunities": 109,
+      "repairs": 2
+     },
+     "history": {
+      "bit_error_delta": -18,
+      "both_wrong": 104,
+      "by_member_context_net": [
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       2,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       -2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -1,
+       0,
+       -2,
+       4,
+       0,
+       0,
+       2,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       4,
+       0,
+       0,
+       2,
+       0
+      ],
+      "losses": 7,
+      "net": 1,
+      "opportunities": 112,
+      "repairs": 8
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 192,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 0,
+      "net": 0,
+      "opportunities": 192,
+      "repairs": 0
+     }
+    },
+    "raw_union": {
+     "current": {
+      "bit_error_delta": 154,
+      "both_wrong": 79,
+      "by_member_context_net": [
+       [
+        3,
+        0
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        -4,
+        -2
+       ],
+       [
+        -4,
+        -2
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        2,
+        5
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        -4
+       ],
+       [
+        7,
+        -1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        -3,
+        5
+       ]
+      ],
+      "by_member_losses": [
+       3,
+       0,
+       0,
+       0,
+       0,
+       6,
+       6,
+       0,
+       7,
+       2,
+       1,
+       4,
+       4,
+       1,
+       0,
+       4
+      ],
+      "by_member_net": [
+       3,
+       14,
+       15,
+       4,
+       12,
+       -6,
+       -6,
+       13,
+       -4,
+       3,
+       7,
+       5,
+       -4,
+       6,
+       4,
+       2
+      ],
+      "by_member_repairs": [
+       6,
+       14,
+       15,
+       4,
+       12,
+       0,
+       0,
+       13,
+       3,
+       5,
+       8,
+       9,
+       0,
+       7,
+       4,
+       6
+      ],
+      "losses": 38,
+      "net": 68,
+      "opportunities": 185,
+      "repairs": 106
+     },
+     "history": {
+      "bit_error_delta": 92,
+      "both_wrong": 79,
+      "by_member_context_net": [
+       [
+        3,
+        0
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        -4,
+        -1
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        -1,
+        -2
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        -2
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        1,
+        7
+       ]
+      ],
+      "by_member_losses": [
+       3,
+       0,
+       0,
+       0,
+       0,
+       5,
+       3,
+       0,
+       6,
+       4,
+       2,
+       4,
+       2,
+       1,
+       2,
+       0
+      ],
+      "by_member_net": [
+       3,
+       14,
+       12,
+       7,
+       13,
+       -5,
+       -2,
+       11,
+       -3,
+       4,
+       2,
+       5,
+       -2,
+       10,
+       4,
+       8
+      ],
+      "by_member_repairs": [
+       6,
+       14,
+       12,
+       7,
+       13,
+       0,
+       1,
+       11,
+       3,
+       8,
+       4,
+       9,
+       0,
+       11,
+       6,
+       8
+      ],
+      "losses": 32,
+      "net": 81,
+      "opportunities": 192,
+      "repairs": 113
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 192,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        8
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       16,
+       16,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       8
+      ],
+      "by_member_repairs": [
+       0,
+       16,
+       16,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       8
+      ],
+      "losses": 0,
+      "net": 56,
+      "opportunities": 248,
+      "repairs": 56
+     }
+    }
+   },
+   "panel": {
+    "kv_union": {
+     "current": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "history": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 0,
+      "exact": 8,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "kv_x": {
+     "current": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 0,
+      "exact": 8,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 0,
+      "exact": 8,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "ph_full_union": {
+     "current": {
+      "abstained": 172,
+      "accepted": 84,
+      "accepted_wrong": 1,
+      "bit_errors": 564,
+      "committed_wrong_missing": 156,
+      "exact": 139,
+      "exact_cue_rows": 38,
+      "wrong_among_accepted": 0.011904761904761904,
+      "wrong_missing_groups": 159
+     },
+     "history": {
+      "abstained": 168,
+      "accepted": 88,
+      "accepted_wrong": 1,
+      "bit_errors": 502,
+      "committed_wrong_missing": 146,
+      "exact": 145,
+      "exact_cue_rows": 39,
+      "wrong_among_accepted": 0.011363636363636364,
+      "wrong_missing_groups": 150
+     },
+     "neither": {
+      "abstained": 192,
+      "accepted": 64,
+      "accepted_wrong": 32,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 256,
+      "exact": 64,
+      "exact_cue_rows": 16,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 256
+     }
+    },
+    "ph_full_x": {
+     "current": {
+      "abstained": 170,
+      "accepted": 86,
+      "accepted_wrong": 0,
+      "bit_errors": 505,
+      "committed_wrong_missing": 147,
+      "exact": 147,
+      "exact_cue_rows": 40,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 149
+     },
+     "history": {
+      "abstained": 176,
+      "accepted": 80,
+      "accepted_wrong": 40,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 256,
+      "exact": 81,
+      "exact_cue_rows": 20,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 256
+     },
+     "neither": {
+      "abstained": 176,
+      "accepted": 80,
+      "accepted_wrong": 40,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 256,
+      "exact": 81,
+      "exact_cue_rows": 20,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 256
+     }
+    },
+    "ph_one_union": {
+     "current": {
+      "abstained": 174,
+      "accepted": 82,
+      "accepted_wrong": 1,
+      "bit_errors": 495,
+      "committed_wrong_missing": 141,
+      "exact": 147,
+      "exact_cue_rows": 36,
+      "wrong_among_accepted": 0.012195121951219513,
+      "wrong_missing_groups": 160
+     },
+     "history": {
+      "abstained": 171,
+      "accepted": 85,
+      "accepted_wrong": 1,
+      "bit_errors": 520,
+      "committed_wrong_missing": 143,
+      "exact": 144,
+      "exact_cue_rows": 37,
+      "wrong_among_accepted": 0.011764705882352941,
+      "wrong_missing_groups": 155
+     },
+     "neither": {
+      "abstained": 192,
+      "accepted": 64,
+      "accepted_wrong": 32,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 256,
+      "exact": 64,
+      "exact_cue_rows": 16,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 256
+     }
+    },
+    "ph_one_x": {
+     "current": {
+      "abstained": 183,
+      "accepted": 73,
+      "accepted_wrong": 0,
+      "bit_errors": 469,
+      "committed_wrong_missing": 143,
+      "exact": 141,
+      "exact_cue_rows": 30,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 159
+     },
+     "history": {
+      "abstained": 180,
+      "accepted": 76,
+      "accepted_wrong": 38,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 252,
+      "exact": 86,
+      "exact_cue_rows": 18,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 264
+     },
+     "neither": {
+      "abstained": 180,
+      "accepted": 76,
+      "accepted_wrong": 38,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 252,
+      "exact": 86,
+      "exact_cue_rows": 18,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 264
+     }
+    },
+    "raw_union": {
+     "current": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 410,
+      "committed_wrong_missing": 0,
+      "exact": 71,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 410,
+      "committed_wrong_missing": 0,
+      "exact": 64,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1056,
+      "committed_wrong_missing": 0,
+      "exact": 8,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "raw_x": {
+     "current": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 631,
+      "committed_wrong_missing": 0,
+      "exact": 30,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1094,
+      "committed_wrong_missing": 0,
+      "exact": 7,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1094,
+      "committed_wrong_missing": 0,
+      "exact": 7,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     }
+    }
+   },
+   "practical": {
+    "current": {
+     "accepted_wrong": true,
+     "coverage": false
+    },
+    "history": {
+     "accepted_wrong": true,
+     "coverage": false
+    },
+    "neither": {
+     "accepted_wrong": false,
+     "coverage": null
+    }
+   },
+   "same_margin": false,
+   "source_receipt": "674dbc691a5ca890c4012ccff17d67f815a7d0d784739c44d3a254f086d22cf2"
+  },
+  "bank03": {
+   "bit_key_guards": false,
+   "both_positive": true,
+   "counts": [
+    1,
+    768,
+    1536,
+    9256
+   ],
+   "curves": {
+    "union": {
+     "0": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1136,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 19,
+        "unresolved_groups": 18,
+        "wrong_or_unresolved_groups": 182
+       },
+       {
+        "exact_cues": 28,
+        "unresolved_groups": 5,
+        "wrong_or_unresolved_groups": 169
+       },
+       {
+        "exact_cues": 28,
+        "unresolved_groups": 5,
+        "wrong_or_unresolved_groups": 169
+       },
+       {
+        "exact_cues": 28,
+        "unresolved_groups": 5,
+        "wrong_or_unresolved_groups": 169
+       },
+       {
+        "exact_cues": 28,
+        "unresolved_groups": 5,
+        "wrong_or_unresolved_groups": 169
+       },
+       {
+        "exact_cues": 28,
+        "unresolved_groups": 5,
+        "wrong_or_unresolved_groups": 169
+       }
+      ],
+      "same_first_terminal_cue": 100,
+      "sweep_histogram": [
+       0,
+       0,
+       100,
+       28,
+       0,
+       0,
+       0
+      ]
+     },
+     "1": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1200,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 19,
+        "unresolved_groups": 23,
+        "wrong_or_unresolved_groups": 182
+       },
+       {
+        "exact_cues": 33,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 167
+       },
+       {
+        "exact_cues": 33,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 167
+       },
+       {
+        "exact_cues": 33,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 167
+       },
+       {
+        "exact_cues": 33,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 167
+       },
+       {
+        "exact_cues": 33,
+        "unresolved_groups": 1,
+        "wrong_or_unresolved_groups": 167
+       }
+      ],
+      "same_first_terminal_cue": 84,
+      "sweep_histogram": [
+       0,
+       0,
+       84,
+       44,
+       0,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1280,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       }
+      ],
+      "same_first_terminal_cue": 64,
+      "sweep_histogram": [
+       0,
+       0,
+       64,
+       64,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "x": {
+     "0": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1728,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 22,
+        "unresolved_groups": 18,
+        "wrong_or_unresolved_groups": 177
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 167
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 167
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 167
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 167
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 167
+       }
+      ],
+      "same_first_terminal_cue": 96,
+      "sweep_histogram": [
+       0,
+       0,
+       96,
+       32,
+       0,
+       0,
+       0
+      ]
+     },
+     "1": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1956,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 16,
+        "wrong_or_unresolved_groups": 288
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       }
+      ],
+      "same_first_terminal_cue": 58,
+      "sweep_histogram": [
+       0,
+       0,
+       58,
+       70,
+       0,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1956,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 16,
+        "wrong_or_unresolved_groups": 288
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       },
+       {
+        "exact_cues": 16,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 280
+       }
+      ],
+      "same_first_terminal_cue": 58,
+      "sweep_histogram": [
+       0,
+       0,
+       58,
+       70,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "guards": {
+    "one_union": {
+     "adverse_keys": {
+      "current": [
+       6,
+       11
+      ],
+      "history": [
+       6
+      ]
+     },
+     "at_least_13": false,
+     "history_net": 7,
+     "nonincreasing_bits": {
+      "current": false,
+      "history": false
+     },
+     "positive": true,
+     "worst_key_delta": {
+      "current": -2,
+      "history": -4
+     }
+    },
+    "raw_union": {
+     "adverse_keys": {
+      "current": [
+       1,
+       5,
+       7,
+       10,
+       11
+      ],
+      "history": [
+       7,
+       10
+      ]
+     },
+     "at_least_13": true,
+     "history_net": 80,
+     "nonincreasing_bits": {
+      "current": false,
+      "history": false
+     },
+     "positive": true,
+     "worst_key_delta": {
+      "current": -5,
+      "history": -3
+     }
+    }
+   },
+   "pairs": {
+    "full_x": {
+     "current": {
+      "bit_error_delta": 2,
+      "both_wrong": 125,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       0,
+       -2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -2,
+       -1,
+       0,
+       0,
+       0,
+       2
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2
+      ],
+      "losses": 5,
+      "net": -3,
+      "opportunities": 127,
+      "repairs": 2
+     },
+     "history": {
+      "bit_error_delta": -472,
+      "both_wrong": 121,
+      "by_member_context_net": [
+       [
+        3,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -4,
+        3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        3
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       0,
+       0
+      ],
+      "by_member_net": [
+       3,
+       0,
+       8,
+       0,
+       6,
+       5,
+       4,
+       2,
+       6,
+       8,
+       6,
+       4,
+       0,
+       -1,
+       0,
+       6
+      ],
+      "by_member_repairs": [
+       3,
+       0,
+       8,
+       0,
+       6,
+       5,
+       4,
+       2,
+       6,
+       8,
+       6,
+       4,
+       0,
+       3,
+       0,
+       6
+      ],
+      "losses": 4,
+      "net": 57,
+      "opportunities": 182,
+      "repairs": 61
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 174,
+      "by_member_context_net": [
+       [
+        -2,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        3
+       ]
+      ],
+      "by_member_losses": [
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       -2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       6
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       6
+      ],
+      "losses": 2,
+      "net": 6,
+      "opportunities": 182,
+      "repairs": 8
+     }
+    },
+    "kv_union": {
+     "current": {
+      "bit_error_delta": 514,
+      "both_wrong": 0,
+      "by_member_context_net": [
+       [
+        -1,
+        -8
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -4,
+        -4
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -4,
+        -4
+       ],
+       [
+        -7,
+        -6
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -7,
+        -5
+       ],
+       [
+        -4,
+        0
+       ],
+       [
+        -4,
+        -4
+       ],
+       [
+        -7,
+        -7
+       ],
+       [
+        -6,
+        -7
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        -7
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       9,
+       16,
+       8,
+       0,
+       8,
+       13,
+       16,
+       12,
+       4,
+       8,
+       14,
+       13,
+       0,
+       9,
+       0,
+       0
+      ],
+      "by_member_net": [
+       -9,
+       -16,
+       -8,
+       0,
+       -8,
+       -13,
+       -16,
+       -12,
+       -4,
+       -8,
+       -14,
+       -13,
+       0,
+       -9,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 130,
+      "net": -130,
+      "opportunities": 0,
+      "repairs": 0
+     },
+     "history": {
+      "bit_error_delta": 576,
+      "both_wrong": 0,
+      "by_member_context_net": [
+       [
+        -3,
+        -8
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -4,
+        -4
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        -7,
+        -4
+       ],
+       [
+        -6,
+        -6
+       ],
+       [
+        -8,
+        -6
+       ],
+       [
+        -4,
+        0
+       ],
+       [
+        -4,
+        -4
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        -6,
+        -6
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -4,
+        -5
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       11,
+       16,
+       8,
+       0,
+       10,
+       11,
+       12,
+       14,
+       4,
+       8,
+       10,
+       12,
+       0,
+       9,
+       0,
+       0
+      ],
+      "by_member_net": [
+       -11,
+       -16,
+       -8,
+       0,
+       -10,
+       -11,
+       -12,
+       -14,
+       -4,
+       -8,
+       -10,
+       -12,
+       0,
+       -9,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 125,
+      "net": -125,
+      "opportunities": 0,
+      "repairs": 0
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 168,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        8
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       8,
+       16,
+       16
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       16,
+       8,
+       16,
+       16
+      ],
+      "losses": 8,
+      "net": 64,
+      "opportunities": 240,
+      "repairs": 72
+     }
+    },
+    "one_union": {
+     "current": {
+      "bit_error_delta": 5,
+      "both_wrong": 126,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       3,
+       0,
+       0,
+       -2,
+       0,
+       0,
+       0,
+       0,
+       -2,
+       0,
+       0,
+       4,
+       1
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       1
+      ],
+      "losses": 4,
+      "net": 4,
+      "opportunities": 134,
+      "repairs": 8
+     },
+     "history": {
+      "bit_error_delta": 90,
+      "both_wrong": 120,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       4,
+       0,
+       0,
+       -4,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       -1,
+       4,
+       2
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       4,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       4,
+       2
+      ],
+      "losses": 5,
+      "net": 7,
+      "opportunities": 132,
+      "repairs": 12
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 176,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       8,
+       16,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       8,
+       16,
+       0
+      ],
+      "losses": 0,
+      "net": 48,
+      "opportunities": 224,
+      "repairs": 48
+     }
+    },
+    "raw_union": {
+     "current": {
+      "bit_error_delta": 43,
+      "both_wrong": 99,
+      "by_member_context_net": [
+       [
+        7,
+        -2
+       ],
+       [
+        -2,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        -5,
+        1
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        -2,
+        0
+       ],
+       [
+        3,
+        8
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        -1,
+        -4
+       ],
+       [
+        -2,
+        0
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "by_member_losses": [
+       2,
+       2,
+       3,
+       0,
+       2,
+       6,
+       1,
+       4,
+       1,
+       1,
+       6,
+       2,
+       0,
+       1,
+       0,
+       0
+      ],
+      "by_member_net": [
+       5,
+       -2,
+       2,
+       11,
+       5,
+       -4,
+       -1,
+       -2,
+       11,
+       7,
+       -5,
+       -2,
+       14,
+       5,
+       12,
+       12
+      ],
+      "by_member_repairs": [
+       7,
+       0,
+       5,
+       11,
+       7,
+       2,
+       0,
+       2,
+       12,
+       8,
+       1,
+       0,
+       14,
+       6,
+       12,
+       12
+      ],
+      "losses": 31,
+      "net": 68,
+      "opportunities": 198,
+      "repairs": 99
+     },
+     "history": {
+      "bit_error_delta": 79,
+      "both_wrong": 100,
+      "by_member_context_net": [
+       [
+        4,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        -1
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        -1,
+        3
+       ],
+       [
+        1,
+        -1
+       ],
+       [
+        -2,
+        -1
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        1,
+        -3
+       ],
+       [
+        -1,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        6,
+        6
+       ]
+      ],
+      "by_member_losses": [
+       2,
+       0,
+       4,
+       0,
+       4,
+       1,
+       2,
+       4,
+       0,
+       1,
+       4,
+       2,
+       0,
+       1,
+       0,
+       0
+      ],
+      "by_member_net": [
+       3,
+       0,
+       2,
+       11,
+       1,
+       2,
+       0,
+       -3,
+       11,
+       7,
+       -2,
+       -1,
+       16,
+       6,
+       15,
+       12
+      ],
+      "by_member_repairs": [
+       5,
+       0,
+       6,
+       11,
+       5,
+       3,
+       2,
+       1,
+       11,
+       8,
+       2,
+       1,
+       16,
+       7,
+       15,
+       12
+      ],
+      "losses": 25,
+      "net": 80,
+      "opportunities": 205,
+      "repairs": 105
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 168,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        8,
+        8
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       16,
+       0,
+       -8,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       16,
+       8,
+       16,
+       16
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       16,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       16,
+       8,
+       16,
+       16
+      ],
+      "losses": 8,
+      "net": 72,
+      "opportunities": 248,
+      "repairs": 80
+     }
+    }
+   },
+   "panel": {
+    "kv_union": {
+     "current": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "history": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 0,
+      "exact": 16,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "kv_x": {
+     "current": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 0,
+      "exact": 16,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 0,
+      "exact": 16,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "ph_full_union": {
+     "current": {
+      "abstained": 199,
+      "accepted": 57,
+      "accepted_wrong": 0,
+      "bit_errors": 514,
+      "committed_wrong_missing": 164,
+      "exact": 126,
+      "exact_cue_rows": 28,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 169
+     },
+     "history": {
+      "abstained": 187,
+      "accepted": 69,
+      "accepted_wrong": 0,
+      "bit_errors": 576,
+      "committed_wrong_missing": 166,
+      "exact": 131,
+      "exact_cue_rows": 33,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 167
+     },
+     "neither": {
+      "abstained": 192,
+      "accepted": 64,
+      "accepted_wrong": 32,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 280,
+      "exact": 80,
+      "exact_cue_rows": 16,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 280
+     }
+    },
+    "ph_full_x": {
+     "current": {
+      "abstained": 197,
+      "accepted": 59,
+      "accepted_wrong": 0,
+      "bit_errors": 512,
+      "committed_wrong_missing": 165,
+      "exact": 129,
+      "exact_cue_rows": 29,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 167
+     },
+     "history": {
+      "abstained": 192,
+      "accepted": 64,
+      "accepted_wrong": 32,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 280,
+      "exact": 74,
+      "exact_cue_rows": 16,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 280
+     },
+     "neither": {
+      "abstained": 192,
+      "accepted": 64,
+      "accepted_wrong": 32,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 280,
+      "exact": 74,
+      "exact_cue_rows": 16,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 280
+     }
+    },
+    "ph_one_union": {
+     "current": {
+      "abstained": 216,
+      "accepted": 40,
+      "accepted_wrong": 0,
+      "bit_errors": 509,
+      "committed_wrong_missing": 164,
+      "exact": 122,
+      "exact_cue_rows": 19,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 182
+     },
+     "history": {
+      "abstained": 211,
+      "accepted": 45,
+      "accepted_wrong": 0,
+      "bit_errors": 486,
+      "committed_wrong_missing": 159,
+      "exact": 124,
+      "exact_cue_rows": 19,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 182
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 280,
+      "exact": 32,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 280
+     }
+    },
+    "ph_one_x": {
+     "current": {
+      "abstained": 205,
+      "accepted": 51,
+      "accepted_wrong": 0,
+      "bit_errors": 493,
+      "committed_wrong_missing": 159,
+      "exact": 126,
+      "exact_cue_rows": 22,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 177
+     },
+     "history": {
+      "abstained": 252,
+      "accepted": 4,
+      "accepted_wrong": 2,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 272,
+      "exact": 34,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 288
+     },
+     "neither": {
+      "abstained": 252,
+      "accepted": 4,
+      "accepted_wrong": 2,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 272,
+      "exact": 34,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 288
+     }
+    },
+    "raw_union": {
+     "current": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 471,
+      "committed_wrong_missing": 0,
+      "exact": 58,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 497,
+      "committed_wrong_missing": 0,
+      "exact": 51,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1048,
+      "committed_wrong_missing": 0,
+      "exact": 8,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "raw_x": {
+     "current": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 589,
+      "committed_wrong_missing": 0,
+      "exact": 35,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1078,
+      "committed_wrong_missing": 0,
+      "exact": 7,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 1078,
+      "committed_wrong_missing": 0,
+      "exact": 7,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     }
+    }
+   },
+   "practical": {
+    "current": {
+     "accepted_wrong": true,
+     "coverage": false
+    },
+    "history": {
+     "accepted_wrong": true,
+     "coverage": false
+    },
+    "neither": {
+     "accepted_wrong": false,
+     "coverage": null
+    }
+   },
+   "same_margin": false,
+   "source_receipt": "bc619b81907535770417863a9d1aa76754c068ba62ad90b66b99af745bbe47ae"
+  },
+  "bank04": {
+   "bit_key_guards": false,
+   "both_positive": false,
+   "counts": [
+    1,
+    768,
+    1536,
+    8412
+   ],
+   "curves": {
+    "union": {
+     "0": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1100,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 22,
+        "unresolved_groups": 13,
+        "wrong_or_unresolved_groups": 172
+       },
+       {
+        "exact_cues": 25,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 170
+       },
+       {
+        "exact_cues": 25,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 171
+       },
+       {
+        "exact_cues": 25,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 171
+       },
+       {
+        "exact_cues": 25,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 171
+       },
+       {
+        "exact_cues": 25,
+        "unresolved_groups": 3,
+        "wrong_or_unresolved_groups": 171
+       }
+      ],
+      "same_first_terminal_cue": 110,
+      "sweep_histogram": [
+       0,
+       0,
+       110,
+       17,
+       1,
+       0,
+       0
+      ]
+     },
+     "1": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1112,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 26,
+        "unresolved_groups": 12,
+        "wrong_or_unresolved_groups": 164
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 160
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 161
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 161
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 161
+       },
+       {
+        "exact_cues": 29,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 161
+       }
+      ],
+      "same_first_terminal_cue": 107,
+      "sweep_histogram": [
+       0,
+       0,
+       107,
+       20,
+       1,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1088,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 512,
+        "wrong_or_unresolved_groups": 512
+       },
+       {
+        "exact_cues": 8,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 8,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 8,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 8,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 8,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 8,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       }
+      ],
+      "same_first_terminal_cue": 112,
+      "sweep_histogram": [
+       0,
+       0,
+       112,
+       16,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "x": {
+     "0": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1704,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 22,
+        "unresolved_groups": 9,
+        "wrong_or_unresolved_groups": 168
+       },
+       {
+        "exact_cues": 23,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 172
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 173
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 173
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 173
+       },
+       {
+        "exact_cues": 24,
+        "unresolved_groups": 2,
+        "wrong_or_unresolved_groups": 173
+       }
+      ],
+      "same_first_terminal_cue": 103,
+      "sweep_histogram": [
+       0,
+       0,
+       103,
+       22,
+       3,
+       0,
+       0
+      ]
+     },
+     "1": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1704,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 9,
+        "unresolved_groups": 10,
+        "wrong_or_unresolved_groups": 269
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       }
+      ],
+      "same_first_terminal_cue": 100,
+      "sweep_histogram": [
+       0,
+       0,
+       100,
+       28,
+       0,
+       0,
+       0
+      ]
+     },
+     "2": {
+      "capped_with_last_sweep_change": 0,
+      "converged": 128,
+      "episodes": 128,
+      "group_evaluations": 1704,
+      "per_cycle": [
+       {
+        "exact_cues": 0,
+        "unresolved_groups": 768,
+        "wrong_or_unresolved_groups": 768
+       },
+       {
+        "exact_cues": 9,
+        "unresolved_groups": 10,
+        "wrong_or_unresolved_groups": 269
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       },
+       {
+        "exact_cues": 10,
+        "unresolved_groups": 0,
+        "wrong_or_unresolved_groups": 264
+       }
+      ],
+      "same_first_terminal_cue": 100,
+      "sweep_histogram": [
+       0,
+       0,
+       100,
+       28,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "guards": {
+    "one_union": {
+     "adverse_keys": {
+      "current": [
+       6,
+       7,
+       13
+      ],
+      "history": [
+       5,
+       7,
+       13
+      ]
+     },
+     "at_least_13": false,
+     "history_net": -6,
+     "nonincreasing_bits": {
+      "current": false,
+      "history": false
+     },
+     "positive": false,
+     "worst_key_delta": {
+      "current": -3,
+      "history": -4
+     }
+    },
+    "raw_union": {
+     "adverse_keys": {
+      "current": [
+       7,
+       8,
+       10,
+       11,
+       15
+      ],
+      "history": [
+       7,
+       11,
+       15
+      ]
+     },
+     "at_least_13": true,
+     "history_net": 54,
+     "nonincreasing_bits": {
+      "current": false,
+      "history": false
+     },
+     "positive": true,
+     "worst_key_delta": {
+      "current": -7,
+      "history": -7
+     }
+    }
+   },
+   "pairs": {
+    "full_x": {
+     "current": {
+      "bit_error_delta": -9,
+      "both_wrong": 143,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       0,
+       0
+      ],
+      "losses": 2,
+      "net": 2,
+      "opportunities": 147,
+      "repairs": 4
+     },
+     "history": {
+      "bit_error_delta": -519,
+      "both_wrong": 135,
+      "by_member_context_net": [
+       [
+        3,
+        2
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        3,
+        7
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       5,
+       1,
+       0,
+       7,
+       10,
+       10,
+       8,
+       0,
+       6,
+       0,
+       6,
+       0,
+       6,
+       8,
+       0,
+       2
+      ],
+      "by_member_repairs": [
+       5,
+       1,
+       0,
+       7,
+       10,
+       10,
+       8,
+       0,
+       6,
+       0,
+       6,
+       0,
+       6,
+       8,
+       0,
+       2
+      ],
+      "losses": 0,
+      "net": 69,
+      "opportunities": 204,
+      "repairs": 69
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 201,
+      "by_member_context_net": [
+       [
+        3,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        -3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       0,
+       0
+      ],
+      "by_member_net": [
+       3,
+       0,
+       0,
+       -3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -4,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 7,
+      "net": -4,
+      "opportunities": 204,
+      "repairs": 3
+     }
+    },
+    "kv_union": {
+     "current": {
+      "bit_error_delta": 513,
+      "both_wrong": 0,
+      "by_member_context_net": [
+       [
+        0,
+        -3
+       ],
+       [
+        0,
+        -7
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -6,
+        -2
+       ],
+       [
+        -7,
+        -5
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        -4,
+        -7
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -6,
+        -6
+       ],
+       [
+        -7,
+        -7
+       ],
+       [
+        -7,
+        -7
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -6,
+        -6
+       ]
+      ],
+      "by_member_losses": [
+       3,
+       7,
+       0,
+       8,
+       12,
+       4,
+       11,
+       16,
+       12,
+       14,
+       14,
+       16,
+       6,
+       10,
+       0,
+       12
+      ],
+      "by_member_net": [
+       -3,
+       -7,
+       0,
+       -8,
+       -12,
+       -4,
+       -11,
+       -16,
+       -12,
+       -14,
+       -14,
+       -16,
+       -6,
+       -10,
+       0,
+       -12
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 145,
+      "net": -145,
+      "opportunities": 0,
+      "repairs": 0
+     },
+     "history": {
+      "bit_error_delta": 465,
+      "both_wrong": 0,
+      "by_member_context_net": [
+       [
+        0,
+        -6
+       ],
+       [
+        0,
+        -7
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -4,
+        -2
+       ],
+       [
+        -5,
+        -1
+       ],
+       [
+        -3,
+        -3
+       ],
+       [
+        -2,
+        -6
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        -8,
+        -8
+       ],
+       [
+        -5,
+        -5
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -7,
+        -7
+       ]
+      ],
+      "by_member_losses": [
+       6,
+       7,
+       0,
+       6,
+       6,
+       6,
+       8,
+       16,
+       10,
+       16,
+       10,
+       16,
+       10,
+       4,
+       0,
+       14
+      ],
+      "by_member_net": [
+       -6,
+       -7,
+       0,
+       -6,
+       -6,
+       -6,
+       -8,
+       -16,
+       -10,
+       -16,
+       -10,
+       -16,
+       -10,
+       -4,
+       0,
+       -14
+      ],
+      "by_member_repairs": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 135,
+      "net": -135,
+      "opportunities": 0,
+      "repairs": 0
+     },
+     "neither": {
+      "bit_error_delta": 32,
+      "both_wrong": 208,
+      "by_member_context_net": [
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       8,
+       8,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       0
+      ],
+      "by_member_repairs": [
+       8,
+       8,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       0
+      ],
+      "losses": 0,
+      "net": 48,
+      "opportunities": 256,
+      "repairs": 48
+     }
+    },
+    "one_union": {
+     "current": {
+      "bit_error_delta": 25,
+      "both_wrong": 136,
+      "by_member_context_net": [
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        0
+       ],
+       [
+        -1,
+        -2
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        -3
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       2,
+       3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       3,
+       0,
+       0
+      ],
+      "by_member_net": [
+       4,
+       -1,
+       0,
+       0,
+       0,
+       0,
+       -2,
+       -3,
+       2,
+       0,
+       0,
+       0,
+       0,
+       -3,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       4,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 9,
+      "net": -3,
+      "opportunities": 142,
+      "repairs": 6
+     },
+     "history": {
+      "bit_error_delta": 22,
+      "both_wrong": 124,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -2,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -1,
+        -2
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       4,
+       1,
+       3,
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       -4,
+       0,
+       -3,
+       2,
+       0,
+       0,
+       0,
+       0,
+       -2,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 11,
+      "net": -6,
+      "opportunities": 129,
+      "repairs": 5
+     },
+     "neither": {
+      "bit_error_delta": 0,
+      "both_wrong": 200,
+      "by_member_context_net": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        -8,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_net": [
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       -8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "by_member_repairs": [
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "losses": 8,
+      "net": 0,
+      "opportunities": 208,
+      "repairs": 8
+     }
+    },
+    "raw_union": {
+     "current": {
+      "bit_error_delta": 126,
+      "both_wrong": 107,
+      "by_member_context_net": [
+       [
+        3,
+        0
+       ],
+       [
+        7,
+        -1
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        -2,
+        6
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        0,
+        -2
+       ],
+       [
+        -3,
+        -2
+       ],
+       [
+        1,
+        -1
+       ],
+       [
+        0,
+        -2
+       ],
+       [
+        -3,
+        -4
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        2,
+        -1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        -1,
+        -2
+       ]
+      ],
+      "by_member_losses": [
+       1,
+       1,
+       0,
+       3,
+       0,
+       0,
+       0,
+       2,
+       9,
+       2,
+       4,
+       7,
+       2,
+       2,
+       0,
+       5
+      ],
+      "by_member_net": [
+       3,
+       6,
+       14,
+       4,
+       4,
+       12,
+       4,
+       -2,
+       -5,
+       0,
+       -2,
+       -7,
+       6,
+       1,
+       4,
+       -3
+      ],
+      "by_member_repairs": [
+       4,
+       7,
+       14,
+       7,
+       4,
+       12,
+       4,
+       0,
+       4,
+       2,
+       2,
+       0,
+       8,
+       3,
+       4,
+       2
+      ],
+      "losses": 38,
+      "net": 39,
+      "opportunities": 184,
+      "repairs": 77
+     },
+     "history": {
+      "bit_error_delta": 56,
+      "both_wrong": 99,
+      "by_member_context_net": [
+       [
+        4,
+        -2
+       ],
+       [
+        6,
+        -1
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        -4,
+        4
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        2,
+        5
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        -2,
+        -5
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        0,
+        -1
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        -2,
+        -3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        -4
+       ]
+      ],
+      "by_member_losses": [
+       2,
+       1,
+       0,
+       4,
+       0,
+       1,
+       0,
+       7,
+       4,
+       1,
+       3,
+       5,
+       2,
+       0,
+       0,
+       6
+      ],
+      "by_member_net": [
+       2,
+       5,
+       15,
+       0,
+       8,
+       7,
+       8,
+       -7,
+       1,
+       -1,
+       3,
+       -5,
+       4,
+       12,
+       6,
+       -4
+      ],
+      "by_member_repairs": [
+       4,
+       6,
+       15,
+       4,
+       8,
+       8,
+       8,
+       0,
+       5,
+       0,
+       6,
+       0,
+       6,
+       12,
+       6,
+       2
+      ],
+      "losses": 36,
+      "net": 54,
+      "opportunities": 189,
+      "repairs": 90
+     },
+     "neither": {
+      "bit_error_delta": 32,
+      "both_wrong": 200,
+      "by_member_context_net": [
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        -8,
+        0
+       ]
+      ],
+      "by_member_losses": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8
+      ],
+      "by_member_net": [
+       8,
+       8,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       -8
+      ],
+      "by_member_repairs": [
+       8,
+       8,
+       16,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       16,
+       0
+      ],
+      "losses": 8,
+      "net": 40,
+      "opportunities": 248,
+      "repairs": 48
+     }
+    }
+   },
+   "panel": {
+    "kv_union": {
+     "current": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "history": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 952,
+      "committed_wrong_missing": 0,
+      "exact": 0,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "kv_x": {
+     "current": {
+      "abstained": 0,
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "committed_wrong_missing": 0,
+      "exact": 256,
+      "exact_cue_rows": 128,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 0
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 952,
+      "committed_wrong_missing": 0,
+      "exact": 0,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 952,
+      "committed_wrong_missing": 0,
+      "exact": 0,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "ph_full_union": {
+     "current": {
+      "abstained": 205,
+      "accepted": 51,
+      "accepted_wrong": 0,
+      "bit_errors": 513,
+      "committed_wrong_missing": 168,
+      "exact": 111,
+      "exact_cue_rows": 25,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 171
+     },
+     "history": {
+      "abstained": 198,
+      "accepted": 58,
+      "accepted_wrong": 0,
+      "bit_errors": 465,
+      "committed_wrong_missing": 159,
+      "exact": 121,
+      "exact_cue_rows": 29,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 161
+     },
+     "neither": {
+      "abstained": 224,
+      "accepted": 32,
+      "accepted_wrong": 16,
+      "bit_errors": 984,
+      "committed_wrong_missing": 264,
+      "exact": 48,
+      "exact_cue_rows": 8,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 264
+     }
+    },
+    "ph_full_x": {
+     "current": {
+      "abstained": 207,
+      "accepted": 49,
+      "accepted_wrong": 0,
+      "bit_errors": 522,
+      "committed_wrong_missing": 171,
+      "exact": 109,
+      "exact_cue_rows": 24,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 173
+     },
+     "history": {
+      "abstained": 216,
+      "accepted": 40,
+      "accepted_wrong": 20,
+      "bit_errors": 984,
+      "committed_wrong_missing": 264,
+      "exact": 52,
+      "exact_cue_rows": 10,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 264
+     },
+     "neither": {
+      "abstained": 216,
+      "accepted": 40,
+      "accepted_wrong": 20,
+      "bit_errors": 984,
+      "committed_wrong_missing": 264,
+      "exact": 52,
+      "exact_cue_rows": 10,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 264
+     }
+    },
+    "ph_one_union": {
+     "current": {
+      "abstained": 208,
+      "accepted": 48,
+      "accepted_wrong": 0,
+      "bit_errors": 488,
+      "committed_wrong_missing": 159,
+      "exact": 114,
+      "exact_cue_rows": 22,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 172
+     },
+     "history": {
+      "abstained": 201,
+      "accepted": 55,
+      "accepted_wrong": 0,
+      "bit_errors": 443,
+      "committed_wrong_missing": 152,
+      "exact": 127,
+      "exact_cue_rows": 26,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 164
+     },
+     "neither": {
+      "abstained": 224,
+      "accepted": 32,
+      "accepted_wrong": 16,
+      "bit_errors": 984,
+      "committed_wrong_missing": 264,
+      "exact": 48,
+      "exact_cue_rows": 8,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 264
+     }
+    },
+    "ph_one_x": {
+     "current": {
+      "abstained": 205,
+      "accepted": 51,
+      "accepted_wrong": 0,
+      "bit_errors": 479,
+      "committed_wrong_missing": 159,
+      "exact": 117,
+      "exact_cue_rows": 22,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 168
+     },
+     "history": {
+      "abstained": 216,
+      "accepted": 40,
+      "accepted_wrong": 20,
+      "bit_errors": 984,
+      "committed_wrong_missing": 259,
+      "exact": 60,
+      "exact_cue_rows": 9,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 269
+     },
+     "neither": {
+      "abstained": 216,
+      "accepted": 40,
+      "accepted_wrong": 20,
+      "bit_errors": 984,
+      "committed_wrong_missing": 259,
+      "exact": 60,
+      "exact_cue_rows": 9,
+      "wrong_among_accepted": 0.5,
+      "wrong_missing_groups": 269
+     }
+    },
+    "raw_union": {
+     "current": {
+      "abstained": 255,
+      "accepted": 1,
+      "accepted_wrong": 0,
+      "bit_errors": 387,
+      "committed_wrong_missing": 0,
+      "exact": 72,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": 0.0,
+      "wrong_missing_groups": 512
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 409,
+      "committed_wrong_missing": 0,
+      "exact": 67,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 952,
+      "committed_wrong_missing": 0,
+      "exact": 8,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 512
+     }
+    },
+    "raw_x": {
+     "current": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 520,
+      "committed_wrong_missing": 0,
+      "exact": 39,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     },
+     "history": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 972,
+      "committed_wrong_missing": 0,
+      "exact": 4,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     },
+     "neither": {
+      "abstained": 256,
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 972,
+      "committed_wrong_missing": 0,
+      "exact": 4,
+      "exact_cue_rows": 0,
+      "wrong_among_accepted": null,
+      "wrong_missing_groups": 768
+     }
+    }
+   },
+   "practical": {
+    "current": {
+     "accepted_wrong": true,
+     "coverage": false
+    },
+    "history": {
+     "accepted_wrong": true,
+     "coverage": false
+    },
+    "neither": {
+     "accepted_wrong": false,
+     "coverage": null
+    }
+   },
+   "same_margin": false,
+   "source_receipt": "3221ced19c2f74070fb72b628491f8bb124b7509cf50bda4c8e91db86ec1a552"
+  }
+ },
+ "joint": false,
+ "leave_one_out_mean_net": {
+  "bank01,bank02,bank03": {
+   "one_union": -2.0,
+   "raw_union": 80.0
+  },
+  "bank01,bank02,bank04": {
+   "one_union": -6.333333333333333,
+   "raw_union": 71.33333333333333
+  },
+  "bank01,bank03,bank04": {
+   "one_union": -4.333333333333333,
+   "raw_union": 71.0
+  },
+  "bank02,bank03,bank04": {
+   "one_union": 0.6666666666666666,
+   "raw_union": 71.66666666666667
+  }
+ }
+}

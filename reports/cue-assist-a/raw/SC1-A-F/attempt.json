@@ -1,0 +1,68 @@
+{
+  "banks": {
+    "fixture00": [
+      1,
+      768,
+      1536,
+      9644
+    ]
+  },
+  "count_order": [
+    "W_build_attempts",
+    "trajectories",
+    "two_context_receiver_matmuls",
+    "free_group_evaluations"
+  ],
+  "cpu_seconds": 0.11325600000000002,
+  "files": {
+    "fixture00/W.npy": {
+      "bytes": 32896,
+      "sha256": "1178012cfabf4396f9f9ad54a9b03e444d2bc7948706683932866d3c6f441dd5"
+    },
+    "fixture00/arms.npz": {
+      "bytes": 60465,
+      "sha256": "2debeb42770833cda1099cb615bc99e9d30771a3294e1928e0083aa03786866d"
+    },
+    "fixture00/counts.npy": {
+      "bytes": 160,
+      "sha256": "a50a679a9923669685dee2f5473dfaade7d55a82defa29e96cedce70ec2a1288"
+    },
+    "fixture00/result.json": {
+      "bytes": 195019,
+      "sha256": "214eaeb9dc2c2d28a63b3220c050fbb4eb77e3c4a558f36dbf395881f2cfb40b"
+    },
+    "fixture00/trajectories.npz": {
+      "bytes": 14978,
+      "sha256": "25d1745e49cffbed68ca1487e66664126a68e9d501324d3eb511295dec8fb3d9"
+    }
+  },
+  "generating_commit": "e7e1e29046ba9be9d818e672207af7ff5f055f6b",
+  "interop": 1,
+  "job_id": "SC1-A-F",
+  "numpy": "2.5.4",
+  "output_dir": "/private/tmp/soam-cue-assist-a/reports/cue-assist-a/raw/SC1-A-F",
+  "phase": "fixture",
+  "python": "3.12.13 (main, May  4 2026, 21:02:19) [Clang 22.1.3 ]",
+  "release_sha256": "c917e91dabb31407a13c3daf1a62e85c3898e38e7f32afd27356616c276266c3",
+  "roots": [
+    "fixture00"
+  ],
+  "shared_dir": "/Users/spencerneilan/workspace/soam/reports/cue-assist-campaign/shared",
+  "source_fingerprint": "6f6cd189cdd4af0568ff110018641c06197381363a6c85eeaabf0ffec10dd6eb",
+  "source_hashes": {
+    "docs/SYMMETRIC_CUE_ASSIST.md": "a54e523c685bc2f210084dfd3ce734b1462c20b8798e4fc653d99353649e2cc9",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "reports/cue-assist-a/execution.md": "bc45ee16b6693d75feb6683756276201ad294a489d6af1cda462219821b60d3f",
+    "reports/cue-assist-a/proposal.md": "4f24b3d2cbb59d9f4e6ccd91e1dc139f6bcbd7dbf4b3fc717360633f4fc8fc3b",
+    "reports/cue-assist-a/reconciliation.md": "cb5402d92979da4833fbc1999b1b6227c64dbd428ed9827e38f99786e36777c9",
+    "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+    "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+    "soam/cue_assist_hopfield.py": "445d393fe7f97466c62d0616fcf474d9d9c3e372c8d3282b2b761809a9e9ddbf",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+  },
+  "status": "complete",
+  "threads": 1,
+  "torch": "2.14.1",
+  "wall_seconds": 0.12071679206565022
+}
