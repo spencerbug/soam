@@ -1,0 +1,37 @@
+{
+  "id": "SC1-J-V2",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "verify.py"
+  ],
+  "cwd": "/private/tmp/soam-cue-assist-judge",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 59.0,
+    "wall_seconds": 119.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T00:04:36Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        87875,
+        87985,
+        87986
+      ],
+      "rss_bytes": 24182784,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 5.6,
+      "elapsed_seconds": 0.0171960829757154
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24182784,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 87985,
+  "supervisor_pid": 87875,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0276173749007285,
+  "cpu_seconds": 0.07228799999999999,
+  "completed_utc": "2026-11-26T00:04:37Z"
+}

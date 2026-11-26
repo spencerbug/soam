@@ -1,8 +1,8 @@
 {
   "campaign": "SOAM-127",
-  "phase": "both read-only report reductions complete; locks pending",
+  "phase": "adjudicated; all scored work closed",
   "started_utc": "2026-11-25T23:45:37Z",
-  "numerical_budget_status": "owner approved",
+  "numerical_budget_status": "closed; nine unused build slots expire",
   "design_sources": {
     "baseline": "8fbe64e",
     "selection": "cc281e5",
@@ -61,6 +61,22 @@
       "sampled_peak_rss": 24477696
     },
     {
+      "job": "SC1-J-V2",
+      "builds": 0,
+      "status": "complete",
+      "cpu_s": 0.07228799999999999,
+      "wall_s": 1.0276173749007285,
+      "sampled_peak_rss": 24182784
+    },
+    {
+      "job": "SC1-Q",
+      "builds": 0,
+      "status": "complete",
+      "cpu_s": 0.12423999999999999,
+      "wall_s": 1.030586333014071,
+      "sampled_peak_rss": 23330816
+    },
+    {
       "job": "SC1-S-D",
       "builds": 4,
       "status": "complete",
@@ -78,10 +94,20 @@
     }
   ],
   "active_numerical_jobs": [],
-  "failed_numerical_jobs": [],
+  "failed_numerical_jobs": [
+    {
+      "job": "SC1-J-V",
+      "builds": 0,
+      "status": "stopped",
+      "cpu_s": 0.005451000000000001,
+      "wall_s": 0.005345667013898492,
+      "sampled_peak_rss": 0,
+      "diagnosis": "Sandbox denied supervisor process-tree sampling before any verifier result. Recovery SC1-J-V2 reran the unchanged sealed script. Both jobs costed; zero builds."
+    }
+  ],
   "fits_or_store_builds_consumed": 15,
-  "numerical_cpu_seconds_consumed": 8.212197,
-  "summed_numerical_job_wall_seconds_consumed": 13.38748,
+  "numerical_cpu_seconds_consumed": 8.414176,
+  "summed_numerical_job_wall_seconds_consumed": 15.451029,
   "scientific_data_exposure": [
     "bank01",
     "bank02",
@@ -114,5 +140,34 @@
     "existing_data_removed": false
   },
   "fixture_exposure": true,
-  "last_update_utc": "2026-11-26T00:00:06+00:00"
+  "last_update_utc": "2026-11-26T00:04:50+00:00",
+  "actual_resource_attribution": {
+    "A": {
+      "build_credits": 7.5,
+      "cpu_s": 4.465191,
+      "summed_job_wall_s": 7.211515
+    },
+    "B": {
+      "build_credits": 7.5,
+      "cpu_s": 3.871246,
+      "summed_job_wall_s": 7.206551
+    },
+    "adjudication": {
+      "build_credits": 0.0,
+      "cpu_s": 0.077739,
+      "summed_job_wall_s": 1.032963
+    }
+  },
+  "scientific_overlap": {
+    "start_utc": "2026-11-25T23:57:33Z",
+    "completion_utc": "2026-11-25T23:57:35Z",
+    "summed_sampled_tree_peak_bytes": 607666176,
+    "limits": "Per-track RSS summed from distinct supervisors. One-second samples can miss peaks and double-count shared resident pages. System memory pressure reported 90 percent free after the runs. No uncontended latency measurement."
+  },
+  "published": false,
+  "scientific_rows": 3072,
+  "scientific_ordinary_labeled_responses": 24576,
+  "scientific_independent_banks": 4,
+  "followup": "No additional experiment in this allocation. Owner decision pending on prospective noisy-cue question.",
+  "current_judge": "Independent adjudication complete; no clarification rounds. Causal repeated-settling criterion failed. Compatible-key lookup supported for this assay."
 }

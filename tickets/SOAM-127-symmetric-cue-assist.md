@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-127"
 title: "Evaluate a two-stage symmetric cue-completion assist"
 type: "research"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "xhigh"
 milestone: "M1"
@@ -35,8 +35,8 @@ One paired, nonspatial cue-completion experiment. The [owning study document](..
 ## Acceptance criteria
 
 - [x] Freeze hypotheses, common task, mandatory controls and a finite, reviewable allocation.
-- [ ] Verify the source, execute the approved inventory or document the precise stopping condition.
-- [ ] Preserve costs, exposure, all outcome guards, independent adjudication and a scoped routing decision.
+- [x] Verify the source, execute the approved inventory or document the precise stopping condition.
+- [x] Preserve costs, exposure, all outcome guards, independent adjudication and a scoped routing decision.
 
 ## Metrics / evidence
 
@@ -48,4 +48,6 @@ Measure cue quality, downstream retrieval, individual-item harms and commitments
 
 ## Completion record
 
-The owner authorized one nonspatial cue-completion experiment, then approved 24 builds, 600 CPU seconds, 1,200 summed job-wall seconds, 2 GiB aggregate memory and 128 MiB artifacts after checking free disk space. Two Astra researchers committed independent proposals (42f0df5 and 3622667) and reciprocal reviews (de9947e and 447f562). Method and adjudication rules are frozen. The judge remains outside design. The shared engineering fixture and both track fixtures passed. The four fresh development banks and clean receivers are materialized, bringing consumption to seven builds before the two scored track jobs. The release manifests freeze the source, inputs and operation counts. Both scored jobs completed simultaneously at 23:57 UTC on the four banks. Fifteen total builds were consumed including the fixtures, without failures. Next lock the reports with their raw evidence, adjudicate independently and integrate sequentially. [Protocol](../docs/SYMMETRIC_CUE_ASSIST.md) · [Resource ledger](../reports/cue-assist-campaign/ledger.json)
+The owner selected one two-stage nonspatial experiment and approved a fresh 24-build budget after the disk check. The two independent proposals (42f0df5 and 3622667) were reconciled before implementation. The common protocol was frozen at 3f416fd. Fixture00 and independent development banks bank01 through bank04 used fresh seeds and previously unseen masks. SC1-A-D and SC1-B-D ran concurrently on a single CPU thread per process tree. The two reports were locked together at e3d92b7 and sequentially integrated at ead8935 and 3dc0cc4. The fresh judge accepted the execution and recommends lookup for this assay. Its independent raw-logit and input-collision checks reproduced the results. The first audit supervisor stopped on process-monitor permissions; its unchanged recovery completed. No scientific job failed. No clarification round or follow-up experiment was required. The judge proposes a separately selected nonspatial corruption study. All four science roots are exposed and this budget is closed.
+
+The engineering fixture passed the shared clean ceiling, no-write, clamp and observability checks. Both integrated custody regressions passed with zero fits. Static Ruff checks and ticket validation passed. See the [four-bank synthesis](../reports/SYMMETRIC_CUE_ASSIST.md), [independent judgment](../reports/cue-assist-campaign/adjudication/judgment.md), [paired source lock](../reports/cue-assist-campaign/joint-lock.json), and [cumulative resource ledger](../reports/cue-assist-campaign/ledger.json).

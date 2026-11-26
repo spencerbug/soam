@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-128"
 title: "Test the contribution of symmetric cue completion"
 type: "experiment"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "high"
 milestone: "M1"
@@ -34,9 +34,9 @@ One paired, nonspatial cue-completion experiment. The [owning study document](..
 
 ## Acceptance criteria
 
-- [ ] Freeze hypotheses, common task, mandatory controls and a finite, reviewable allocation.
-- [ ] Verify the source, execute the approved inventory or document the precise stopping condition.
-- [ ] Preserve costs, exposure, all outcome guards, independent adjudication and a scoped routing decision.
+- [x] Freeze hypotheses, common task, mandatory controls and a finite, reviewable allocation.
+- [x] Verify the source, execute the approved inventory or document the precise stopping condition.
+- [x] Preserve costs, exposure, all outcome guards, independent adjudication and a scoped routing decision.
 
 ## Metrics / evidence
 
@@ -48,4 +48,6 @@ Measure cue quality, downstream retrieval, individual-item harms and commitments
 
 ## Completion record
 
-Study design started. There are zero fits, new exposures or running simulations. Judge stands by outside design. See the [owning checkpoint](../docs/SYMMETRIC_CUE_ASSIST.md) before resuming.
+Researcher A committed an independent proposal at 42f0df5 and its reciprocal review at de9947e. Scientific source e7e1e29 and analysis source d778234 produced the jointly locked submission a1e2f76. Full settling gained 54–81 exact responses over the raw two-view input per bank. Against one sweep on the same trajectory the differences were −14, +1, +7 and −6 per 256 history-resolvable cases. No bank met the +13 margin. Individual items were harmed and the ambiguous accepted-wrong guard failed throughout. The judge independently verified the primary effects and bit errors. [Researcher report and source receipts](../reports/cue-assist-a/report.md).
+
+The engineering fixture passed the shared clean ceiling, no-write, clamp and observability checks. Both integrated custody regressions passed with zero fits. Static Ruff checks and ticket validation passed. See the [four-bank synthesis](../reports/SYMMETRIC_CUE_ASSIST.md), [independent judgment](../reports/cue-assist-campaign/adjudication/judgment.md), [paired source lock](../reports/cue-assist-campaign/joint-lock.json), and [cumulative resource ledger](../reports/cue-assist-campaign/ledger.json).

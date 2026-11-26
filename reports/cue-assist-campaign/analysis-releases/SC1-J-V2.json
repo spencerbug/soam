@@ -1,0 +1,16 @@
+{
+  "id": "SC1-J-V2",
+  "release_condition": "Both report/manifests locked, packet delivered to independent judge, and the chosen checks and verifier source SHA-256 recorded before audit.",
+  "fits": 0,
+  "root_count": 4,
+  "cpu_seconds": 59,
+  "wall_seconds": 119,
+  "memory_bytes": 1073741824,
+  "artifact_bytes": 13631488,
+  "script_and_report_directory": "/private/tmp/soam-cue-assist-judge",
+  "supervisor_receipt": "/Users/spencerneilan/workspace/soam/reports/cue-assist-campaign/jobs/SC1-J-V2.json",
+  "numerical_inventory": "Audit saved A/B output arrays and raw inputs up to once per chosen check, with at least one check per track. Optional replay up to 64 fixed sensory inputs per track, six sweeps per symmetric read, 64 conventional scans and 256 two-context receiver reads total. Record actual counts and do not claim repeated acquisition from replay.",
+  "recovers": "SC1-J-V",
+  "reason": "Sandbox denied ps at first process-tree sample; supervisor killed child, no verification result emitted. Same locked script and data. Coordinator uses approved monitor permission.",
+  "script_sha256": "63df31d28d23aea43d90a9fa8fc0d0fff6bb39048ebf85797b5b1b831fdbde0c"
+}

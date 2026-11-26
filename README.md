@@ -1,6 +1,6 @@
 # SOAM — Self-Organizing Attractor Memory
 
-**November 25 cue-assist study.** SOAM-127–129 tests whether a sparse symmetric cue memory improves retrieval through one frozen context-conditioned receiver. The four-bank protocol and its fresh 24-build allocation are recorded in the [study checkpoint](tickets/SOAM-127-symmetric-cue-assist.md).
+**November 25 cue-assist study complete.** One symmetric sweep improved exact recall on partial cues. Further settling missed the required gain on all four banks and accepted wrong responses on indistinguishable twins. Two-view lookup recovered every identifiable payload and abstained on every ambiguous case. [Results](reports/SYMMETRIC_CUE_ASSIST.md) · [Independent judgment](reports/cue-assist-campaign/adjudication/judgment.md).
 
 **November25 information campaign complete:** [SOAM-122–126](tickets/SOAM-122-associative-information-campaign.md) completed two paired rounds with54fits. [Report](reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) · [Independent judgment](reports/associative-information-campaign/judge-final.md). SDM weighting improved aggregate exact recall but failed reliability guards; privileged neural controller-input localization passed. Ordinary retrieval and modulation-specific advantage remain unresolved. Retain the table for this separated-key task; no successor selected.
 

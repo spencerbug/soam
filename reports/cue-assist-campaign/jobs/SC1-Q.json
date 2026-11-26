@@ -1,0 +1,42 @@
+{
+  "id": "SC1-Q",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "reports/cue-assist-campaign/test_evidence.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 10.0,
+    "wall_seconds": 20.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T00:03:18Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        87396,
+        87397,
+        87398
+      ],
+      "rss_bytes": 23330816,
+      "cpu_seconds_snapshot": 0.04,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.020024040946736932
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 23330816,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 87397,
+  "supervisor_pid": 87396,
+  "returncode": 0,
+  "execution_wall_seconds": 1.030586333014071,
+  "cpu_seconds": 0.12423999999999999,
+  "completed_utc": "2026-11-26T00:03:19Z"
+}
