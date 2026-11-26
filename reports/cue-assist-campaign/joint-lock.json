@@ -1,0 +1,26 @@
+{
+  "campaign": "SOAM-127",
+  "protocol_commit": "3f416fd",
+  "submissions": {
+    "a": {
+      "commit": "a1e2f76f988503959fe6d7327432bd45a3d76e16",
+      "locked_files_sha256": {
+        "report.md": "0d68807bb119849611ba23bd1ae312e33a240d6b0b9c4ad1bec4da777e96cc0b",
+        "raw-manifest.json": "2ec93d7439033ba6afa13c088eb11e858cd329913eb1844cc52fc4b6d56bdd9e",
+        "paired-evidence.json": "f7e87a7156cb992970caefd28a6b23e17e90c8ac150356cd87494dea07dfedf5"
+      },
+      "raw_count": 27,
+      "raw_bytes": 1528915
+    },
+    "b": {
+      "commit": "411d1c50cfc332987dbfccd2ff73f657eaccd563",
+      "locked_files_sha256": {
+        "report.md": "5a023ce13559198da3edf1a8b7a2b54da71079adcb0bcc3a8ce19a1845492811",
+        "raw-manifest.json": "db47704cca303c405c2b62a935293494c13906fc7c622475207c25cd6029d30c",
+        "analysis/evidence.json": "ac0e2e54d02fac46c51909ad3cddaea75d8028d497fb4938533de38dbcc10b34"
+      },
+      "raw_count": 22,
+      "raw_bytes": 1431941
+    }
+  }
+}
