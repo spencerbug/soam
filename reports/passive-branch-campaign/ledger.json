@@ -214,5 +214,18 @@
       "0c8059d",
       "406296a"
     ]
-  }
+  },
+  "storage_measurement_commit": "53fa32b25e44b4a8bb91dd165580e6203e189dd0",
+  "accounted_new_artifacts_bytes": 21217280,
+  "storage_breakdown": {
+    "main_new_or_changed_files_bytes": 7282688,
+    "whole_isolated_a_bytes": 3510272,
+    "whole_isolated_b_bytes": 3522560,
+    "whole_isolated_judge_bytes": 20480,
+    "reachable_loose_git_objects_bytes": 6881280,
+    "reachable_packed_git_records_bytes": 0
+  },
+  "storage_measurement_limits": "Allocated working-tree files and reachable new Git objects at findings closure. Includes both complete sparse worktrees and independent judge scratch; excludes shared OS caches, reflogs and the final ledger-only commit. APFS sharing and rounding affect estimates.",
+  "closed_utc": "2026-11-26T18:08:12+00:00",
+  "elapsed_campaign_seconds": 1363
 }
