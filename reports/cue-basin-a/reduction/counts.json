@@ -1,0 +1,131 @@
+{
+  "all": {
+    "clean_fixed": 18,
+    "coordinates": {
+      "distinguishing": {
+        "strict_persistence / strict_restoration": 186,
+        "wrong_update / wrong_update": 70
+      },
+      "shared": {
+        "strict_persistence / strict_restoration": 767,
+        "tie_persistence / omission": 1
+      }
+    },
+    "memories": 64
+  },
+  "banks": {
+    "PB1-bank01": {
+      "clean_fixed": 4,
+      "coordinates": {
+        "distinguishing": {
+          "strict_persistence / strict_restoration": 48,
+          "wrong_update / wrong_update": 16
+        },
+        "shared": {
+          "strict_persistence / strict_restoration": 192
+        }
+      },
+      "memories": 16,
+      "storage": {
+        "active_state_bytes_per_trajectory": 512,
+        "archived_arrays_bytes": {
+          "D": 16384,
+          "R": 4096,
+          "W": 32768,
+          "packed": 64
+        },
+        "diagnostic_compressed_file_bytes": 17899,
+        "fields_bytes_per_visit": 32,
+        "input_archive_file_bytes": {
+          "evaluator.npz": 1713,
+          "parameters.npz": 19151
+        }
+      }
+    },
+    "PB1-bank02": {
+      "clean_fixed": 7,
+      "coordinates": {
+        "distinguishing": {
+          "strict_persistence / strict_restoration": 50,
+          "wrong_update / wrong_update": 14
+        },
+        "shared": {
+          "strict_persistence / strict_restoration": 192
+        }
+      },
+      "memories": 16,
+      "storage": {
+        "active_state_bytes_per_trajectory": 512,
+        "archived_arrays_bytes": {
+          "D": 16384,
+          "R": 4096,
+          "W": 32768,
+          "packed": 64
+        },
+        "diagnostic_compressed_file_bytes": 17478,
+        "fields_bytes_per_visit": 32,
+        "input_archive_file_bytes": {
+          "evaluator.npz": 1706,
+          "parameters.npz": 19225
+        }
+      }
+    },
+    "PB1-bank03": {
+      "clean_fixed": 2,
+      "coordinates": {
+        "distinguishing": {
+          "strict_persistence / strict_restoration": 43,
+          "wrong_update / wrong_update": 21
+        },
+        "shared": {
+          "strict_persistence / strict_restoration": 192
+        }
+      },
+      "memories": 16,
+      "storage": {
+        "active_state_bytes_per_trajectory": 512,
+        "archived_arrays_bytes": {
+          "D": 16384,
+          "R": 4096,
+          "W": 32768,
+          "packed": 64
+        },
+        "diagnostic_compressed_file_bytes": 19196,
+        "fields_bytes_per_visit": 32,
+        "input_archive_file_bytes": {
+          "evaluator.npz": 1707,
+          "parameters.npz": 19393
+        }
+      }
+    },
+    "PB1-bank04": {
+      "clean_fixed": 5,
+      "coordinates": {
+        "distinguishing": {
+          "strict_persistence / strict_restoration": 45,
+          "wrong_update / wrong_update": 19
+        },
+        "shared": {
+          "strict_persistence / strict_restoration": 191,
+          "tie_persistence / omission": 1
+        }
+      },
+      "memories": 16,
+      "storage": {
+        "active_state_bytes_per_trajectory": 512,
+        "archived_arrays_bytes": {
+          "D": 16384,
+          "R": 4096,
+          "W": 32768,
+          "packed": 64
+        },
+        "diagnostic_compressed_file_bytes": 18105,
+        "fields_bytes_per_visit": 32,
+        "input_archive_file_bytes": {
+          "evaluator.npz": 1712,
+          "parameters.npz": 18853
+        }
+      }
+    }
+  }
+}
