@@ -1,0 +1,74 @@
+{
+  "analysis_commit": "66d09b5676c8086079f3327200ac91d8236fa080",
+  "campaign": "PB1",
+  "scientific_commit": "b73429e21c1575fa1578b888eb4bd88444b7d03c",
+  "source_hashes": {
+    "docs/PASSIVE_BRANCH_COMPLETION.md": "8658b7d818c32f86f47fe72f2f74a4f32e6cc8c2232afa6a6d268325ab430536",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+    "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+    "soam/cue_assist_lookup.py": "dc4390210b03a3738c21f369f5d44ffa19107d519c65661a2887140b1fa3ace4",
+    "soam/passive_branch_common.py": "2b57ce10c83dd34ebd8e2bd2f7b1861e5274f73483e220dc95e9a51aab0a6e00",
+    "soam/passive_branch_lanes.py": "727b020ad1b1934c47a40ab23c7a78fcbbeaace646a258e85ca4ab3d0c03998d",
+    "soam/passive_branch_restart.py": "ae42173405a6ac1c60ad95a0288b1d74e31beac596d43e92a48da2c970ef4c65",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+  },
+  "submission": {
+    "analysis/evidence.json": {
+      "bytes": 48259,
+      "sha256": "8e195370a19a2344a317eb847fb5dbe7410451fdd750e43bc33d750fa1f8c72f"
+    },
+    "analyze.py": {
+      "bytes": 12802,
+      "sha256": "d0816f09d216a95db7c3ad8cf5b2e39870e48a02d4be7b1c33776f8f75bc8586"
+    },
+    "execution.md": {
+      "bytes": 3323,
+      "sha256": "d432240b23b7cb98c3a5705a68c4124868023499803dedbf3b52953469787bf2"
+    },
+    "proposal.md": {
+      "bytes": 12576,
+      "sha256": "65ca32b1e2e6b1b43dc1238a83cf3e30dd3a4c0e241f282718d49383de76d9c8"
+    },
+    "raw-manifest.json": {
+      "bytes": 5418,
+      "sha256": "f704e53ca86faaa29e4c64b5973f435b9fc0869055f9017b714a658633c562a9"
+    },
+    "report.md": {
+      "bytes": 16174,
+      "sha256": "45c65be667e1af94cbaa68a71e105d609cbd0dbc6da1eb10d1e844996bee94f0"
+    },
+    "reviewed-design.md": {
+      "bytes": 4792,
+      "sha256": "e6b3c7feaa3aae1694e1a4269b7e7fa778c3014286f4fa19e166854b5d3bde35"
+    }
+  },
+  "ticket": "SOAM-132",
+  "upstream_receipts": {
+    "reports/passive-branch-campaign/jobs/PB1-A-D.json": {
+      "bytes": 1406,
+      "sha256": "c82db79a86942eb08ca9ec1f388b51702c900f28335fc3441219a1fad7b5af9d"
+    },
+    "reports/passive-branch-campaign/jobs/PB1-B-D.json": {
+      "bytes": 1409,
+      "sha256": "7be83e852975ad6ba73db7b1a505da726c0be477a35524675bb8e9fe2ad42e94"
+    },
+    "reports/passive-branch-campaign/jobs/PB1-B-F.json": {
+      "bytes": 1404,
+      "sha256": "51e8e5f5a06d615f6ef61cdf0623d26df9780a335f91a8f76a3f23ba55dbaff1"
+    },
+    "reports/passive-branch-campaign/jobs/PB1-B-R.json": {
+      "bytes": 1057,
+      "sha256": "e3fdb425675686c1227caa743d6e9acd5a29070ffc33b7b272f570eae1e23a48"
+    },
+    "reports/passive-branch-campaign/jobs/PB1-S-D.json": {
+      "bytes": 1392,
+      "sha256": "9e33e7d7e34c70e9d578dc7fab699918fc4df0079e97613813829666ab4b0ad1"
+    },
+    "reports/passive-branch-campaign/jobs/PB1-S-F.json": {
+      "bytes": 1403,
+      "sha256": "867beb589aac2216a3d8e939672fa265d23c7636600ccc9d61d9fe903151b3b9"
+    }
+  }
+}

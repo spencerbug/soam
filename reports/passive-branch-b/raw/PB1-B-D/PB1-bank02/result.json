@@ -1,0 +1,267 @@
+{
+ "D_bytes": 16384,
+ "R_bytes": 4096,
+ "W_bytes": 32768,
+ "confident_error_count": 66,
+ "counts": [
+  256,
+  1024,
+  4096,
+  1024,
+  512,
+  4096
+ ],
+ "first_confident_error_count": 52,
+ "metrics": {
+  "ambiguous": {
+   "G1_accepted_wrong": 52,
+   "G1_any_exact_cue": 35,
+   "G1_duplicate_lanes": 88,
+   "G1_exact_features": 75,
+   "G2_any_exact_cue": 40,
+   "G2_duplicate_lanes": 80,
+   "accepted": 124,
+   "accepted_wrong": 62,
+   "exact": 94,
+   "feature_state_changed_bits": 82,
+   "fusion_ties": 84,
+   "lane0_selected": 18,
+   "lane1_selected": 26,
+   "mixed_exact_cues": 25,
+   "per_bit_errors": [
+    56,
+    48,
+    56,
+    72,
+    40,
+    64,
+    56,
+    32,
+    64,
+    80,
+    64,
+    64,
+    48,
+    80,
+    64,
+    40
+   ],
+   "per_member_context_exact": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "per_member_exact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    16,
+    0,
+    2,
+    0,
+    16,
+    14,
+    6,
+    16,
+    16
+   ],
+   "rows": 256,
+   "stage2_first_exact": 101,
+   "stage2_losses": 8,
+   "stage2_repairs": 1,
+   "wrong_bits": 928
+  },
+  "resolved": {
+   "G1_accepted_wrong": 52,
+   "G1_any_exact_cue": 35,
+   "G1_duplicate_lanes": 88,
+   "G1_exact_features": 75,
+   "G2_any_exact_cue": 59,
+   "G2_duplicate_lanes": 107,
+   "accepted": 129,
+   "accepted_wrong": 4,
+   "exact": 169,
+   "feature_state_changed_bits": 78,
+   "fusion_ties": 108,
+   "lane0_selected": 10,
+   "lane1_selected": 10,
+   "mixed_exact_cues": 58,
+   "per_bit_errors": [
+    22,
+    16,
+    20,
+    36,
+    12,
+    31,
+    19,
+    18,
+    33,
+    34,
+    29,
+    27,
+    25,
+    36,
+    19,
+    13
+   ],
+   "per_member_context_exact": [
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "per_member_exact": [
+    8,
+    10,
+    8,
+    4,
+    4,
+    12,
+    0,
+    16,
+    6,
+    12,
+    11,
+    16,
+    14,
+    16,
+    16,
+    16
+   ],
+   "rows": 256,
+   "stage2_first_exact": 166,
+   "stage2_losses": 6,
+   "stage2_repairs": 9,
+   "wrong_bits": 390
+  }
+ },
+ "policy": "restart",
+ "prefix_receipt_sha256": "088ebff2d1f22782a21bf5e266d125ceec89f2cb433c6b36e2da5b50cdd67f26",
+ "root": "PB1-bank02",
+ "terminal_sha256": "e8f3da992c544b0f107846bb8f21056deb51d517ab930955448d31a920909e5b"
+}
