@@ -1,0 +1,9 @@
+# Independent checks frozen before replay
+
+Use the PB1 parameter and evaluator archives, both CB1 locked raw submissions and the prior integrated custody check. Recompute decisions from categorical states by summing only occupied W columns. Do not import either diagnostic. Use float64, exact comparisons and the two specified sweeps.
+
+* A: In each bank replay its lexicographically first failed distinguishing singleton (pair, member, group). Also replay the first shared omission anywhere if present. Compare the erased trajectory and fields to the sealed record. Distinguish a negative target margin from a tie veto.
+* B: In each bank independently replay the lower member of its first pair with all distinguishing groups erased and verify both twins are compatible and both archived trajectories coincide. Also replay the lowest blank in resolving row 32, supplying only the three missing truth symbols and letting all four free coordinates update in both orders. Compare every sweep including initialization.
+* Reclassify every pair from A's raw visit and coordinate records and B's ordinary, privileged and erasure terminals. Calculate the member-level robust privilege, directional differences, narrow score and shared comparators. Validate classifications and separately account for all ambiguous rows. Write a pair map and a JSON witness/operation ledger. Existing custody and detailed ordinary PB1 archive replay remain the source for checks outside this selective independent replay.
+
+Expected at most five A probes, eight B cases and 138 group fields (two per singleton, sixteen per B case). Zero fits/builds. Stop on any mismatch and preserve the failed receipt. Command from repository root: `uv run python reports/cue-basin-campaign/adjudication/verify.py`. The coordinator supplies CPU-only, one-thread settings and the campaign supervisor.
