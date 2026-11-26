@@ -1,7 +1,7 @@
 {
   "campaign": "SOAM-133",
   "protocol": "docs/CUE_BASIN_DIAGNOSTIC.md",
-  "phase": "allocation approved; fixture and zero-fit verification ready",
+  "phase": "A fixture passed; B fixture census defect under reviewed recovery",
   "approved": true,
   "source_base": "3472382",
   "proposals": {
@@ -11,9 +11,34 @@
   "previous_allocation_transferred": 0,
   "fits_spent": 0,
   "builds_spent": 0,
-  "numerical_cpu_s": 0,
-  "summed_numerical_wall_s": 0,
-  "jobs": [],
+  "numerical_cpu_s": 1.7125219999999999,
+  "summed_numerical_wall_s": 4.105455249780789,
+  "jobs": [
+    {
+      "id": "CB1-A-F",
+      "status": "complete",
+      "cpu_seconds": 0.572525,
+      "execution_wall_seconds": 1.0311831668950617,
+      "peak_sampled_tree_rss_bytes": 23838720,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-T",
+      "status": "complete",
+      "cpu_seconds": 0.738327,
+      "execution_wall_seconds": 2.0529599578585476,
+      "peak_sampled_tree_rss_bytes": 43384832,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-F",
+      "status": "failed",
+      "cpu_seconds": 0.40166999999999997,
+      "execution_wall_seconds": 1.0213121250271797,
+      "peak_sampled_tree_rss_bytes": 23707648,
+      "returncode": 1
+    }
+  ],
   "qwen": "off",
   "gpu": "off",
   "scheduled_roots": [
@@ -24,7 +49,7 @@
     "PB1-bank04"
   ],
   "exposure": "All roots previously exposed in PB1. No CB1 numerical arrays inspected or probes run before criteria preparation.",
-  "next_action": "Run centrally reserved fixtures and zero-fit pytest; inspect validity before four-bank release.",
+  "next_action": "Correct B census and failure instrumentation, pin revised source, release one fixture recovery inside original caps; no bank outcomes inspected yet.",
   "ceiling": {
     "fits": 0,
     "builds": 0,
@@ -40,5 +65,22 @@
   },
   "approval": "Owner approved these limits in the current conversation on 2026-11-26.",
   "numerical_allocation_start_utc": "2026-11-26T19:53:27.045219+00:00",
-  "source_freeze": "reports/cue-basin-campaign/source-freeze.json"
+  "source_freeze": "reports/cue-basin-campaign/source-freeze.json",
+  "reserved_jobs": [
+    "CB1-A-T",
+    "CB1-A-F",
+    "CB1-B-F"
+  ],
+  "incidents": [
+    {
+      "id": "CB1-B-F",
+      "kind": "engineering inventory defect",
+      "exposure": "PB1-fixture only",
+      "failure": "Final expected erasure-visit count was3840; four-group subset size sum32 implies4096. No scientific gate inference.",
+      "preserved_output": "/private/tmp/soam-cue-basin-b/reports/cue-basin-b/raw/CB1-B-F",
+      "charged_root_equivalents": 1,
+      "extra_helper_visits": 4096,
+      "counts_basis": "Source-derived full fixture charge; old script raised before persisting final tally."
+    }
+  ]
 }

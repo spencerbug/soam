@@ -1,0 +1,24 @@
+{
+  "track": "a",
+  "cpu": 5,
+  "wall": 10,
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "command": [
+    "uv",
+    "run",
+    "--no-sync",
+    "pytest",
+    "-q",
+    "reports/cue-basin-a/test_stability.py",
+    "reports/passive-branch-campaign/test_custody.py"
+  ],
+  "id": "CB1-A-T",
+  "fits": 0,
+  "builds": 0,
+  "memory_bytes": 1073741824,
+  "approved": true,
+  "source_fingerprint": "28f21844c1a37af7e28e630b7d30ffe9f0625c73a90a39775faca04eb45dfcd5",
+  "actual_head": "1ff6ccaa34c89a615f1803a956fa67e19d417e57",
+  "numerical_inventory": "Fixture/test fraction of frozen preflight",
+  "phase": "fixture"
+}

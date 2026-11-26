@@ -1,7 +1,7 @@
 # CB1 prospective resources and execution inventory
 
-**Awaiting the owner's fresh allocation. No numerical probe, fixture or fitting
-test has run.** Design/source review uses no empirical outcomes beyond the already
+**The owner approved these ceilings on November 26.** The initial freeze preceded
+all CB1 probes; the execution ledger records subsequent tests and attempts. Design/source review uses no empirical outcomes beyond the already
 published PB1 report. Historical allocations transfer zero resources.
 
 Proposed cumulative ceiling: **0 fits, 0 acquired-store builds, 300 CPU seconds,
@@ -74,3 +74,21 @@ Generating code must be committed before probes. Freeze source and archive
 fingerprints, exact software settings, custody and write boundaries in each
 reservation. Persist immutable numeric arrays and concise tabular reductions;
 do not duplicate the entire PB1 archive in each new report.
+
+## Inventory correction after the archived fixture, before bank probes
+
+CB1-B-F stopped at its final census check. The original sum of erasure visits was
+incorrect: the sizes of the fifteen nonempty subsets of four groups sum to 32,
+so 16 members × 2 erasure types × 2 orders × 2 sweeps × 32 = **4,096**,
+not 3,840. B's actual per-root update inventory is **16,384**, not 16,128.
+This is an accounting correction, with no change to dynamics, criteria, masks,
+privilege or exposed banks. The failed fixture is preserved and charged in full.
+
+Keep the originally approved ceilings, including 112,896 B update visits and
+17,472 trajectories. One failed fixture, one corrected fixture, four bank probes
+and both fixture helper passes total **106,496 update visits and 16,000
+trajectories**, including **18,432 pivot and 18,432 support fields**. Therefore
+at most 6,400 update visits remain for partial B verification, also bounded by
+the remaining trajectory, field and CPU allowances. A further full B root is
+not released. The correction consumes the one designated recovery opportunity.
+The initial incorrect inventory remains above as historical preflight evidence.
