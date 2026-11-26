@@ -1,0 +1,20 @@
+{
+  "id": "CB1-B-P",
+  "track": "plot",
+  "attribution": "B verification",
+  "cpu": 5,
+  "wall": 10,
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-campaign/render_curves.py"
+  ],
+  "phase": "figure-from-locked-counts",
+  "fits": 0,
+  "builds": 0,
+  "memory_bytes": 1073741824,
+  "approved": true,
+  "source_fingerprint": "39bae90a0182db3ba6861eca30e821add72f112b3f5acb8ab785463d352c4436",
+  "actual_head": "08d0885122a92c4719d0a302174cc2ce6b832b80",
+  "source_freeze_file": "source-freeze-plot.json"
+}

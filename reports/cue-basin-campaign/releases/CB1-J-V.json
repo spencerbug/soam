@@ -1,0 +1,25 @@
+{
+  "id": "CB1-J-V",
+  "track": "judge",
+  "cpu": 20,
+  "wall": 40,
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "command": [
+    "uv",
+    "run",
+    "--no-sync",
+    "python",
+    "reports/cue-basin-campaign/adjudication/verify.py"
+  ],
+  "phase": "independent-adjudication",
+  "fits": 0,
+  "builds": 0,
+  "group_fields": 138,
+  "A_probes": 5,
+  "B_cases": 8,
+  "memory_bytes": 1073741824,
+  "approved": true,
+  "source_fingerprint": "612a7f57ae383982e5969e9399afb17b10451d2addefe31cf89523d92a2222ed",
+  "actual_head": "be4b123be90d946dc60b38a09eee2ea82431c387",
+  "source_freeze_file": "source-freeze-judge.json"
+}

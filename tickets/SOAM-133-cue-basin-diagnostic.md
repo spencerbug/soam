@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-133"
 title: "Diagnose memory restoration versus cue access"
 type: "research"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "xhigh"
 milestone: "M1"
@@ -35,10 +35,10 @@ One zero-fit diagnostic on four archived PB1 banks with two Astra researchers an
 ## Acceptance criteria
 
 - [x] Record independent proposals and reconcile criteria before inspecting probe outcomes.
-- [ ] Obtain the fresh numerical allocation and preserve all attempts and resources.
-- [ ] Verify frozen-source fidelity, data custody, no-write inference and reproducibility.
-- [ ] Deliver pair-level measurements, ambiguity/privilege distinctions and a replayable local-field trace, including unfavorable or invalid results.
-- [ ] Lock both reports for a fresh independent Astra judge and record the scoped routing decision.
+- [x] Obtain the fresh numerical allocation and preserve all attempts and resources.
+- [x] Verify frozen-source fidelity, data custody, no-write inference and reproducibility.
+- [x] Deliver pair-level measurements, ambiguity/privilege distinctions and a replayable local-field trace, including unfavorable or invalid results.
+- [x] Lock both reports for a fresh independent Astra judge and record the scoped routing decision.
 
 ## Metrics / evidence
 
@@ -50,8 +50,14 @@ Four exposed PB1 banks, eight pairs per bank. Strict margins, actual singleton r
 
 ## Completion record
 
-In progress, preparation only. A proposal `8ff29f8` and B proposal `4975273` were independently committed, then reconciled before numerical execution. New diagnostic code is drafted in isolated branches. No probe, fixture or numerical test has run; fresh resource approval is pending. Existing project code and the owner's unrelated publication edits are preserved.
+Completed under frozen criteria `23230b0` and the fresh owner-approved zero-fit allocation. A locked at `7be4521`, B at `5bdabe4`; joint lock `402c996` preceded the fresh Astra judge. The judge independently replayed five A probes and eight B cases, using 138 group fields, and reconstructed all 32 pair classifications. **Prioritize changing writing or representation:** 28 pairs contain a distinguishing singleton defect; four are locally robust with unresolved retrieval. No pair passed the access-first or narrow-neighborhood criteria. No successor selected.
+
+Validation: `uv run --no-sync pytest -q reports/cue-basin-a/test_stability.py reports/passive-branch-campaign/test_custody.py` passed four zero-fit tests. All five A roots repeated byte for byte. B's ordinary resolving trajectories matched PB1, its fixture helper matched both lane orders, and all 60 parent archive files remained unchanged. Judge command `uv run --no-sync python reports/cue-basin-campaign/adjudication/verify.py` passed. The full fitting suite was not run under the zero-fit contract. Existing project implementation code was not modified.
+
+One B fixture failed its final operation census. The failed attempt was preserved and charged; the accounting correction preceded science, changed no criteria or dynamics, and used the one recovery opportunity. All 27 supervised numerical jobs, including that failure, used 9.802045 CPU seconds and 28.772789 summed wall seconds; zero fits or acquired-store builds. CPU float64/one thread; Qwen/GPU off. Seeds are the unchanged PB1 root namespaces. Source commits/fingerprints, exact commands, exposure, artifacts and memory/storage limits are in the [ledger](../reports/cue-basin-campaign/ledger.json) and [receipts](../reports/cue-basin-campaign/jobs/).
+
+[Final report](../reports/CUE_BASIN_DIAGNOSTIC.md) · [Independent judgment](../reports/cue-basin-campaign/adjudication/judgment.md) · [Pair recovery map](../reports/cue-basin-campaign/adjudication/pair-map.md) · [Local margins](../reports/cue-basin-a/reduction/pair-margins.md) · [Replay](../reports/cue-basin-campaign/adjudication/verification.json). The distinction between preserved shared symbols and overwritten distinctions is a publication candidate; the owner was informed, and nothing was published.
 
 ## Checkpoint
 
-Next: source review and criteria/source freeze, then owner allocation request. Numerical execution must remain unreleased until that answer. Reports will live under `reports/cue-basin-a`, `reports/cue-basin-b` and `reports/cue-basin-campaign`; final synthesis at `reports/CUE_BASIN_DIAGNOSTIC.md`.
+Closed. Allocation cannot be reused for another study. Historical PB1 results and gates remain unchanged. The next question is whether writing or representation can produce positive distinguishing margins for both twins while preserving shared recovery; a new mechanism or experiment requires separate selection.

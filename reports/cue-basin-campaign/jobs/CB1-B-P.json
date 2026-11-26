@@ -1,0 +1,37 @@
+{
+  "id": "CB1-B-P",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-campaign/render_curves.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 5.0,
+    "wall_seconds": 10.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T20:05:18Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        49037,
+        49045,
+        49046
+      ],
+      "rss_bytes": 24936448,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 5.2,
+      "elapsed_seconds": 0.020588167011737823
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24936448,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 49045,
+  "supervisor_pid": 49037,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0261450000107288,
+  "cpu_seconds": 0.509486,
+  "completed_utc": "2026-11-26T20:05:19Z"
+}

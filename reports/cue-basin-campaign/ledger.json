@@ -1,7 +1,7 @@
 {
   "campaign": "SOAM-133",
   "protocol": "docs/CUE_BASIN_DIAGNOSTIC.md",
-  "phase": "All probes and researcher reductions complete; submissions preparing locks",
+  "phase": "adjudicated; diagnostic closed",
   "approved": true,
   "source_base": "3472382",
   "proposals": {
@@ -11,8 +11,8 @@
   "previous_allocation_transferred": 0,
   "fits_spent": 0,
   "builds_spent": 0,
-  "numerical_cpu_s": 9.170974,
-  "summed_numerical_wall_s": 26.723297416698188,
+  "numerical_cpu_s": 9.802045,
+  "summed_numerical_wall_s": 28.772788874804974,
   "jobs": [
     {
       "id": "CB1-A-D01",
@@ -167,6 +167,14 @@
       "returncode": 0
     },
     {
+      "id": "CB1-B-P",
+      "status": "complete",
+      "cpu_seconds": 0.509486,
+      "execution_wall_seconds": 1.0261450000107288,
+      "peak_sampled_tree_rss_bytes": 24936448,
+      "returncode": 0
+    },
+    {
       "id": "CB1-B-R01",
       "status": "complete",
       "cpu_seconds": 0.044848,
@@ -207,6 +215,14 @@
       "returncode": 0
     },
     {
+      "id": "CB1-J-V",
+      "status": "complete",
+      "cpu_seconds": 0.121585,
+      "execution_wall_seconds": 1.0233464580960572,
+      "peak_sampled_tree_rss_bytes": 24985600,
+      "returncode": 0
+    },
+    {
       "id": "CB1-Q",
       "status": "complete",
       "cpu_seconds": 0.04281,
@@ -225,7 +241,7 @@
     "PB1-bank04"
   ],
   "exposure": "All roots previously exposed in PB1. No CB1 numerical arrays inspected or probes run before criteria preparation.",
-  "next_action": "Researchers lock reports; then independent fresh Astra judge chooses checks from remaining25CPU/50wall reserve.",
+  "next_action": "No successor selected. New writer, representation, modulation or navigation study requires a separate selection.",
   "ceiling": {
     "fits": 0,
     "builds": 0,
@@ -267,7 +283,9 @@
     "CB1-A-V04",
     "CB1-A-R2",
     "CB1-B-V",
-    "CB1-Q"
+    "CB1-Q",
+    "CB1-B-P",
+    "CB1-J-V"
   ],
   "incidents": [
     {
@@ -298,7 +316,29 @@
     "B_two_sweep_trajectories_including_failed_fixture_and_helpers": 16000,
     "B_pivot_fields": 18432,
     "B_support_fields": 18432,
-    "Q_new_fields": 0
+    "Q_new_fields": 0,
+    "judge": 138
   },
-  "update_utc": "2026-11-26T20:01:31.588692+00:00"
+  "update_utc": "2026-11-26T20:01:31.588692+00:00",
+  "judge": {
+    "agent": "judge_cb1",
+    "model_requested": "gpt-6.2-astra",
+    "fresh_context": true,
+    "lock": "402c996",
+    "verification_fields_reserved": 138,
+    "verification_status": "passed",
+    "A_probes": 5,
+    "B_cases": 8,
+    "actual_group_fields": 138,
+    "clarification_rounds": 0,
+    "recovery_runs": 0,
+    "source_commit": "be4b123",
+    "judgment": "reports/cue-basin-campaign/adjudication/judgment.md"
+  },
+  "decision": "prioritize writing or representation; four locally robust pairs retain unresolved retrieval",
+  "closed_utc": "2026-11-26T20:09:47.014797+00:00",
+  "elapsed_since_allocation_seconds": 979.969578,
+  "elapsed_note": "Wall time since fresh allocation recording; includes coordination, source review and Astra work. Earlier preparation time was not fully metered.",
+  "publication_candidate": "Owner notified; no publication or remote push performed.",
+  "full_pytest": "Not run: fitting tests excluded by zero-fit contract. Four targeted zero-fit checks passed."
 }
