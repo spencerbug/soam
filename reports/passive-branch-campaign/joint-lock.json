@@ -1,0 +1,28 @@
+{
+  "campaign": "SOAM-130",
+  "protocol": "93876b1",
+  "submissions": {
+    "a": {
+      "commit": "30409124f08d79abbc1a04ae9cc6b3899be9b37f",
+      "files": {
+        "report.md": "8368daff3f15db894f6f9e77d194ee2f70ca59cad55e8307b61accb88dc6b349",
+        "raw-manifest.json": "d18ddaccf278554c4a63dbe4bbfd844901adb20967ba8d671269b1065890c0b6",
+        "lock.json": "815a6bd4232fe1f86c4b68fa76bb808f19603c7a6eeb071ddf0bdaa543304f2a",
+        "paired.json": "d0f36a75911338bb413a4eabb19e169c6dbf096d39f2e540774860e419a7e7a9"
+      },
+      "raw_file_count": 34,
+      "raw_bytes": 1139534
+    },
+    "b": {
+      "commit": "99954ca615d8fb132b5ddfa189e8aea067719239",
+      "files": {
+        "report.md": "45c65be667e1af94cbaa68a71e105d609cbd0dbc6da1eb10d1e844996bee94f0",
+        "raw-manifest.json": "f704e53ca86faaa29e4c64b5973f435b9fc0869055f9017b714a658633c562a9",
+        "submission-lock.json": "40c9afab8edc53afa2f63ed6c9f1953ef1c401cecab4702d017801ba176dfe3e",
+        "analysis/evidence.json": "8e195370a19a2344a317eb847fb5dbe7410451fdd750e43bc33d750fa1f8c72f"
+      },
+      "raw_file_count": 34,
+      "raw_bytes": 1153866
+    }
+  }
+}
