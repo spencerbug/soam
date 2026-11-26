@@ -1,0 +1,27 @@
+{
+  "track": "SOAM-134",
+  "evidence_commit": "c5ab00dca5bff21ec30431d92d6e6fc0cd094960",
+  "files": {
+    "conference.md": "639da8adcb956e70689a29035e60f2bca5bb65b0ac353ba97458fb2822b78d36",
+    "counts.py": "b8526ca6392169993170f0bbdaa658161a587e8134cd79b270c1a9c36bd59861",
+    "proposal.md": "ed4a7777059162c9d92c859cdb5bb6e6c87314dbcecca6f4ffb6167836423141",
+    "raw/CB1-A-D/PB1-bank01.json.gz": "036646ec3fc5a8fbd4e051211e3404e7f8b841c42ff9004757c21f58763058d1",
+    "raw/CB1-A-D/PB1-bank02.json.gz": "eae60a6a8cc4d3efed379f26cdc59b0c9b621e5187b6751bde6630678cfe87b6",
+    "raw/CB1-A-D/PB1-bank03.json.gz": "882259adaf32c963cf5d4bc3d227c9728d3a4af55d060e0306b0d9159493cc58",
+    "raw/CB1-A-D/PB1-bank04.json.gz": "40099575072ad5f36b71662d36421cc448633fc8667e3e29f2659a17018c2c4e",
+    "raw/CB1-A-F/PB1-fixture.json.gz": "4a2a009a5dbd022d4bd43e4cd45e478fe21e7fa549418bc41339ba898851ee82",
+    "raw/CB1-A-V/PB1-bank01.json.gz": "036646ec3fc5a8fbd4e051211e3404e7f8b841c42ff9004757c21f58763058d1",
+    "raw/CB1-A-V/PB1-bank02.json.gz": "eae60a6a8cc4d3efed379f26cdc59b0c9b621e5187b6751bde6630678cfe87b6",
+    "raw/CB1-A-V/PB1-bank03.json.gz": "882259adaf32c963cf5d4bc3d227c9728d3a4af55d060e0306b0d9159493cc58",
+    "raw/CB1-A-V/PB1-bank04.json.gz": "40099575072ad5f36b71662d36421cc448633fc8667e3e29f2659a17018c2c4e",
+    "raw/CB1-A-V/PB1-fixture.json.gz": "4a2a009a5dbd022d4bd43e4cd45e478fe21e7fa549418bc41339ba898851ee82",
+    "raw-manifest.json": "018e4959c084e34b33d177db5dbb40125b268bb1fd1f22354bf4f9bb2cfd1d30",
+    "reduce.py": "55e799678f221ebf18c7d2517cf59f8088d6893f8f07d506229ad07e9032df33",
+    "reduction/counts.json": "7a5b5ce41417a57a5e4dfa42eb85b8dbf5fc0caa157553e393e1cbeca1d94469",
+    "reduction/pair-margins.md": "12ed92a76ca96302cf3942793aec76c8d738ff0c270c79b0b02da1805f1d6ef3",
+    "reduction/trace.json": "88d32ecd833f70b30c3a5b4e676971f5237dc5dc69f86bcf89621d44bf88166b",
+    "report.md": "704a3f5d44af8d56cf058508aef4f60770f4637b99b3c7ff729c47f82525eb2e",
+    "stability.py": "36ac311ea1cb50bc507ed7ed9d0b3bd94aae3039db041e59575075a071ef6c04",
+    "test_stability.py": "3183a13646096431989eae4ade8afa9d32ab051e64952b4ad0b7759bdd1e145d"
+  }
+}

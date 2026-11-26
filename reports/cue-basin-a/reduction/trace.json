@@ -1,0 +1,128 @@
+{
+  "trace": {
+    "bank": "PB1-bank01",
+    "pair": [
+      0,
+      7
+    ],
+    "member": 7,
+    "best_competitor_field": 0.15625,
+    "best_competitors": [
+      4
+    ],
+    "clean_coordinate": "wrong_update",
+    "distinguishing": true,
+    "erased_outcome": "wrong_update",
+    "erased_trajectory": {
+      "energy_change_from_field_gains": -0.15625,
+      "last_sweep_unchanged": true,
+      "start": [
+        3,
+        4,
+        3,
+        3,
+        4,
+        2,
+        0,
+        1,
+        2,
+        4,
+        2,
+        4,
+        3,
+        3,
+        1,
+        2
+      ],
+      "terminal": [
+        3,
+        4,
+        3,
+        3,
+        4,
+        2,
+        4,
+        1,
+        2,
+        4,
+        2,
+        4,
+        3,
+        3,
+        1,
+        2
+      ],
+      "visits": [
+        [
+          0,
+          6,
+          0,
+          4,
+          [
+            -0.421875,
+            0.125,
+            0.140625,
+            0.15625
+          ]
+        ],
+        [
+          1,
+          6,
+          4,
+          4,
+          [
+            -0.421875,
+            0.125,
+            0.140625,
+            0.15625
+          ]
+        ]
+      ]
+    },
+    "fields": [
+      0.0,
+      -0.421875,
+      0.125,
+      0.140625,
+      0.15625
+    ],
+    "group": 6,
+    "margin": -0.015625,
+    "multiple_active_maxima": false,
+    "nonpositive_top": false,
+    "stored": 3,
+    "target_field": 0.140625
+  },
+  "input_sha256": {
+    "PB1-bank01.json.gz": "036646ec3fc5a8fbd4e051211e3404e7f8b841c42ff9004757c21f58763058d1",
+    "PB1-bank02.json.gz": "eae60a6a8cc4d3efed379f26cdc59b0c9b621e5187b6751bde6630678cfe87b6",
+    "PB1-bank03.json.gz": "882259adaf32c963cf5d4bc3d227c9728d3a4af55d060e0306b0d9159493cc58",
+    "PB1-bank04.json.gz": "40099575072ad5f36b71662d36421cc448633fc8667e3e29f2659a17018c2c4e"
+  },
+  "bank_counts": [
+    [
+      "PB1-bank01",
+      0,
+      8,
+      0
+    ],
+    [
+      "PB1-bank02",
+      3,
+      5,
+      0
+    ],
+    [
+      "PB1-bank03",
+      0,
+      8,
+      0
+    ],
+    [
+      "PB1-bank04",
+      1,
+      7,
+      0
+    ]
+  ]
+}
