@@ -1,7 +1,7 @@
 {
   "campaign": "SOAM-136/WR1",
-  "approved": false,
-  "phase": "preparation; fresh allocation pending",
+  "approved": true,
+  "phase": "approved; invariant tests next",
   "previous_allocation_transferred": 0,
   "limits": {
     "fit_attempts": 8,
@@ -11,5 +11,11 @@
     "artifact_bytes": 134217728
   },
   "fits_reserved": 0,
-  "jobs": []
+  "jobs": [],
+  "approval": {
+    "date": "2026-11-26",
+    "response": "Approve these limits",
+    "protocol_source_commit": "eb6f074",
+    "scope": "8 fit attempts, 600 CPU seconds, 1200 summed wall seconds, 2 GiB aggregate RSS, 128 MiB artifacts; CPU only; Qwen off"
+  }
 }
