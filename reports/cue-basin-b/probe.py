@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import itertools
+import math
 import json
 import os
 import platform
@@ -76,8 +77,10 @@ def settle(w, start, visible, free, lane, tally):
     fields = np.zeros((2, 16, 4))
     visits = np.full((2, 16), -1, dtype=np.int8)
     itinerary = free if lane == 0 else free[::-1]
+    tally["trajectories"] += 1
     for t in range(2):
         for g in itinerary:
+            tally["visits"] += 1
             f = w[4*g:4*g+4] @ state.ravel()
             fields[t, g] = f
             maximum = f.max()
@@ -89,8 +92,6 @@ def settle(w, start, visible, free, lane, tally):
                 visits[t, g] = winners[0] + 1
         history.append(symbols(state))
         require(np.array_equal(state[visible], start[visible]), "broken clamp")
-    tally["visits"] += 2 * len(free)
-    tally["trajectories"] += 1
     return state, dict(states=np.stack(history), visit=visits, visit_fields=fields)
 
 
@@ -147,6 +148,7 @@ def erasures(w, keys, inventory, tally):
 
 def privileged(w, obs, h, truth, blank, tally):
     free = np.flatnonzero(~obs.any(1))
+    tally["pivot"] += len(free)
     fields = np.stack([w[4*g:4*g+4] @ obs.ravel() for g in free])
     order = np.argsort(-fields, axis=1, kind="stable")
     ranked = np.take_along_axis(fields, order, axis=1)
@@ -167,9 +169,8 @@ def privileged(w, obs, h, truth, blank, tally):
         withheld = terminal.copy()
         late = np.flatnonzero(h.any(1))
         withheld[late] = 0
+        tally["support"] += len(late)
         support.append([w[4*g:4*g+4] @ withheld.ravel() for g in late])
-    tally["pivot"] += len(free)
-    tally["support"] += 2 * len(late)
     return dict(blank=blank, supplied=supplied, supplied_symbols=symbols(truth)[supplied],
                 pivot=pivot, seed_symbols=seeds+1, terminal=ends, support=support,
                 seed_overwrite=[dict(lane=l, group=pivot, ordinary_symbol=seeds[l]+1,
@@ -190,9 +191,19 @@ def main():
     require(folder.parent == REPO/"reports/cue-basin-b/raw" and folder.name.startswith("CB1-B-"),
             "unauthorized destination")
     folder.mkdir(parents=True, exist_ok=False)
-    custody = {}
     tally = dict(visits=0, trajectories=0, support=0, pivot=0)
+    fixture_extra = dict(visits=0,trajectories=0)
+    status = "failed"
+    try:
+        run_root(args, folder, root, fixture, tally, fixture_extra)
+        status = "complete"
+    finally:
+        save(folder/"counts.json",dict(root=root,status=status,ordinary_and_probe=tally,
+             fixture_helper=fixture_extra,ordinary_accounting="PB1 calls charged in full at dispatch"))
 
+
+def run_root(args, folder, root, fixture, tally, fixture_extra):
+    custody = {}
     consumed, before = {}, {}
     def source(relative, names):
         path = archived(args.archive, relative, custody)
@@ -257,7 +268,6 @@ def main():
     best_priority = 3
     resolving = np.flatnonzero(ev["stratum"]==0)
     require(len(resolving)==128, "resolving inventory")
-    fixture_extra = dict(visits=0,trajectories=0)
     for q in resolving:
         member = ev["member"][q]
         idx = obs["prefix_idx"][q]
@@ -270,13 +280,13 @@ def main():
         ordinals = {}
         ordinary_hit = {}
         for tag in ("A","B"):
-            ordinary = second(w,x,h,prior[idx] if tag=="A" else None)
-            for key in TRACE_KEYS:
-                require(np.array_equal(ordinary[key],raw[tag][key][q]),f"ordinary mismatch {q}/{tag}/{key}")
             tally["trajectories"]+=2
             tally["visits"]+=16
             tally["pivot"]+=4
             tally["support"]+=4
+            ordinary = second(w,x,h,prior[idx] if tag=="A" else None)
+            for key in TRACE_KEYS:
+                require(np.array_equal(ordinary[key],raw[tag][key][q]),f"ordinary mismatch {q}/{tag}/{key}")
             ends = ordinary["states"][:,-1]
             ordinals[tag] = ends
             ordinary_hit[tag] = (ends==answer).all(axis=1).any()
@@ -308,7 +318,15 @@ def main():
                         for k in TRACE_KEYS} for tag in raw})
         access.append(dict(row=q,member=member,mask=int(q%8),visible=symbols(visible),
                            ordinary=ordinals,privileged=interventions))
-    require(tally==dict(visits=16128,trajectories=2496,support=3072,pivot=3072),"census mismatch")
+    # Each of the four free groups occurs in 2**3 subsets. Derive
+    # this independently from the four erasure-size strata and their multiplicities.
+    total_sizes = sum(k * math.comb(4,k) for k in range(1,5))
+    require(total_sizes == 4*2**3, "subset multiplicities")
+    erasure_visits = 16 * 2 * 2 * 2 * total_sizes
+    resolving_visits = 128 * 6 * 2 * 2 * 4
+    require(erasure_visits == 4096 and resolving_visits == 12288, "static visit inventory")
+    require(tally==dict(visits=erasure_visits+resolving_visits,trajectories=2496,
+                        support=3072,pivot=3072),"census mismatch")
     require(fixture_extra==dict(visits=4096 if fixture else 0,trajectories=512 if fixture else 0),
             "helper verification inventory")
     save(folder/"access.json",access)
@@ -320,7 +338,6 @@ def main():
         require(hashlib.sha256((args.archive/relative).read_bytes()).hexdigest()==sha,
                 f"modified archive {relative}")
     save(folder/"array-custody.json",dict(before=before,after=after))
-    save(folder/"counts.json",dict(root=root,ordinary_and_probe=tally,fixture_helper=fixture_extra))
 
 if __name__=="__main__":
     main()
