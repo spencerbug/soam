@@ -4,6 +4,7 @@ import hashlib
 import itertools
 import json
 import os
+import platform
 from pathlib import Path
 import subprocess
 import sys
@@ -45,6 +46,19 @@ def archived(repo, relative, evidence):
 BASE = "3472382267038e6965af3c256fdd1d0e5b4826b8"
 TRACE_KEYS = ("preseed", "pivot", "categories", "seed_fields", "states", "terminal",
               "visit", "visit_fields", "energy", "scores", "support_fields", "weights")
+
+
+def array_digest(value):
+    # Canonical PB1 cue-array-v1 encoding, kept independent of training imports.
+    a = np.asarray(value, dtype=value.dtype.newbyteorder("<"), order="C")
+    h = hashlib.sha256(b"soam-cue-array-v1\0" + a.dtype.str.encode() + b"\0")
+    h.update(",".join(map(str, a.shape)).encode() + b"\0" + a.tobytes())
+    return h.hexdigest()
+
+
+def sweep_evidence(traces, free):
+    return dict(sweeps=[t["states"] for t in traces],
+                last_sweep_unchanged=[bool((t["visit"][1,free]==0).all()) for t in traces])
 
 
 def arrays(path, names):
@@ -122,7 +136,7 @@ def erasures(w, keys, inventory, tally):
                 terminal, trace = settle(w, obs, obs.any(1), free, lane, tally)
                 traces.append(trace)
                 ends.append(symbols(terminal))
-            rows.append(dict(**mask, member=i, compatible=compatible_ids, terminal=ends))
+            rows.append(dict(**mask, member=i, compatible=compatible_ids, terminal=ends, **sweep_evidence(traces,free)))
             if alias:
                 alias_traces.append(traces)
         if alias_traces:
@@ -157,7 +171,10 @@ def privileged(w, obs, h, truth, blank, tally):
     tally["pivot"] += len(free)
     tally["support"] += 2 * len(late)
     return dict(blank=blank, supplied=supplied, supplied_symbols=symbols(truth)[supplied],
-                pivot=pivot, seed_symbols=seeds+1, terminal=ends, support=support), traces
+                pivot=pivot, seed_symbols=seeds+1, terminal=ends, support=support,
+                seed_overwrite=[dict(lane=l, group=pivot, ordinary_symbol=seeds[l]+1,
+                    replacement_symbol=symbols(start)[pivot], ground_truth_supplied=bool(pivot != blank))
+                    for l in range(2)], **sweep_evidence(traces,free)), traces
 
 
 def main():
@@ -176,10 +193,26 @@ def main():
     custody = {}
     tally = dict(visits=0, trajectories=0, support=0, pivot=0)
 
+    consumed, before = {}, {}
     def source(relative, names):
-        return arrays(archived(args.archive, relative, custody), names)
+        path = archived(args.archive, relative, custody)
+        values = arrays(path, names)
+        for key, value in values.items():
+            label = f"{relative}/{key}"
+            consumed[label] = value
+            before[label] = array_digest(value)
+            if relative.startswith(shared + "/"):
+                require(before[label] == receipt["array_hashes"][f"{path.name}/{key}"],
+                        f"shared array receipt {label}")
+        if relative.startswith(shared + "/"):
+            require(receipt["artifacts"][path.name] == dict(sha256=custody[relative],
+                    bytes=path.stat().st_size), f"shared file receipt {relative}")
+        return values
 
     shared = f"reports/passive-branch-campaign/shared/{root}"
+    receipt_rel = f"{shared}/receipt.json"
+    receipt = json.loads(archived(args.archive,receipt_rel,custody).read_text())
+    require(receipt["root"] == root and receipt["status"] == "complete", "shared receipt")
     w = source(f"{shared}/parameters.npz", ["W"])["W"]
     obs = source(f"{shared}/observations.npz", ["x","h","prefix_idx"])
     prior = source(f"{shared}/prefix.npz", ["terminal"])["terminal"]
@@ -194,6 +227,26 @@ def main():
     for tag in ("A","B"):
         path = f"reports/passive-branch-{tag.lower()}/raw/PB1-{tag}-{phase}/{root}/terminal.npz"
         raw[tag] = source(path, TRACE_KEYS)
+        prefix = f"reports/passive-branch-{tag.lower()}/"
+        manifest = json.loads(archived(args.archive,prefix+"raw-manifest.json",custody).read_text())
+        entries = manifest if tag=="A" else manifest["files"]
+        sealpath = path.removesuffix("terminal.npz")+"seal.json"
+        seal = json.loads(archived(args.archive,sealpath,custody).read_text())
+        for name in (path,sealpath):
+            require(entries[name.removeprefix(prefix)] == dict(sha256=custody[name],
+                    bytes=(args.archive/name).stat().st_size), f"terminal manifest {name}")
+        require(seal["terminal_sha256"]==custody[path] and seal["root"]==root
+                and seal["shared_receipt_sha256"]==custody[receipt_rel]
+                and seal["policy"]==("retain" if tag=="A" else "restart")
+                and not seal["inference_used_evaluator"], "terminal seal")
+    save(folder/"provenance.json",dict(base=BASE,
+         generating_commit=subprocess.check_output(["git","-C",str(REPO),"rev-parse","HEAD"],text=True).strip(),
+         python=sys.version,numpy=np.__version__,platform=platform.platform(),dtype=w.dtype.str,
+         pb1={k:receipt[k] for k in ("sources","source_commit","acquisition_stream_seeds",
+             "seed_key_payload_order","mask_seeds","arrays_bytes")},
+         coordinates="Archived PB1 16-group, four-symbol one-hot sensory channels; identity observation clamps.",
+         sources={str(path.relative_to(REPO)):hashlib.sha256(path.read_bytes()).hexdigest()
+                  for path in (Path(__file__).resolve(),REPO/"soam/passive_branch_lanes.py")}))
     save(folder/"custody.json",custody)
     schedule = masks(root,keys,twins)
     save(folder/"masks.json",schedule)
@@ -256,6 +309,12 @@ def main():
     save(folder/"access.json",access)
     save(folder/"trace.json",best_trace)
     save(folder/"keys.json",dict(keys=symbols(keys),twins=twins))
+    after = {label:array_digest(a) for label,a in consumed.items()}
+    require(after==before, "modified input array")
+    for relative,sha in custody.items():
+        require(hashlib.sha256((args.archive/relative).read_bytes()).hexdigest()==sha,
+                f"modified archive {relative}")
+    save(folder/"array-custody.json",dict(before=before,after=after))
     save(folder/"counts.json",dict(root=root,ordinary_and_probe=tally,fixture_helper=fixture_extra))
 
 if __name__=="__main__":
