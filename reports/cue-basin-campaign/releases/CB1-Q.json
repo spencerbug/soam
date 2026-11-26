@@ -1,0 +1,19 @@
+{
+  "track": "q",
+  "cpu": 5,
+  "wall": 10,
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-campaign/verify_hashes.py"
+  ],
+  "phase": "integrated-verification",
+  "id": "CB1-Q",
+  "fits": 0,
+  "builds": 0,
+  "memory_bytes": 1073741824,
+  "approved": true,
+  "source_fingerprint": "6150b8480cc8f38a73de481c5faea82025c91986a6a327572fbfb2b015548af6",
+  "actual_head": "e40f648c5b7056a5d0dfd67f5e81e6fa13e98807",
+  "source_freeze_file": "source-freeze-verification.json"
+}

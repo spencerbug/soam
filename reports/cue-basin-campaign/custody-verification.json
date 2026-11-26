@@ -1,0 +1,14 @@
+{
+  "archive_files_unchanged": 60,
+  "A_exact_repeats": {
+    "PB1-fixture": "4a2a009a5dbd022d4bd43e4cd45e478fe21e7fa549418bc41339ba898851ee82",
+    "PB1-bank01": "036646ec3fc5a8fbd4e051211e3404e7f8b841c42ff9004757c21f58763058d1",
+    "PB1-bank02": "eae60a6a8cc4d3efed379f26cdc59b0c9b621e5187b6751bde6630678cfe87b6",
+    "PB1-bank03": "882259adaf32c963cf5d4bc3d227c9728d3a4af55d060e0306b0d9159493cc58",
+    "PB1-bank04": "40099575072ad5f36b71662d36421cc448633fc8667e3e29f2659a17018c2c4e"
+  },
+  "B_fixture_mask_and_erasure_repeat": true,
+  "new_group_fields": 0,
+  "fits": 0,
+  "builds": 0
+}

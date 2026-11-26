@@ -1,0 +1,1 @@
+{"root": "PB1-fixture", "counts": {"static_fields": 256, "clean_group_visits": 1024, "erased_group_visits": 512, "clean_trajectories": 32, "singleton_trajectories": 256, "total_group_fields": 1792}, "sha256_uncompressed": "e6c2a355fe692ddeb2b65b5f9a87e6b32b583872150fe8d71c853c05b756c60c"}

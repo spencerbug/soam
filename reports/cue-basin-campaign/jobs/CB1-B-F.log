@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/private/tmp/soam-cue-basin-b/reports/cue-basin-b/probe.py", line 326, in <module>
+    main()
+  File "/private/tmp/soam-cue-basin-b/reports/cue-basin-b/probe.py", line 311, in main
+    require(tally==dict(visits=16128,trajectories=2496,support=3072,pivot=3072),"census mismatch")
+  File "/private/tmp/soam-cue-basin-b/reports/cue-basin-b/probe.py", line 21, in require
+    raise ValueError(why)
+ValueError: census mismatch

@@ -1,0 +1,27 @@
+{
+  "track": "a",
+  "cpu": 4,
+  "wall": 8,
+  "cwd": "/private/tmp/soam-cue-basin-a",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-a/stability.py",
+    "--archive",
+    "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign",
+    "--bank",
+    "PB1-fixture",
+    "--receipt-sha256",
+    "8275e2ce2235d3c26a2215260680771ea9c3b4b9a77d20f405a552d02318d87e",
+    "--output",
+    "reports/cue-basin-a/raw/CB1-A-V/PB1-fixture.json.gz"
+  ],
+  "phase": "verification",
+  "id": "CB1-A-VF",
+  "fits": 0,
+  "builds": 0,
+  "memory_bytes": 1073741824,
+  "approved": true,
+  "source_fingerprint": "983c4c8dc8d49df6c0ad238c129ec4915735c48dd395ac6d4e4b1dbaac9b9b64",
+  "actual_head": "bfee72607a01777459457acf722db508b33ff1aa",
+  "source_freeze_file": "source-freeze-analysis.json"
+}

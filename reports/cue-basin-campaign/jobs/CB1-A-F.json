@@ -1,0 +1,45 @@
+{
+  "id": "CB1-A-F",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-a/stability.py",
+    "--archive",
+    "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign",
+    "--bank",
+    "PB1-fixture",
+    "--receipt-sha256",
+    "8275e2ce2235d3c26a2215260680771ea9c3b4b9a77d20f405a552d02318d87e",
+    "--output",
+    "reports/cue-basin-a/raw/CB1-A-F/PB1-fixture.json.gz"
+  ],
+  "cwd": "/private/tmp/soam-cue-basin-a",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 10.0,
+    "wall_seconds": 20.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T19:54:48Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        43409,
+        43410,
+        43413
+      ],
+      "rss_bytes": 23838720,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.020630500046536326
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 23838720,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 43410,
+  "supervisor_pid": 43409,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0311831668950617,
+  "cpu_seconds": 0.572525,
+  "completed_utc": "2026-11-26T19:54:49Z"
+}

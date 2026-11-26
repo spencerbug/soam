@@ -1,0 +1,43 @@
+{
+  "id": "CB1-B-D01",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-b/probe.py",
+    "--root",
+    "PB1-bank01",
+    "--archive",
+    "/Users/spencerneilan/workspace/soam",
+    "--out",
+    "reports/cue-basin-b/raw/CB1-B-D01"
+  ],
+  "cwd": "/private/tmp/soam-cue-basin-b",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 17.5,
+    "wall_seconds": 35.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T19:57:15Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        44538,
+        44540,
+        44541
+      ],
+      "rss_bytes": 23953408,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.020685333060100675
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 23953408,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 44540,
+  "supervisor_pid": 44538,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0311503750272095,
+  "cpu_seconds": 0.371274,
+  "completed_utc": "2026-11-26T19:57:16Z"
+}

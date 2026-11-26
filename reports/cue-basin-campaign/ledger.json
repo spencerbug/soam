@@ -1,7 +1,7 @@
 {
   "campaign": "SOAM-133",
   "protocol": "docs/CUE_BASIN_DIAGNOSTIC.md",
-  "phase": "A fixture passed; B fixture census defect under reviewed recovery",
+  "phase": "All probes and researcher reductions complete; submissions preparing locks",
   "approved": true,
   "source_base": "3472382",
   "proposals": {
@@ -11,15 +11,63 @@
   "previous_allocation_transferred": 0,
   "fits_spent": 0,
   "builds_spent": 0,
-  "numerical_cpu_s": 1.7125219999999999,
-  "summed_numerical_wall_s": 4.105455249780789,
+  "numerical_cpu_s": 9.170974,
+  "summed_numerical_wall_s": 26.723297416698188,
   "jobs": [
+    {
+      "id": "CB1-A-D01",
+      "status": "complete",
+      "cpu_seconds": 0.577537,
+      "execution_wall_seconds": 1.0286615828517824,
+      "peak_sampled_tree_rss_bytes": 23805952,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-D02",
+      "status": "complete",
+      "cpu_seconds": 0.561339,
+      "execution_wall_seconds": 1.0279079999309033,
+      "peak_sampled_tree_rss_bytes": 23527424,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-D03",
+      "status": "complete",
+      "cpu_seconds": 0.5846699999999999,
+      "execution_wall_seconds": 1.0281214590650052,
+      "peak_sampled_tree_rss_bytes": 23511040,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-D04",
+      "status": "complete",
+      "cpu_seconds": 0.563746,
+      "execution_wall_seconds": 1.0280479160137475,
+      "peak_sampled_tree_rss_bytes": 23953408,
+      "returncode": 0
+    },
     {
       "id": "CB1-A-F",
       "status": "complete",
       "cpu_seconds": 0.572525,
       "execution_wall_seconds": 1.0311831668950617,
       "peak_sampled_tree_rss_bytes": 23838720,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-R",
+      "status": "complete",
+      "cpu_seconds": 0.049679,
+      "execution_wall_seconds": 1.0311492909677327,
+      "peak_sampled_tree_rss_bytes": 23756800,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-R2",
+      "status": "complete",
+      "cpu_seconds": 0.045673,
+      "execution_wall_seconds": 1.0276011668611318,
+      "peak_sampled_tree_rss_bytes": 23576576,
       "returncode": 0
     },
     {
@@ -31,12 +79,140 @@
       "returncode": 0
     },
     {
+      "id": "CB1-A-V01",
+      "status": "complete",
+      "cpu_seconds": 0.5850069999999999,
+      "execution_wall_seconds": 1.026700041955337,
+      "peak_sampled_tree_rss_bytes": 23609344,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-V02",
+      "status": "complete",
+      "cpu_seconds": 0.5753919999999999,
+      "execution_wall_seconds": 1.0280996249057353,
+      "peak_sampled_tree_rss_bytes": 23838720,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-V03",
+      "status": "complete",
+      "cpu_seconds": 0.6000030000000001,
+      "execution_wall_seconds": 1.0292991250753403,
+      "peak_sampled_tree_rss_bytes": 24723456,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-V04",
+      "status": "complete",
+      "cpu_seconds": 0.580561,
+      "execution_wall_seconds": 1.020043500000611,
+      "peak_sampled_tree_rss_bytes": 24018944,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-A-VF",
+      "status": "complete",
+      "cpu_seconds": 0.5378970000000001,
+      "execution_wall_seconds": 1.0268169168848544,
+      "peak_sampled_tree_rss_bytes": 23543808,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-D01",
+      "status": "complete",
+      "cpu_seconds": 0.371274,
+      "execution_wall_seconds": 1.0311503750272095,
+      "peak_sampled_tree_rss_bytes": 23953408,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-D02",
+      "status": "complete",
+      "cpu_seconds": 0.383758,
+      "execution_wall_seconds": 1.0266642500646412,
+      "peak_sampled_tree_rss_bytes": 23691264,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-D03",
+      "status": "complete",
+      "cpu_seconds": 0.38737199999999994,
+      "execution_wall_seconds": 1.0310917501337826,
+      "peak_sampled_tree_rss_bytes": 25673728,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-D04",
+      "status": "complete",
+      "cpu_seconds": 0.396007,
+      "execution_wall_seconds": 1.0287697080057114,
+      "peak_sampled_tree_rss_bytes": 23822336,
+      "returncode": 0
+    },
+    {
       "id": "CB1-B-F",
       "status": "failed",
       "cpu_seconds": 0.40166999999999997,
       "execution_wall_seconds": 1.0213121250271797,
       "peak_sampled_tree_rss_bytes": 23707648,
       "returncode": 1
+    },
+    {
+      "id": "CB1-B-FR",
+      "status": "complete",
+      "cpu_seconds": 0.38554499999999997,
+      "execution_wall_seconds": 1.0247917091473937,
+      "peak_sampled_tree_rss_bytes": 24166400,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-R01",
+      "status": "complete",
+      "cpu_seconds": 0.044848,
+      "execution_wall_seconds": 1.026712000137195,
+      "peak_sampled_tree_rss_bytes": 23822336,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-R02",
+      "status": "complete",
+      "cpu_seconds": 0.045292,
+      "execution_wall_seconds": 1.0270509170368314,
+      "peak_sampled_tree_rss_bytes": 23560192,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-R03",
+      "status": "complete",
+      "cpu_seconds": 0.049061,
+      "execution_wall_seconds": 1.0287195418495685,
+      "peak_sampled_tree_rss_bytes": 23904256,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-R04",
+      "status": "complete",
+      "cpu_seconds": 0.050289999999999994,
+      "execution_wall_seconds": 1.028961915988475,
+      "peak_sampled_tree_rss_bytes": 23494656,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-B-V",
+      "status": "complete",
+      "cpu_seconds": 0.040691,
+      "execution_wall_seconds": 1.0307555000763386,
+      "peak_sampled_tree_rss_bytes": 24526848,
+      "returncode": 0
+    },
+    {
+      "id": "CB1-Q",
+      "status": "complete",
+      "cpu_seconds": 0.04281,
+      "execution_wall_seconds": 1.0307258749380708,
+      "peak_sampled_tree_rss_bytes": 24576000,
+      "returncode": 0
     }
   ],
   "qwen": "off",
@@ -49,7 +225,7 @@
     "PB1-bank04"
   ],
   "exposure": "All roots previously exposed in PB1. No CB1 numerical arrays inspected or probes run before criteria preparation.",
-  "next_action": "Run B fixture recovery and independent A science; B science remains conditional on recovered fixture.",
+  "next_action": "Researchers lock reports; then independent fresh Astra judge chooses checks from remaining25CPU/50wall reserve.",
   "ceiling": {
     "fits": 0,
     "builds": 0,
@@ -74,7 +250,24 @@
     "CB1-A-D02",
     "CB1-A-D03",
     "CB1-A-D04",
-    "CB1-B-FR"
+    "CB1-B-FR",
+    "CB1-B-D01",
+    "CB1-B-D02",
+    "CB1-B-D03",
+    "CB1-B-D04",
+    "CB1-A-R",
+    "CB1-B-R01",
+    "CB1-B-R02",
+    "CB1-B-R03",
+    "CB1-B-R04",
+    "CB1-A-VF",
+    "CB1-A-V01",
+    "CB1-A-V02",
+    "CB1-A-V03",
+    "CB1-A-V04",
+    "CB1-A-R2",
+    "CB1-B-V",
+    "CB1-Q"
   ],
   "incidents": [
     {
@@ -87,5 +280,25 @@
       "extra_helper_visits": 4096,
       "counts_basis": "Source-derived full fixture charge; old script raised before persisting final tally."
     }
-  ]
+  ],
+  "remaining_active_jobs": [],
+  "verified": {
+    "zero_fit_pytest": 4,
+    "A_all_five_roots_exact_repeat": true,
+    "B_fixture_recovery_erasures_exact_repeat": true,
+    "all_PB1_input_files_unchanged": true,
+    "B_ordinary_replays": 1024,
+    "B_fixture_helper_trajectories_each_attempt": 512
+  },
+  "field_inventory": {
+    "A_first_pass_plus_repeat": 17920,
+    "A_test_field_reads": 18,
+    "A_test_supplied_field_predicates": 8,
+    "B_update_visits_including_failed_fixture_and_helpers": 106496,
+    "B_two_sweep_trajectories_including_failed_fixture_and_helpers": 16000,
+    "B_pivot_fields": 18432,
+    "B_support_fields": 18432,
+    "Q_new_fields": 0
+  },
+  "update_utc": "2026-11-26T20:01:31.588692+00:00"
 }

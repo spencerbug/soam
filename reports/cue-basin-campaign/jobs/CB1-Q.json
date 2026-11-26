@@ -1,0 +1,37 @@
+{
+  "id": "CB1-Q",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-campaign/verify_hashes.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 5.0,
+    "wall_seconds": 10.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T20:01:05Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        47358,
+        47360,
+        47363
+      ],
+      "rss_bytes": 24576000,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 4.5,
+      "elapsed_seconds": 0.02027450012974441
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24576000,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 47360,
+  "supervisor_pid": 47358,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0307258749380708,
+  "cpu_seconds": 0.04281,
+  "completed_utc": "2026-11-26T20:01:06Z"
+}

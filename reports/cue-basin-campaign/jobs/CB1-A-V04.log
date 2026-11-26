@@ -1,0 +1,1 @@
+{"root": "PB1-bank04", "counts": {"static_fields": 256, "clean_group_visits": 1024, "erased_group_visits": 512, "clean_trajectories": 32, "singleton_trajectories": 256, "total_group_fields": 1792}, "sha256_uncompressed": "86bd2c5f7c8947e7875559adc71a87afbc84a491133106dc603b3f782cefcabd"}

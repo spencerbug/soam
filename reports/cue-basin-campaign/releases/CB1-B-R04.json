@@ -1,0 +1,20 @@
+{
+  "id": "CB1-B-R04",
+  "track": "b",
+  "cpu": 2.5,
+  "wall": 5,
+  "cwd": "/private/tmp/soam-cue-basin-b",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-b/reduce.py",
+    "reports/cue-basin-b/raw/CB1-B-D04"
+  ],
+  "phase": "reduction",
+  "fits": 0,
+  "builds": 0,
+  "memory_bytes": 1073741824,
+  "approved": true,
+  "source_fingerprint": "9d1f619e7fe636533866822d02e0d6dc09baeb071e589665c2f0e2fc59ae1b15",
+  "actual_head": "55a322d725f727ab3751344fb325b8d4dcc03cfe",
+  "source_freeze_file": "source-freeze-recovery.json"
+}

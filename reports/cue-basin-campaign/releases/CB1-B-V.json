@@ -1,0 +1,19 @@
+{
+  "track": "b",
+  "cpu": 5,
+  "wall": 10,
+  "cwd": "/private/tmp/soam-cue-basin-b",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "reports/cue-basin-b/tabulate.py"
+  ],
+  "phase": "verification-reduction",
+  "id": "CB1-B-V",
+  "fits": 0,
+  "builds": 0,
+  "memory_bytes": 1073741824,
+  "approved": true,
+  "source_fingerprint": "fecf8aa9c8d1fd4aacec0062000724a8272d8f4b06895ffdfa9a2c76e0fc54e9",
+  "actual_head": "9f5e847162d62d4c7cce657e773c57c4e69fc52b",
+  "source_freeze_file": "source-freeze-verification.json"
+}
