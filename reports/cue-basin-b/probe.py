@@ -287,17 +287,22 @@ def main():
                     for key in trace:
                         require(np.array_equal(trace[key],ordinary[key][lane]),"fixture helper mismatch")
         interventions = []
+        local_traces = []
         for blank in free:
             result,traces = privileged(w,visible,h,truth,blank,tally)
             require(result["pivot"]==ordinary["pivot"] and
                     np.array_equal(result["seed_symbols"],ordinary["categories"]+1), "seed mismatch")
             interventions.append(result)
+            local_traces.append(traces)
+        robust = all(np.array_equal(end,answer) for row in interventions for end in row["terminal"])
+        for result,traces in zip(interventions,local_traces,strict=True):
             for lane,trace in enumerate(traces):
                 hit = np.array_equal(result["terminal"][lane],answer)
-                priority = 0 if not hit else 1 if not all(ordinary_hit.values()) else 2
+                priority = 0 if robust and not all(ordinary_hit.values()) else 1 if not hit else 2
                 if priority < best_priority:
                     best_priority = priority
-                    best_trace = dict(root=root,row=q,member=member,blank=blank,lane=lane,
+                    best_trace = dict(root=root,row=q,member=member,blank=result["blank"],lane=lane,
+                        priority=priority,robust_privileged_mask=robust,
                         truth=answer,visible=symbols(visible),order=free if lane==0 else free[::-1],
                         oracle=result,steps=trace,ordinary={tag:{k:raw[tag][k][q]
                         for k in TRACE_KEYS} for tag in raw})

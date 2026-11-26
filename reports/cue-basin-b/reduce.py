@@ -22,6 +22,7 @@ def reduce_root(folder):
             count = curves.setdefault(name,Counter())
             status = "target" if state==keys[m] else "twin" if state==keys[twins[m]] else "neither"
             count.update(["n",status])
+            count["last_sweep_unchanged"] += row["last_sweep_unchanged"][lane]
             count["unresolved_groups"] += state.count(0)
             count["incomplete"] += int(0 in state)
             if len(row["compatible"]) > 1:
@@ -43,6 +44,7 @@ def reduce_root(folder):
             acc[kind+"_blank_cases"]+=1
             acc[kind+"_blank_both"]+=all(flags)
             acc["privileged_lane_hits"]+=sum(flags)
+            acc["privileged_last_sweep_unchanged"]+=sum(probe["last_sweep_unchanged"])
             robust &= all(flags)
         acc["robust_privileged_masks"]+=robust
         for policy, hit in ordinary.items():
