@@ -1,6 +1,6 @@
 {
   "campaign": "SOAM-130",
-  "phase": "paired numerical jobs complete; researchers analyzing sealed traces",
+  "phase": "both sealed reductions complete; awaiting joint final submission lock",
   "start_utc": "2026-11-26T17:45:29Z",
   "ceiling": {
     "builds": 32,
@@ -56,6 +56,17 @@
       "ended": "2026-11-26T17:57:47Z"
     },
     {
+      "id": "PB1-A-R",
+      "status": "complete",
+      "maximum_builds": 0,
+      "builds": 0,
+      "cpu_s": 0.10577,
+      "wall_s": 1.029830832965672,
+      "peak_sampled_tree_rss_bytes": 23805952,
+      "started": "2026-11-26T17:59:29Z",
+      "ended": "2026-11-26T17:59:30Z"
+    },
+    {
       "id": "PB1-B-D",
       "status": "complete",
       "maximum_builds": 0,
@@ -76,6 +87,17 @@
       "peak_sampled_tree_rss_bytes": 308887552,
       "started": "2026-11-26T17:57:45Z",
       "ended": "2026-11-26T17:57:47Z"
+    },
+    {
+      "id": "PB1-B-R",
+      "status": "complete",
+      "maximum_builds": 0,
+      "builds": 0,
+      "cpu_s": 0.09798499999999999,
+      "wall_s": 1.01949999993667,
+      "peak_sampled_tree_rss_bytes": 23068672,
+      "started": "2026-11-26T18:00:09Z",
+      "ended": "2026-11-26T18:00:10Z"
     },
     {
       "id": "PB1-S-D",
@@ -116,7 +138,7 @@
     "PB1-bank03",
     "PB1-bank04"
   ],
-  "numerical_cpu_s": 8.474934,
-  "summed_numerical_wall_s": 12.385052,
-  "update_utc": "2026-11-26T17:58:51+00:00"
+  "numerical_cpu_s": 8.678689,
+  "summed_numerical_wall_s": 14.434383,
+  "update_utc": "2026-11-26T18:02:11+00:00"
 }
