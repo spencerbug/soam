@@ -115,7 +115,9 @@ no clarification or judge recovery was needed. This verifies selected calculatio
 on the same evidence and adds no independent data. Numerical execution, including
 the failed fixture, repeats, reductions, figure and judging, used **9.802045 CPU
 seconds and 28.772789 summed job-wall seconds across 27 jobs**, with zero fits or
-acquired-store builds. One-second process sampling can miss transient memory peaks.
+acquired-store builds. Accounted artifacts, complete researcher worktrees and new
+Git objects occupied 30.05 MiB at closure, below the 128 MiB ceiling. One-second
+process sampling can miss transient memory peaks.
 Full storage, source fingerprints, commands, historical seeds, versions and telemetry
 limits are in the [resource ledger](cue-basin-campaign/ledger.json),
 [prospective inventory and correction](cue-basin-campaign/preflight.md), and
