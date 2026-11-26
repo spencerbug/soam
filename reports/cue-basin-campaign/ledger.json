@@ -49,7 +49,7 @@
     "PB1-bank04"
   ],
   "exposure": "All roots previously exposed in PB1. No CB1 numerical arrays inspected or probes run before criteria preparation.",
-  "next_action": "Correct B census and failure instrumentation, pin revised source, release one fixture recovery inside original caps; no bank outcomes inspected yet.",
+  "next_action": "Run B fixture recovery and independent A science; B science remains conditional on recovered fixture.",
   "ceiling": {
     "fits": 0,
     "builds": 0,
@@ -69,7 +69,12 @@
   "reserved_jobs": [
     "CB1-A-T",
     "CB1-A-F",
-    "CB1-B-F"
+    "CB1-B-F",
+    "CB1-A-D01",
+    "CB1-A-D02",
+    "CB1-A-D03",
+    "CB1-A-D04",
+    "CB1-B-FR"
   ],
   "incidents": [
     {
