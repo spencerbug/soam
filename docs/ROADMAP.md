@@ -1,5 +1,7 @@
 # Work packages and completion criteria
 
+**November 26 current selection:** [SOAM-133–135](../tickets/SOAM-133-cue-basin-diagnostic.md) prepare the [CB1 diagnostic](../docs/CUE_BASIN_DIAGNOSTIC.md) on four archived PB1 banks. Two Astra researchers separate local restoration from cue access, followed by a fresh judge. CPU only, Qwen off, zero fits; numerical execution awaits a fresh bounded allocation. Earlier studies and gates remain unchanged.
+
 **November25 information campaign closed:** [SOAM-122–126](../reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) completed two paired rounds,54fits and independent judgment. Retain the direct table for separated-key lookup and SDM as calibrated sparse reference; controller-input sensitivity is a scoped privileged diagnosis. No successor or new budget is selected. Owner decision should define the useful benefit ordinary neural access must earn before more substrate work. Earlier selection snapshots below are historical.
 
 **November25 next selection:** [SOAM-122–124](../tickets/SOAM-122-associative-information-campaign.md) start established SDM reference calibration and a bounded independent random-payload storage/access diagnosis. [Owner selection](requests/associative_information_2026_11_25.md). Protocol v1 and fresh72-fit allocation are approved; additive implementation and source preflight are underway. The earlier proposed online-revision follow-up remains unselected; no sensing/grid-code branch activated.

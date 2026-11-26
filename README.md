@@ -1,5 +1,7 @@
 # SOAM — Self-Organizing Attractor Memory
 
+**November 26 cue-basin diagnostic selected.** Two Astra researchers are testing whether both members of the archived PB1 twin pairs are locally reconstructive and reachable from partial cues. [Frozen criteria](docs/CUE_BASIN_DIAGNOSTIC.md) distinguish tie persistence, strict restoration and privileged access. Preparation is in progress; numerical execution awaits a fresh zero-fit CPU allocation under [SOAM-133–135](tickets/SOAM-133-cue-basin-diagnostic.md).
+
 **November 26 passive two-stage study complete.** Keeping two cue candidates after an ambiguous first glimpse lost 27 exact feature reconstructions per 1,024 resolving decisions versus equal-work restart. The same recurrent feature receiver reconstructed every identifiable item when given a compatible-key lookup. [Report and error DAG](reports/PASSIVE_BRANCH_COMPLETION.md) · [Judgment](reports/passive-branch-campaign/adjudication/judgment.md).
 
 **November 25 cue-assist study complete.** One symmetric sweep improved exact recall on partial cues. Further settling missed the required gain on all four banks and accepted wrong responses on indistinguishable twins. Two-view lookup recovered every identifiable payload and abstained on every ambiguous case. [Results](reports/SYMMETRIC_CUE_ASSIST.md) · [Independent judgment](reports/cue-assist-campaign/adjudication/judgment.md).

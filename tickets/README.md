@@ -1,5 +1,7 @@
 # SOAM issue backlog
 
+**November 26 current selection:** [SOAM-133–135](../tickets/SOAM-133-cue-basin-diagnostic.md) prepare the [CB1 diagnostic](../docs/CUE_BASIN_DIAGNOSTIC.md) on four archived PB1 banks. Two Astra researchers separate local restoration from cue access, followed by a fresh judge. CPU only, Qwen off, zero fits; numerical execution awaits a fresh bounded allocation. Earlier studies and gates remain unchanged.
+
 **November 24 GCAP-D1 complete:** [The first capacity development screen](../reports/STUDY_GCAP_DEV.md) completes SOAM-109–111: 48 screen fits, eight lookup controls and an exact repeat. GATE passes eight associations but fails 32; larger recurrent/feedforward controls pass 32. No gated-capacity advantage is observed; 28/48 fits do not plateau. Cue-change failures expose a reset-versus-continuous-recall distinction. No confirmation, successor or integration gate is activated.
 
 
