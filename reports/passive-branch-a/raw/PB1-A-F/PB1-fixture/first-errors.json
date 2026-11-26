@@ -1,0 +1,751 @@
+[
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p0:c1:G1.error",
+  "mask": 0,
+  "member": 0,
+  "prefix": 0,
+  "wrong_output_bits": [
+   7,
+   8,
+   10,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p2:c1:G1.error",
+  "mask": 2,
+  "member": 0,
+  "prefix": 2,
+  "wrong_output_bits": [
+   7,
+   8,
+   10,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p3:c0:G1.error",
+  "mask": 3,
+  "member": 0,
+  "prefix": 3,
+  "wrong_output_bits": [
+   0,
+   4,
+   5,
+   6,
+   7,
+   10,
+   11,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p3:c1:G1.error",
+  "mask": 3,
+  "member": 0,
+  "prefix": 3,
+  "wrong_output_bits": [
+   7,
+   8,
+   10,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p5:c0:G1.error",
+  "mask": 5,
+  "member": 0,
+  "prefix": 5,
+  "wrong_output_bits": [
+   0,
+   4,
+   5,
+   6,
+   7,
+   10,
+   11,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p5:c1:G1.error",
+  "mask": 5,
+  "member": 0,
+  "prefix": 5,
+  "wrong_output_bits": [
+   7,
+   8,
+   10,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p6:c1:G1.error",
+  "mask": 6,
+  "member": 0,
+  "prefix": 6,
+  "wrong_output_bits": [
+   7,
+   8,
+   10,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p7:c0:G1.error",
+  "mask": 7,
+  "member": 0,
+  "prefix": 7,
+  "wrong_output_bits": [
+   0,
+   4,
+   5,
+   6,
+   7,
+   10,
+   11,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p7:c1:G1.error",
+  "mask": 7,
+  "member": 0,
+  "prefix": 7,
+  "wrong_output_bits": [
+   7,
+   8,
+   10,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p28:c0:G1.error",
+  "mask": 4,
+  "member": 3,
+  "prefix": 28,
+  "wrong_output_bits": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10,
+   14
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p28:c1:G1.error",
+  "mask": 4,
+  "member": 3,
+  "prefix": 28,
+  "wrong_output_bits": [
+   0,
+   3,
+   4,
+   6,
+   9,
+   10,
+   14
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p30:c0:G1.error",
+  "mask": 6,
+  "member": 3,
+  "prefix": 30,
+  "wrong_output_bits": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10,
+   14
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p30:c1:G1.error",
+  "mask": 6,
+  "member": 3,
+  "prefix": 30,
+  "wrong_output_bits": [
+   0,
+   3,
+   4,
+   6,
+   9,
+   10,
+   14
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p31:c0:G1.error",
+  "mask": 7,
+  "member": 3,
+  "prefix": 31,
+  "wrong_output_bits": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10,
+   14
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p31:c1:G1.error",
+  "mask": 7,
+  "member": 3,
+  "prefix": 31,
+  "wrong_output_bits": [
+   0,
+   3,
+   4,
+   6,
+   9,
+   10,
+   14
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p37:c0:G1.error",
+  "mask": 5,
+  "member": 4,
+  "prefix": 37,
+  "wrong_output_bits": [
+   0,
+   2,
+   4,
+   5,
+   6,
+   7,
+   10,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p37:c1:G1.error",
+  "mask": 5,
+  "member": 4,
+  "prefix": 37,
+  "wrong_output_bits": [
+   4,
+   5,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p72:c0:G1.error",
+  "mask": 0,
+  "member": 9,
+  "prefix": 72,
+  "wrong_output_bits": [
+   0,
+   2,
+   3,
+   7,
+   9,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p72:c1:G1.error",
+  "mask": 0,
+  "member": 9,
+  "prefix": 72,
+  "wrong_output_bits": [
+   5,
+   6,
+   10,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p75:c0:G1.error",
+  "mask": 3,
+  "member": 9,
+  "prefix": 75,
+  "wrong_output_bits": [
+   0,
+   2,
+   3,
+   7,
+   9,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p75:c1:G1.error",
+  "mask": 3,
+  "member": 9,
+  "prefix": 75,
+  "wrong_output_bits": [
+   5,
+   6,
+   10,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p76:c0:G1.error",
+  "mask": 4,
+  "member": 9,
+  "prefix": 76,
+  "wrong_output_bits": [
+   0,
+   2,
+   3,
+   7,
+   9,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p76:c1:G1.error",
+  "mask": 4,
+  "member": 9,
+  "prefix": 76,
+  "wrong_output_bits": [
+   5,
+   6,
+   10,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p77:c0:G1.error",
+  "mask": 5,
+  "member": 9,
+  "prefix": 77,
+  "wrong_output_bits": [
+   0,
+   2,
+   3,
+   7,
+   9,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p77:c1:G1.error",
+  "mask": 5,
+  "member": 9,
+  "prefix": 77,
+  "wrong_output_bits": [
+   5,
+   6,
+   10,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p78:c0:G1.error",
+  "mask": 6,
+  "member": 9,
+  "prefix": 78,
+  "wrong_output_bits": [
+   0,
+   2,
+   3,
+   7,
+   9,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p78:c1:G1.error",
+  "mask": 6,
+  "member": 9,
+  "prefix": 78,
+  "wrong_output_bits": [
+   5,
+   6,
+   10,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p103:c0:G1.error",
+  "mask": 7,
+  "member": 12,
+  "prefix": 103,
+  "wrong_output_bits": [
+   1,
+   2,
+   4,
+   7,
+   8,
+   10,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p103:c1:G1.error",
+  "mask": 7,
+  "member": 12,
+  "prefix": 103,
+  "wrong_output_bits": [
+   2,
+   4,
+   5,
+   8,
+   9,
+   11,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p122:c0:G1.error",
+  "mask": 2,
+  "member": 15,
+  "prefix": 122,
+  "wrong_output_bits": [
+   0,
+   2,
+   4,
+   5,
+   6,
+   7,
+   10,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-fixture:p122:c1:G1.error",
+  "mask": 2,
+  "member": 15,
+  "prefix": 122,
+  "wrong_output_bits": [
+   4,
+   5,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ }
+]

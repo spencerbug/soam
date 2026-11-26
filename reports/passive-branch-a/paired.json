@@ -1,0 +1,2948 @@
+{
+ "PB1-bank01": {
+  "ambiguous": {
+   "headroom": 168,
+   "identical_final_feature_vectors": 256,
+   "losses": 0,
+   "losses_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    0
+   ],
+   "member_context_net": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "member_net": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "repairs": 0,
+   "repairs_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    0
+   ],
+   "scores": {
+    "cold": [
+     88,
+     1000,
+     168,
+     84
+    ],
+    "first": [
+     82,
+     1000,
+     138,
+     69
+    ],
+    "lookup": [
+     8,
+     1000,
+     0,
+     0
+    ],
+    "lookup_first": [
+     8,
+     1000,
+     0,
+     0
+    ],
+    "raw": [
+     8,
+     1000,
+     0,
+     0
+    ],
+    "raw_first": [
+     5,
+     1032,
+     2,
+     2
+    ],
+    "warm": [
+     88,
+     1000,
+     168,
+     84
+    ]
+   },
+   "trajectories": {
+    "cold": {
+     "G1_any_exact_cue": 34,
+     "G1_duplicate_lanes": 96,
+     "G2_any_exact_cue": 32,
+     "G2_duplicate_lanes": 112,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 84,
+      "both_terminal_features_wrong": 84,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 84,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 56,
+     "fusion_ties": 112,
+     "mixed_exact_cues": 32,
+     "per_member_context_exact": [
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "stage2_first_exact": 84,
+     "stage2_losses": 0,
+     "stage2_repairs": 4
+    },
+    "warm": {
+     "G1_any_exact_cue": 34,
+     "G1_duplicate_lanes": 96,
+     "G2_any_exact_cue": 32,
+     "G2_duplicate_lanes": 106,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 84,
+      "both_terminal_features_wrong": 74,
+      "correct_lane_discarded": 10,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 84,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 56,
+     "fusion_ties": 106,
+     "mixed_exact_cues": 32,
+     "per_member_context_exact": [
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "stage2_first_exact": 84,
+     "stage2_losses": 0,
+     "stage2_repairs": 4
+    }
+   },
+   "worst_member_net": 0
+  },
+  "clean_exact": 32,
+  "guards": {
+   "bit": false,
+   "clean": true,
+   "coverage": false,
+   "margin13": false,
+   "member": false,
+   "positive": false,
+   "risk_ambiguous": false,
+   "risk_resolved": true
+  },
+  "resolved": {
+   "headroom": 114,
+   "identical_final_feature_vectors": 250,
+   "losses": 2,
+   "losses_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    0
+   ],
+   "member_context_net": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "member_net": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "repairs": 1,
+   "repairs_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    0
+   ],
+   "scores": {
+    "cold": [
+     142,
+     460,
+     120,
+     10
+    ],
+    "first": [
+     82,
+     1000,
+     138,
+     69
+    ],
+    "lookup": [
+     256,
+     0,
+     256,
+     0
+    ],
+    "lookup_first": [
+     8,
+     1000,
+     0,
+     0
+    ],
+    "raw": [
+     54,
+     425,
+     1,
+     0
+    ],
+    "raw_first": [
+     5,
+     1032,
+     2,
+     2
+    ],
+    "warm": [
+     141,
+     485,
+     119,
+     10
+    ]
+   },
+   "trajectories": {
+    "cold": {
+     "G1_any_exact_cue": 34,
+     "G1_duplicate_lanes": 96,
+     "G2_any_exact_cue": 40,
+     "G2_duplicate_lanes": 115,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 10,
+      "both_terminal_features_wrong": 10,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 10,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 59,
+     "fusion_ties": 117,
+     "mixed_exact_cues": 40,
+     "per_member_context_exact": [
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       3,
+       7
+      ]
+     ],
+     "stage2_first_exact": 124,
+     "stage2_losses": 0,
+     "stage2_repairs": 18
+    },
+    "warm": {
+     "G1_any_exact_cue": 34,
+     "G1_duplicate_lanes": 96,
+     "G2_any_exact_cue": 41,
+     "G2_duplicate_lanes": 118,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 10,
+      "both_terminal_features_wrong": 10,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 10,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 63,
+     "fusion_ties": 119,
+     "mixed_exact_cues": 40,
+     "per_member_context_exact": [
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       3,
+       7
+      ]
+     ],
+     "stage2_first_exact": 124,
+     "stage2_losses": 0,
+     "stage2_repairs": 17
+    }
+   },
+   "worst_member_net": -2
+  },
+  "worked_error": {
+   "G1_pivot": 9,
+   "G1_seeds": [
+    1,
+    3
+   ],
+   "G1_terminal": [
+    [
+     4,
+     2,
+     2,
+     4,
+     4,
+     2,
+     2,
+     1,
+     2,
+     4,
+     4,
+     4,
+     3,
+     1,
+     4,
+     2
+    ],
+    [
+     4,
+     2,
+     2,
+     4,
+     4,
+     2,
+     2,
+     1,
+     2,
+     4,
+     4,
+     4,
+     3,
+     1,
+     4,
+     2
+    ]
+   ],
+   "G2_drive": [
+    -1.3998851082194734,
+    -1.3998851082194734
+   ],
+   "G2_feature_states": [
+    [
+     0.0,
+     -0.9926281455963993,
+     -0.996383051041762,
+     -0.9962460276078771,
+     -0.9962289741056265
+    ],
+    [
+     0.0,
+     -0.9926281455963993,
+     -0.996383051041762,
+     -0.9962460276078771,
+     -0.9962289741056265
+    ]
+   ],
+   "G2_fields": [
+    [
+     -2.799770216438947,
+     -3.156730753278656,
+     -3.1381045628594113,
+     -3.135834040906219
+    ],
+    [
+     -2.799770216438947,
+     -3.156730753278656,
+     -3.1381045628594113,
+     -3.135834040906219
+    ]
+   ],
+   "G2_pivot": 3,
+   "G2_seeds": [
+    3,
+    0
+   ],
+   "G2_states": [
+    [
+     [
+      4,
+      2,
+      2,
+      4,
+      4,
+      2,
+      2,
+      1,
+      2,
+      4,
+      4,
+      4,
+      3,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      2,
+      4,
+      4,
+      2,
+      2,
+      1,
+      2,
+      4,
+      4,
+      4,
+      3,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      2,
+      4,
+      4,
+      2,
+      2,
+      1,
+      2,
+      4,
+      4,
+      4,
+      3,
+      1,
+      4,
+      2
+     ]
+    ],
+    [
+     [
+      4,
+      2,
+      2,
+      1,
+      4,
+      2,
+      2,
+      1,
+      2,
+      4,
+      4,
+      4,
+      3,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      2,
+      4,
+      4,
+      2,
+      2,
+      1,
+      2,
+      4,
+      4,
+      4,
+      3,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      2,
+      4,
+      4,
+      2,
+      2,
+      1,
+      2,
+      4,
+      4,
+      4,
+      3,
+      1,
+      4,
+      2
+     ]
+    ]
+   ],
+   "G2_support": [
+    [
+     [
+      -0.484375,
+      -0.328125,
+      -0.203125,
+      1.015625
+     ],
+     [
+      -0.421875,
+      -0.328125,
+      0.453125,
+      0.296875
+     ]
+    ],
+    [
+     [
+      -0.484375,
+      -0.328125,
+      -0.203125,
+      1.015625
+     ],
+     [
+      -0.421875,
+      -0.328125,
+      0.453125,
+      0.296875
+     ]
+    ]
+   ],
+   "cold_exact": false,
+   "feature_bit": 1,
+   "feature_margin": 0.5473847804673032,
+   "feature_output": -0.9962289741056265,
+   "indexed": {
+    "context": 1,
+    "correct_lane_excluded": false,
+    "feature_correct_lanes": [
+     false,
+     false
+    ],
+    "id": "PB1-bank01:q99:c1:error",
+    "mask": 3,
+    "member": 6,
+    "prefix": 51,
+    "prior_G2_symbol_matches": [
+     2,
+     2
+    ],
+    "prior_exact_lanes": [
+     false,
+     false
+    ],
+    "prior_values_on_three_free": [
+     [
+      4,
+      2,
+      4
+     ],
+     [
+      4,
+      2,
+      4
+     ]
+    ],
+    "q": 99,
+    "scores": [
+     1.375,
+     1.375
+    ],
+    "stage2_flipped_correct_to_wrong": [
+     0,
+     0
+    ],
+    "stratum": 0,
+    "terminal_exact_cue_lanes": [
+     false,
+     false
+    ],
+    "tie_merge_lost_correct_lane": false,
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "wrong_output_bits": [
+     1,
+     3,
+     4,
+     9,
+     15
+    ]
+   },
+   "late_observations": [
+    [
+     4,
+     3
+    ],
+    [
+     12,
+     2
+    ]
+   ],
+   "lookup_exact": true,
+   "target": 1,
+   "visible_groups": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    15
+   ]
+  }
+ },
+ "PB1-bank02": {
+  "ambiguous": {
+   "headroom": 162,
+   "identical_final_feature_vectors": 228,
+   "losses": 4,
+   "losses_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    2,
+    0,
+    0
+   ],
+   "member_context_net": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     -1
+    ]
+   ],
+   "member_net": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    -2
+   ],
+   "repairs": 2,
+   "repairs_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    0
+   ],
+   "scores": {
+    "cold": [
+     94,
+     928,
+     124,
+     62
+    ],
+    "first": [
+     75,
+     928,
+     104,
+     52
+    ],
+    "lookup": [
+     0,
+     928,
+     0,
+     0
+    ],
+    "lookup_first": [
+     0,
+     928,
+     0,
+     0
+    ],
+    "raw": [
+     8,
+     928,
+     0,
+     0
+    ],
+    "raw_first": [
+     3,
+     970,
+     2,
+     2
+    ],
+    "warm": [
+     92,
+     928,
+     120,
+     60
+    ]
+   },
+   "trajectories": {
+    "cold": {
+     "G1_any_exact_cue": 35,
+     "G1_duplicate_lanes": 88,
+     "G2_any_exact_cue": 40,
+     "G2_duplicate_lanes": 80,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 48,
+      "both_terminal_features_wrong": 48,
+      "correct_lane_discarded": 14,
+      "cue_lost": 6,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 48,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 82,
+     "fusion_ties": 84,
+     "mixed_exact_cues": 25,
+     "per_member_context_exact": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "stage2_first_exact": 101,
+     "stage2_losses": 8,
+     "stage2_repairs": 1
+    },
+    "warm": {
+     "G1_any_exact_cue": 35,
+     "G1_duplicate_lanes": 88,
+     "G2_any_exact_cue": 43,
+     "G2_duplicate_lanes": 102,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 42,
+      "both_terminal_features_wrong": 42,
+      "correct_lane_discarded": 18,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 48,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 90,
+     "fusion_ties": 106,
+     "mixed_exact_cues": 30,
+     "per_member_context_exact": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "stage2_first_exact": 100,
+     "stage2_losses": 8,
+     "stage2_repairs": 0
+    }
+   },
+   "worst_member_net": -2
+  },
+  "clean_exact": 32,
+  "guards": {
+   "bit": false,
+   "clean": true,
+   "coverage": false,
+   "margin13": false,
+   "member": false,
+   "positive": false,
+   "risk_ambiguous": false,
+   "risk_resolved": true
+  },
+  "resolved": {
+   "headroom": 87,
+   "identical_final_feature_vectors": 228,
+   "losses": 21,
+   "losses_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    2,
+    0,
+    20
+   ],
+   "member_context_net": [
+    [
+     -3,
+     -3
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -4,
+     -4
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -2,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "member_net": [
+    -6,
+    0,
+    -8,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    -3,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "repairs": 4,
+   "repairs_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    2,
+    2,
+    0
+   ],
+   "scores": {
+    "cold": [
+     169,
+     390,
+     129,
+     4
+    ],
+    "first": [
+     75,
+     928,
+     104,
+     52
+    ],
+    "lookup": [
+     256,
+     0,
+     256,
+     0
+    ],
+    "lookup_first": [
+     0,
+     928,
+     0,
+     0
+    ],
+    "raw": [
+     60,
+     375,
+     8,
+     2
+    ],
+    "raw_first": [
+     3,
+     970,
+     2,
+     2
+    ],
+    "warm": [
+     152,
+     488,
+     119,
+     12
+    ]
+   },
+   "trajectories": {
+    "cold": {
+     "G1_any_exact_cue": 35,
+     "G1_duplicate_lanes": 88,
+     "G2_any_exact_cue": 59,
+     "G2_duplicate_lanes": 107,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 4,
+      "both_terminal_features_wrong": 4,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 4,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 78,
+     "fusion_ties": 108,
+     "mixed_exact_cues": 58,
+     "per_member_context_exact": [
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "stage2_first_exact": 166,
+     "stage2_losses": 6,
+     "stage2_repairs": 9
+    },
+    "warm": {
+     "G1_any_exact_cue": 35,
+     "G1_duplicate_lanes": 88,
+     "G2_any_exact_cue": 50,
+     "G2_duplicate_lanes": 118,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 12,
+      "both_terminal_features_wrong": 12,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 12,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 80,
+     "fusion_ties": 118,
+     "mixed_exact_cues": 49,
+     "per_member_context_exact": [
+      [
+       1,
+       1
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "stage2_first_exact": 150,
+     "stage2_losses": 6,
+     "stage2_repairs": 8
+    }
+   },
+   "worst_member_net": -8
+  }
+ },
+ "PB1-bank03": {
+  "ambiguous": {
+   "headroom": 200,
+   "identical_final_feature_vectors": 228,
+   "losses": 0,
+   "losses_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    0
+   ],
+   "member_context_net": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "member_net": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    0,
+    0,
+    0
+   ],
+   "repairs": 14,
+   "repairs_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    6,
+    14,
+    0
+   ],
+   "scores": {
+    "cold": [
+     56,
+     1072,
+     32,
+     16
+    ],
+    "first": [
+     59,
+     1074,
+     28,
+     14
+    ],
+    "lookup": [
+     0,
+     1056,
+     0,
+     0
+    ],
+    "lookup_first": [
+     0,
+     1056,
+     0,
+     0
+    ],
+    "raw": [
+     0,
+     1056,
+     0,
+     0
+    ],
+    "raw_first": [
+     3,
+     1102,
+     0,
+     0
+    ],
+    "warm": [
+     70,
+     1072,
+     60,
+     30
+    ]
+   },
+   "trajectories": {
+    "cold": {
+     "G1_any_exact_cue": 3,
+     "G1_duplicate_lanes": 104,
+     "G2_any_exact_cue": 0,
+     "G2_duplicate_lanes": 128,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 16,
+      "both_terminal_features_wrong": 16,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 16,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 96,
+     "fusion_ties": 128,
+     "mixed_exact_cues": 0,
+     "per_member_context_exact": [
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "stage2_first_exact": 48,
+     "stage2_losses": 0,
+     "stage2_repairs": 8
+    },
+    "warm": {
+     "G1_any_exact_cue": 3,
+     "G1_duplicate_lanes": 104,
+     "G2_any_exact_cue": 8,
+     "G2_duplicate_lanes": 118,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 30,
+      "both_terminal_features_wrong": 30,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 30,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 82,
+     "fusion_ties": 118,
+     "mixed_exact_cues": 7,
+     "per_member_context_exact": [
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "stage2_first_exact": 62,
+     "stage2_losses": 0,
+     "stage2_repairs": 8
+    }
+   },
+   "worst_member_net": 0
+  },
+  "clean_exact": 32,
+  "guards": {
+   "bit": false,
+   "clean": true,
+   "coverage": false,
+   "margin13": false,
+   "member": false,
+   "positive": false,
+   "risk_ambiguous": false,
+   "risk_resolved": true
+  },
+  "resolved": {
+   "headroom": 124,
+   "identical_final_feature_vectors": 242,
+   "losses": 10,
+   "losses_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    4
+   ],
+   "member_context_net": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -2,
+     -2
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     -1
+    ]
+   ],
+   "member_net": [
+    2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    -4,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "repairs": 2,
+   "repairs_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    0
+   ],
+   "scores": {
+    "cold": [
+     132,
+     470,
+     84,
+     4
+    ],
+    "first": [
+     59,
+     1074,
+     28,
+     14
+    ],
+    "lookup": [
+     256,
+     0,
+     256,
+     0
+    ],
+    "lookup_first": [
+     0,
+     1056,
+     0,
+     0
+    ],
+    "raw": [
+     65,
+     453,
+     5,
+     0
+    ],
+    "raw_first": [
+     3,
+     1102,
+     0,
+     0
+    ],
+    "warm": [
+     124,
+     507,
+     79,
+     4
+    ]
+   },
+   "trajectories": {
+    "cold": {
+     "G1_any_exact_cue": 3,
+     "G1_duplicate_lanes": 104,
+     "G2_any_exact_cue": 26,
+     "G2_duplicate_lanes": 114,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 4,
+      "both_terminal_features_wrong": 4,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 4,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 78,
+     "fusion_ties": 115,
+     "mixed_exact_cues": 23,
+     "per_member_context_exact": [
+      [
+       7,
+       7
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "stage2_first_exact": 124,
+     "stage2_losses": 1,
+     "stage2_repairs": 9
+    },
+    "warm": {
+     "G1_any_exact_cue": 3,
+     "G1_duplicate_lanes": 104,
+     "G2_any_exact_cue": 24,
+     "G2_duplicate_lanes": 120,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 4,
+      "both_terminal_features_wrong": 4,
+      "correct_lane_discarded": 0,
+      "cue_lost": 0,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 4,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 88,
+     "fusion_ties": 120,
+     "mixed_exact_cues": 20,
+     "per_member_context_exact": [
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "stage2_first_exact": 116,
+     "stage2_losses": 1,
+     "stage2_repairs": 9
+    }
+   },
+   "worst_member_net": -4
+  }
+ },
+ "PB1-bank04": {
+  "ambiguous": {
+   "headroom": 168,
+   "identical_final_feature_vectors": 240,
+   "losses": 5,
+   "losses_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    2,
+    0,
+    4
+   ],
+   "member_context_net": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -2,
+     -2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "member_net": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -4,
+    2,
+    0
+   ],
+   "repairs": 3,
+   "repairs_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    0,
+    0,
+    0
+   ],
+   "scores": {
+    "cold": [
+     88,
+     960,
+     176,
+     88
+    ],
+    "first": [
+     73,
+     960,
+     106,
+     53
+    ],
+    "lookup": [
+     0,
+     960,
+     0,
+     0
+    ],
+    "lookup_first": [
+     0,
+     960,
+     0,
+     0
+    ],
+    "raw": [
+     0,
+     960,
+     0,
+     0
+    ],
+    "raw_first": [
+     9,
+     1010,
+     4,
+     3
+    ],
+    "warm": [
+     86,
+     964,
+     168,
+     84
+    ]
+   },
+   "trajectories": {
+    "cold": {
+     "G1_any_exact_cue": 34,
+     "G1_duplicate_lanes": 74,
+     "G2_any_exact_cue": 32,
+     "G2_duplicate_lanes": 112,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 76,
+      "both_terminal_features_wrong": 72,
+      "correct_lane_discarded": 16,
+      "cue_lost": 10,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 70,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 64,
+     "fusion_ties": 112,
+     "mixed_exact_cues": 26,
+     "per_member_context_exact": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "stage2_first_exact": 88,
+     "stage2_losses": 0,
+     "stage2_repairs": 0
+    },
+    "warm": {
+     "G1_any_exact_cue": 34,
+     "G1_duplicate_lanes": 74,
+     "G2_any_exact_cue": 31,
+     "G2_duplicate_lanes": 84,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 70,
+      "both_terminal_features_wrong": 66,
+      "correct_lane_discarded": 18,
+      "cue_lost": 6,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 64,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 62,
+     "fusion_ties": 86,
+     "mixed_exact_cues": 24,
+     "per_member_context_exact": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       6
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "stage2_first_exact": 86,
+     "stage2_losses": 0,
+     "stage2_repairs": 0
+    }
+   },
+   "worst_member_net": -4
+  },
+  "clean_exact": 32,
+  "guards": {
+   "bit": true,
+   "clean": true,
+   "coverage": false,
+   "margin13": false,
+   "member": false,
+   "positive": false,
+   "risk_ambiguous": false,
+   "risk_resolved": true
+  },
+  "resolved": {
+   "headroom": 121,
+   "identical_final_feature_vectors": 222,
+   "losses": 13,
+   "losses_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    2,
+    0,
+    10
+   ],
+   "member_context_net": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -2,
+     -2
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     -1,
+     0
+    ]
+   ],
+   "member_net": [
+    2,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -4,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    -1
+   ],
+   "repairs": 12,
+   "repairs_with_G1_true_cue_warm_only_G2_cold_only_G2": [
+    4,
+    4,
+    0
+   ],
+   "scores": {
+    "cold": [
+     135,
+     488,
+     131,
+     13
+    ],
+    "first": [
+     73,
+     960,
+     106,
+     53
+    ],
+    "lookup": [
+     256,
+     0,
+     256,
+     0
+    ],
+    "lookup_first": [
+     0,
+     960,
+     0,
+     0
+    ],
+    "raw": [
+     58,
+     471,
+     12,
+     4
+    ],
+    "raw_first": [
+     9,
+     1010,
+     4,
+     3
+    ],
+    "warm": [
+     134,
+     475,
+     125,
+     10
+    ]
+   },
+   "trajectories": {
+    "cold": {
+     "G1_any_exact_cue": 34,
+     "G1_duplicate_lanes": 74,
+     "G2_any_exact_cue": 47,
+     "G2_duplicate_lanes": 111,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 13,
+      "both_terminal_features_wrong": 13,
+      "correct_lane_discarded": 0,
+      "cue_lost": 1,
+      "feature_damaged_any_lane_bit": 0,
+      "prior_cue_absent": 12,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 63,
+     "fusion_ties": 112,
+     "mixed_exact_cues": 46,
+     "per_member_context_exact": [
+      [
+       1,
+       1
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       6,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "stage2_first_exact": 140,
+     "stage2_losses": 6,
+     "stage2_repairs": 1
+    },
+    "warm": {
+     "G1_any_exact_cue": 34,
+     "G1_duplicate_lanes": 74,
+     "G2_any_exact_cue": 45,
+     "G2_duplicate_lanes": 103,
+     "accepted_wrong_categories": {
+      "both_terminal_cues_wrong": 10,
+      "both_terminal_features_wrong": 10,
+      "correct_lane_discarded": 0,
+      "cue_lost": 1,
+      "feature_damaged_any_lane_bit": 1,
+      "prior_cue_absent": 9,
+      "tie_mixed_away_correct": 0
+     },
+     "feature_state_changed_bits": 68,
+     "fusion_ties": 104,
+     "mixed_exact_cues": 43,
+     "per_member_context_exact": [
+      [
+       2,
+       2
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       7,
+       6
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "stage2_first_exact": 138,
+     "stage2_losses": 6,
+     "stage2_repairs": 2
+    }
+   },
+   "worst_member_net": -4
+  }
+ },
+ "leave_one_out_mean_net": [
+  -8.666666666666666,
+  -3.3333333333333335,
+  -6.333333333333333,
+  -8.666666666666666
+ ],
+ "net": [
+  -1,
+  -17,
+  -8,
+  -1
+ ]
+}
