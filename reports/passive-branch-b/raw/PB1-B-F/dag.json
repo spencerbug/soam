@@ -1,0 +1,526 @@
+{
+ "D": {
+  "id": 1,
+  "parents": [],
+  "value": "parameters.npz/D"
+ },
+ "G1.0.clamp": {
+  "id": 8,
+  "parents": [
+   "G1.observed"
+  ],
+  "value": "shared prefix.npz [p] preseed[0] (0=unknown,1..4=symbol)"
+ },
+ "G1.0.drive": {
+  "id": 13,
+  "parents": [
+   "G1.0.sweep2",
+   "D",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] drive[0,c]"
+ },
+ "G1.0.f0": {
+  "id": 14,
+  "parents": [],
+  "value": "shared prefix.npz [p] feature_states[0,c,0]"
+ },
+ "G1.0.f1": {
+  "id": 15,
+  "parents": [
+   "G1.0.f0",
+   "G1.0.drive",
+   "R",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] feature_fields[0,c,0],feature_states[0,c,1]"
+ },
+ "G1.0.f2": {
+  "id": 16,
+  "parents": [
+   "G1.0.f1",
+   "G1.0.drive",
+   "R",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] feature_fields[0,c,1],feature_states[0,c,2]"
+ },
+ "G1.0.f3": {
+  "id": 17,
+  "parents": [
+   "G1.0.f2",
+   "G1.0.drive",
+   "R",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] feature_fields[0,c,2],feature_states[0,c,3]"
+ },
+ "G1.0.f4": {
+  "id": 18,
+  "parents": [
+   "G1.0.f3",
+   "G1.0.drive",
+   "R",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] feature_fields[0,c,3],feature_states[0,c,4]"
+ },
+ "G1.0.seed": {
+  "id": 9,
+  "parents": [
+   "G1.0.clamp",
+   "G1.pivot"
+  ],
+  "value": "shared prefix.npz [p] states[0,0],energy[0,0]"
+ },
+ "G1.0.support": {
+  "id": 12,
+  "parents": [],
+  "value": "shared prefix.npz [p] support_fields[0],scores[0] (G1 fixed zero)"
+ },
+ "G1.0.sweep1": {
+  "id": 10,
+  "parents": [
+   "G1.0.seed",
+   "G1.observed",
+   "W"
+  ],
+  "value": "shared prefix.npz [p] states[0,1],energy[0,1],visit[0,0],visit_fields[0,0]; order asc/desc on free groups"
+ },
+ "G1.0.sweep2": {
+  "id": 11,
+  "parents": [
+   "G1.0.sweep1",
+   "G1.observed",
+   "W"
+  ],
+  "value": "shared prefix.npz [p] states[0,2],energy[0,2],visit[0,1],visit_fields[0,1]; order asc/desc on free groups"
+ },
+ "G1.1.clamp": {
+  "id": 19,
+  "parents": [
+   "G1.observed"
+  ],
+  "value": "shared prefix.npz [p] preseed[1] (0=unknown,1..4=symbol)"
+ },
+ "G1.1.drive": {
+  "id": 24,
+  "parents": [
+   "G1.1.sweep2",
+   "D",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] drive[1,c]"
+ },
+ "G1.1.f0": {
+  "id": 25,
+  "parents": [],
+  "value": "shared prefix.npz [p] feature_states[1,c,0]"
+ },
+ "G1.1.f1": {
+  "id": 26,
+  "parents": [
+   "G1.1.f0",
+   "G1.1.drive",
+   "R",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] feature_fields[1,c,0],feature_states[1,c,1]"
+ },
+ "G1.1.f2": {
+  "id": 27,
+  "parents": [
+   "G1.1.f1",
+   "G1.1.drive",
+   "R",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] feature_fields[1,c,1],feature_states[1,c,2]"
+ },
+ "G1.1.f3": {
+  "id": 28,
+  "parents": [
+   "G1.1.f2",
+   "G1.1.drive",
+   "R",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] feature_fields[1,c,2],feature_states[1,c,3]"
+ },
+ "G1.1.f4": {
+  "id": 29,
+  "parents": [
+   "G1.1.f3",
+   "G1.1.drive",
+   "R",
+   "context"
+  ],
+  "value": "shared prefix.npz [p] feature_fields[1,c,3],feature_states[1,c,4]"
+ },
+ "G1.1.seed": {
+  "id": 20,
+  "parents": [
+   "G1.1.clamp",
+   "G1.pivot"
+  ],
+  "value": "shared prefix.npz [p] states[1,0],energy[1,0]"
+ },
+ "G1.1.support": {
+  "id": 23,
+  "parents": [],
+  "value": "shared prefix.npz [p] support_fields[1],scores[1] (G1 fixed zero)"
+ },
+ "G1.1.sweep1": {
+  "id": 21,
+  "parents": [
+   "G1.1.seed",
+   "G1.observed",
+   "W"
+  ],
+  "value": "shared prefix.npz [p] states[1,1],energy[1,1],visit[1,0],visit_fields[1,0]; order asc/desc on free groups"
+ },
+ "G1.1.sweep2": {
+  "id": 22,
+  "parents": [
+   "G1.1.sweep1",
+   "G1.observed",
+   "W"
+  ],
+  "value": "shared prefix.npz [p] states[1,2],energy[1,2],visit[1,1],visit_fields[1,1]; order asc/desc on free groups"
+ },
+ "G1.cue_mix": {
+  "id": 31,
+  "parents": [
+   "G1.weights",
+   "G1.0.sweep2",
+   "G1.1.sweep2"
+  ],
+  "value": "shared prefix.npz [p] mixed_cue"
+ },
+ "G1.decision": {
+  "id": 33,
+  "parents": [
+   "G1.feature_mix"
+  ],
+  "value": "sign(>=0), accept min absolute component >=.5"
+ },
+ "G1.error": {
+  "id": 63,
+  "parents": [
+   "G1.decision",
+   "truth"
+  ],
+  "value": "first-errors.json lookup bank/p/c; truth uses prefix member"
+ },
+ "G1.feature_mix": {
+  "id": 32,
+  "parents": [
+   "G1.weights",
+   "G1.0.f4",
+   "G1.1.f4"
+  ],
+  "value": "shared prefix.npz [p] mixed_features[c]"
+ },
+ "G1.observed": {
+  "id": 6,
+  "parents": [
+   "x"
+  ],
+  "value": "x"
+ },
+ "G1.pivot": {
+  "id": 7,
+  "parents": [
+   "G1.observed",
+   "W"
+  ],
+  "value": "shared prefix.npz [p] pivot,categories,seed_fields"
+ },
+ "G1.weights": {
+  "id": 30,
+  "parents": [
+   "G1.0.support",
+   "G1.1.support"
+  ],
+  "value": "shared prefix.npz [p] weights (includes rejected candidate)"
+ },
+ "G2.0.clamp": {
+  "id": 36,
+  "parents": [
+   "G2.observed"
+  ],
+  "value": "terminal.npz [q] preseed[0] (0=unknown,1..4=symbol)"
+ },
+ "G2.0.drive": {
+  "id": 41,
+  "parents": [
+   "G2.0.sweep2",
+   "D",
+   "context"
+  ],
+  "value": "terminal.npz [q] drive[0,c]"
+ },
+ "G2.0.f0": {
+  "id": 42,
+  "parents": [],
+  "value": "terminal.npz [q] feature_states[0,c,0]"
+ },
+ "G2.0.f1": {
+  "id": 43,
+  "parents": [
+   "G2.0.f0",
+   "G2.0.drive",
+   "R",
+   "context"
+  ],
+  "value": "terminal.npz [q] feature_fields[0,c,0],feature_states[0,c,1]"
+ },
+ "G2.0.f2": {
+  "id": 44,
+  "parents": [
+   "G2.0.f1",
+   "G2.0.drive",
+   "R",
+   "context"
+  ],
+  "value": "terminal.npz [q] feature_fields[0,c,1],feature_states[0,c,2]"
+ },
+ "G2.0.f3": {
+  "id": 45,
+  "parents": [
+   "G2.0.f2",
+   "G2.0.drive",
+   "R",
+   "context"
+  ],
+  "value": "terminal.npz [q] feature_fields[0,c,2],feature_states[0,c,3]"
+ },
+ "G2.0.f4": {
+  "id": 46,
+  "parents": [
+   "G2.0.f3",
+   "G2.0.drive",
+   "R",
+   "context"
+  ],
+  "value": "terminal.npz [q] feature_fields[0,c,3],feature_states[0,c,4]"
+ },
+ "G2.0.seed": {
+  "id": 37,
+  "parents": [
+   "G2.0.clamp",
+   "G2.pivot"
+  ],
+  "value": "terminal.npz [q] states[0,0],energy[0,0]"
+ },
+ "G2.0.support": {
+  "id": 40,
+  "parents": [
+   "G2.0.sweep2",
+   "W",
+   "h"
+  ],
+  "value": "terminal.npz [q] support_fields[0],scores[0] (G1 fixed zero)"
+ },
+ "G2.0.sweep1": {
+  "id": 38,
+  "parents": [
+   "G2.0.seed",
+   "G2.observed",
+   "W"
+  ],
+  "value": "terminal.npz [q] states[0,1],energy[0,1],visit[0,0],visit_fields[0,0]; order asc/desc on free groups"
+ },
+ "G2.0.sweep2": {
+  "id": 39,
+  "parents": [
+   "G2.0.sweep1",
+   "G2.observed",
+   "W"
+  ],
+  "value": "terminal.npz [q] states[0,2],energy[0,2],visit[0,1],visit_fields[0,1]; order asc/desc on free groups"
+ },
+ "G2.1.clamp": {
+  "id": 47,
+  "parents": [
+   "G2.observed"
+  ],
+  "value": "terminal.npz [q] preseed[1] (0=unknown,1..4=symbol)"
+ },
+ "G2.1.drive": {
+  "id": 52,
+  "parents": [
+   "G2.1.sweep2",
+   "D",
+   "context"
+  ],
+  "value": "terminal.npz [q] drive[1,c]"
+ },
+ "G2.1.f0": {
+  "id": 53,
+  "parents": [],
+  "value": "terminal.npz [q] feature_states[1,c,0]"
+ },
+ "G2.1.f1": {
+  "id": 54,
+  "parents": [
+   "G2.1.f0",
+   "G2.1.drive",
+   "R",
+   "context"
+  ],
+  "value": "terminal.npz [q] feature_fields[1,c,0],feature_states[1,c,1]"
+ },
+ "G2.1.f2": {
+  "id": 55,
+  "parents": [
+   "G2.1.f1",
+   "G2.1.drive",
+   "R",
+   "context"
+  ],
+  "value": "terminal.npz [q] feature_fields[1,c,1],feature_states[1,c,2]"
+ },
+ "G2.1.f3": {
+  "id": 56,
+  "parents": [
+   "G2.1.f2",
+   "G2.1.drive",
+   "R",
+   "context"
+  ],
+  "value": "terminal.npz [q] feature_fields[1,c,2],feature_states[1,c,3]"
+ },
+ "G2.1.f4": {
+  "id": 57,
+  "parents": [
+   "G2.1.f3",
+   "G2.1.drive",
+   "R",
+   "context"
+  ],
+  "value": "terminal.npz [q] feature_fields[1,c,3],feature_states[1,c,4]"
+ },
+ "G2.1.seed": {
+  "id": 48,
+  "parents": [
+   "G2.1.clamp",
+   "G2.pivot"
+  ],
+  "value": "terminal.npz [q] states[1,0],energy[1,0]"
+ },
+ "G2.1.support": {
+  "id": 51,
+  "parents": [
+   "G2.1.sweep2",
+   "W",
+   "h"
+  ],
+  "value": "terminal.npz [q] support_fields[1],scores[1] (G1 fixed zero)"
+ },
+ "G2.1.sweep1": {
+  "id": 49,
+  "parents": [
+   "G2.1.seed",
+   "G2.observed",
+   "W"
+  ],
+  "value": "terminal.npz [q] states[1,1],energy[1,1],visit[1,0],visit_fields[1,0]; order asc/desc on free groups"
+ },
+ "G2.1.sweep2": {
+  "id": 50,
+  "parents": [
+   "G2.1.sweep1",
+   "G2.observed",
+   "W"
+  ],
+  "value": "terminal.npz [q] states[1,2],energy[1,2],visit[1,1],visit_fields[1,1]; order asc/desc on free groups"
+ },
+ "G2.cue_mix": {
+  "id": 59,
+  "parents": [
+   "G2.weights",
+   "G2.0.sweep2",
+   "G2.1.sweep2"
+  ],
+  "value": "terminal.npz [q] mixed_cue"
+ },
+ "G2.decision": {
+  "id": 61,
+  "parents": [
+   "G2.feature_mix"
+  ],
+  "value": "sign(>=0), accept min absolute component >=.5"
+ },
+ "G2.feature_mix": {
+  "id": 60,
+  "parents": [
+   "G2.weights",
+   "G2.0.f4",
+   "G2.1.f4"
+  ],
+  "value": "terminal.npz [q] mixed_features[c]"
+ },
+ "G2.observed": {
+  "id": 34,
+  "parents": [
+   "x",
+   "h"
+  ],
+  "value": "disjoint x+h"
+ },
+ "G2.pivot": {
+  "id": 35,
+  "parents": [
+   "G2.observed",
+   "W"
+  ],
+  "value": "terminal.npz [q] pivot,categories,seed_fields"
+ },
+ "G2.weights": {
+  "id": 58,
+  "parents": [
+   "G2.0.support",
+   "G2.1.support"
+  ],
+  "value": "terminal.npz [q] weights (includes rejected candidate)"
+ },
+ "R": {
+  "id": 2,
+  "parents": [],
+  "value": "parameters.npz/R[c]"
+ },
+ "W": {
+  "id": 0,
+  "parents": [],
+  "value": "parameters.npz/W"
+ },
+ "context": {
+  "id": 3,
+  "parents": [],
+  "value": "observed c in {0,1}"
+ },
+ "error": {
+  "id": 64,
+  "parents": [
+   "G2.decision",
+   "truth"
+  ],
+  "value": "errors.json lookup bank/q/c"
+ },
+ "h": {
+  "id": 5,
+  "parents": [],
+  "value": "observations.npz/h[q]"
+ },
+ "truth": {
+  "id": 62,
+  "parents": [],
+  "value": "evaluator.npz/payloads[member[q],c], visible only to scorer"
+ },
+ "x": {
+  "id": 4,
+  "parents": [],
+  "value": "observations.npz/x[p]"
+ }
+}

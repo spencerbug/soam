@@ -1,0 +1,21 @@
+{
+ "counts": [
+  256,
+  1024,
+  4096,
+  1024,
+  512,
+  4096
+ ],
+ "inference_used_G1_terminals": false,
+ "inference_used_evaluator": false,
+ "policy": "restart",
+ "root": "PB1-bank01",
+ "shared_receipt_sha256": "c47e1ce22ce6dfc67369c1e7109fc6348f998590351ba6f17a59a500798eb7eb",
+ "source_parameters": {
+  "D": "9c299fa9b94e18a9b0374ae274cf6ac45ad534d1d8ceb2ca00ab26adc7f200b1",
+  "R": "85d007ac3fec9ef78d808b464e84050dd0d3f532317ee94277301c812a0251c5",
+  "W": "abfb0ac98e732e967d61aa6ac2161881e73ae92d65586c9a65ebad0e2d97dc7d"
+ },
+ "terminal_sha256": "0e2853fd1f8219eedb3c2083e8b35bbac50a3a87e1113550b2049916afed83df"
+}
