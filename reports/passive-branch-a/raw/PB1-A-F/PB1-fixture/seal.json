@@ -1,0 +1,21 @@
+{
+ "counts": [
+  256,
+  1024,
+  4096,
+  1024,
+  512,
+  4096
+ ],
+ "inference_used_G1_terminals": true,
+ "inference_used_evaluator": false,
+ "policy": "retain",
+ "root": "PB1-fixture",
+ "shared_receipt_sha256": "8275e2ce2235d3c26a2215260680771ea9c3b4b9a77d20f405a552d02318d87e",
+ "source_parameters": {
+  "D": "5385ef64892962e32fd51a3c939894edee918e68f9b12f39dddde7b2947ebfb1",
+  "R": "9a7b6a55ea687f3ef3eccb3e5841df20eebfe66974f14a5cb2ee03d813415c98",
+  "W": "c3e749b18da1603cdc513549821c57675ffed59274b2ee433e35363f9a7dc26b"
+ },
+ "terminal_sha256": "18c6613312b29a49a9b1eee1d5c0a94129054bc7b4a8f1c9b85fd3797890257e"
+}

@@ -1,0 +1,352 @@
+[
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p56:c0:G1.error",
+  "mask": 0,
+  "member": 7,
+  "prefix": 56,
+  "wrong_output_bits": [
+   0,
+   2,
+   5,
+   9,
+   10,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p56:c1:G1.error",
+  "mask": 0,
+  "member": 7,
+  "prefix": 56,
+  "wrong_output_bits": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p57:c0:G1.error",
+  "mask": 1,
+  "member": 7,
+  "prefix": 57,
+  "wrong_output_bits": [
+   0,
+   2,
+   5,
+   9,
+   10,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p57:c1:G1.error",
+  "mask": 1,
+  "member": 7,
+  "prefix": 57,
+  "wrong_output_bits": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p58:c0:G1.error",
+  "mask": 2,
+  "member": 7,
+  "prefix": 58,
+  "wrong_output_bits": [
+   0,
+   2,
+   5,
+   9,
+   10,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p58:c1:G1.error",
+  "mask": 2,
+  "member": 7,
+  "prefix": 58,
+  "wrong_output_bits": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p59:c0:G1.error",
+  "mask": 3,
+  "member": 7,
+  "prefix": 59,
+  "wrong_output_bits": [
+   0,
+   2,
+   5,
+   9,
+   10,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p59:c1:G1.error",
+  "mask": 3,
+  "member": 7,
+  "prefix": 59,
+  "wrong_output_bits": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p61:c0:G1.error",
+  "mask": 5,
+  "member": 7,
+  "prefix": 61,
+  "wrong_output_bits": [
+   0,
+   2,
+   5,
+   9,
+   10,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p61:c1:G1.error",
+  "mask": 5,
+  "member": 7,
+  "prefix": 61,
+  "wrong_output_bits": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p62:c0:G1.error",
+  "mask": 6,
+  "member": 7,
+  "prefix": 62,
+  "wrong_output_bits": [
+   0,
+   2,
+   5,
+   9,
+   10,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p62:c1:G1.error",
+  "mask": 6,
+  "member": 7,
+  "prefix": 62,
+  "wrong_output_bits": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "context": 0,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p63:c0:G1.error",
+  "mask": 7,
+  "member": 7,
+  "prefix": 63,
+  "wrong_output_bits": [
+   0,
+   2,
+   5,
+   9,
+   10,
+   13
+  ]
+ },
+ {
+  "context": 1,
+  "correct_feature_lanes": [
+   false,
+   false
+  ],
+  "exact_cue_lanes": [
+   false,
+   false
+  ],
+  "id": "PB1-bank03:p63:c1:G1.error",
+  "mask": 7,
+  "member": 7,
+  "prefix": 63,
+  "wrong_output_bits": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13
+  ]
+ }
+]

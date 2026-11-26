@@ -1,0 +1,220 @@
+{
+ "argv": [
+  "/private/tmp/soam-passive-branch-a/soam/passive_branch_lanes.py",
+  "--release",
+  "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/releases/PB1-A-D.json"
+ ],
+ "artifacts": {
+  "PB1-bank01/counts.npy": {
+   "bytes": 176,
+   "sha256": "6352060a6552ba713c6c84e1d252cdbc92311d7068832c456960b44ea29b57ec"
+  },
+  "PB1-bank01/errors.json": {
+   "bytes": 67392,
+   "sha256": "d865155ddc9a6583a5e7db699ade0587c94b4420e0dd82bda80fbd2c7a740faf"
+  },
+  "PB1-bank01/first-errors.json": {
+   "bytes": 19485,
+   "sha256": "4043d7b0d771863798c461d3a03de6194069ff15c98074c032cee7ad8c316576"
+  },
+  "PB1-bank01/result.json": {
+   "bytes": 3015,
+   "sha256": "f6e770f9b973cdf884052c14ce7d041fe6c364fc1e9bfb255a6ce09ef2e33cfb"
+  },
+  "PB1-bank01/seal.json": {
+   "bytes": 617,
+   "sha256": "8b00c0e90995e1f907ee052812f99e13168d461f302df87a2c646b64d4405530"
+  },
+  "PB1-bank01/terminal.npz": {
+   "bytes": 146990,
+   "sha256": "0e46ca5cfed4b304db731f3edc6164d4f019e8304961003d3b4802eef9d72ea1"
+  },
+  "PB1-bank02/counts.npy": {
+   "bytes": 176,
+   "sha256": "6352060a6552ba713c6c84e1d252cdbc92311d7068832c456960b44ea29b57ec"
+  },
+  "PB1-bank02/errors.json": {
+   "bytes": 50807,
+   "sha256": "321317cbb88461a305c20681aead7a1414b34475b115c177fd6dc8430ec67b0a"
+  },
+  "PB1-bank02/first-errors.json": {
+   "bytes": 14157,
+   "sha256": "c51088b40ca3b26f30a439108da6d082ad4690a9f166c246d287287eb5f965b0"
+  },
+  "PB1-bank02/result.json": {
+   "bytes": 3016,
+   "sha256": "e3a39afbba57039154e78a56121965f21922d9dd505a9cc77ebcac674eea6cfc"
+  },
+  "PB1-bank02/seal.json": {
+   "bytes": 617,
+   "sha256": "583fbe1c6930c25b6c3bdcd1767a09043db8199bcc98540eae82189fc803573c"
+  },
+  "PB1-bank02/terminal.npz": {
+   "bytes": 152507,
+   "sha256": "cd21202dc928bba8e0249da6d9e02f400a1517517ea1a59fc9ffc0fd59562669"
+  },
+  "PB1-bank03/counts.npy": {
+   "bytes": 176,
+   "sha256": "6352060a6552ba713c6c84e1d252cdbc92311d7068832c456960b44ea29b57ec"
+  },
+  "PB1-bank03/errors.json": {
+   "bytes": 24533,
+   "sha256": "36c176437b1e988f2ce8770946361f80d936e57d759da0d77fe782d755bfd32e"
+  },
+  "PB1-bank03/first-errors.json": {
+   "bytes": 3965,
+   "sha256": "4e47af5095b7c01527870cc5eba0df7f417d5f2b3ebb9c43cbbf8f6042984d56"
+  },
+  "PB1-bank03/result.json": {
+   "bytes": 3003,
+   "sha256": "8fb8be1fe79fdd2f8ae95e4d653f37932d969dfe6426f7762b55b94147c44e90"
+  },
+  "PB1-bank03/seal.json": {
+   "bytes": 617,
+   "sha256": "e202db80d4ff8e5b5b238694ba00db3acec47f596de66426c2e0b6186fe22903"
+  },
+  "PB1-bank03/terminal.npz": {
+   "bytes": 148845,
+   "sha256": "18c4fe52b8624429add9fdbf1e903870c2e45b3342098a5e5a7549f7d2f2ac8a"
+  },
+  "PB1-bank04/counts.npy": {
+   "bytes": 176,
+   "sha256": "6352060a6552ba713c6c84e1d252cdbc92311d7068832c456960b44ea29b57ec"
+  },
+  "PB1-bank04/errors.json": {
+   "bytes": 67169,
+   "sha256": "2608059e891fc903364136311c129767508fbd03a6a523a36905bb6ffe0a7815"
+  },
+  "PB1-bank04/first-errors.json": {
+   "bytes": 14937,
+   "sha256": "9ce6c94886dc873aab1ce341ca38af3021f9b993e4244efff11f14429761c500"
+  },
+  "PB1-bank04/result.json": {
+   "bytes": 3014,
+   "sha256": "fcfd7b0a9b2303eabf05e0ad821e3eca1f8458104417c19646e887bcaa35d996"
+  },
+  "PB1-bank04/seal.json": {
+   "bytes": 617,
+   "sha256": "418ee55100797fccb683492d8854db9187ac4fa651f91ad5fab4f2c5b2eb2e7b"
+  },
+  "PB1-bank04/terminal.npz": {
+   "bytes": 160901,
+   "sha256": "44beb6f2f29d62b419c3095737759418b898dc5b7a7e42b00124a8de94cd5532"
+  },
+  "dag.json": {
+   "bytes": 9695,
+   "sha256": "ed6b78bd45cdb11bccdb33673600c791d7e88b0dd83765c78db26a006f9617ec"
+  }
+ },
+ "attempted_roots": [
+  "PB1-bank01",
+  "PB1-bank02",
+  "PB1-bank03",
+  "PB1-bank04"
+ ],
+ "banks": {
+  "PB1-bank01": {
+   "counts": [
+    256,
+    1024,
+    4096,
+    1024,
+    512,
+    4096
+   ],
+   "result_sha256": "f6e770f9b973cdf884052c14ce7d041fe6c364fc1e9bfb255a6ce09ef2e33cfb",
+   "terminal_sha256": "0e46ca5cfed4b304db731f3edc6164d4f019e8304961003d3b4802eef9d72ea1"
+  },
+  "PB1-bank02": {
+   "counts": [
+    256,
+    1024,
+    4096,
+    1024,
+    512,
+    4096
+   ],
+   "result_sha256": "e3a39afbba57039154e78a56121965f21922d9dd505a9cc77ebcac674eea6cfc",
+   "terminal_sha256": "cd21202dc928bba8e0249da6d9e02f400a1517517ea1a59fc9ffc0fd59562669"
+  },
+  "PB1-bank03": {
+   "counts": [
+    256,
+    1024,
+    4096,
+    1024,
+    512,
+    4096
+   ],
+   "result_sha256": "8fb8be1fe79fdd2f8ae95e4d653f37932d969dfe6426f7762b55b94147c44e90",
+   "terminal_sha256": "18c4fe52b8624429add9fdbf1e903870c2e45b3342098a5e5a7549f7d2f2ac8a"
+  },
+  "PB1-bank04": {
+   "counts": [
+    256,
+    1024,
+    4096,
+    1024,
+    512,
+    4096
+   ],
+   "result_sha256": "fcfd7b0a9b2303eabf05e0ad821e3eca1f8458104417c19646e887bcaa35d996",
+   "terminal_sha256": "44beb6f2f29d62b419c3095737759418b898dc5b7a7e42b00124a8de94cd5532"
+  }
+ },
+ "builds": 0,
+ "caps": {
+  "artifact_bytes": 14680064,
+  "builds": 0,
+  "cpu_seconds": 140,
+  "rss_bytes": 1073741824,
+  "wall_seconds": 280
+ },
+ "cpu_seconds": 0.819817,
+ "job_id": "PB1-A-D",
+ "phase": "science",
+ "policy": "retain",
+ "release_sha256": "dae5e6ef8910a859625e5278d0b4340b6064b9a4ef7dcc02f8e16931b09a4a60",
+ "roots": [
+  "PB1-bank01",
+  "PB1-bank02",
+  "PB1-bank03",
+  "PB1-bank04"
+ ],
+ "shared_receipts": {
+  "PB1-bank01": "c47e1ce22ce6dfc67369c1e7109fc6348f998590351ba6f17a59a500798eb7eb",
+  "PB1-bank02": "088ebff2d1f22782a21bf5e266d125ceec89f2cb433c6b36e2da5b50cdd67f26",
+  "PB1-bank03": "587b5aff9a62b8f068437902c8aaab6c6ffee43836676926fb968f6096ea619c",
+  "PB1-bank04": "1439b2a04f1d86a47dde74957b55aa9d1d628e5725ee6da8fcba2223e4963c1d"
+ },
+ "software": {
+  "dtype": "float64",
+  "numpy": "2.5.4",
+  "python": "3.12.13 (main, May  4 2026, 21:02:19) [Clang 22.1.3 ]",
+  "threads": {
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "torch": "2.14.1"
+ },
+ "source_commit": "fc15b2a4aaec39b5a9473772b6c8361f0fea5ae5",
+ "source_fingerprint": "264910dceace22b4294a1635a7ce03d30302648360249440bd983f983cb94b7d",
+ "source_hashes": {
+  "docs/PASSIVE_BRANCH_COMPLETION.md": "8658b7d818c32f86f47fe72f2f74a4f32e6cc8c2232afa6a6d268325ab430536",
+  "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+  "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+  "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+  "soam/cue_assist_lookup.py": "dc4390210b03a3738c21f369f5d44ffa19107d519c65661a2887140b1fa3ace4",
+  "soam/passive_branch_common.py": "2b57ce10c83dd34ebd8e2bd2f7b1861e5274f73483e220dc95e9a51aab0a6e00",
+  "soam/passive_branch_lanes.py": "727b020ad1b1934c47a40ab23c7a78fcbbeaace646a258e85ca4ab3d0c03998d",
+  "soam/passive_branch_restart.py": "ae42173405a6ac1c60ad95a0288b1d74e31beac596d43e92a48da2c970ef4c65",
+  "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+ },
+ "status": "complete",
+ "wall_seconds": 0.8824602500535548,
+ "worktree": "/private/tmp/soam-passive-branch-a"
+}
