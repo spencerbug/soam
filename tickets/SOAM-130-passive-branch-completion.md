@@ -34,7 +34,7 @@ One comparison of retained cue hypotheses and restart from both views through th
 
 ## Acceptance criteria
 
-- [ ] Freeze methods, matched opportunity and paired outcomes before fitting.
+- [x] Freeze methods, matched opportunity and paired outcomes before fitting.
 - [ ] Document the finite inventory, source custody, evidence exposure, model operations and trace integrity.
 - [ ] Report measured results or the stopping condition, verify confident-error ancestry and preserve unfavorable findings.
 
@@ -48,4 +48,4 @@ Paired feature reconstruction on second-glimpse-resolvable inputs, item harms, r
 
 ## Completion record
 
-Independent design active. The approved budget is fresh. No scored roots are exposed. [Campaign ledger](../reports/passive-branch-campaign/ledger.json)
+The independent proposals (1bd5c8c and cd1af62) and reciprocal review established PB1. Retention and restart have two lanes, the same evidence and recurrent compute, with a shared feature stage and error DAG. Next freeze sources, release the shared fixture, verify the matched readers and launch the two scored jobs together. All scientific roots remain unexposed. [Campaign ledger](../reports/passive-branch-campaign/ledger.json)
