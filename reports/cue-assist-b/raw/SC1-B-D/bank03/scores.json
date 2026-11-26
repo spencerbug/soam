@@ -1,0 +1,8047 @@
+{
+ "array_hashes": {
+  "kv_union_completion": "22de1c66bd212c2ac3c480cf18db742888254fb506ece2f77b6d344b77640391",
+  "kv_union_logits": "766a4d9b9ec2a9b3a2c961256321d9ab00aab21a0463764d6479940aeab3152d",
+  "kv_x_completion": "0fbfb83b60a3d6012fed59e99695d1e65d9d0994001f919508c2f59fa48a93f0",
+  "kv_x_logits": "c7ac8b71d42cc240d345fb18003173351bb8b6a4949ca68e967a436a2d17ab89",
+  "raw_union_completion": "9b17f5af44162c6b48f2b17b8e55eb155893c735d23bd81018484d0fbac65827",
+  "raw_union_logits": "8e49f4b1f4e6286c03bbaeaa563f110c27385aa46ff144e31c13c46dcc69c98f",
+  "raw_x_completion": "4882f9cffe35897661461ab0937a37ed2cd63dccd87860597d0ef7b203479c06",
+  "raw_x_logits": "53e0327e659931fbc1000317ec5356ac5bc77e7653211227055341ec505e804b"
+ },
+ "cached_clean_exact_per_context": [
+  16,
+  16
+ ],
+ "clean_anchor_physical_rereads": 0,
+ "costs": {
+  "kv_union": {
+   "dense_decoder_macs_per_physical_read": 2048,
+   "labeled_context_outputs": 768,
+   "physical_receiver_reads": 384,
+   "scanned_records": 6144,
+   "selected_records": 512,
+   "visible_coordinate_tests": 73728
+  },
+  "kv_x": {
+   "dense_decoder_macs_per_physical_read": 2048,
+   "labeled_context_outputs": 768,
+   "physical_receiver_reads": 384,
+   "scanned_records": 6144,
+   "selected_records": 640,
+   "visible_coordinate_tests": 61440
+  },
+  "raw_union": {
+   "dense_decoder_macs_per_physical_read": 2048,
+   "labeled_context_outputs": 768,
+   "physical_receiver_reads": 384,
+   "scanned_records": 0,
+   "selected_records": 0,
+   "visible_coordinate_tests": 0
+  },
+  "raw_x": {
+   "dense_decoder_macs_per_physical_read": 2048,
+   "labeled_context_outputs": 768,
+   "physical_receiver_reads": 384,
+   "scanned_records": 0,
+   "selected_records": 0,
+   "visible_coordinate_tests": 0
+  }
+ },
+ "metrics": {
+  "kv_union": {
+   "current": {
+    "abstained": 0,
+    "accepted": 256,
+    "accepted_correct": 256,
+    "accepted_wrong": 0,
+    "bit_errors": 0,
+    "by_member": [
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": true,
+    "cue_rows": 128,
+    "exact": 256,
+    "exact_cue_rows": 128,
+    "missing_groups": 512,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 0,
+    "wrong_among_accepted": 0.0,
+    "wrong_missing_groups": 0
+   },
+   "history": {
+    "abstained": 0,
+    "accepted": 256,
+    "accepted_correct": 256,
+    "accepted_wrong": 0,
+    "bit_errors": 0,
+    "by_member": [
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": true,
+    "cue_rows": 128,
+    "exact": 256,
+    "exact_cue_rows": 128,
+    "missing_groups": 512,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 0,
+    "wrong_among_accepted": 0.0,
+    "wrong_missing_groups": 0
+   },
+   "neither": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 1048,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 104,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 48,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 8,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 88,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 64,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 8,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 88,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 104,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 56,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 112,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 96,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": null,
+    "cue_rows": 128,
+    "exact": 16,
+    "exact_cue_rows": 0,
+    "missing_groups": 512,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 512,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 512
+   }
+  },
+  "kv_x": {
+   "current": {
+    "abstained": 0,
+    "accepted": 256,
+    "accepted_correct": 256,
+    "accepted_wrong": 0,
+    "bit_errors": 0,
+    "by_member": [
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     },
+     {
+      "abstained": 0,
+      "accepted": 16,
+      "accepted_correct": 16,
+      "accepted_wrong": 0,
+      "bit_errors": 0,
+      "exact": 16,
+      "queries": 16,
+      "wrong_among_accepted": 0.0
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ],
+     [
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      },
+      {
+       "abstained": 0,
+       "accepted": 8,
+       "accepted_correct": 8,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": 0.0
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": true,
+    "cue_rows": 128,
+    "exact": 256,
+    "exact_cue_rows": 128,
+    "missing_groups": 768,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 0,
+    "wrong_among_accepted": 0.0,
+    "wrong_missing_groups": 0
+   },
+   "history": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 1048,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 104,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 48,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 8,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 88,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 64,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 8,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 88,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 104,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 56,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 112,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 96,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": false,
+    "cue_rows": 128,
+    "exact": 16,
+    "exact_cue_rows": 0,
+    "missing_groups": 768,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 512,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 512
+   },
+   "neither": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 1048,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 104,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 48,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 8,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 88,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 64,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 8,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 88,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 104,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 56,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 112,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 96,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": null,
+    "cue_rows": 128,
+    "exact": 16,
+    "exact_cue_rows": 0,
+    "missing_groups": 768,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 512,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 512
+   }
+  },
+  "raw_union": {
+   "current": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 471,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 30,
+      "exact": 2,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 26,
+      "exact": 2,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 24,
+      "exact": 6,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 26,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 3,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 14,
+      "exact": 7,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 36,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 6,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 29,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 33,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 24,
+      "exact": 7,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 26,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 44,
+      "exact": 2,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 50,
+      "exact": 2,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 30,
+      "exact": 4,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 31,
+      "exact": 4,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 12,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 6,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 20,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 14,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 10,
+       "exact": 4,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 2,
+       "exact": 6,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 12,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 20,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 10,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 6,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 15,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 14,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 17,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 19,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 5,
+       "exact": 5,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 13,
+       "exact": 4,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 13,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 12,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 26,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 12,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 13,
+       "exact": 4,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": false,
+    "cue_rows": 128,
+    "exact": 58,
+    "exact_cue_rows": 0,
+    "missing_groups": 512,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 512,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 512
+   },
+   "history": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 497,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 26,
+      "exact": 2,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 31,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 20,
+      "exact": 6,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 30,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 36,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 3,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 36,
+      "exact": 4,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 22,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 36,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 18,
+      "exact": 8,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 19,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 63,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 38,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 43,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 31,
+      "exact": 4,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 10,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 9,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 22,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 15,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 5,
+       "exact": 5,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 22,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 21,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 15,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 7,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 9,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 23,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 13,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 15,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 7,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 20,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 12,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 15,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 3,
+       "exact": 6,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 11,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 42,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 21,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 14,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 19,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 14,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 17,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": false,
+    "cue_rows": 128,
+    "exact": 51,
+    "exact_cue_rows": 0,
+    "missing_groups": 512,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 512,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 512
+   },
+   "neither": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 1048,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 56,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 72,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 56,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 88,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 104,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 16,
+      "exact": 8,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 64,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 32,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 64,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 48,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 72,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 72,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 80,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 64,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 56,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 72,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 0,
+       "exact": 8,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 8,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 24,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 40,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": null,
+    "cue_rows": 128,
+    "exact": 8,
+    "exact_cue_rows": 0,
+    "missing_groups": 512,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 512,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 512
+   }
+  },
+  "raw_x": {
+   "current": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 589,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 34,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 33,
+      "exact": 3,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 20,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 43,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 47,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 34,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 30,
+      "exact": 2,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 31,
+      "exact": 3,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 37,
+      "exact": 2,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 38,
+      "exact": 2,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 34,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 36,
+      "exact": 3,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 49,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 37,
+      "exact": 3,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 52,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 34,
+      "exact": 4,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 17,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 17,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 7,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 26,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 11,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 9,
+       "exact": 4,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 25,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 30,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 17,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 17,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 13,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 20,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 11,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 20,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 17,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 21,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 17,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 22,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 12,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 20,
+       "exact": 2,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 28,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 21,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 16,
+       "exact": 3,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 21,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 25,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 27,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 12,
+       "exact": 4,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 22,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": false,
+    "cue_rows": 128,
+    "exact": 35,
+    "exact_cue_rows": 0,
+    "missing_groups": 768,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 768,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 768
+   },
+   "history": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 1078,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 68,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 83,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 70,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 73,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 103,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 33,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 62,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 46,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 54,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 66,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 63,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 76,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 71,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 67,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 83,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 60,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 34,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 34,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 19,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 43,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 27,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 46,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 27,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 58,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 45,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 7,
+       "exact": 5,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 26,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 35,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 27,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 35,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 11,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 22,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 37,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 29,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 42,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 21,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 38,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 38,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 45,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 26,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 33,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 34,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 35,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 42,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": false,
+    "cue_rows": 128,
+    "exact": 7,
+    "exact_cue_rows": 0,
+    "missing_groups": 768,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 768,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 768
+   },
+   "neither": {
+    "abstained": 256,
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_wrong": 0,
+    "bit_errors": 1078,
+    "by_member": [
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 68,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 83,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 70,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 73,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 103,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 33,
+      "exact": 5,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 62,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 46,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 54,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 66,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 63,
+      "exact": 1,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 76,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 71,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 67,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 83,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     },
+     {
+      "abstained": 16,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "bit_errors": 60,
+      "exact": 0,
+      "queries": 16,
+      "wrong_among_accepted": null
+     }
+    ],
+    "by_member_context": [
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 34,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 34,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 19,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 64,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 43,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 27,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 46,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 27,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 58,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 45,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 7,
+       "exact": 5,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 26,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 35,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 27,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 35,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 11,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 32,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 22,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 37,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 29,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 42,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 21,
+       "exact": 1,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 38,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 38,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 45,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 26,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 33,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 34,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 48,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 35,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ],
+     [
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 18,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      },
+      {
+       "abstained": 8,
+       "accepted": 0,
+       "accepted_correct": 0,
+       "accepted_wrong": 0,
+       "bit_errors": 42,
+       "exact": 0,
+       "queries": 8,
+       "wrong_among_accepted": null
+      }
+     ]
+    ],
+    "committed_wrong_missing": 0,
+    "coverage_pass": null,
+    "cue_rows": 128,
+    "exact": 7,
+    "exact_cue_rows": 0,
+    "missing_groups": 768,
+    "queries": 256,
+    "risk_pass": true,
+    "uncommitted_missing": 768,
+    "wrong_among_accepted": null,
+    "wrong_missing_groups": 768
+   }
+  }
+ },
+ "no_write_hashes_after": {
+  "clean_codes": "fbbb304e8784cafe2e9bad8479fbe322587a258f07ac05d78c47259e91b05125",
+  "decoder": "1f747ece306bee37a8daea02aeee54f09e9be1559b17e7024d3438e3b3806e19",
+  "h": "8e8e86c5c34334e21a32004e1ac3e5fc46c5814c31ce5cec143bd1629b3b2687",
+  "lookup_table": "759ae791c98be70e15bc1349a32f5ffd56fef7404ede004ed53072135abd199f",
+  "x": "4882f9cffe35897661461ab0937a37ed2cd63dccd87860597d0ef7b203479c06"
+ },
+ "paired": {
+  "kv_union_vs_kv_x": {
+   "current": {
+    "bit_error_delta": 0,
+    "both_wrong": 0,
+    "by_member_context_net": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_repairs": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "opportunities": 0,
+    "repairs": 0
+   },
+   "history": {
+    "bit_error_delta": -1048,
+    "both_wrong": 0,
+    "by_member_context_net": [
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     16,
+     16,
+     16,
+     8,
+     16,
+     16,
+     16,
+     16,
+     8,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16
+    ],
+    "by_member_repairs": [
+     16,
+     16,
+     16,
+     8,
+     16,
+     16,
+     16,
+     16,
+     8,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16
+    ],
+    "losses": 0,
+    "net": 240,
+    "opportunities": 240,
+    "repairs": 240
+   },
+   "neither": {
+    "bit_error_delta": 0,
+    "both_wrong": 240,
+    "by_member_context_net": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_repairs": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "opportunities": 240,
+    "repairs": 0
+   }
+  },
+  "kv_union_vs_raw_union": {
+   "current": {
+    "bit_error_delta": -471,
+    "both_wrong": 0,
+    "by_member_context_net": [
+     [
+      8,
+      6
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      4,
+      8
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     14,
+     14,
+     10,
+     11,
+     13,
+     9,
+     15,
+     10,
+     15,
+     15,
+     9,
+     11,
+     14,
+     14,
+     12,
+     12
+    ],
+    "by_member_repairs": [
+     14,
+     14,
+     10,
+     11,
+     13,
+     9,
+     15,
+     10,
+     15,
+     15,
+     9,
+     11,
+     14,
+     14,
+     12,
+     12
+    ],
+    "losses": 0,
+    "net": 198,
+    "opportunities": 198,
+    "repairs": 198
+   },
+   "history": {
+    "bit_error_delta": -497,
+    "both_wrong": 0,
+    "by_member_context_net": [
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      6,
+      6
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     14,
+     16,
+     10,
+     11,
+     11,
+     13,
+     12,
+     11,
+     15,
+     15,
+     8,
+     11,
+     16,
+     15,
+     15,
+     12
+    ],
+    "by_member_repairs": [
+     14,
+     16,
+     10,
+     11,
+     11,
+     13,
+     12,
+     11,
+     15,
+     15,
+     8,
+     11,
+     16,
+     15,
+     15,
+     12
+    ],
+    "losses": 0,
+    "net": 205,
+    "opportunities": 205,
+    "repairs": 205
+   },
+   "neither": {
+    "bit_error_delta": 0,
+    "both_wrong": 232,
+    "by_member_context_net": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      -8,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     0,
+     0,
+     0,
+     8,
+     0,
+     -8,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_repairs": [
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "losses": 8,
+    "net": 8,
+    "opportunities": 248,
+    "repairs": 16
+   }
+  },
+  "kv_x_vs_raw_x": {
+   "current": {
+    "bit_error_delta": -589,
+    "both_wrong": 0,
+    "by_member_context_net": [
+     [
+      8,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      4,
+      8
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     15,
+     13,
+     11,
+     15,
+     16,
+     16,
+     14,
+     13,
+     14,
+     14,
+     11,
+     13,
+     16,
+     13,
+     15,
+     12
+    ],
+    "by_member_repairs": [
+     15,
+     13,
+     11,
+     15,
+     16,
+     16,
+     14,
+     13,
+     14,
+     14,
+     11,
+     13,
+     16,
+     13,
+     15,
+     12
+    ],
+    "losses": 0,
+    "net": 221,
+    "opportunities": 221,
+    "repairs": 221
+   },
+   "history": {
+    "bit_error_delta": -30,
+    "both_wrong": 233,
+    "by_member_context_net": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      -5,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     0,
+     0,
+     0,
+     8,
+     0,
+     -5,
+     0,
+     -1,
+     8,
+     0,
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_repairs": [
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "losses": 7,
+    "net": 9,
+    "opportunities": 249,
+    "repairs": 16
+   },
+   "neither": {
+    "bit_error_delta": -30,
+    "both_wrong": 233,
+    "by_member_context_net": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      -5,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     0,
+     0,
+     0,
+     8,
+     0,
+     -5,
+     0,
+     -1,
+     8,
+     0,
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_repairs": [
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "losses": 7,
+    "net": 9,
+    "opportunities": 249,
+    "repairs": 16
+   }
+  },
+  "raw_union_vs_raw_x": {
+   "current": {
+    "bit_error_delta": -118,
+    "both_wrong": 181,
+    "by_member_context_net": [
+     [
+      0,
+      1
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      -2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     2,
+     2,
+     1,
+     0,
+     0,
+     2,
+     2,
+     2,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     2
+    ],
+    "by_member_net": [
+     1,
+     -1,
+     1,
+     4,
+     3,
+     7,
+     -1,
+     3,
+     -1,
+     -1,
+     2,
+     2,
+     2,
+     -1,
+     3,
+     0
+    ],
+    "by_member_repairs": [
+     1,
+     1,
+     3,
+     5,
+     3,
+     7,
+     1,
+     5,
+     1,
+     0,
+     2,
+     3,
+     2,
+     1,
+     3,
+     2
+    ],
+    "losses": 17,
+    "net": 23,
+    "opportunities": 221,
+    "repairs": 40
+   },
+   "history": {
+    "bit_error_delta": -581,
+    "both_wrong": 202,
+    "by_member_context_net": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      -3,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     2,
+     0,
+     6,
+     5,
+     5,
+     -2,
+     4,
+     4,
+     1,
+     1,
+     7,
+     5,
+     0,
+     1,
+     1,
+     4
+    ],
+    "by_member_repairs": [
+     2,
+     0,
+     6,
+     5,
+     5,
+     1,
+     4,
+     4,
+     1,
+     1,
+     7,
+     5,
+     0,
+     1,
+     1,
+     4
+    ],
+    "losses": 3,
+    "net": 44,
+    "opportunities": 249,
+    "repairs": 47
+   },
+   "neither": {
+    "bit_error_delta": -30,
+    "both_wrong": 246,
+    "by_member_context_net": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "by_member_losses": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_net": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     -1,
+     0,
+     0,
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "by_member_repairs": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "losses": 2,
+    "net": 1,
+    "opportunities": 249,
+    "repairs": 3
+   }
+  }
+ },
+ "phase": "science",
+ "reconstruction_value": "acquired key itself",
+ "root": "bank03",
+ "score_access_after_sealed_outputs": true,
+ "served_payloads_to_lookup": 0,
+ "shared_array_hashes": {
+  "clean_codes": "fbbb304e8784cafe2e9bad8479fbe322587a258f07ac05d78c47259e91b05125",
+  "clean_logits": "3696b8e7ace9d2d375f971872ed3d15189b937f7604f578493f4aa08e5e6ba8b",
+  "decoder": "1f747ece306bee37a8daea02aeee54f09e9be1559b17e7024d3438e3b3806e19",
+  "h": "8e8e86c5c34334e21a32004e1ac3e5fc46c5814c31ce5cec143bd1629b3b2687",
+  "mask": "cda18df2cfb6480c21699895066014091f59839fb467d0484c8aa6345fde8ee0",
+  "member": "de1c730dae863feeb5b4aec6dda538472767cb3f892a1af4d33ab3621a000b1b",
+  "payloads": "271c6cf5cc5440f8fff369b55005cffbb2428a102213bc4f58e75a68b34828db",
+  "stratum": "9d572e7952530c7eb214dfe558c4a4efeb2bc2291c6302290f9e7180ca69f05f",
+  "twin_partner": "a5b2f4a4c9bb5ebce830906bd8c1e828994a238a6003da1e2bae84efb9d88139",
+  "x": "4882f9cffe35897661461ab0937a37ed2cd63dccd87860597d0ef7b203479c06"
+ },
+ "shared_decoder_hash": "1f747ece306bee37a8daea02aeee54f09e9be1559b17e7024d3438e3b3806e19",
+ "shared_receipt_sha256": "bc619b81907535770417863a9d1aa76754c068ba62ad90b66b99af745bbe47ae",
+ "stage1_persistent_bytes": 64,
+ "strata_order": [
+  "current",
+  "history",
+  "neither"
+ ]
+}

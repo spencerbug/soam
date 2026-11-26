@@ -1,0 +1,51 @@
+{
+ "operations": {
+  "kv_union": {
+   "dense_decoder_macs_per_physical_read": 2048,
+   "labeled_context_outputs": 768,
+   "physical_receiver_reads": 384,
+   "scanned_records": 6144,
+   "selected_records": 512,
+   "visible_coordinate_tests": 73728
+  },
+  "kv_x": {
+   "dense_decoder_macs_per_physical_read": 2048,
+   "labeled_context_outputs": 768,
+   "physical_receiver_reads": 384,
+   "scanned_records": 6144,
+   "selected_records": 640,
+   "visible_coordinate_tests": 61440
+  },
+  "raw_union": {
+   "dense_decoder_macs_per_physical_read": 2048,
+   "labeled_context_outputs": 768,
+   "physical_receiver_reads": 384,
+   "scanned_records": 0,
+   "selected_records": 0,
+   "visible_coordinate_tests": 0
+  },
+  "raw_x": {
+   "dense_decoder_macs_per_physical_read": 2048,
+   "labeled_context_outputs": 768,
+   "physical_receiver_reads": 384,
+   "scanned_records": 0,
+   "selected_records": 0,
+   "visible_coordinate_tests": 0
+  }
+ },
+ "ordinary_input_fields": [
+  "clean_codes",
+  "decoder",
+  "h",
+  "x"
+ ],
+ "sha256": "09bec1e1089fb89401cb2924d3bedc06ea15456fc175dd5f0f72f492549484e4",
+ "shared_receipt_sha256": "3d3e12ea5ce3bc0dd301f732a93499acc8a14b1efa210b67c34312bf1abf06aa",
+ "stage_hashes": {
+  "clean_codes": "15c7ab24bd4367230a370cd4ada3072da1a6176dc334f5091b249f72205ec0d5",
+  "decoder": "828ceecacfab3533ffb59de8f9f2d1084e070c12290d28cf35fa56655293feb5",
+  "h": "8bbcd8d75ea0e88741397b134f7a0ff322b6f7f6fdd3fe54677b2008d0be8716",
+  "lookup_table": "dc30c16c7ded4697c145cb0b5c46e399c6c1aca346cbdc62835ec35390d02b1b",
+  "x": "f236eb7848de77241b5988f6b2df52a6da3a27a5de30d671bc269968c34a10e3"
+ }
+}

@@ -1,0 +1,66 @@
+{
+  "analysis_commit": "c92a8cd5a9f14aec4b087b77b1e62c9927a56636",
+  "files": {
+    "reports/cue-assist-b/analysis/evidence.json": {
+      "bytes": 68189,
+      "sha256": "ac0e2e54d02fac46c51909ad3cddaea75d8028d497fb4938533de38dbcc10b34"
+    },
+    "reports/cue-assist-b/analysis/individual.md": {
+      "bytes": 7934,
+      "sha256": "a7de0d351aa747006bcdd260c43504eab5b16452d7833d5f6471da913de3be44"
+    },
+    "reports/cue-assist-b/analysis/results.md": {
+      "bytes": 6251,
+      "sha256": "ba682ea0e90cd076401f1c221ef871f250a5ec868b5789a0e3644c91e3a61372"
+    },
+    "reports/cue-assist-b/execution.md": {
+      "bytes": 4379,
+      "sha256": "4ccbc262041664de5be6618bf1fcf52c7eef3d6007f6e5d988ad5ba37d037ec4"
+    },
+    "reports/cue-assist-b/proposal.md": {
+      "bytes": 12450,
+      "sha256": "2dd25a00ce48ad4b80f9989d63edb1e860215bcb2efa9f01cc9cee40b6d33984"
+    },
+    "reports/cue-assist-b/raw-manifest.json": {
+      "bytes": 3414,
+      "sha256": "db47704cca303c405c2b62a935293494c13906fc7c622475207c25cd6029d30c"
+    },
+    "reports/cue-assist-b/report.md": {
+      "bytes": 18908,
+      "sha256": "5a023ce13559198da3edf1a8b7a2b54da71079adcb0bcc3a8ce19a1845492811"
+    },
+    "reports/cue-assist-b/reviewed-design.md": {
+      "bytes": 13050,
+      "sha256": "5541cd9d1ddcac90112fc1253da2adeb794b4ec73150e755484c23348af07d39"
+    },
+    "reports/cue-assist-b/summarize.py": {
+      "bytes": 9523,
+      "sha256": "b13172bbd6a316d729efb1e32f1246762aee5f8b81522f559a194db902955575"
+    }
+  },
+  "generating_commit": "5fd0bfd8548c2439885c10d851cf5c19bdd1985d",
+  "outer_receipts": {
+    "SC1-B-D": {
+      "bytes": 1392,
+      "sha256": "7dad6cd733ae2edf1aa594ee6125f7fbc32d6d9e5fe561d52c0b9ac265752c8c"
+    },
+    "SC1-B-F": {
+      "bytes": 1381,
+      "sha256": "348c91e24759abe327eea38927361156c227586da6931c5fc04edf0e601113b0"
+    },
+    "SC1-B-R": {
+      "bytes": 1044,
+      "sha256": "b66d0e3a9ae9526417d2daf37369af95c1950bdbb27f92aea6322728bafb9667"
+    },
+    "SC1-S-D": {
+      "bytes": 1152,
+      "sha256": "3f6e66c374dda2396b386ee0a1325b2b738b97e324060a7326eeb347f38958e3"
+    },
+    "SC1-S-F": {
+      "bytes": 1394,
+      "sha256": "f4756874b9f4b84016d5e3b67d5b9493fe15c1b9f346b13c1c894889323f5976"
+    }
+  },
+  "raw_manifest": "reports/cue-assist-b/raw-manifest.json",
+  "ticket": "SOAM-129"
+}

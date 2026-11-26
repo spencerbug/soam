@@ -1,0 +1,85 @@
+{
+ "banks": {
+  "fixture00": {
+   "artifacts": {
+    "arms.npz": {
+     "bytes": 131009,
+     "sha256": "684fcf1e124b426e3d6082783a7bdc63f781eeee8686a9f4bbcd1cd0b16d9892"
+    },
+    "lookup-table.npy": {
+     "bytes": 192,
+     "sha256": "fb0cd9824b585e946a57f78fdae7b8da89c04026d8054f2f3319cc73d89aa1bf"
+    },
+    "pre-score.json": {
+     "bytes": 1603,
+     "sha256": "b04299997aa2e60b191f4706bf161fd786abf7b707a8118b7ad3898523df8fc2"
+    },
+    "scores.json": {
+     "bytes": 152036,
+     "sha256": "7621a8e659939ad22e7ab077fed8707cdf8324aa5de7eccbc2f9127e45756c07"
+    }
+   },
+   "builds": 1,
+   "cpu_seconds": 0.06360499999999991,
+   "phase": "fixture",
+   "shared_root": "fixture00",
+   "status": "complete",
+   "wall_seconds": 0.06403837515972555
+  }
+ },
+ "caps": {
+  "artifact_bytes": 4194304,
+  "builds": 1,
+  "cpu_seconds": 30,
+  "lookup_scans": 768,
+  "receiver_calls": 1536,
+  "rss_bytes": 1073741824,
+  "wall_seconds": 60
+ },
+ "command": [
+  "/private/tmp/soam-cue-assist-b/soam/cue_assist_lookup.py",
+  "--release",
+  "/Users/spencerneilan/workspace/soam/reports/cue-assist-campaign/releases/SC1-B-F.json"
+ ],
+ "counts": {
+  "builds": 1,
+  "lookup_scans": 768,
+  "receiver_calls": 1536
+ },
+ "executable": "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+ "execution_wall_seconds": 0.47170824999921024,
+ "job_id": "SC1-B-F",
+ "kind": "lookup",
+ "numpy": "2.5.4",
+ "phase": "fixture",
+ "process_cpu_seconds": 0.446642,
+ "python": "3.12.13 (main, May  4 2026, 21:02:19) [Clang 22.1.3 ]",
+ "release_sha256": "debecdd6ced54c28440d74ca0e0b84c3e0e86d0dc32d426c6d1c894116f2de80",
+ "roots": [
+  "fixture00"
+ ],
+ "source_commit": "5fd0bfd8548c2439885c10d851cf5c19bdd1985d",
+ "source_fingerprint": "b448c5f1a15984be4c26bd280c4e4d0fde317ccbac14ffa1e9d7ff29824327ef",
+ "source_hashes": {
+  "docs/SYMMETRIC_CUE_ASSIST.md": "a54e523c685bc2f210084dfd3ce734b1462c20b8798e4fc653d99353649e2cc9",
+  "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+  "reports/cue-assist-b/execution.md": "4ccbc262041664de5be6618bf1fcf52c7eef3d6007f6e5d988ad5ba37d037ec4",
+  "reports/cue-assist-b/proposal.md": "2dd25a00ce48ad4b80f9989d63edb1e860215bcb2efa9f01cc9cee40b6d33984",
+  "reports/cue-assist-b/reviewed-design.md": "5541cd9d1ddcac90112fc1253da2adeb794b4ec73150e755484c23348af07d39",
+  "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+  "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+  "soam/cue_assist_lookup.py": "dc4390210b03a3738c21f369f5d44ffa19107d519c65661a2887140b1fa3ace4",
+  "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+ },
+ "status": "complete",
+ "threads": {
+  "MKL_NUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1",
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1"
+ },
+ "torch": "2.14.1",
+ "worktree": "/private/tmp/soam-cue-assist-b"
+}
