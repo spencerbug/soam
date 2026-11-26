@@ -1,0 +1,32 @@
+{
+  "campaign": "SOAM-130",
+  "phase": "independent proposals",
+  "start_utc": "2026-11-26T17:45:29Z",
+  "ceiling": {
+    "builds": 32,
+    "cpu_s": 600,
+    "wall_s": 1200,
+    "memory_bytes": 2147483648,
+    "artifact_bytes": 134217728
+  },
+  "reserve": {
+    "builds": 4,
+    "cpu_s": 60,
+    "wall_s": 120,
+    "artifact_bytes": 13631488
+  },
+  "opportunity_per_track": {
+    "build_credits": 14,
+    "cpu_s": 270,
+    "wall_s": 540,
+    "tree_bytes": 1073741824,
+    "artifact_bytes": 59768832
+  },
+  "approved": true,
+  "previous_allocation_transferred": 0,
+  "builds_spent": 0,
+  "exposure": [],
+  "jobs": [],
+  "qwen": "off",
+  "gpu": "off"
+}
