@@ -1,5 +1,7 @@
 # SOAM — Self-Organizing Attractor Memory
 
+**November 26 passive two-stage study.** SOAM-130–132 compare retaining two cue hypotheses with restarting from both passive observations under matched recurrent work. [Selected protocol](docs/PASSIVE_BRANCH_COMPLETION.md) · [Campaign checkpoint](tickets/SOAM-130-passive-branch-completion.md).
+
 **November 25 cue-assist study complete.** One symmetric sweep improved exact recall on partial cues. Further settling missed the required gain on all four banks and accepted wrong responses on indistinguishable twins. Two-view lookup recovered every identifiable payload and abstained on every ambiguous case. [Results](reports/SYMMETRIC_CUE_ASSIST.md) · [Independent judgment](reports/cue-assist-campaign/adjudication/judgment.md).
 
 **November25 information campaign complete:** [SOAM-122–126](tickets/SOAM-122-associative-information-campaign.md) completed two paired rounds with54fits. [Report](reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) · [Independent judgment](reports/associative-information-campaign/judge-final.md). SDM weighting improved aggregate exact recall but failed reliability guards; privileged neural controller-input localization passed. Ordinary retrieval and modulation-specific advantage remain unresolved. Retain the table for this separated-key task; no successor selected.
