@@ -14,6 +14,9 @@ import numpy as np
 import torch
 
 from .cue_assist_common import (
+    DOMAIN as ACQUISITION_DOMAIN,
+)
+from .cue_assist_common import (
     THREADS,
     array_hash,
     bank_arrays,
@@ -21,6 +24,7 @@ from .cue_assist_common import (
     fit_receiver,
     need,
     read_json,
+    stream_seed,
     write_json,
 )
 from .cue_assist_lookup import build_table
@@ -522,7 +526,14 @@ def build_bank(job, root):
         first_shared_scores=first_scores,
         clean_exact=32,
         clean_acquisition_bindings=32,
-        seed_key_payload_order=f"soam-cue-assist-v1/{NAMESPACE}/{root}",
+        seed_key_payload_order=f"{ACQUISITION_DOMAIN}/{NAMESPACE}/{root}",
+        acquisition_stream_seeds={
+            "keys_per_pair": [stream_seed(f"{NAMESPACE}/{root}", "keys", i) for i in range(8)],
+            "payloads_per_pair": [
+                stream_seed(f"{NAMESPACE}/{root}", "payloads", i) for i in range(8)
+            ],
+            "acquisition_order": stream_seed(f"{NAMESPACE}/{root}", "acquisition-order"),
+        },
         mask_seeds=mask_seeds,
         singular_values=singular.tolist(),
         arrays_bytes={k: v.nbytes for k, v in params.items()},
