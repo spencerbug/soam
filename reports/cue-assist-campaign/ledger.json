@@ -140,7 +140,7 @@
     "existing_data_removed": false
   },
   "fixture_exposure": true,
-  "last_update_utc": "2026-11-26T00:04:50+00:00",
+  "last_update_utc": "2026-11-26T00:06:32+00:00",
   "actual_resource_attribution": {
     "A": {
       "build_credits": 7.5,
@@ -169,5 +169,19 @@
   "scientific_ordinary_labeled_responses": 24576,
   "scientific_independent_banks": 4,
   "followup": "No additional experiment in this allocation. Owner decision pending on prospective noisy-cue question.",
-  "current_judge": "Independent adjudication complete; no clarification rounds. Causal repeated-settling criterion failed. Compatible-key lookup supported for this assay."
+  "current_judge": "Independent adjudication complete; no clarification rounds. Causal repeated-settling criterion failed. Compatible-key lookup supported for this assay.",
+  "accounted_artifacts_at_findings_commit": {
+    "main_changed_file_allocation_bytes": 4059136,
+    "isolated_a_bytes": 7839744,
+    "isolated_b_bytes": 7708672,
+    "judge_scratch_bytes": 24576,
+    "new_reachable_loose_git_allocation_bytes": 2490368,
+    "loose_git_objects_measured": 288,
+    "reachable_git_objects": 288,
+    "accounted_bytes": 22122496
+  },
+  "storage_measurement": "At findings commit ad36db4. Main allocated blocks of all changed/new files, both full sparse worktrees, judge scratch and unique new reachable Git objects. APFS sharing and allocation rounding can affect physical growth. Excludes shared system caches, Git administrative logs and the closing ledger commit itself.",
+  "elapsed_campaign_seconds_at_close": 1255,
+  "findings_commit": "ad36db4",
+  "unused_builds_closed": 9
 }
