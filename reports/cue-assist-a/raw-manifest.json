@@ -1,0 +1,114 @@
+{
+  "bytes": 1528915,
+  "files": {
+    "raw/SC1-A-D/attempt.json": {
+      "bytes": 5018,
+      "sha256": "e3dfa53f0f175bc6a0dcc14e93cc702264fd030128bb224f361cfb994b647ba0"
+    },
+    "raw/SC1-A-D/bank01/W.npy": {
+      "bytes": 32896,
+      "sha256": "d01454252264b6871b9729c0f6436435b7eb7f77054f4b320c66f5eb4f825a61"
+    },
+    "raw/SC1-A-D/bank01/arms.npz": {
+      "bytes": 61036,
+      "sha256": "31fe8c95c5a82de15c02226dead0042f486c10618af76bdddda3083bea892920"
+    },
+    "raw/SC1-A-D/bank01/counts.npy": {
+      "bytes": 160,
+      "sha256": "f0f7647ce37fbf29331a1734693f44b0e447aaf830ea8f95e8caf7bd12c7f570"
+    },
+    "raw/SC1-A-D/bank01/result.json": {
+      "bytes": 195315,
+      "sha256": "2bb3d8803720b878564132edf673719119669406a78618024a2fb159aceb6cc2"
+    },
+    "raw/SC1-A-D/bank01/trajectories.npz": {
+      "bytes": 14349,
+      "sha256": "7a52475f4d30891675f5b6f2923afeceac5828d0dcacfd6d49295d93536c3282"
+    },
+    "raw/SC1-A-D/bank02/W.npy": {
+      "bytes": 32896,
+      "sha256": "d2960f953f199f27e6efff3802e40ca0c6ed610288bf1f5a951eb7b02e001373"
+    },
+    "raw/SC1-A-D/bank02/arms.npz": {
+      "bytes": 60058,
+      "sha256": "8547c0bcc460d6753061c567103abc2f79e30083bfd53e4ea3bda9aa65a53306"
+    },
+    "raw/SC1-A-D/bank02/counts.npy": {
+      "bytes": 160,
+      "sha256": "a8eab8e07fe87116863ff186e10cd1f531f8750e46957046dd49571268bc0348"
+    },
+    "raw/SC1-A-D/bank02/result.json": {
+      "bytes": 195073,
+      "sha256": "23d959cf8c1df608e6964d2d2aea1a4194715f962db7736d25bc83267e5dde9f"
+    },
+    "raw/SC1-A-D/bank02/trajectories.npz": {
+      "bytes": 14067,
+      "sha256": "a7cda0e458bf1689b810d80efbb80b380be19c71c15dd93d3904236f9ef45cae"
+    },
+    "raw/SC1-A-D/bank03/W.npy": {
+      "bytes": 32896,
+      "sha256": "4abfd3fdf164a0d4cdc85ec74364ca223595d979a4c65bfca06a19dc1e882e56"
+    },
+    "raw/SC1-A-D/bank03/arms.npz": {
+      "bytes": 66939,
+      "sha256": "c6b3788994f354261bee85558897e8c8b7ac900f9f42248ec6790596015d3ad8"
+    },
+    "raw/SC1-A-D/bank03/counts.npy": {
+      "bytes": 160,
+      "sha256": "500a39863c9f7b614df9b0084a140743e01610abf44cf3e57517f74dc32a10ff"
+    },
+    "raw/SC1-A-D/bank03/result.json": {
+      "bytes": 195050,
+      "sha256": "42d0b181c632c36aad14189868757b4d4980292aa4e2b1f110f3bcdd254660dd"
+    },
+    "raw/SC1-A-D/bank03/trajectories.npz": {
+      "bytes": 14625,
+      "sha256": "46e7b84a9e509aff5beaffeb49c5f0cdae3297d0cb8b57972f6f5cd9704702a0"
+    },
+    "raw/SC1-A-D/bank04/W.npy": {
+      "bytes": 32896,
+      "sha256": "7a494d9e4c6c9f90095cf5173c19d6cd6a0b414ad2ce9f229e81597b7f568b18"
+    },
+    "raw/SC1-A-D/bank04/arms.npz": {
+      "bytes": 59794,
+      "sha256": "36765a325d123785d03182ced604a259fef5a52cf4bf1efa51ee210e1105d6f6"
+    },
+    "raw/SC1-A-D/bank04/counts.npy": {
+      "bytes": 160,
+      "sha256": "30a827fce978153e2d46f91d903939bafbeb37e27b32b34202efaf799ce7124a"
+    },
+    "raw/SC1-A-D/bank04/result.json": {
+      "bytes": 195049,
+      "sha256": "582e6783be7a6ac5ef7bed41ecf5af7d991e71b497cad35365cb5cc0d875c30f"
+    },
+    "raw/SC1-A-D/bank04/trajectories.npz": {
+      "bytes": 14082,
+      "sha256": "c33fb51adf138d3979d29cf54860c25c48845be1317ea4eeddb9a571dbdcf9ad"
+    },
+    "raw/SC1-A-F/attempt.json": {
+      "bytes": 2718,
+      "sha256": "1b07e666a62712a6ddd58bafb7cf159c5609cf0ddbf00b95a6c6ca106ec2581b"
+    },
+    "raw/SC1-A-F/fixture00/W.npy": {
+      "bytes": 32896,
+      "sha256": "1178012cfabf4396f9f9ad54a9b03e444d2bc7948706683932866d3c6f441dd5"
+    },
+    "raw/SC1-A-F/fixture00/arms.npz": {
+      "bytes": 60465,
+      "sha256": "2debeb42770833cda1099cb615bc99e9d30771a3294e1928e0083aa03786866d"
+    },
+    "raw/SC1-A-F/fixture00/counts.npy": {
+      "bytes": 160,
+      "sha256": "a50a679a9923669685dee2f5473dfaade7d55a82defa29e96cedce70ec2a1288"
+    },
+    "raw/SC1-A-F/fixture00/result.json": {
+      "bytes": 195019,
+      "sha256": "214eaeb9dc2c2d28a63b3220c050fbb4eb77e3c4a558f36dbf395881f2cfb40b"
+    },
+    "raw/SC1-A-F/fixture00/trajectories.npz": {
+      "bytes": 14978,
+      "sha256": "25d1745e49cffbed68ca1487e66664126a68e9d501324d3eb511295dec8fb3d9"
+    }
+  },
+  "source": "6f6cd189cdd4af0568ff110018641c06197381363a6c85eeaabf0ffec10dd6eb"
+}

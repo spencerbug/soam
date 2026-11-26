@@ -1,0 +1,149 @@
+{
+  "banks": {
+    "bank01": [
+      1,
+      768,
+      1536,
+      8894
+    ],
+    "bank02": [
+      1,
+      768,
+      1536,
+      8276
+    ],
+    "bank03": [
+      1,
+      768,
+      1536,
+      9256
+    ],
+    "bank04": [
+      1,
+      768,
+      1536,
+      8412
+    ]
+  },
+  "count_order": [
+    "W_build_attempts",
+    "trajectories",
+    "two_context_receiver_matmuls",
+    "free_group_evaluations"
+  ],
+  "cpu_seconds": 0.45152500000000007,
+  "files": {
+    "bank01/W.npy": {
+      "bytes": 32896,
+      "sha256": "d01454252264b6871b9729c0f6436435b7eb7f77054f4b320c66f5eb4f825a61"
+    },
+    "bank01/arms.npz": {
+      "bytes": 61036,
+      "sha256": "31fe8c95c5a82de15c02226dead0042f486c10618af76bdddda3083bea892920"
+    },
+    "bank01/counts.npy": {
+      "bytes": 160,
+      "sha256": "f0f7647ce37fbf29331a1734693f44b0e447aaf830ea8f95e8caf7bd12c7f570"
+    },
+    "bank01/result.json": {
+      "bytes": 195315,
+      "sha256": "2bb3d8803720b878564132edf673719119669406a78618024a2fb159aceb6cc2"
+    },
+    "bank01/trajectories.npz": {
+      "bytes": 14349,
+      "sha256": "7a52475f4d30891675f5b6f2923afeceac5828d0dcacfd6d49295d93536c3282"
+    },
+    "bank02/W.npy": {
+      "bytes": 32896,
+      "sha256": "d2960f953f199f27e6efff3802e40ca0c6ed610288bf1f5a951eb7b02e001373"
+    },
+    "bank02/arms.npz": {
+      "bytes": 60058,
+      "sha256": "8547c0bcc460d6753061c567103abc2f79e30083bfd53e4ea3bda9aa65a53306"
+    },
+    "bank02/counts.npy": {
+      "bytes": 160,
+      "sha256": "a8eab8e07fe87116863ff186e10cd1f531f8750e46957046dd49571268bc0348"
+    },
+    "bank02/result.json": {
+      "bytes": 195073,
+      "sha256": "23d959cf8c1df608e6964d2d2aea1a4194715f962db7736d25bc83267e5dde9f"
+    },
+    "bank02/trajectories.npz": {
+      "bytes": 14067,
+      "sha256": "a7cda0e458bf1689b810d80efbb80b380be19c71c15dd93d3904236f9ef45cae"
+    },
+    "bank03/W.npy": {
+      "bytes": 32896,
+      "sha256": "4abfd3fdf164a0d4cdc85ec74364ca223595d979a4c65bfca06a19dc1e882e56"
+    },
+    "bank03/arms.npz": {
+      "bytes": 66939,
+      "sha256": "c6b3788994f354261bee85558897e8c8b7ac900f9f42248ec6790596015d3ad8"
+    },
+    "bank03/counts.npy": {
+      "bytes": 160,
+      "sha256": "500a39863c9f7b614df9b0084a140743e01610abf44cf3e57517f74dc32a10ff"
+    },
+    "bank03/result.json": {
+      "bytes": 195050,
+      "sha256": "42d0b181c632c36aad14189868757b4d4980292aa4e2b1f110f3bcdd254660dd"
+    },
+    "bank03/trajectories.npz": {
+      "bytes": 14625,
+      "sha256": "46e7b84a9e509aff5beaffeb49c5f0cdae3297d0cb8b57972f6f5cd9704702a0"
+    },
+    "bank04/W.npy": {
+      "bytes": 32896,
+      "sha256": "7a494d9e4c6c9f90095cf5173c19d6cd6a0b414ad2ce9f229e81597b7f568b18"
+    },
+    "bank04/arms.npz": {
+      "bytes": 59794,
+      "sha256": "36765a325d123785d03182ced604a259fef5a52cf4bf1efa51ee210e1105d6f6"
+    },
+    "bank04/counts.npy": {
+      "bytes": 160,
+      "sha256": "30a827fce978153e2d46f91d903939bafbeb37e27b32b34202efaf799ce7124a"
+    },
+    "bank04/result.json": {
+      "bytes": 195049,
+      "sha256": "582e6783be7a6ac5ef7bed41ecf5af7d991e71b497cad35365cb5cc0d875c30f"
+    },
+    "bank04/trajectories.npz": {
+      "bytes": 14082,
+      "sha256": "c33fb51adf138d3979d29cf54860c25c48845be1317ea4eeddb9a571dbdcf9ad"
+    }
+  },
+  "generating_commit": "e7e1e29046ba9be9d818e672207af7ff5f055f6b",
+  "interop": 1,
+  "job_id": "SC1-A-D",
+  "numpy": "2.5.4",
+  "output_dir": "/private/tmp/soam-cue-assist-a/reports/cue-assist-a/raw/SC1-A-D",
+  "phase": "science",
+  "python": "3.12.13 (main, May  4 2026, 21:02:19) [Clang 22.1.3 ]",
+  "release_sha256": "efd5356192c62021e340157a04698a7ad538a41f824767b92d40becf0765c53c",
+  "roots": [
+    "bank01",
+    "bank02",
+    "bank03",
+    "bank04"
+  ],
+  "shared_dir": "/Users/spencerneilan/workspace/soam/reports/cue-assist-campaign/shared",
+  "source_fingerprint": "6f6cd189cdd4af0568ff110018641c06197381363a6c85eeaabf0ffec10dd6eb",
+  "source_hashes": {
+    "docs/SYMMETRIC_CUE_ASSIST.md": "a54e523c685bc2f210084dfd3ce734b1462c20b8798e4fc653d99353649e2cc9",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "reports/cue-assist-a/execution.md": "bc45ee16b6693d75feb6683756276201ad294a489d6af1cda462219821b60d3f",
+    "reports/cue-assist-a/proposal.md": "4f24b3d2cbb59d9f4e6ccd91e1dc139f6bcbd7dbf4b3fc717360633f4fc8fc3b",
+    "reports/cue-assist-a/reconciliation.md": "cb5402d92979da4833fbc1999b1b6227c64dbd428ed9827e38f99786e36777c9",
+    "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+    "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+    "soam/cue_assist_hopfield.py": "445d393fe7f97466c62d0616fcf474d9d9c3e372c8d3282b2b761809a9e9ddbf",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+  },
+  "status": "complete",
+  "threads": 1,
+  "torch": "2.14.1",
+  "wall_seconds": 0.4748281661886722
+}
