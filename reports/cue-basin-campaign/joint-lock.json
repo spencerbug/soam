@@ -1,0 +1,17 @@
+{
+  "campaign": "SOAM-133",
+  "locked_utc": "2026-11-26T20:03:48.108439+00:00",
+  "integration_commit": "c8125a9b7a2d28c25a934dfff34563fd0c8cd529",
+  "A_lock_commit": "7be4521",
+  "B_lock_commit": "5bdabe4",
+  "files": {
+    "docs/CUE_BASIN_DIAGNOSTIC.md": "5297e2b87670e557eef75f205f60ec6b1087c000040adf90a11c06f0a3597221",
+    "reports/cue-basin-campaign/preflight.md": "b3981fe6cf24b6c393fb32fcacb1c2b875a7543fc0daa73c5edb703570ebf11f",
+    "reports/cue-basin-a/submission-lock.json": "de6c42ff3b35931bf1d5b2247bc5eb75e635461a8f4da0faf09e0df9d22b415c",
+    "reports/cue-basin-a/report.md": "704a3f5d44af8d56cf058508aef4f60770f4637b99b3c7ff729c47f82525eb2e",
+    "reports/cue-basin-b/submission-lock.sha256": "15c55c75457303491bb26b656766674c6fb15894a134ae924c37a78127e365fd",
+    "reports/cue-basin-b/report.md": "3f501868a01f0a2ba425d8ec8a5c85eacbeaa695860aeb88ef10e3374a9e8963"
+  },
+  "all_submission_hashes_checked": true,
+  "judge_started": false
+}
