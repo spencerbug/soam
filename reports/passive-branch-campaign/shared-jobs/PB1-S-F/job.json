@@ -1,0 +1,446 @@
+{
+ "argv": [
+  "/private/tmp/soam-passive-branch-b/soam/passive_branch_common.py",
+  "--release",
+  "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/releases/PB1-S-F.json"
+ ],
+ "attempts": [
+  {
+   "root": "PB1-fixture",
+   "structure": "W"
+  },
+  {
+   "root": "PB1-fixture",
+   "structure": "D"
+  },
+  {
+   "root": "PB1-fixture",
+   "structure": "R0"
+  },
+  {
+   "root": "PB1-fixture",
+   "structure": "R1"
+  },
+  {
+   "root": "PB1-fixture",
+   "structure": "packed"
+  }
+ ],
+ "banks": {
+  "PB1-fixture": {
+   "acquisition_stream_seeds": {
+    "acquisition_order": 13981771538937429058,
+    "keys_per_pair": [
+     7548747969570940984,
+     9428454305735563144,
+     15414175164647263643,
+     1601427392346606772,
+     6366447691567121493,
+     12844999571060840842,
+     9915647529028045933,
+     5157617565991529391
+    ],
+    "payloads_per_pair": [
+     6167663984704672445,
+     1678247074121681557,
+     6568525803324076665,
+     11320431617432346846,
+     18348791992196205924,
+     9442950931605367777,
+     17141544017792688312,
+     15237347146306392264
+    ]
+   },
+   "array_hashes": {
+    "controls.npz/clean_cue": "d391f717b144a48db65d523ea965b69781bc532551460aeb286bfd548ac5fd17",
+    "controls.npz/clean_drive": "4c3b774b4dbe0c07d5a97ba3e311105f33984f473e4736c1d5d9b201f4029dda",
+    "controls.npz/clean_feature_fields": "776e4e5befda3cdd0ca73e262901f987f53d2d62f544fd826b520bf342a3dee9",
+    "controls.npz/clean_feature_states": "233efce06547ae26db3f07ff5fb32adb98917873bb072e6e9879ca2aea2ee030",
+    "controls.npz/clean_features": "9e3d41200c4b325e084ce255139940fa23fab487f20115960cb8a0750ef070a5",
+    "controls.npz/kv_final_cue": "dd5cc203a620f3233fc8bb2fd45e87a99e5a3d6079044b1907f19f7dc6b4d262",
+    "controls.npz/kv_final_drive": "a368ae9b6a38ee1dd18dd52426f4815bfc5f785385202af521e5df26e17d693d",
+    "controls.npz/kv_final_feature_fields": "916a8514fe5d67106f5aebd079fce9d8e02a93a96ac4b249141c47098848b366",
+    "controls.npz/kv_final_feature_states": "e0f267d5bfc9cf846bfa5fba7dfcb8b94a04bda5a6a9e18af799d19571d6beeb",
+    "controls.npz/kv_final_features": "d05863907422f588f4f40ec2999fc44f68ec448919ce2703d9b9e9b38ebce76e",
+    "controls.npz/kv_final_matches": "2d1ba9f6d28a9f1d88abb04224a68e6909e2a050c631a1ea47f68c9b9a7d04c0",
+    "controls.npz/kv_first_cue": "44fac600e3be2767ffcc5fedd0837d6e1922b01278e5119b65be639c6c105537",
+    "controls.npz/kv_first_drive": "646bf6278fd485217dfad538638fb5d0486e3e0b052f5d1d1320db05b7e56fa5",
+    "controls.npz/kv_first_feature_fields": "2c1b328e9546e06b495829227bba9bcb8b12c908b96ee2887eaa504ac00d62a0",
+    "controls.npz/kv_first_feature_states": "76cae8c513b5433b0a78ed1b8d3b518cc290cb8e397c5cdaeb347629ef0b719c",
+    "controls.npz/kv_first_features": "5a1f3dc636c62a928ed57c528b9d4f6fbfbfcc4d23b9e48839976ad6b0e805ee",
+    "controls.npz/kv_first_matches": "72b8d3855230cb2cefcc7817ea30629a96a0d00bae2cb32f71848d7b30ef8baa",
+    "controls.npz/raw_final_cue": "d299e233ef01a50707fe17e4d2f2797d5eb12d0f3f692ae02e7766a0426f1c03",
+    "controls.npz/raw_final_drive": "0a130e77aa50cd090c3961f0c4aef954890ecb8ff1f6c8910975690b1f28879e",
+    "controls.npz/raw_final_feature_fields": "866512f168e8b7e06d9b12a19ab27c1043bf945d74bba65be1cf6432182c0203",
+    "controls.npz/raw_final_feature_states": "249b13beb6ac625d563660f4b6fed6cdeec93e351b994fdff01bf919b5cbf09a",
+    "controls.npz/raw_final_features": "a0f1fec7ee9d45bb764078896ea1a2900de871beb30328c3a8a5027420bd4427",
+    "controls.npz/raw_first_cue": "7fa940a2d795c24a7bcab40dacdb90aecf8984c38a307ab96e2a534ce91f3df6",
+    "controls.npz/raw_first_drive": "c6fd22285c57dcc46c0ffa117cd404d13c9c0486ed3b31b043a1c1a923dd5cb4",
+    "controls.npz/raw_first_feature_fields": "5febf72c8de0d8f88692916383e6fa00ff7deaad396605299c0e04316153c67a",
+    "controls.npz/raw_first_feature_states": "ea752ff02d26aeff520b1aa8ecb765813b378649acb72d192eb263f4b2fd4984",
+    "controls.npz/raw_first_features": "dfd4982954e63a80f393959a1d98decc21a466dc7b33ece4e25e85494e476303",
+    "evaluator.npz/clean": "d391f717b144a48db65d523ea965b69781bc532551460aeb286bfd548ac5fd17",
+    "evaluator.npz/mask": "55c9e13ce35fd7bae2129acfd4511647a9ed1600862d1445ab209e313f7849eb",
+    "evaluator.npz/member": "3acf3193dbc22f6381baaaef196e52d735eed3fcb976031d350ecfe592eb7e63",
+    "evaluator.npz/payloads": "39c399b7841b78682c27ee1760663821d389de1b984092f5916653ab1083eae3",
+    "evaluator.npz/stratum": "0ba4f3612515040b7dbb84bdbdd23b751c21f51320e767140982fbcd13a88846",
+    "evaluator.npz/twin_partner": "857aa5afeb39251029c0df176380ae21583ed529e0adcdf78431ec8d3bec85eb",
+    "observations.npz/h": "cf945027a19c96a62a5530071b5bb22f92e7f7697513532b819cf59cf50b497b",
+    "observations.npz/prefix_idx": "67b6e888d3a4562872897ae712f6e27de41802a6f6d773b0277c3a4ed61a355a",
+    "observations.npz/x": "7fa940a2d795c24a7bcab40dacdb90aecf8984c38a307ab96e2a534ce91f3df6",
+    "parameters.npz/D": "595f0ba3f7e8aa321b8ddab0eda88c91881f2c6696bad72db6f84e6c2421bc3e",
+    "parameters.npz/R": "fca5f84483328114f5a63c807e3282843d689b41aab51b8f104e7e35dc8309cf",
+    "parameters.npz/W": "3d541e3f7d057b335580c784787c6c43a230a2da319a807422d5fb310e09ec40",
+    "parameters.npz/packed": "c0db028411e43f768683c10b556b356cdb8bef2a1546e0c34eb1d99c0b9edb78",
+    "prefix.npz/categories": "c0c5ddc1c682e796fc56ca3a96e32ee07c11d55ca0321221fdeaa0ab5fe543f1",
+    "prefix.npz/drive": "eea09042ad31cd4f2842fcc0bd7ed857ca865cf343deb60fe7168986094a4b98",
+    "prefix.npz/energy": "19d158bf7ffb59cb89698b4d731f64445d2fea6fe8c2b64734cff6a5c9018a3c",
+    "prefix.npz/feature_fields": "18cca448bcfa1e38ec44b615ec4472d5a53e867bdc096f9af2bd74b5aa7050d0",
+    "prefix.npz/feature_states": "e4b07928a79ea0bbc0d9477a7b12df0640c933559871171cd9455150c993f268",
+    "prefix.npz/mixed_cue": "f4a0619e9b57171706676b1075e40e832806a0f6c0d305ac812408ba044ae0a9",
+    "prefix.npz/mixed_features": "c4a214c2094d764aad722aa12d4ec79908eb7be99f4922f13cd5e4301c63a908",
+    "prefix.npz/pivot": "f94c304b940bb4b4edcc096dbf70e9f830afb5cb2406c9a8e778fca4d4fafc6d",
+    "prefix.npz/preseed": "b0f1d7daea9859136fff00a2bb9e61087885d1db2dc03923cfef7dda47e989aa",
+    "prefix.npz/scores": "fe02a59016605347fa2c6c789cb69f3ad73285084dc9b9b70ea573d5ccd6975e",
+    "prefix.npz/seed_fields": "b0f2df6be4333ba5f3f7516da80b8491415fc309053520909e36536b530a02bc",
+    "prefix.npz/states": "fabc338d58d668c19244bf08aa5c69975c468de41408d0e02a7636d41405d58d",
+    "prefix.npz/support_fields": "938a4c5e92dfdbbe53bc0cca7b809dc85c247c1fd2e75790c5adc46b2575721a",
+    "prefix.npz/terminal": "8a87b4f049eb0a6129bfcc09b28cd669064f5b2b69472a26a5b88ffac6348e83",
+    "prefix.npz/visit": "0c923fcb477e3e08a19215993177d94ab9c7da8ca43acd00ab34b6b8a8c0b6a8",
+    "prefix.npz/visit_fields": "62dd1dc08be85e179cb3e81fcf5930668da0ee2d1fa18b6e88f8c0024e2aa366",
+    "prefix.npz/weights": "25da0d46c80fa993d242df811a536a6c85cb52e80071ff77dff5614a8544f987"
+   },
+   "arrays_bytes": {
+    "D": 16384,
+    "R": 4096,
+    "W": 32768,
+    "packed": 64
+   },
+   "artifacts": {
+    "controls.npz": {
+     "bytes": 713085,
+     "sha256": "b9481520be79f2e7fa80073012b1e7307ea3ddd3ee82a4966c224546c0595343"
+    },
+    "evaluator.npz": {
+     "bytes": 1709,
+     "sha256": "b9216d02643d8532e4309b709910d1a28c45d7c5a7250c03b6c1388beda267c4"
+    },
+    "observations.npz": {
+     "bytes": 3495,
+     "sha256": "20473d5292fb880172330e909b43e03949d2cb9109d30b98004546ae9e7a59bf"
+    },
+    "parameters.npz": {
+     "bytes": 18539,
+     "sha256": "ce0abe737e024e6c684258f5e7abd6645d5648fbb3acbe92709aa15e2323ae4f"
+    },
+    "pre-score.json": {
+     "bytes": 487,
+     "sha256": "db46bd2f4138f77ad365af24433b8b8c9fd1b3d09b247fb4a99651614fb6a919"
+    },
+    "prefix.npz": {
+     "bytes": 95120,
+     "sha256": "c17b09e576070a1c9dcef58ed72d672fbb354ebe0b34bd400d96e0e31c7b0b4a"
+    },
+    "shared-dag.json": {
+     "bytes": 2059,
+     "sha256": "752e8ec35633ce4b412209034074483de0da54ff29198c651506261fb21a2fa1"
+    }
+   },
+   "clean_acquisition_bindings": 32,
+   "clean_exact": 32,
+   "control_scores": {
+    "kv_final": {
+     "resolves": {
+      "accepted": 256,
+      "accepted_wrong": 0,
+      "errors": 0,
+      "exact": 256,
+      "member_exact": [
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16
+      ],
+      "min_member_exact": 16,
+      "n": 256
+     },
+     "still": {
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "errors": 1040,
+      "exact": 0,
+      "member_exact": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "min_member_exact": 0,
+      "n": 256
+     }
+    },
+    "kv_first": {
+     "first": {
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "errors": 1040,
+      "exact": 0,
+      "member_exact": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "min_member_exact": 0,
+      "n": 256
+     }
+    },
+    "raw_final": {
+     "resolves": {
+      "accepted": 10,
+      "accepted_wrong": 4,
+      "errors": 449,
+      "exact": 66,
+      "member_exact": [
+       4,
+       4,
+       5,
+       3,
+       6,
+       2,
+       2,
+       1,
+       6,
+       8,
+       8,
+       2,
+       2,
+       4,
+       5,
+       4
+      ],
+      "min_member_exact": 1,
+      "n": 256
+     },
+     "still": {
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "errors": 1056,
+      "exact": 16,
+      "member_exact": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       8,
+       0
+      ],
+      "min_member_exact": 0,
+      "n": 256
+     }
+    },
+    "raw_first": {
+     "first": {
+      "accepted": 0,
+      "accepted_wrong": 0,
+      "errors": 1098,
+      "exact": 6,
+      "member_exact": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       4,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "min_member_exact": 0,
+      "n": 256
+     }
+    }
+   },
+   "counts": {
+    "context_feature_updates": 8320,
+    "cue_update_group_fields": 3072,
+    "lookup_scans": 384,
+    "pivot_group_fields": 768,
+    "prefix_trajectories": 128,
+    "stage2_projections": 1040
+   },
+   "domain": "SOAM-130/passive-branch-v1",
+   "first_shared_scores": {
+    "accepted": 62,
+    "accepted_wrong": 31,
+    "errors": 1040,
+    "exact": 83,
+    "member_exact": [
+     0,
+     10,
+     0,
+     0,
+     2,
+     10,
+     16,
+     0,
+     6,
+     0,
+     8,
+     0,
+     0,
+     11,
+     16,
+     4
+    ],
+    "min_member_exact": 0,
+    "n": 256
+   },
+   "mask_seeds": {
+    "0": 6409766137585397706,
+    "1": 9766791763226385515,
+    "2": 11777442008511799236,
+    "3": 11984980369638879393,
+    "4": 1323389795460773369,
+    "5": 9978893424813470391,
+    "6": 1033479779329176998,
+    "7": 13334172971055824115
+   },
+   "pair_proposals": 8,
+   "payload_proposals": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "phase": "fixture",
+   "receipt_scope": "one physical materialization, no scientific bank reuse",
+   "root": "PB1-fixture",
+   "seed_key_payload_order": "SOAM-127/cue-assist-v1/SOAM-130/passive-branch-v1/PB1-fixture",
+   "singular_values": [
+    9.100742475896798,
+    5.345399699634037,
+    5.253485615864993,
+    5.12128910363966,
+    4.548238128627464,
+    4.035518030394035,
+    3.7310886049750582,
+    3.493574403011244,
+    2.5906057881883697,
+    2.2700625713599907,
+    2.1367340980689447,
+    1.9345872958332013,
+    1.6399763169220747,
+    1.4981556878294076,
+    1.2946865931842353,
+    0.9463751397670744
+   ],
+   "source_commit": "e779fa53fa1f855dca9f3afcf3b3f75d5760cfb6",
+   "sources": {
+    "docs/PASSIVE_BRANCH_COMPLETION.md": "8658b7d818c32f86f47fe72f2f74a4f32e6cc8c2232afa6a6d268325ab430536",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+    "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+    "soam/cue_assist_lookup.py": "dc4390210b03a3738c21f369f5d44ffa19107d519c65661a2887140b1fa3ace4",
+    "soam/passive_branch_common.py": "2b57ce10c83dd34ebd8e2bd2f7b1861e5274f73483e220dc95e9a51aab0a6e00",
+    "soam/passive_branch_lanes.py": "338d91890f7f7a35026fe87fcc392662008ce839de32bf18a73c8a388a65750d",
+    "soam/passive_branch_restart.py": "ae42173405a6ac1c60ad95a0288b1d74e31beac596d43e92a48da2c970ef4c65",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+   },
+   "status": "complete"
+  }
+ },
+ "caps": {
+  "artifact_bytes": 4194304,
+  "builds": 5,
+  "cpu_seconds": 20,
+  "rss_bytes": 1073741824,
+  "wall_seconds": 40
+ },
+ "cpu_seconds": 0.542934,
+ "executable": "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+ "job_id": "PB1-S-F",
+ "numpy": "2.5.4",
+ "phase": "fixture",
+ "python": "3.12.13 (main, May  4 2026, 21:02:19) [Clang 22.1.3 ]",
+ "release_sha256": "eaa13b2db7bb150e1584827dd06e521499683ecdfb74323bc26f96fc45b99089",
+ "roots": [
+  "PB1-fixture"
+ ],
+ "source_commit": "e779fa53fa1f855dca9f3afcf3b3f75d5760cfb6",
+ "source_fingerprint": "882f2734f2c23ea152d102999a4ee7e23dc7b49247d021d153cd96e4846f21f2",
+ "source_hashes": {
+  "docs/PASSIVE_BRANCH_COMPLETION.md": "8658b7d818c32f86f47fe72f2f74a4f32e6cc8c2232afa6a6d268325ab430536",
+  "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+  "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+  "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+  "soam/cue_assist_lookup.py": "dc4390210b03a3738c21f369f5d44ffa19107d519c65661a2887140b1fa3ace4",
+  "soam/passive_branch_common.py": "2b57ce10c83dd34ebd8e2bd2f7b1861e5274f73483e220dc95e9a51aab0a6e00",
+  "soam/passive_branch_lanes.py": "338d91890f7f7a35026fe87fcc392662008ce839de32bf18a73c8a388a65750d",
+  "soam/passive_branch_restart.py": "ae42173405a6ac1c60ad95a0288b1d74e31beac596d43e92a48da2c970ef4c65",
+  "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+ },
+ "status": "complete",
+ "torch": "2.14.1",
+ "wall_seconds": 0.759221666958183,
+ "worktree": "/private/tmp/soam-passive-branch-b"
+}

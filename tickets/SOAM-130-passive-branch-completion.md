@@ -48,4 +48,4 @@ Paired feature reconstruction on second-glimpse-resolvable inputs, item harms, r
 
 ## Completion record
 
-The independent proposals (1bd5c8c and cd1af62) and reciprocal review established PB1. Retention and restart have two lanes, the same evidence and recurrent compute, with a shared feature stage and error DAG. Next freeze sources, release the shared fixture, verify the matched readers and launch the two scored jobs together. All scientific roots remain unexposed. [Campaign ledger](../reports/passive-branch-campaign/ledger.json)
+The independent proposals (1bd5c8c and cd1af62) and reciprocal review established PB1. Retention and restart have two lanes, the same evidence and recurrent compute, with a shared feature stage and error DAG. The shared fixture successfully built five persistent structures, verified 32 clean reconstructions, computed 128 shared ambiguous prefixes and sealed 8,320 deterministic feature updates. Next verify both readers and their DAGs on the fixture, then launch scoring on paired unseen roots. All scientific roots remain unexposed. [Campaign ledger](../reports/passive-branch-campaign/ledger.json)

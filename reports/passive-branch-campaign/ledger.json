@@ -1,6 +1,6 @@
 {
   "campaign": "SOAM-130",
-  "phase": "PB1 frozen; implementation and static verification",
+  "phase": "shared fixture passed; zero scored roots opened",
   "start_utc": "2026-11-26T17:45:29Z",
   "ceiling": {
     "builds": 32,
@@ -24,9 +24,23 @@
   },
   "approved": true,
   "previous_allocation_transferred": 0,
-  "builds_spent": 0,
-  "exposure": [],
-  "jobs": [],
+  "builds_spent": 5,
+  "exposure": [
+    "PB1-fixture"
+  ],
+  "jobs": [
+    {
+      "id": "PB1-S-F",
+      "status": "complete",
+      "maximum_builds": 5,
+      "builds": 5,
+      "cpu_s": 1.2562309999999997,
+      "wall_s": 2.055325083900243,
+      "peak_sampled_tree_rss_bytes": 262127616,
+      "started": "2026-11-26T17:54:47Z",
+      "ended": "2026-11-26T17:54:49Z"
+    }
+  ],
   "qwen": "off",
   "gpu": "off",
   "proposals": [
@@ -42,5 +56,8 @@
     "PB1-bank02",
     "PB1-bank03",
     "PB1-bank04"
-  ]
+  ],
+  "numerical_cpu_s": 1.256231,
+  "summed_numerical_wall_s": 2.055325,
+  "update_utc": "2026-11-26T17:55:04+00:00"
 }

@@ -1,0 +1,36 @@
+{
+  "campaign": "SOAM-130",
+  "numerical_release": true,
+  "job_id": "PB1-S-F",
+  "phase": "fixture",
+  "roots": [
+    "PB1-fixture"
+  ],
+  "module": "soam.passive_branch_common",
+  "shared_dir": "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/shared",
+  "output_dir": "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/shared-jobs/PB1-S-F",
+  "source_commit": "e779fa53fa1f855dca9f3afcf3b3f75d5760cfb6",
+  "source_hashes": {
+    "docs/PASSIVE_BRANCH_COMPLETION.md": "8658b7d818c32f86f47fe72f2f74a4f32e6cc8c2232afa6a6d268325ab430536",
+    "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+    "scripts/gcap_opt_job.py": "4bfc7ba06f3a0855caffe932737d6c4e87fcf00a2915cd6bb37ff469b8c608d9",
+    "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "soam/cue_assist_common.py": "45deed70d849f31c933d04c0ad3ce26544d9f99c5f4d97fc8a9d6a3020e5a6e9",
+    "soam/cue_assist_lookup.py": "dc4390210b03a3738c21f369f5d44ffa19107d519c65661a2887140b1fa3ace4",
+    "soam/passive_branch_common.py": "2b57ce10c83dd34ebd8e2bd2f7b1861e5274f73483e220dc95e9a51aab0a6e00",
+    "soam/passive_branch_lanes.py": "338d91890f7f7a35026fe87fcc392662008ce839de32bf18a73c8a388a65750d",
+    "soam/passive_branch_restart.py": "ae42173405a6ac1c60ad95a0288b1d74e31beac596d43e92a48da2c970ef4c65",
+    "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+  },
+  "protocol_sha256": "8658b7d818c32f86f47fe72f2f74a4f32e6cc8c2232afa6a6d268325ab430536",
+  "expected_worktree": "/private/tmp/soam-passive-branch-b",
+  "expected_python": "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+  "caps": {
+    "builds": 5,
+    "cpu_seconds": 20,
+    "wall_seconds": 40,
+    "rss_bytes": 1073741824,
+    "artifact_bytes": 4194304
+  },
+  "shared_receipts": {}
+}
