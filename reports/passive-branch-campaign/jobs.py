@@ -46,12 +46,15 @@ def prepare(job, module, commit):
         "soam/__init__.py",
         *[str(p.relative_to(tree)) for p in (tree / "soam").glob("passive_branch*.py")],
         "soam/cue_assist_common.py",
-        "soam/cue_assist_hopfield.py",
+        "soam/cue_assist_lookup.py",
+        "docs/PASSIVE_BRANCH_COMPLETION.md",
         "pyproject.toml",
         "uv.lock",
         "scripts/gcap_opt_job.py",
         module.replace(".", "/") + ".py",
     }
+    if sha(tree / "docs/PASSIVE_BRANCH_COMPLETION.md") != sha(REPO / "docs/PASSIVE_BRANCH_COMPLETION.md"):
+        raise ValueError("Frozen scientific protocol differs in worktree")
     git(tree, "ls-files", "--error-unmatch", "--", *sorted(names))
     git(tree, "diff", "--exit-code", "HEAD", "--", *sorted(names))
     data = {
