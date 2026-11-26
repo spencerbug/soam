@@ -5,7 +5,7 @@
     "response": "Approve these limits",
     "scope": "8 fit attempts, 600 CPU seconds, 1200 summed wall seconds, 2 GiB aggregate RSS, 128 MiB artifacts; CPU only; Qwen off"
   },
-  "approved": true,
+  "approved": false,
   "campaign": "SOAM-136/WR1",
   "fits_reserved": 6,
   "jobs": [
@@ -116,12 +116,28 @@
     "fit_attempts": 8,
     "summed_wall_seconds": 1200
   },
-  "phase": "numerical execution complete; six fits, no failures; synthesis underway",
+  "phase": "complete; allocation closed; no successor selected",
   "previous_allocation_transferred": 0,
   "cpu_seconds": 11.243267,
   "summed_wall_seconds": 15.389093039790168,
   "fits_attempted": 6,
   "peak_sampled_process_tree_bytes": 359923712,
   "verification": "eight invariant/custody tests; exact bank01 repeat; 2048 independently computed local fields",
-  "numerical_scope": "Supervised experimental jobs include tests, fits, repeated comparisons, independent verification and reductions. Text/source inspection and Git/report housekeeping are not experimental jobs."
+  "numerical_scope": "Supervised experimental jobs include tests, fits, repeated comparisons, independent verification and reductions. Text/source inspection and Git/report housekeeping are not experimental jobs.",
+  "allocation_was_approved": true,
+  "launch_gate_note": "approved controls new execution. It is false because the approved allocation is now closed; the historical owner approval is retained above.",
+  "raw_lock_commit": "4b65a5c",
+  "artifact_accounting": {
+    "files_bytes": 2573025,
+    "new_git_object_bytes_through_lock": 1728176,
+    "closure_reserve_bytes": 1048576,
+    "accounted_with_closure_reserve_bytes": 5349777,
+    "scope": "All WR1 files, full edited index documents and existing pytest/ruff caches conservatively included; new Git objects since fb7253e. Reserve covers closing documents, ledger and commits. No worktree copies."
+  },
+  "archive_custody_final": {
+    "files": 40,
+    "all_unchanged": true,
+    "source_files": 27,
+    "all_source_unchanged": true
+  }
 }

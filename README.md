@@ -69,7 +69,7 @@ Study B2 artifacts: [protocol](docs/STUDY_B2_PROTOCOL.md), [FILTER2 audit](repor
 
 ## Current milestone
 
-**Writer comparison selected (November 26):** [SOAM-136](tickets/SOAM-136-fixed-code-writer-repair.md) prepares [WR1](docs/WRITER_REPAIR.md), testing a corrective writer against archived co-occurrence weights with the same memory codes and update dynamics. The four exposed PB1 banks support a bounded development comparison. Fresh numerical allocation is pending; CPU only, Qwen off. Earlier closure statements below retain their historical scope.
+**Writer comparison complete (November 26):** [WR1](reports/WRITER_REPAIR.md) repaired all 32 twin pairs and every free singleton erasure with unchanged codes and dynamics, versus 4/32 locally robust pairs under co-occurrence. Larger erasures and genuine ambiguity retain failures. Six fits, exact repeat and independent field verification passed. [SOAM-136](tickets/SOAM-136-fixed-code-writer-repair.md) is done; CPU only, Qwen off, allocation closed. No successor selected.
 
 **Information campaign complete:** [The final decision](reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) distinguishes ordinary access failures from privileged storage achievability. No new experiment, higher-level sensing or learning contract is selected.
 

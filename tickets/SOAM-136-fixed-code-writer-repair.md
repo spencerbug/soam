@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-136"
 title: "Test corrective writing with fixed memory codes and dynamics"
 type: "experiment"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "high"
 milestone: "M1"
@@ -39,13 +39,13 @@ encoder, readout, inference rule or sensory exposure. CPU only; Qwen off.
 
 ## Acceptance criteria
 
-- [ ] Freeze equations, criteria, finite inventory and source before numerical work.
-- [ ] Obtain and record the fresh bounded allocation; preserve every attempt.
-- [ ] Verify field inequalities, symmetry, zero blocks, frozen update, no-write
+- [x] Freeze equations, criteria, finite inventory and source before numerical work.
+- [x] Obtain and record the fresh bounded allocation; preserve every attempt.
+- [x] Verify field inequalities, symmetry, zero blocks, frozen update, no-write
       inference, exact repeat and archive custody under named tests.
-- [ ] Report every pair, distinguishing/shared margins, clamped and free recovery,
+- [x] Report every pair, distinguishing/shared margins, clamped and free recovery,
       ambiguity, learned-storage/work costs and one independent field trace.
-- [ ] Record the scoped outcome, including negative/partial/invalid results and
+- [x] Record the scoped outcome, including negative/partial/invalid results and
       optimization limitations; do not activate another fork by implication.
 
 ## Metrics / evidence
@@ -63,5 +63,30 @@ gate is used to activate integration or a different architectural branch.
 
 ## Completion record
 
-Protocol and additive implementation preparation underway. Numerical execution
-has not started; fresh allocation pending. Historical PB1/CB1 results are preserved.
+Completed under source/protocol freeze `eb6f074`, owner allocation/custody commit
+`a10fef9`, and raw evidence lock `4b65a5c`. Corrective writing repaired **32/32**
+pairs, versus 4/32 for archived co-occurrence; all 64 clean memories were fixed
+and every group had strict restoring support. Free singleton recovery improved
+from 542/2,048 to 2,048/2,048. The representation and inference dynamics were
+unchanged. Larger erasures retain five failures in 512 three-distinction
+trajectories; fully ambiguous cues produce unsupported twin choices.
+
+Six fits, nine supervised jobs, no failures: 11.243267 CPU seconds and 15.389093
+summed wall seconds. CPU float64/one thread, Qwen/GPU off. Eight targeted tests
+passed; all baseline local probes matched CB1; bank01 repeated exactly; an
+independent scalar verifier checked 2,048 local fields and the selected failure's
+repair. `uv run ruff check reports/writer-repair`, Ruff format/whitespace checks,
+and `uv run python scripts/check_tickets.py` passed (137 tickets, two templates).
+The full historical fitting suite was outside this allocation; existing project
+implementation was not modified. Every released command and original PB1 root,
+source/input fingerprint, setting and attempt is retained in the
+[ledger](../reports/writer-repair/ledger.json) and
+[source freeze](../reports/writer-repair/freeze.json).
+
+[Report](../reports/WRITER_REPAIR.md) · [All pairs](../reports/writer-repair/pair-map.md)
+· [Independent verification](../reports/writer-repair/verification.json).
+The result establishes avoidable writer inadequacy on these exposed banks, not
+general capacity, ordinary access, online learning or embodied control. The
+owner-selected narrow comparison avoided an unsupported architecture change;
+the result is flagged as a publication candidate. No successor or publication
+is selected. Allocation closes; unused attempts do not transfer.
