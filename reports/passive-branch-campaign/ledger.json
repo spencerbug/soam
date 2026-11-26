@@ -1,6 +1,6 @@
 {
   "campaign": "SOAM-130",
-  "phase": "independent proposals",
+  "phase": "PB1 frozen; implementation and static verification",
   "start_utc": "2026-11-26T17:45:29Z",
   "ceiling": {
     "builds": 32,
@@ -28,5 +28,19 @@
   "exposure": [],
   "jobs": [],
   "qwen": "off",
-  "gpu": "off"
+  "gpu": "off",
+  "proposals": [
+    "1bd5c8c",
+    "cd1af62"
+  ],
+  "source_base": "e05374c",
+  "shared_physical_builds_per_bank": 5,
+  "judge": "fresh Astra; outside planning",
+  "scheduled_roots": [
+    "PB1-fixture",
+    "PB1-bank01",
+    "PB1-bank02",
+    "PB1-bank03",
+    "PB1-bank04"
+  ]
 }
