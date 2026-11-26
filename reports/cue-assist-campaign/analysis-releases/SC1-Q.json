@@ -1,0 +1,12 @@
+{
+  "id": "SC1-Q",
+  "release_condition": "Run once after sequential integration of the locked submissions.",
+  "scope": "Two read-only custody regressions inspect the existing fixture and four scored banks, checking 25 shared artifact file digests, both sets of sealed arm files, distinct seed streams and no-write/source receipts. Count as shared engineering verification without a model call.",
+  "fits": 0,
+  "model_calls": 0,
+  "cpu_seconds": 10,
+  "wall_seconds": 20,
+  "memory_bytes": 1073741824,
+  "artifact_bytes": 1048576,
+  "cost_allocation": "One half to each track from remaining ordinary time; independent adjudication reserve is separate."
+}

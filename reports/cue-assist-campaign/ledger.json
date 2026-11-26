@@ -1,6 +1,6 @@
 {
   "campaign": "SOAM-127",
-  "phase": "all four banks completed on each track; preparing locked reports",
+  "phase": "both read-only report reductions complete; locks pending",
   "started_utc": "2026-11-25T23:45:37Z",
   "numerical_budget_status": "owner approved",
   "design_sources": {
@@ -29,6 +29,14 @@
       "sampled_peak_rss": 303661056
     },
     {
+      "job": "SC1-A-R",
+      "builds": 0,
+      "status": "complete",
+      "cpu_s": 0.526574,
+      "wall_s": 1.0280938751529902,
+      "sampled_peak_rss": 23822336
+    },
+    {
       "job": "SC1-B-D",
       "builds": 4,
       "status": "complete",
@@ -43,6 +51,14 @@
       "cpu_s": 1.138371,
       "wall_s": 2.0605650001671165,
       "sampled_peak_rss": 304037888
+    },
+    {
+      "job": "SC1-B-R",
+      "builds": 0,
+      "status": "complete",
+      "cpu_s": 0.087399,
+      "wall_s": 1.0229176660068333,
+      "sampled_peak_rss": 24477696
     },
     {
       "job": "SC1-S-D",
@@ -64,8 +80,8 @@
   "active_numerical_jobs": [],
   "failed_numerical_jobs": [],
   "fits_or_store_builds_consumed": 15,
-  "numerical_cpu_seconds_consumed": 7.598224,
-  "summed_numerical_job_wall_seconds_consumed": 11.336468,
+  "numerical_cpu_seconds_consumed": 8.212197,
+  "summed_numerical_job_wall_seconds_consumed": 13.38748,
   "scientific_data_exposure": [
     "bank01",
     "bank02",
@@ -98,5 +114,5 @@
     "existing_data_removed": false
   },
   "fixture_exposure": true,
-  "last_update_utc": "2026-11-25T23:57:51+00:00"
+  "last_update_utc": "2026-11-26T00:00:06+00:00"
 }
