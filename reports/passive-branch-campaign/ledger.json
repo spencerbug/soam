@@ -1,6 +1,6 @@
 {
   "campaign": "SOAM-130",
-  "phase": "shared fixture passed; zero scored roots opened",
+  "phase": "four scored banks calibrated; paired numerical jobs reserved",
   "start_utc": "2026-11-26T17:45:29Z",
   "ceiling": {
     "builds": 32,
@@ -24,11 +24,48 @@
   },
   "approved": true,
   "previous_allocation_transferred": 0,
-  "builds_spent": 5,
+  "builds_spent": 25,
   "exposure": [
+    "PB1-bank01",
+    "PB1-bank02",
+    "PB1-bank03",
+    "PB1-bank04",
     "PB1-fixture"
   ],
   "jobs": [
+    {
+      "id": "PB1-A-F",
+      "status": "complete",
+      "maximum_builds": 0,
+      "builds": 0,
+      "cpu_s": 1.2852949999999999,
+      "wall_s": 2.067395791877061,
+      "peak_sampled_tree_rss_bytes": 308690944,
+      "started": "2026-11-26T17:57:45Z",
+      "ended": "2026-11-26T17:57:47Z"
+    },
+    {
+      "id": "PB1-B-F",
+      "status": "complete",
+      "maximum_builds": 0,
+      "builds": 0,
+      "cpu_s": 1.2915340000000002,
+      "wall_s": 2.0673959171399474,
+      "peak_sampled_tree_rss_bytes": 308887552,
+      "started": "2026-11-26T17:57:45Z",
+      "ended": "2026-11-26T17:57:47Z"
+    },
+    {
+      "id": "PB1-S-D",
+      "status": "complete",
+      "maximum_builds": 20,
+      "builds": 20,
+      "cpu_s": 1.523006,
+      "wall_s": 2.0549501250497997,
+      "peak_sampled_tree_rss_bytes": 308183040,
+      "started": "2026-11-26T17:58:03Z",
+      "ended": "2026-11-26T17:58:05Z"
+    },
     {
       "id": "PB1-S-F",
       "status": "complete",
@@ -57,7 +94,7 @@
     "PB1-bank03",
     "PB1-bank04"
   ],
-  "numerical_cpu_s": 1.256231,
-  "summed_numerical_wall_s": 2.055325,
-  "update_utc": "2026-11-26T17:55:04+00:00"
+  "numerical_cpu_s": 5.356066,
+  "summed_numerical_wall_s": 8.245067,
+  "update_utc": "2026-11-26T17:58:22+00:00"
 }

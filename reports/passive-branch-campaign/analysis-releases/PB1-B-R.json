@@ -1,0 +1,11 @@
+{
+  "job_id": "PB1-B-R",
+  "release_condition": "Only after sealed source and available inputs, under coordinator release.",
+  "builds": 0,
+  "cpu_seconds": 20,
+  "wall_seconds": 40,
+  "memory_bytes": 1073741824,
+  "artifact_bytes": 1048576,
+  "scope": "One post-lock read of both four-bank scored arms, complementary candidate/feature and restart provenance diagnostics from saved arrays.",
+  "receipt": "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/jobs/PB1-B-R.json"
+}

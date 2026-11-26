@@ -1,0 +1,11 @@
+{
+  "job_id": "PB1-J-V",
+  "release_condition": "Only after sealed source and available inputs, under coordinator release.",
+  "builds": 0,
+  "cpu_seconds": 55,
+  "wall_seconds": 110,
+  "memory_bytes": 1073741824,
+  "artifact_bytes": 13631488,
+  "scope": "Judge chooses independent raw checks for each track including path-level error provenance, optionally up to 16 fixed replays per arm. Record chosen checks before running. Five CPU seconds and ten summed wall seconds remain reserved for recovery.",
+  "receipt": "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/jobs/PB1-J-V.json"
+}

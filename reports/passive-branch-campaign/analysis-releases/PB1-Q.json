@@ -1,0 +1,11 @@
+{
+  "job_id": "PB1-Q",
+  "release_condition": "Only after sealed source and available inputs, under coordinator release.",
+  "builds": 0,
+  "cpu_seconds": 10,
+  "wall_seconds": 20,
+  "memory_bytes": 1073741824,
+  "artifact_bytes": 1048576,
+  "scope": "Two read-only integrated custody tests on one existing fixture and four scored banks.",
+  "receipt": "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/jobs/PB1-Q.json"
+}

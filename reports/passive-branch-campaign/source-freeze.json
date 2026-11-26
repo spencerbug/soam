@@ -1,0 +1,17 @@
+{
+  "protocol": "93876b1",
+  "fixture_source": "e779fa53fa1f855dca9f3afcf3b3f75d5760cfb6",
+  "paired_kernel_source": "fc15b2a4aaec39b5a9473772b6c8361f0fea5ae5",
+  "unchanged_fixture_functions": {
+    "require": "60a707d97faa7f044e93b6296b4c49bab99b78158738ec763a98a0786d2789ff",
+    "digest": "95572994acfede988f17a9fbd402b536e5696e5f7a3dcd02c3e62c009cb38e49",
+    "save": "3b868904ea3d68babc22484d447fc6f3ba9935222612df9be22bd6a990f14c03",
+    "symbols": "9b1185bdb07641fa1caf44c8fe4005fbd27376bdef682de10dcc07c45fbe41d1",
+    "sensory": "33549ef9e4d4517eb4847581a6422d48cfeec60078474464bd4f31edde7579a9",
+    "fit_cue": "9fbee57d2a5484796ce33ed5c4b5c9d58c56b0ac18b3f8369e706eccf2ed9517",
+    "lanes": "5ee2cb47d5899074affd1852c62bbf70afb3ec54ceea2fa1ee23d2911d4ef585",
+    "first": "aac156b9b644d4460e3e2143dd4b95050eeacec41e143159bb37e8a0addd1562",
+    "second": "fe45a2aecb20f638d6eed8fe15cdcc7e124a91a65933b5aea03be91289623ce9"
+  },
+  "partial_module_equivalence": "Fingerprints of each original function AST. The paired source appends the runner and DAG; no previously executed first-glimpse or fitting function changed."
+}

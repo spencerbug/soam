@@ -1,0 +1,18 @@
+{
+ "controls.npz": {
+  "bytes": 704995,
+  "sha256": "77c74900cdf0642f220e4dc6a360707922e9fbc05233c48988017c61fb8c0875"
+ },
+ "observations.npz": {
+  "bytes": 3487,
+  "sha256": "90f0d0d2af794c27f3728ca3447fc2cf016d0fb3fd19fce0ba10f5f32920c765"
+ },
+ "parameters.npz": {
+  "bytes": 19393,
+  "sha256": "93a9035d455682e5aed44d328d07091e296afa92714bf895755168efe3ba1d87"
+ },
+ "prefix.npz": {
+  "bytes": 100196,
+  "sha256": "ebb79bd3ae5d6acd7f0bf72d36f44b1427730871bd177638d8e4fb46f42dd271"
+ }
+}
