@@ -1,21 +1,127 @@
 {
-  "campaign": "SOAM-136/WR1",
-  "approved": true,
-  "phase": "approved; invariant tests next",
-  "previous_allocation_transferred": 0,
-  "limits": {
-    "fit_attempts": 8,
-    "cpu_seconds": 600,
-    "summed_wall_seconds": 1200,
-    "aggregate_rss_bytes": 2147483648,
-    "artifact_bytes": 134217728
-  },
-  "fits_reserved": 0,
-  "jobs": [],
   "approval": {
     "date": "2026-11-26",
-    "response": "Approve these limits",
     "protocol_source_commit": "eb6f074",
+    "response": "Approve these limits",
     "scope": "8 fit attempts, 600 CPU seconds, 1200 summed wall seconds, 2 GiB aggregate RSS, 128 MiB artifacts; CPU only; Qwen off"
-  }
+  },
+  "approved": true,
+  "campaign": "SOAM-136/WR1",
+  "fits_reserved": 6,
+  "jobs": [
+    {
+      "cpu_cap": 20,
+      "cpu_seconds": 0.864763,
+      "fits": 0,
+      "id": "WR1-T",
+      "receipt": "reports/writer-repair/jobs/WR1-T.json",
+      "root": null,
+      "status": "complete",
+      "wall_cap": 40,
+      "wall_seconds": 1.0243329999502748
+    },
+    {
+      "cpu_cap": 60,
+      "cpu_seconds": 1.669135,
+      "fits": 1,
+      "id": "WR1-F",
+      "receipt": "reports/writer-repair/jobs/WR1-F.json",
+      "root": "PB1-fixture",
+      "status": "complete",
+      "wall_cap": 120,
+      "wall_seconds": 2.0480644998606294
+    },
+    {
+      "cpu_cap": 60,
+      "cpu_seconds": 1.634536,
+      "fits": 1,
+      "id": "WR1-D1",
+      "receipt": "reports/writer-repair/jobs/WR1-D1.json",
+      "root": "PB1-bank01",
+      "status": "complete",
+      "wall_cap": 120,
+      "wall_seconds": 2.045571624999866
+    },
+    {
+      "cpu_cap": 60,
+      "cpu_seconds": 1.6534749999999998,
+      "fits": 1,
+      "id": "WR1-D2",
+      "receipt": "reports/writer-repair/jobs/WR1-D2.json",
+      "root": "PB1-bank02",
+      "status": "complete",
+      "wall_cap": 120,
+      "wall_seconds": 2.0486292080022395
+    },
+    {
+      "cpu_cap": 60,
+      "cpu_seconds": 1.6215829999999998,
+      "fits": 1,
+      "id": "WR1-D3",
+      "receipt": "reports/writer-repair/jobs/WR1-D3.json",
+      "root": "PB1-bank03",
+      "status": "complete",
+      "wall_cap": 120,
+      "wall_seconds": 2.058920083101839
+    },
+    {
+      "cpu_cap": 60,
+      "cpu_seconds": 1.688876,
+      "fits": 1,
+      "id": "WR1-D4",
+      "receipt": "reports/writer-repair/jobs/WR1-D4.json",
+      "root": "PB1-bank04",
+      "status": "complete",
+      "wall_cap": 120,
+      "wall_seconds": 2.062690874794498
+    },
+    {
+      "cpu_cap": 60,
+      "cpu_seconds": 1.64163,
+      "fits": 1,
+      "id": "WR1-V",
+      "receipt": "reports/writer-repair/jobs/WR1-V.json",
+      "root": "PB1-bank01",
+      "status": "complete",
+      "wall_cap": 120,
+      "wall_seconds": 2.0382920000702143
+    },
+    {
+      "cpu_cap": 20,
+      "cpu_seconds": 0.23989399999999997,
+      "fits": 0,
+      "id": "WR1-Q",
+      "receipt": "reports/writer-repair/jobs/WR1-Q.json",
+      "root": null,
+      "status": "complete",
+      "wall_cap": 40,
+      "wall_seconds": 1.0282992909196764
+    },
+    {
+      "cpu_cap": 20,
+      "cpu_seconds": 0.229375,
+      "fits": 0,
+      "id": "WR1-RED",
+      "receipt": "reports/writer-repair/jobs/WR1-RED.json",
+      "root": null,
+      "status": "complete",
+      "wall_cap": 40,
+      "wall_seconds": 1.0342924580909312
+    }
+  ],
+  "limits": {
+    "aggregate_rss_bytes": 2147483648,
+    "artifact_bytes": 134217728,
+    "cpu_seconds": 600,
+    "fit_attempts": 8,
+    "summed_wall_seconds": 1200
+  },
+  "phase": "numerical execution complete; six fits, no failures; synthesis underway",
+  "previous_allocation_transferred": 0,
+  "cpu_seconds": 11.243267,
+  "summed_wall_seconds": 15.389093039790168,
+  "fits_attempted": 6,
+  "peak_sampled_process_tree_bytes": 359923712,
+  "verification": "eight invariant/custody tests; exact bank01 repeat; 2048 independently computed local fields",
+  "numerical_scope": "Supervised experimental jobs include tests, fits, repeated comparisons, independent verification and reductions. Text/source inspection and Git/report housekeeping are not experimental jobs."
 }

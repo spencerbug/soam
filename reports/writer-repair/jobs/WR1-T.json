@@ -1,0 +1,42 @@
+{
+  "id": "WR1-T",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "reports/writer-repair/test_writer.py",
+    "reports/cue-basin-a/test_stability.py",
+    "reports/passive-branch-campaign/test_custody.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 20.0,
+    "wall_seconds": 40.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T21:12:22Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        58004,
+        58005,
+        58006
+      ],
+      "rss_bytes": 24330240,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.018938290886580944
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24330240,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 58005,
+  "supervisor_pid": 58004,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0243329999502748,
+  "cpu_seconds": 0.864763,
+  "completed_utc": "2026-11-26T21:12:23Z"
+}

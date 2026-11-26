@@ -1,0 +1,193 @@
+{
+ "exact_repeat": true,
+ "independent_group_fields": 2048,
+ "status": "passed",
+ "verifier_sha256": "cd94d1523fee6f8377ecd5fc28ae84a55fad32db446546c15c35e18d8fd470f4",
+ "witness": {
+  "bank": 1,
+  "baseline": {
+   "best_competitor_field": 0.15625,
+   "best_competitors": [
+    4
+   ],
+   "clean_coordinate": "wrong_update",
+   "distinguishing": true,
+   "erased_outcome": "wrong_update",
+   "erased_trajectory": {
+    "energy_change_from_field_gains": -0.15625,
+    "last_sweep_unchanged": true,
+    "start": [
+     3,
+     4,
+     3,
+     3,
+     4,
+     2,
+     0,
+     1,
+     2,
+     4,
+     2,
+     4,
+     3,
+     3,
+     1,
+     2
+    ],
+    "terminal": [
+     3,
+     4,
+     3,
+     3,
+     4,
+     2,
+     4,
+     1,
+     2,
+     4,
+     2,
+     4,
+     3,
+     3,
+     1,
+     2
+    ],
+    "visits": [
+     [
+      0,
+      6,
+      0,
+      4,
+      [
+       -0.421875,
+       0.125,
+       0.140625,
+       0.15625
+      ]
+     ],
+     [
+      1,
+      6,
+      4,
+      4,
+      [
+       -0.421875,
+       0.125,
+       0.140625,
+       0.15625
+      ]
+     ]
+    ]
+   },
+   "fields": [
+    0.0,
+    -0.421875,
+    0.125,
+    0.140625,
+    0.15625
+   ],
+   "group": 6,
+   "margin": -0.015625,
+   "multiple_active_maxima": false,
+   "nonpositive_top": false,
+   "stored": 3,
+   "target_field": 0.140625
+  },
+  "corrective": {
+   "best_competitor_field": 0.4134540557861328,
+   "best_competitors": [
+    2,
+    4
+   ],
+   "clean_coordinate": "strict_persistence",
+   "distinguishing": true,
+   "erased_outcome": "strict_restoration",
+   "erased_trajectory": {
+    "energy_change_from_field_gains": -0.9333400726318359,
+    "last_sweep_unchanged": true,
+    "start": [
+     3,
+     4,
+     3,
+     3,
+     4,
+     2,
+     0,
+     1,
+     2,
+     4,
+     2,
+     4,
+     3,
+     3,
+     1,
+     2
+    ],
+    "terminal": [
+     3,
+     4,
+     3,
+     3,
+     4,
+     2,
+     3,
+     1,
+     2,
+     4,
+     2,
+     4,
+     3,
+     3,
+     1,
+     2
+    ],
+    "visits": [
+     [
+      0,
+      6,
+      0,
+      3,
+      [
+       -0.13235855102539062,
+       0.4134540557861328,
+       0.9333400726318359,
+       0.4134540557861328
+      ]
+     ],
+     [
+      1,
+      6,
+      3,
+      3,
+      [
+       -0.13235855102539062,
+       0.4134540557861328,
+       0.9333400726318359,
+       0.4134540557861328
+      ]
+     ]
+    ]
+   },
+   "fields": [
+    0.0,
+    -0.13235855102539062,
+    0.4134540557861328,
+    0.9333400726318359,
+    0.4134540557861328
+   ],
+   "group": 6,
+   "margin": 0.5198860168457031,
+   "multiple_active_maxima": false,
+   "nonpositive_top": false,
+   "stored": 3,
+   "target_field": 0.9333400726318359
+  },
+  "group": 6,
+  "member": 7,
+  "pair": [
+   0,
+   7
+  ],
+  "target": 3
+ }
+}

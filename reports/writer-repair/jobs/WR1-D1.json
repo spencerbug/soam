@@ -1,0 +1,50 @@
+{
+  "id": "WR1-D1",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "/Users/spencerneilan/workspace/soam/reports/writer-repair/run.py",
+    "--release",
+    "/Users/spencerneilan/workspace/soam/reports/writer-repair/releases/WR1-D1.json"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 1,
+    "cpu_seconds": 60.0,
+    "wall_seconds": 120.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T21:12:52Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        58348,
+        58349,
+        58350
+      ],
+      "rss_bytes": 23789568,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 4.9,
+      "elapsed_seconds": 0.01709312479943037
+    },
+    {
+      "pids": [
+        58348,
+        58349,
+        58353
+      ],
+      "rss_bytes": 358973440,
+      "cpu_seconds_snapshot": 1.04,
+      "cpu_percent_snapshot": 98.5,
+      "elapsed_seconds": 1.0398517500143498
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 358973440,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 58349,
+  "supervisor_pid": 58348,
+  "returncode": 0,
+  "execution_wall_seconds": 2.045571624999866,
+  "cpu_seconds": 1.634536,
+  "completed_utc": "2026-11-26T21:12:54Z"
+}
