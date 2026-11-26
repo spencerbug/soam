@@ -1,5 +1,7 @@
 # SOAM issue backlog
 
+**November 26 next selection:** [SOAM-136](SOAM-136-fixed-code-writer-repair.md), P0/in_progress, high, prepares [WR1](../docs/WRITER_REPAIR.md): test corrective writing with fixed memory codes and dynamics. CB1 is the completed prerequisite. Fresh numerical allocation is pending; CPU only and Qwen off. The later owner selection supersedes the “no successor” closure statement below without revising its evidence.
+
 **November 26 CB1 complete:** [SOAM-133–135](../tickets/SOAM-133-cue-basin-diagnostic.md) completed the zero-fit archived-bank diagnostic. [Fresh independent judgment](../reports/cue-basin-campaign/adjudication/judgment.md) prioritizes writing or representation:28/32 twin pairs contain a distinguishing singleton defect; four remain locally robust with unresolved retrieval. CPU only, Qwen off; historical gates unchanged and no successor selected. [Report](../reports/CUE_BASIN_DIAGNOSTIC.md).
 
 **November 24 GCAP-D1 complete:** [The first capacity development screen](../reports/STUDY_GCAP_DEV.md) completes SOAM-109–111: 48 screen fits, eight lookup controls and an exact repeat. GATE passes eight associations but fails 32; larger recurrent/feedforward controls pass 32. No gated-capacity advantage is observed; 28/48 fits do not plateau. Cue-change failures expose a reset-versus-continuous-recall distinction. No confirmation, successor or integration gate is activated.

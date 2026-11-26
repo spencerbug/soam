@@ -1,5 +1,7 @@
 # Work packages and completion criteria
 
+**November 26 next selection:** [SOAM-136](../tickets/SOAM-136-fixed-code-writer-repair.md), P0/in_progress, high, prepares [WR1](WRITER_REPAIR.md): a corrective writer with unchanged representation and dynamics. This follows CB1 and leaves encoder/trajectory branches unselected. Fresh numerical allocation is pending; CPU only, Qwen off.
+
 **November 26 CB1 complete:** [SOAM-133–135](../tickets/SOAM-133-cue-basin-diagnostic.md) completed the zero-fit archived-bank diagnostic. [Fresh independent judgment](../reports/cue-basin-campaign/adjudication/judgment.md) prioritizes writing or representation:28/32 twin pairs contain a distinguishing singleton defect; four remain locally robust with unresolved retrieval. CPU only, Qwen off; historical gates unchanged and no successor selected. [Report](../reports/CUE_BASIN_DIAGNOSTIC.md).
 
 **November25 information campaign closed:** [SOAM-122–126](../reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) completed two paired rounds,54fits and independent judgment. Retain the direct table for separated-key lookup and SDM as calibrated sparse reference; controller-input sensitivity is a scoped privileged diagnosis. No successor or new budget is selected. Owner decision should define the useful benefit ordinary neural access must earn before more substrate work. Earlier selection snapshots below are historical.
@@ -50,6 +52,8 @@ scientific decision; implemented components alone do not complete a research mil
 See the [complete ticket dispositions](TICKET_REVIEW_2026_11_05.md).
 
 ## Immediate work
+
+**Current November 26:** freeze and execute SOAM-136's bounded writer comparison after a fresh compute allocation. The owner selected this successor to CB1; no integration gate changes.
 
 **November 23:** resolve graph modulation dynamics, learning and the causal/precision/resource contract under SOAM-109 after the SOAM-108 direction/theory decision. No harness or scientific fits start from the initial algebra audit.
 

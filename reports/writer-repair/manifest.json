@@ -1,0 +1,20 @@
+{
+  "study": "WR1",
+  "roots": ["PB1-fixture", "PB1-bank01", "PB1-bank02", "PB1-bank03", "PB1-bank04"],
+  "arms": ["archived_centered_cooccurrence", "symmetric_halfspace_projection"],
+  "writer": {"epochs": 1024, "target_margin": 1, "stopping_tolerance": 1e-10,
+    "raw_weight_norm_limit": 1000000, "initial_weight": 0,
+    "order": "key,group,competitor 0..4 excluding target", "normalization": "baseline Frobenius",
+    "quantum": 0.00000095367431640625},
+  "evaluation": {"sweeps": 2, "orders": ["ascending", "descending"],
+    "strict_margin": 0, "robust_pairs_required": 32, "banks_required": 4,
+    "free_singleton_secondary_per_bank": 512, "field_reads_per_root_comparison": 44544,
+    "ordinary_candidates": false, "feature_readout": false},
+  "runtime": {"device": "cpu", "dtype": "float64", "threads": 1, "qwen": false},
+  "plan": ["WR1-T", "WR1-F", "WR1-D1", "WR1-D2", "WR1-D3", "WR1-D4", "WR1-V", "WR1-Q", "WR1-RED"],
+  "recovery_only": ["WR1-R1", "WR1-R2"],
+  "limits": {"fit_attempts": 8, "cpu_seconds": 600, "summed_wall_seconds": 1200,
+    "aggregate_rss_bytes": 2147483648, "artifact_bytes": 134217728,
+    "total_root_field_reads": 356352, "additional_verification_fields": 4096},
+  "numerical_release": false
+}

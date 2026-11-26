@@ -69,6 +69,8 @@ Study B2 artifacts: [protocol](docs/STUDY_B2_PROTOCOL.md), [FILTER2 audit](repor
 
 ## Current milestone
 
+**Writer comparison selected (November 26):** [SOAM-136](tickets/SOAM-136-fixed-code-writer-repair.md) prepares [WR1](docs/WRITER_REPAIR.md), testing a corrective writer against archived co-occurrence weights with the same memory codes and update dynamics. The four exposed PB1 banks support a bounded development comparison. Fresh numerical allocation is pending; CPU only, Qwen off. Earlier closure statements below retain their historical scope.
+
 **Information campaign complete:** [The final decision](reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) distinguishes ordinary access failures from privileged storage achievability. No new experiment, higher-level sensing or learning contract is selected.
 
 **Sparse campaign complete; next direction unselected:** [The report](reports/SPARSE_MODULATION_CAMPAIGN.md) preserves valid scoped negative capacity evidence, actual sparse retrieval, A's within-family gains, an informative negative route intervention and B's feasibility stop. Optimization, capacity ceilings and protection during persistent writes remain unresolved. [Judge's recommendation](reports/sparse-modulation-campaign/judge-final.md) concerns storage/revision before higher-level sensing. Historical gates are unchanged.

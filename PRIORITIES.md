@@ -1,5 +1,7 @@
 # Priority and milestone tracker
 
+**November 26 writer comparison selected.** [SOAM-136](tickets/SOAM-136-fixed-code-writer-repair.md) is P0/in_progress, high. The owner selected a corrective learning rule with the existing codes and dynamics after CB1. [WR1](docs/WRITER_REPAIR.md) compares archived co-occurrence weights with symmetric margin correction on the same four exposed banks. Primary storage and free-recovery outcomes stay separate. Source preparation is underway; fresh numerical allocation is pending. CPU only, Qwen off. Representation and trajectory-readout branches remain unselected.
+
 **November 26 cue-basin diagnostic complete.** SOAM-133 (xhigh) and SOAM-134/135 (high) are P0/done. The fresh Astra judge recommends changing writing or representation: 28/32 pairs fail a distinguishing-symbol repair with fifteen correct groups; four locally robust pairs retain an unresolved retrieval diagnosis. Zero fits, CPU only, Qwen off; one accounting failure preserved and corrected. [Report](reports/CUE_BASIN_DIAGNOSTIC.md) · [Independent judgment](reports/cue-basin-campaign/adjudication/judgment.md) · [Pair map](reports/cue-basin-campaign/adjudication/pair-map.md). No successor selected.
 
 **November 26 passive branching decision.** SOAM-130 (xhigh) and SOAM-131/132 (high) are P0/done. Recurrent retention missed the frozen improvement on all four banks. Restart is the recurrent comparator and exact compatibility the practical reference on these noiseless library keys. Two confident error paths independently replayed. This allocation is closed. [Synthesis](reports/PASSIVE_BRANCH_COMPLETION.md) · [Owning ticket](tickets/SOAM-130-passive-branch-completion.md).
@@ -39,6 +41,8 @@ protocol design; the owner superseded that current selection with Study A. Study
 and the subsequent owner-selected Study B are complete. The owner-selected B2 is complete. The first bounded Study C experiment selected by the owner on November 14 is complete through SOAM-078–081.
 
 ## Current work and readiness
+
+**Current: SOAM-136**, P0/in_progress, high; dependency SOAM-133 is done and the [owner selection](docs/requests/writer_repair_2026_11_26.md) supplies the branch decision. Complete the frozen WR1 implementation/review and fresh allocation before fitting. Earlier “no successor selected” statements below describe their dated closure states.
 
 **Historical November 22 protocol acceptance (selection superseded above):** [SOAM-104](tickets/SOAM-104-assembly-organization-protocol.md), P0/done, xhigh, accepts the [AO-1 protocol](docs/STUDY_ASSEMBLY_ORGANIZATION_PROTOCOL.md), [manifest](docs/protocols/study_ao1_v1.json) and [untrained design audit](docs/analysis/AO1_DESIGN_AUDIT.md). [SOAM-105](tickets/SOAM-105-assembly-organization-harness.md), P0/ready, high, is next for exact implementation, invariants and resource preflight. SOAM-106/107 remain backlog. The candidate learns with connection cost/activity regulation and dense fixed input; v1 has no hysteresis, prescribed entry neurons or tree. No scientific fits have run.
 
@@ -355,3 +359,4 @@ establish attraction, sharing, learning, composition, or neuroscientific validit
 | 133 | [SOAM-133: Diagnose memory restoration versus cue access](tickets/SOAM-133-cue-basin-diagnostic.md) | P0 | done | M1 | xhigh | [SOAM-130](tickets/SOAM-130-passive-branch-completion.md) |
 | 134 | [SOAM-134: Test clean cue stability and distinguishing-symbol restoration](tickets/SOAM-134-cue-memory-stability.md) | P0 | done | M1 | high | [SOAM-130](tickets/SOAM-130-passive-branch-completion.md) |
 | 135 | [SOAM-135: Map clamped cue recovery and privileged access](tickets/SOAM-135-cue-memory-access.md) | P0 | done | M1 | high | [SOAM-130](tickets/SOAM-130-passive-branch-completion.md) |
+| 136 | [SOAM-136: Test corrective writing with fixed memory codes and dynamics](tickets/SOAM-136-fixed-code-writer-repair.md) | P0 | in_progress | M1 | high | [SOAM-133](tickets/SOAM-133-cue-basin-diagnostic.md) |

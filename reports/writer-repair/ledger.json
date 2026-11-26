@@ -1,0 +1,15 @@
+{
+  "campaign": "SOAM-136/WR1",
+  "approved": false,
+  "phase": "preparation; fresh allocation pending",
+  "previous_allocation_transferred": 0,
+  "limits": {
+    "fit_attempts": 8,
+    "cpu_seconds": 600,
+    "summed_wall_seconds": 1200,
+    "aggregate_rss_bytes": 2147483648,
+    "artifact_bytes": 134217728
+  },
+  "fits_reserved": 0,
+  "jobs": []
+}
