@@ -7,5 +7,8 @@
   "memory_bytes": 1073741824,
   "artifact_bytes": 13631488,
   "scope": "Judge chooses independent raw checks for each track including path-level error provenance, optionally up to 16 fixed replays per arm. Record chosen checks before running. Five CPU seconds and ten summed wall seconds remain reserved for recovery.",
-  "receipt": "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/jobs/PB1-J-V.json"
+  "receipt": "/Users/spencerneilan/workspace/soam/reports/passive-branch-campaign/jobs/PB1-J-V.json",
+  "verification_source": "f3d9d88089b9325f4d1f5529464e6e61f19b1136a92281446beb8874466bb782",
+  "plan_sha256": "341cf14b89c1a00f02bd3b6de8863d16883dec7f2ec646ea4de2af6a6ea794ab",
+  "chosen": "Rescore all four banks. Independently replay one lexicographically first resolving confident error per arm on bank 2 from raw observations, prior only where permitted, and W/D/R; verify DAG parents, fields and both feature contexts."
 }

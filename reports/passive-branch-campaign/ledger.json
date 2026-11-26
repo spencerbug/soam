@@ -1,6 +1,6 @@
 {
   "campaign": "SOAM-130",
-  "phase": "both sealed reductions complete; awaiting joint final submission lock",
+  "phase": "adjudicated; competition closed",
   "start_utc": "2026-11-26T17:45:29Z",
   "ceiling": {
     "builds": 32,
@@ -100,6 +100,28 @@
       "ended": "2026-11-26T18:00:10Z"
     },
     {
+      "id": "PB1-J-V",
+      "status": "complete",
+      "maximum_builds": 0,
+      "builds": 0,
+      "cpu_s": 0.11296099999999999,
+      "wall_s": 1.0280617498792708,
+      "peak_sampled_tree_rss_bytes": 23887872,
+      "started": "2026-11-26T18:06:22Z",
+      "ended": "2026-11-26T18:06:23Z"
+    },
+    {
+      "id": "PB1-Q",
+      "status": "complete",
+      "maximum_builds": 0,
+      "builds": 0,
+      "cpu_s": 0.123376,
+      "wall_s": 1.030825624940917,
+      "peak_sampled_tree_rss_bytes": 23576576,
+      "started": "2026-11-26T18:04:54Z",
+      "ended": "2026-11-26T18:04:55Z"
+    },
+    {
       "id": "PB1-S-D",
       "status": "complete",
       "maximum_builds": 20,
@@ -130,7 +152,7 @@
   ],
   "source_base": "e05374c",
   "shared_physical_builds_per_bank": 5,
-  "judge": "fresh Astra; outside planning",
+  "judge": "Independent Astra verdict archived. No clarification rounds or unresolved execution objection.",
   "scheduled_roots": [
     "PB1-fixture",
     "PB1-bank01",
@@ -138,7 +160,59 @@
     "PB1-bank03",
     "PB1-bank04"
   ],
-  "numerical_cpu_s": 8.678689,
-  "summed_numerical_wall_s": 14.434383,
-  "update_utc": "2026-11-26T18:02:11+00:00"
+  "numerical_cpu_s": 8.915026,
+  "summed_numerical_wall_s": 16.49327,
+  "update_utc": "2026-11-26T18:06:46+00:00",
+  "attribution": {
+    "A": {
+      "build_credits": 12.5,
+      "cpu_s": 4.402304,
+      "summed_wall_s": 7.738508
+    },
+    "B": {
+      "build_credits": 12.5,
+      "cpu_s": 4.399761,
+      "summed_wall_s": 7.726701
+    },
+    "judge": {
+      "build_credits": 0.0,
+      "cpu_s": 0.112961,
+      "summed_wall_s": 1.028062
+    }
+  },
+  "concurrent_scientific_batch": {
+    "started_utc": "2026-11-26T17:58:22Z",
+    "ended_utc": "2026-11-26T17:58:24Z",
+    "sum_of_sampled_tree_peaks_bytes": 615563264,
+    "rss_limits": "Sampled each second, peaks can be missed and shared pages counted twice. Thread limits are not core isolation."
+  },
+  "audit": {
+    "control_checks": "Two zero-build integrated custody regressions passed.",
+    "judge_checks": "All four banks rescored. Two resolving confident errors independently replayed from observations, parameters, and permitted first-stage history, one for each method; 4 lane-to-feature projections and 32 context feature updates in total. 0 builds and 0 project-kernel calls in adjudication.",
+    "clarification_rounds": 0
+  },
+  "exposure_summary": {
+    "engineering_banks": 1,
+    "development_banks": 4,
+    "unique_keys_per_scientific_bank": 16,
+    "clean_bindings_per_scientific_bank": 32,
+    "scored_second_glimpse_rows": 1024,
+    "labeled_second_glimpse_decisions_per_method": 2048,
+    "confirmation": false
+  },
+  "remaining_active_jobs": [],
+  "unspent_builds_expired": 7,
+  "followup": "Proposed diversity-constrained retention versus matched restart. No additional experiment selected.",
+  "source_commits": {
+    "protocol": "93876b1",
+    "A_generation": "fc15b2a",
+    "B_generation": "b73429e",
+    "joint_lock": "88d8c3a",
+    "A_lock": "3040912",
+    "B_lock": "99954ca",
+    "sequential_merges": [
+      "0c8059d",
+      "406296a"
+    ]
+  }
 }

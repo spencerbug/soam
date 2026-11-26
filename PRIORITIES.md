@@ -1,6 +1,6 @@
 # Priority and milestone tracker
 
-**November 26 owner selection.** SOAM-130–132, P0/in_progress, test retained cue hypotheses versus restarting at matched compute with a recurrent feature stage. One passive, nonspatial development comparison is selected. [Owning ticket](tickets/SOAM-130-passive-branch-completion.md).
+**November 26 passive branching decision.** SOAM-130 (xhigh) and SOAM-131/132 (high) are P0/done. Recurrent retention missed the frozen improvement on all four banks. Restart is the recurrent comparator and exact compatibility the practical reference on these noiseless library keys. Two confident error paths independently replayed. This allocation is closed. [Synthesis](reports/PASSIVE_BRANCH_COMPLETION.md) · [Owning ticket](tickets/SOAM-130-passive-branch-completion.md).
 
 **November 25 cue-assist decision.** SOAM-127 (xhigh) and SOAM-128/129 (high) are P0/done. Retain compatible-key lookup for the tested erasures. One sweep improved exact recall over incomplete observations. Additional settling missed the fixed causal margin on every bank and exceeded the wrong-commitment limit on ambiguous twins. Scope was one nonspatial development experiment. The judge proposes a fresh corruption-versus-erasure decision, pending owner selection. [Report](reports/SYMMETRIC_CUE_ASSIST.md) · [Owning ticket](tickets/SOAM-127-symmetric-cue-assist.md).
 
@@ -347,6 +347,6 @@ establish attraction, sharing, learning, composition, or neuroscientific validit
 | 127 | [SOAM-127: Evaluate a two-stage symmetric cue-completion assist](tickets/SOAM-127-symmetric-cue-assist.md) | P0 | done | M1 | xhigh | [SOAM-122](tickets/SOAM-122-associative-information-campaign.md) |
 | 128 | [SOAM-128: Test the contribution of symmetric cue completion](tickets/SOAM-128-symmetric-cue-completer.md) | P0 | done | M1 | high | [SOAM-122](tickets/SOAM-122-associative-information-campaign.md) |
 | 129 | [SOAM-129: Test the conventional explanation for cue-assisted recall](tickets/SOAM-129-cue-assist-conventional-control.md) | P0 | done | M1 | high | [SOAM-122](tickets/SOAM-122-associative-information-campaign.md) |
-| 130 | [SOAM-130: Test passive two-stage reconstruction after delayed disambiguation](tickets/SOAM-130-passive-branch-completion.md) | P0 | in_progress | M1 | xhigh | [SOAM-127](tickets/SOAM-127-symmetric-cue-assist.md) |
-| 131 | [SOAM-131: Retain two recurrent candidates across passive glimpses](tickets/SOAM-131-retained-cue-candidates.md) | P0 | in_progress | M1 | high | [SOAM-127](tickets/SOAM-127-symmetric-cue-assist.md) |
-| 132 | [SOAM-132: Restart recurrent completion from both passive glimpses](tickets/SOAM-132-restarted-cue-completion.md) | P0 | in_progress | M1 | high | [SOAM-127](tickets/SOAM-127-symmetric-cue-assist.md) |
+| 130 | [SOAM-130: Test passive two-stage reconstruction after delayed disambiguation](tickets/SOAM-130-passive-branch-completion.md) | P0 | done | M1 | xhigh | [SOAM-127](tickets/SOAM-127-symmetric-cue-assist.md) |
+| 131 | [SOAM-131: Retain two recurrent candidates across passive glimpses](tickets/SOAM-131-retained-cue-candidates.md) | P0 | done | M1 | high | [SOAM-127](tickets/SOAM-127-symmetric-cue-assist.md) |
+| 132 | [SOAM-132: Restart recurrent completion from both passive glimpses](tickets/SOAM-132-restarted-cue-completion.md) | P0 | done | M1 | high | [SOAM-127](tickets/SOAM-127-symmetric-cue-assist.md) |

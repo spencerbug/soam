@@ -1,6 +1,6 @@
 # SOAM — Self-Organizing Attractor Memory
 
-**November 26 passive two-stage study.** SOAM-130–132 compare retaining two cue hypotheses with restarting from both passive observations under matched recurrent work. [Selected protocol](docs/PASSIVE_BRANCH_COMPLETION.md) · [Campaign checkpoint](tickets/SOAM-130-passive-branch-completion.md).
+**November 26 passive two-stage study complete.** Keeping two cue candidates after an ambiguous first glimpse lost 27 exact feature reconstructions per 1,024 resolving decisions versus equal-work restart. The same recurrent feature receiver reconstructed every identifiable item when given a compatible-key lookup. [Report and error DAG](reports/PASSIVE_BRANCH_COMPLETION.md) · [Judgment](reports/passive-branch-campaign/adjudication/judgment.md).
 
 **November 25 cue-assist study complete.** One symmetric sweep improved exact recall on partial cues. Further settling missed the required gain on all four banks and accepted wrong responses on indistinguishable twins. Two-view lookup recovered every identifiable payload and abstained on every ambiguous case. [Results](reports/SYMMETRIC_CUE_ASSIST.md) · [Independent judgment](reports/cue-assist-campaign/adjudication/judgment.md).
 

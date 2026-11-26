@@ -1,0 +1,42 @@
+{
+  "id": "PB1-Q",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "reports/passive-branch-campaign/test_custody.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 10.0,
+    "wall_seconds": 20.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T18:04:54Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        27184,
+        27185,
+        27186
+      ],
+      "rss_bytes": 23576576,
+      "cpu_seconds_snapshot": 0.04,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.020328166894614697
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 23576576,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 27185,
+  "supervisor_pid": 27184,
+  "returncode": 0,
+  "execution_wall_seconds": 1.030825624940917,
+  "cpu_seconds": 0.123376,
+  "completed_utc": "2026-11-26T18:04:55Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "PB1-J-V",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "verify.py"
+  ],
+  "cwd": "/private/tmp/soam-passive-branch-judge",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 55.0,
+    "wall_seconds": 110.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-26T18:06:22Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        27650,
+        27758,
+        27759
+      ],
+      "rss_bytes": 23887872,
+      "cpu_seconds_snapshot": 0.03,
+      "cpu_percent_snapshot": 1.8,
+      "elapsed_seconds": 0.017592082964256406
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 23887872,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 27758,
+  "supervisor_pid": 27650,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0280617498792708,
+  "cpu_seconds": 0.11296099999999999,
+  "completed_utc": "2026-11-26T18:06:23Z"
+}

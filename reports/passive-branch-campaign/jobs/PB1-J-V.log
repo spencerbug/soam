@@ -1,0 +1,19 @@
+PB1-bank01 lookup R/A [256, 0, 256, 0] [8, 1000, 0, 0]
+a R/A [141, 485, 119, 10] [88, 1000, 168, 84]
+b R/A [142, 460, 120, 10] [88, 1000, 168, 84]
+repair/loss/worst 1 2 -2
+PB1-bank02 lookup R/A [256, 0, 256, 0] [0, 928, 0, 0]
+a R/A [152, 488, 119, 12] [92, 928, 120, 60]
+TRACE a 32 0 prefix 16 late [9, 10] symbols0 [2, 3] pivot 14 scores [np.float64(0.34375), np.float64(0.34375)] weights [0.5, 0.5] wrong [0, 2, 5, 8, 9, 14] minabs 0.727742266439996 bit 0 lane0fields [-1.7023606323465104, -1.4356872121920978, -1.4322849208942081, -1.4314608044986943] truth True
+b R/A [169, 390, 129, 4] [94, 928, 124, 62]
+TRACE b 35 1 prefix 19 late [13, 15] symbols0 [2, 3] pivot 7 scores [np.float64(0.5625), np.float64(0.5625)] weights [0.5, 0.5] wrong [3, 5, 7, 9, 10, 11, 15] minabs 0.8547641428538323 bit 3 lane0fields [-1.7368738514274196, -2.023041511825797, -2.0430475523371676, -2.043535225633498] truth True
+repair/loss/worst 4 21 -8
+PB1-bank03 lookup R/A [256, 0, 256, 0] [0, 1056, 0, 0]
+a R/A [124, 507, 79, 4] [70, 1072, 60, 30]
+b R/A [132, 470, 84, 4] [56, 1072, 32, 16]
+repair/loss/worst 2 10 -4
+PB1-bank04 lookup R/A [256, 0, 256, 0] [0, 960, 0, 0]
+a R/A [134, 475, 125, 10] [86, 964, 168, 84]
+b R/A [135, 488, 131, 13] [88, 960, 176, 88]
+repair/loss/worst 12 13 -4
+PASS; one two-lane G2 episode per arm, both contexts; zero fits or project kernel calls.

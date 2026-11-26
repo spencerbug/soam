@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-130"
 title: "Test passive two-stage reconstruction after delayed disambiguation"
 type: "research"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "xhigh"
 milestone: "M1"
@@ -35,8 +35,8 @@ One comparison of retained cue hypotheses and restart from both views through th
 ## Acceptance criteria
 
 - [x] Freeze methods, matched opportunity and paired outcomes before fitting.
-- [ ] Document the finite inventory, source custody, evidence exposure, model operations and trace integrity.
-- [ ] Report measured results or the stopping condition, verify confident-error ancestry and preserve unfavorable findings.
+- [x] Document the finite inventory, source custody, evidence exposure, model operations and trace integrity.
+- [x] Report measured results or the stopping condition, verify confident-error ancestry and preserve unfavorable findings.
 
 ## Metrics / evidence
 
@@ -48,4 +48,6 @@ Paired feature reconstruction on second-glimpse-resolvable inputs, item harms, r
 
 ## Completion record
 
-The independent proposals (1bd5c8c and cd1af62) and reciprocal review established PB1. Retention and restart have two lanes, the same evidence and recurrent compute, with a shared feature stage and error DAG. The shared fixture successfully built five persistent structures, verified 32 clean reconstructions, computed 128 shared ambiguous prefixes and sealed 8,320 deterministic feature updates. Both readers passed the matched fixture, including cold versus retained parent-edge checks. PB1-S-D built the four common scored banks and PB1-A-D/B-D completed concurrently. Exactly 25 structures were acquired in total, with no restarts. All four scientific roots are now exposed. Both raw prediction sets are sealed. Next lock the two reports, integrate sequentially and obtain independent reconstruction and trace verification. [Campaign ledger](../reports/passive-branch-campaign/ledger.json)
+The independent proposals at 1bd5c8c and cd1af62 were reconciled at 0b1c75e and c97b454. Protocol 93876b1 froze the retained/cold intervention, controls, guardrails and DAG. One engineering fixture and four fresh development banks were acquired; identical weights and observations were shared by both jobs. Both single-thread CPU simulations ran simultaneously. Joint lock 88d8c3a preceded sequential integration at 0c8059d and 406296a. The independent judge reproduced the four-bank comparison and chose one resolving confident error from each policy for full second-glimpse replay. The retained policy repaired 19 restart mistakes and lost 46 correct reconstructions. The predeclared retention advantage failed across all four banks. Lookup remains the reference on this library. No further experiment was selected. All five roots are exposed. No trial failed or required recovery.
+
+Both zero-build custody tests passed, along with the engineering fixture, static checks and ticket validation. The judge independently verified the primary conclusions and trace values from frozen sources. [Synthesis](../reports/PASSIVE_BRANCH_COMPLETION.md) · [Independent judgment](../reports/passive-branch-campaign/adjudication/judgment.md) · [Actual costs and exposure](../reports/passive-branch-campaign/ledger.json).
