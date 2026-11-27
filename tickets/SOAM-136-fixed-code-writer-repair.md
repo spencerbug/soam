@@ -111,3 +111,9 @@ error correction has computational precedents
 ([Mikulasch et al., 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8685685/)).
 None establishes a biological checksum, our scaling bounds or biological validity
 of WR1's exhaustive replay, exact symmetry and global normalization.
+
+## Publication follow-up — November 27
+
+The owner requested and authorized the visual writer article and companion report.
+[Publication record](../reports/WRITER_PUBLICATION_2026_11_27.md). This publishes the
+measured results and deferred ideas; it does not activate a successor experiment.

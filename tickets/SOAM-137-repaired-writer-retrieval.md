@@ -91,3 +91,9 @@ uncertainty handling remains defective. Separate writer-specific prefixes, exact
 baseline replay and a separately scored ambiguous stratum prevent false success.
 This extends the publication-worthy writer result without claiming online learning,
 new representation, biological validity or fresh-bank generalization.
+
+## Publication follow-up — November 27
+
+The owner requested and authorized the visual writer article and companion report.
+[Publication record](../reports/WRITER_PUBLICATION_2026_11_27.md). This publishes the
+measured results and deferred ideas; it does not activate a successor experiment.
