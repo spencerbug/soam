@@ -1,0 +1,128 @@
+{
+ "files": {
+  "reports/writer-retrieval/raw/WR2-D1/cooccurrence-prefix.npz": "a676060a91f9aabb562db0652d98dfefd5682140e33a9526d687f059cbbca2a0",
+  "reports/writer-retrieval/raw/WR2-D1/cooccurrence-restart.npz": "0e2853fd1f8219eedb3c2083e8b35bbac50a3a87e1113550b2049916afed83df",
+  "reports/writer-retrieval/raw/WR2-D1/cooccurrence-retain.npz": "0e46ca5cfed4b304db731f3edc6164d4f019e8304961003d3b4802eef9d72ea1",
+  "reports/writer-retrieval/raw/WR2-D1/corrective-prefix.npz": "98d789eb1dbaae3adc059e3804db456c6b1ab92acd39373eb6d6eca68a4edd08",
+  "reports/writer-retrieval/raw/WR2-D1/corrective-restart.npz": "5984bbc17286bd3b3d43ab38a81dbdd4b71172577b9c4278cce2037ef149a6b0",
+  "reports/writer-retrieval/raw/WR2-D1/corrective-retain.npz": "d1a19ee7d466df29b72e1ae51c5c8cf9336c6b0c649e8d02b18706cd4dda3469",
+  "reports/writer-retrieval/raw/WR2-D1/dag.json": "29b0292d9d6e752813ada901fe0a46b52b425df419804c4e12a90fcedf6b8c5d",
+  "reports/writer-retrieval/raw/WR2-D1/errors.json": "031be5edfc83bae60262aad11b76ac1a0d8888af738666b8f1464114ecfde3e3",
+  "reports/writer-retrieval/raw/WR2-D1/provenance.json": "e3ffa55570efd92860b756e23530b41ef876de00074fcbe0b36d61df6e8aacc5",
+  "reports/writer-retrieval/raw/WR2-D1/result.json": "14955dd77c1db47c90de06708a8ae0e29694c0f45dc31e94fe080c3729bedc28",
+  "reports/writer-retrieval/raw/WR2-D1/seal.json": "b9c75b8ebb311ee65b83482340a164fab65469b32711c70c1388c5d038624d7f",
+  "reports/writer-retrieval/raw/WR2-D2/cooccurrence-prefix.npz": "d20672de786e0c9f3095179e01b0978725e53e3d6c889191265a9ce3037fddd1",
+  "reports/writer-retrieval/raw/WR2-D2/cooccurrence-restart.npz": "e8f3da992c544b0f107846bb8f21056deb51d517ab930955448d31a920909e5b",
+  "reports/writer-retrieval/raw/WR2-D2/cooccurrence-retain.npz": "cd21202dc928bba8e0249da6d9e02f400a1517517ea1a59fc9ffc0fd59562669",
+  "reports/writer-retrieval/raw/WR2-D2/corrective-prefix.npz": "6f871361e24e2b247d981e64653e38040e34d1596550a3d515c3603a2ca9c71d",
+  "reports/writer-retrieval/raw/WR2-D2/corrective-restart.npz": "05b8e21db0ed06f8e4d54010d6396d937d09e16db1496b31727f4ce2fb95d494",
+  "reports/writer-retrieval/raw/WR2-D2/corrective-retain.npz": "6ecee9f367e4b6892c922f9693389b634f79e955f3f860d3dc743130f523d76a",
+  "reports/writer-retrieval/raw/WR2-D2/dag.json": "fca7b88f7be9322a365e2ee5f2190afda3f98def7f97d0f842e9dfdad25f4b58",
+  "reports/writer-retrieval/raw/WR2-D2/errors.json": "0067ea8778a004e21f894adc885c0f53229b61eb007fa08d06dff1845e5aa320",
+  "reports/writer-retrieval/raw/WR2-D2/provenance.json": "443bb4f9d0f93face94126ef7df9dd29d69cd87b103aa376823d5c7ddb733f2d",
+  "reports/writer-retrieval/raw/WR2-D2/result.json": "8c0751ca39b4b21e953150021794210c81214e892883af80891ad1d3b3603b3b",
+  "reports/writer-retrieval/raw/WR2-D2/seal.json": "465eaaf7581239f43ff2f6ba613f0de3218f00f2d0872cff5fc3f9291762b056",
+  "reports/writer-retrieval/raw/WR2-D3/cooccurrence-prefix.npz": "d7add28c98ff611e9223f3f98a966ec374a66d9a0a87bdc9f32d7f3eab94ce16",
+  "reports/writer-retrieval/raw/WR2-D3/cooccurrence-restart.npz": "b499680529c28773767eaf7a09205f15a17da28c0329d894da223d9c186d79ba",
+  "reports/writer-retrieval/raw/WR2-D3/cooccurrence-retain.npz": "18c4fe52b8624429add9fdbf1e903870c2e45b3342098a5e5a7549f7d2f2ac8a",
+  "reports/writer-retrieval/raw/WR2-D3/corrective-prefix.npz": "fb6f9e7092f996681c284eb62f1e2862031719087fa3eddcbd704f99db98ad1f",
+  "reports/writer-retrieval/raw/WR2-D3/corrective-restart.npz": "e3456d1394f497c19f37a2daaee750271dcecef8d7366d4bbebacb4fe2508a32",
+  "reports/writer-retrieval/raw/WR2-D3/corrective-retain.npz": "1c27e2f84da490b63006d80018672976aa146fe0decf96485af79ec28d63ae05",
+  "reports/writer-retrieval/raw/WR2-D3/dag.json": "e316e2fe49396ce47bbbd0d73de02f39e36d4d79564bd3d0b258b26c073b7688",
+  "reports/writer-retrieval/raw/WR2-D3/errors.json": "2d0229577d98c6a86b2742e87ae4cb96a675b943967e333bed6d371db2e7f1e2",
+  "reports/writer-retrieval/raw/WR2-D3/provenance.json": "5d4a2cd4f20511fabab2e910de3450bcfda6ebec9d31d2215aed8d62cdd98329",
+  "reports/writer-retrieval/raw/WR2-D3/result.json": "c748d890d4f5577a2bb083e07dac32e14d4b67db3f07dfa6f7bf4f65635b3f10",
+  "reports/writer-retrieval/raw/WR2-D3/seal.json": "f30182ecc75b93e33b7b4c285cbb63e62aa7114d8a31d3cbbfe02dc7ead25055",
+  "reports/writer-retrieval/raw/WR2-D4/cooccurrence-prefix.npz": "00455c3504dbe652f2a4fca38f2910a0ce3f2ece3a124cd3947c9f45acb25c1e",
+  "reports/writer-retrieval/raw/WR2-D4/cooccurrence-restart.npz": "8de02e8087ef7b8aa668fd850e174364aa47b4d8c6a3edf06dedae78ae9888d3",
+  "reports/writer-retrieval/raw/WR2-D4/cooccurrence-retain.npz": "44beb6f2f29d62b419c3095737759418b898dc5b7a7e42b00124a8de94cd5532",
+  "reports/writer-retrieval/raw/WR2-D4/corrective-prefix.npz": "f47a2fa543469dd98238c90c0e2c185250a54f579613aeced04af1e3512634a4",
+  "reports/writer-retrieval/raw/WR2-D4/corrective-restart.npz": "066051aa75a90b1a2769ca39c70fddd1778a68ee2f24a234f84ffaa9b38a359f",
+  "reports/writer-retrieval/raw/WR2-D4/corrective-retain.npz": "0d28b21f918dd5ced8d76b70c1a222f7f64727a4cba4d860f1447300c9bd2cfb",
+  "reports/writer-retrieval/raw/WR2-D4/dag.json": "c365f891904e6d2b652a7119abb2cb7d4e5275883e76372a54a65dd12b24adbd",
+  "reports/writer-retrieval/raw/WR2-D4/errors.json": "4d90964d51496d09f6d043b24490dc23038af5258543dec054191c70fa24c884",
+  "reports/writer-retrieval/raw/WR2-D4/provenance.json": "b85c5a979dceeff99abf1ddd8e0a99acba549e95eb00811cf1deaa328a82a13c",
+  "reports/writer-retrieval/raw/WR2-D4/result.json": "a668e7e07f5fff608ce554bfe6b6acd8e1a1afb4b5c7bb4b7c407f71376a5af7",
+  "reports/writer-retrieval/raw/WR2-D4/seal.json": "aad1ca71aea03732a2e7fb03d078ad2af309438564cceb48b0794a1cc75de775",
+  "reports/writer-retrieval/raw/WR2-F/cooccurrence-prefix.npz": "7ebe706b9eb5daf2a04e3ab696a6bad79dce61ad9dc8aa2d47680052147c5f1e",
+  "reports/writer-retrieval/raw/WR2-F/cooccurrence-restart.npz": "c6501ea9bb5e161a0e5b0e1e013ff63146eb2505b13fc788b91228cc9086aac1",
+  "reports/writer-retrieval/raw/WR2-F/cooccurrence-retain.npz": "18c6613312b29a49a9b1eee1d5c0a94129054bc7b4a8f1c9b85fd3797890257e",
+  "reports/writer-retrieval/raw/WR2-F/corrective-prefix.npz": "70dff49b4d219569649e7506986a70463f0175f590225ce16f1690ff450bf0b2",
+  "reports/writer-retrieval/raw/WR2-F/corrective-restart.npz": "c3a80fb4bc350151a4e1c12cd4aeba8240558ae297390553ec4cacc3afc71c6b",
+  "reports/writer-retrieval/raw/WR2-F/corrective-retain.npz": "4dac9b032f18a5c7347258960f7b7b0f793488fb90ed8581df3e5a4e2ff1b5aa",
+  "reports/writer-retrieval/raw/WR2-F/dag.json": "8e3cda9ac40a5520dba4c07e84ab62bc113677b858b6a95955514debd4a5d2ab",
+  "reports/writer-retrieval/raw/WR2-F/errors.json": "8fb7ce536cc38909133b2c95890a296c67969db6d678aa849a0abd28a7745209",
+  "reports/writer-retrieval/raw/WR2-F/provenance.json": "edfd745154111b883d3c43594407340a75c21098b67524bd2988d20a27da8e8a",
+  "reports/writer-retrieval/raw/WR2-F/result.json": "1fc11701c1600bead2c209b6df5624a31ba16fe956b825b9a320f4b626ff0053",
+  "reports/writer-retrieval/raw/WR2-F/seal.json": "726142ba05033c901aba126dc6f50227d33e56afdd0559cccf8d3cb052739568",
+  "reports/writer-retrieval/raw/WR2-V/cooccurrence-prefix.npz": "a676060a91f9aabb562db0652d98dfefd5682140e33a9526d687f059cbbca2a0",
+  "reports/writer-retrieval/raw/WR2-V/cooccurrence-restart.npz": "0e2853fd1f8219eedb3c2083e8b35bbac50a3a87e1113550b2049916afed83df",
+  "reports/writer-retrieval/raw/WR2-V/cooccurrence-retain.npz": "0e46ca5cfed4b304db731f3edc6164d4f019e8304961003d3b4802eef9d72ea1",
+  "reports/writer-retrieval/raw/WR2-V/corrective-prefix.npz": "98d789eb1dbaae3adc059e3804db456c6b1ab92acd39373eb6d6eca68a4edd08",
+  "reports/writer-retrieval/raw/WR2-V/corrective-restart.npz": "5984bbc17286bd3b3d43ab38a81dbdd4b71172577b9c4278cce2037ef149a6b0",
+  "reports/writer-retrieval/raw/WR2-V/corrective-retain.npz": "d1a19ee7d466df29b72e1ae51c5c8cf9336c6b0c649e8d02b18706cd4dda3469",
+  "reports/writer-retrieval/raw/WR2-V/dag.json": "29b0292d9d6e752813ada901fe0a46b52b425df419804c4e12a90fcedf6b8c5d",
+  "reports/writer-retrieval/raw/WR2-V/errors.json": "031be5edfc83bae60262aad11b76ac1a0d8888af738666b8f1464114ecfde3e3",
+  "reports/writer-retrieval/raw/WR2-V/provenance.json": "3eaa97c4e828b9c54237c5b04ce89ef68eae5a24200f48be276b75022dc2b639",
+  "reports/writer-retrieval/raw/WR2-V/result.json": "14955dd77c1db47c90de06708a8ae0e29694c0f45dc31e94fe080c3729bedc28",
+  "reports/writer-retrieval/raw/WR2-V/seal.json": "b9c75b8ebb311ee65b83482340a164fab65469b32711c70c1388c5d038624d7f"
+ },
+ "stage": "raw lock before synthesis",
+ "verification": {
+  "cases": [
+   {
+    "bank": 1,
+    "policy": "retain",
+    "prefix": 55,
+    "q": 103
+   },
+   {
+    "bank": 1,
+    "policy": "restart",
+    "prefix": 48,
+    "q": 96
+   },
+   {
+    "bank": 2,
+    "policy": "retain",
+    "prefix": 56,
+    "q": 112
+   },
+   {
+    "bank": 2,
+    "policy": "restart",
+    "prefix": 0,
+    "q": 0
+   },
+   {
+    "bank": 3,
+    "policy": "retain",
+    "prefix": 20,
+    "q": 36
+   },
+   {
+    "bank": 3,
+    "policy": "restart",
+    "prefix": 0,
+    "q": 0
+   },
+   {
+    "bank": 4,
+    "policy": "retain",
+    "prefix": 0,
+    "q": 0
+   },
+   {
+    "bank": 4,
+    "policy": "restart",
+    "prefix": 0,
+    "q": 0
+   }
+  ],
+  "cue_comparison": "exact",
+  "cue_fields": 432,
+  "exact_repeat": true,
+  "feature_tolerance": 1e-12,
+  "feature_updates": 256
+ }
+}

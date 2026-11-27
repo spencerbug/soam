@@ -1,0 +1,1 @@
+{"root": "PB1-fixture", "comparisons": {"writer_restart": {"repairs": 83, "losses": 0}, "writer_retain": {"repairs": 90, "losses": 6}, "retention_corrective": {"repairs": 0, "losses": 14}}, "baseline_replay": "exact"}

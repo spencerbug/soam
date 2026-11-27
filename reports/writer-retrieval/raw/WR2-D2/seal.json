@@ -1,0 +1,33 @@
+{
+ "array_hashes": {
+  "D": "70c0920011f573e4cacdf20729f3c27cb8d9c18c03ae2d9f4be49b4d7ee3be4d",
+  "R": "5fd648842e9e1d793fa365f27df7c800a60de1997500f0a9ae0941c691dcb878",
+  "W": "034c27faed1e306e5447bc441f0a7c9ce24a6b121ffcf8d4316844096c88ced4",
+  "corrected": "eab0a027a233ad68f5d70fe863e724511e8ef88e70d80a7f482fb0c7a940645e",
+  "h": "1dca844c5ed395c5111f9e8fa3a17e099cb278ee3964a6d1d7d8534f9ecc7630",
+  "prefix_idx": "67b6e888d3a4562872897ae712f6e27de41802a6f6d773b0277c3a4ed61a355a",
+  "x": "3b30f1b30ed826dc9b863ae4f296b2ae351057cca1d58a4ec81d2489ecc1382d"
+ },
+ "counts": {
+  "cooccurrence": {
+   "D_projections": 1280,
+   "cue_fields": 16128,
+   "feature_updates": 10240
+  },
+  "corrective": {
+   "D_projections": 1280,
+   "cue_fields": 16128,
+   "feature_updates": 10240
+  }
+ },
+ "evaluator_used_for_inference": false,
+ "files": {
+  "cooccurrence-prefix.npz": "d20672de786e0c9f3095179e01b0978725e53e3d6c889191265a9ce3037fddd1",
+  "cooccurrence-restart.npz": "e8f3da992c544b0f107846bb8f21056deb51d517ab930955448d31a920909e5b",
+  "cooccurrence-retain.npz": "cd21202dc928bba8e0249da6d9e02f400a1517517ea1a59fc9ffc0fd59562669",
+  "corrective-prefix.npz": "6f871361e24e2b247d981e64653e38040e34d1596550a3d515c3603a2ca9c71d",
+  "corrective-restart.npz": "05b8e21db0ed06f8e4d54010d6396d937d09e16db1496b31727f4ce2fb95d494",
+  "corrective-retain.npz": "6ecee9f367e4b6892c922f9693389b634f79e955f3f860d3dc743130f523d76a"
+ },
+ "root": "PB1-bank02"
+}

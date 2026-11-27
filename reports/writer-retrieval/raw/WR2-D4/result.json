@@ -1,0 +1,1043 @@
+{
+ "arms": {
+  "cooccurrence-restart": {
+   "G1": {
+    "accepted": 106,
+    "accepted_wrong": 53,
+    "decisions": 256,
+    "forced_exact": 73
+   },
+   "ambiguous": {
+    "G1_any_exact_cue": 34,
+    "G1_duplicate_lanes": 74,
+    "G2_any_exact_cue": 32,
+    "G2_duplicate_lanes": 112,
+    "accepted": 176,
+    "accepted_wrong": 88,
+    "conditional_error": 0.5,
+    "decisions": 256,
+    "exact": 88,
+    "mixed_exact_cues": 26,
+    "per_bit_errors": [
+     80,
+     72,
+     56,
+     48,
+     56,
+     64,
+     48,
+     48,
+     72,
+     48,
+     56,
+     56,
+     48,
+     32,
+     104,
+     72
+    ],
+    "per_member_context_exact": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "per_member_exact": [
+     0,
+     0,
+     0,
+     16,
+     8,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     16,
+     16,
+     4,
+     12,
+     0
+    ],
+    "stage2_first_exact": 88,
+    "stage2_losses": 0,
+    "stage2_repairs": 0,
+    "wrong_bits": 960
+   },
+   "resolved": {
+    "G1_any_exact_cue": 34,
+    "G1_duplicate_lanes": 74,
+    "G2_any_exact_cue": 47,
+    "G2_duplicate_lanes": 111,
+    "accepted": 131,
+    "accepted_wrong": 13,
+    "conditional_error": 0.09923664122137404,
+    "decisions": 256,
+    "exact": 135,
+    "mixed_exact_cues": 46,
+    "per_bit_errors": [
+     45,
+     38,
+     30,
+     26,
+     30,
+     37,
+     20,
+     24,
+     40,
+     25,
+     29,
+     24,
+     24,
+     13,
+     49,
+     34
+    ],
+    "per_member_context_exact": [
+     [
+      1,
+      1
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      1,
+      5
+     ]
+    ],
+    "per_member_exact": [
+     2,
+     10,
+     3,
+     16,
+     6,
+     2,
+     12,
+     0,
+     16,
+     1,
+     4,
+     16,
+     16,
+     14,
+     11,
+     6
+    ],
+    "stage2_first_exact": 140,
+    "stage2_losses": 6,
+    "stage2_repairs": 1,
+    "wrong_bits": 488
+   }
+  },
+  "cooccurrence-retain": {
+   "G1": {
+    "accepted": 106,
+    "accepted_wrong": 53,
+    "decisions": 256,
+    "forced_exact": 73
+   },
+   "ambiguous": {
+    "G1_any_exact_cue": 34,
+    "G1_duplicate_lanes": 74,
+    "G2_any_exact_cue": 31,
+    "G2_duplicate_lanes": 84,
+    "accepted": 168,
+    "accepted_wrong": 84,
+    "conditional_error": 0.5,
+    "decisions": 256,
+    "exact": 86,
+    "mixed_exact_cues": 24,
+    "per_bit_errors": [
+     80,
+     72,
+     56,
+     48,
+     56,
+     64,
+     48,
+     48,
+     76,
+     48,
+     56,
+     56,
+     48,
+     32,
+     104,
+     72
+    ],
+    "per_member_context_exact": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "per_member_exact": [
+     0,
+     0,
+     0,
+     16,
+     8,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     16,
+     16,
+     0,
+     14,
+     0
+    ],
+    "stage2_first_exact": 86,
+    "stage2_losses": 0,
+    "stage2_repairs": 0,
+    "wrong_bits": 964
+   },
+   "resolved": {
+    "G1_any_exact_cue": 34,
+    "G1_duplicate_lanes": 74,
+    "G2_any_exact_cue": 45,
+    "G2_duplicate_lanes": 103,
+    "accepted": 125,
+    "accepted_wrong": 10,
+    "conditional_error": 0.08,
+    "decisions": 256,
+    "exact": 134,
+    "mixed_exact_cues": 43,
+    "per_bit_errors": [
+     43,
+     37,
+     30,
+     25,
+     28,
+     35,
+     18,
+     21,
+     40,
+     26,
+     27,
+     25,
+     25,
+     13,
+     48,
+     34
+    ],
+    "per_member_context_exact": [
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "per_member_exact": [
+     4,
+     10,
+     3,
+     16,
+     5,
+     2,
+     8,
+     0,
+     16,
+     2,
+     4,
+     16,
+     16,
+     14,
+     13,
+     5
+    ],
+    "stage2_first_exact": 138,
+    "stage2_losses": 6,
+    "stage2_repairs": 2,
+    "wrong_bits": 475
+   }
+  },
+  "corrective-restart": {
+   "G1": {
+    "accepted": 80,
+    "accepted_wrong": 40,
+    "decisions": 256,
+    "forced_exact": 46
+   },
+   "ambiguous": {
+    "G1_any_exact_cue": 104,
+    "G1_duplicate_lanes": 40,
+    "G2_any_exact_cue": 96,
+    "G2_duplicate_lanes": 64,
+    "accepted": 256,
+    "accepted_wrong": 128,
+    "conditional_error": 0.5,
+    "decisions": 256,
+    "exact": 128,
+    "mixed_exact_cues": 64,
+    "per_bit_errors": [
+     80,
+     72,
+     56,
+     48,
+     56,
+     64,
+     48,
+     48,
+     72,
+     48,
+     56,
+     56,
+     48,
+     32,
+     104,
+     72
+    ],
+    "per_member_context_exact": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "per_member_exact": [
+     0,
+     10,
+     6,
+     0,
+     16,
+     0,
+     16,
+     8,
+     8,
+     16,
+     16,
+     12,
+     0,
+     6,
+     10,
+     4
+    ],
+    "stage2_first_exact": 128,
+    "stage2_losses": 0,
+    "stage2_repairs": 0,
+    "wrong_bits": 960
+   },
+   "resolved": {
+    "G1_any_exact_cue": 104,
+    "G1_duplicate_lanes": 40,
+    "G2_any_exact_cue": 126,
+    "G2_duplicate_lanes": 98,
+    "accepted": 252,
+    "accepted_wrong": 0,
+    "conditional_error": 0.0,
+    "decisions": 256,
+    "exact": 252,
+    "mixed_exact_cues": 126,
+    "per_bit_errors": [
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     4,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    "per_member_context_exact": [
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ]
+    ],
+    "per_member_exact": [
+     16,
+     16,
+     16,
+     16,
+     12,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16
+    ],
+    "stage2_first_exact": 252,
+    "stage2_losses": 0,
+    "stage2_repairs": 0,
+    "wrong_bits": 14
+   }
+  },
+  "corrective-retain": {
+   "G1": {
+    "accepted": 80,
+    "accepted_wrong": 40,
+    "decisions": 256,
+    "forced_exact": 46
+   },
+   "ambiguous": {
+    "G1_any_exact_cue": 104,
+    "G1_duplicate_lanes": 40,
+    "G2_any_exact_cue": 102,
+    "G2_duplicate_lanes": 40,
+    "accepted": 252,
+    "accepted_wrong": 126,
+    "conditional_error": 0.5,
+    "decisions": 256,
+    "exact": 126,
+    "mixed_exact_cues": 63,
+    "per_bit_errors": [
+     80,
+     72,
+     56,
+     48,
+     56,
+     64,
+     48,
+     48,
+     72,
+     48,
+     56,
+     56,
+     48,
+     32,
+     104,
+     72
+    ],
+    "per_member_context_exact": [
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "per_member_exact": [
+     12,
+     10,
+     6,
+     8,
+     4,
+     8,
+     14,
+     10,
+     6,
+     8,
+     8,
+     16,
+     2,
+     8,
+     6,
+     0
+    ],
+    "stage2_first_exact": 126,
+    "stage2_losses": 0,
+    "stage2_repairs": 0,
+    "wrong_bits": 960
+   },
+   "resolved": {
+    "G1_any_exact_cue": 104,
+    "G1_duplicate_lanes": 40,
+    "G2_any_exact_cue": 119,
+    "G2_duplicate_lanes": 50,
+    "accepted": 236,
+    "accepted_wrong": 0,
+    "conditional_error": 0.0,
+    "decisions": 256,
+    "exact": 236,
+    "mixed_exact_cues": 118,
+    "per_bit_errors": [
+     7,
+     8,
+     6,
+     2,
+     7,
+     4,
+     11,
+     3,
+     4,
+     6,
+     4,
+     3,
+     0,
+     0,
+     12,
+     6
+    ],
+    "per_member_context_exact": [
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      8,
+      8
+     ]
+    ],
+    "per_member_exact": [
+     14,
+     16,
+     16,
+     16,
+     8,
+     16,
+     16,
+     16,
+     16,
+     14,
+     16,
+     16,
+     16,
+     12,
+     12,
+     16
+    ],
+    "stage2_first_exact": 236,
+    "stage2_losses": 0,
+    "stage2_repairs": 0,
+    "wrong_bits": 83
+   }
+  }
+ },
+ "comparisons": {
+  "retention_corrective": {
+   "losses": 18,
+   "repairs": 2
+  },
+  "writer_restart": {
+   "losses": 1,
+   "repairs": 118
+  },
+  "writer_retain": {
+   "losses": 8,
+   "repairs": 110
+  }
+ },
+ "controls": {
+  "kv": {
+   "ambiguous": {
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "exact": 0,
+    "wrong_bits": 960
+   },
+   "resolved": {
+    "accepted": 256,
+    "accepted_wrong": 0,
+    "exact": 256,
+    "wrong_bits": 0
+   }
+  },
+  "raw": {
+   "ambiguous": {
+    "accepted": 0,
+    "accepted_wrong": 0,
+    "exact": 0,
+    "wrong_bits": 960
+   },
+   "resolved": {
+    "accepted": 12,
+    "accepted_wrong": 4,
+    "exact": 58,
+    "wrong_bits": 471
+   }
+  }
+ },
+ "root": "PB1-bank04",
+ "twins": [
+  4,
+  2,
+  1,
+  9,
+  0,
+  10,
+  12,
+  8,
+  7,
+  3,
+  5,
+  15,
+  6,
+  14,
+  13,
+  11
+ ]
+}

@@ -1,0 +1,1 @@
+{"root": "PB1-bank02", "comparisons": {"writer_restart": {"repairs": 87, "losses": 0}, "writer_retain": {"repairs": 100, "losses": 6}, "retention_corrective": {"repairs": 0, "losses": 10}}, "baseline_replay": "exact"}

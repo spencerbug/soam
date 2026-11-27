@@ -1,0 +1,50 @@
+{
+  "id": "WR2-D3",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "/Users/spencerneilan/workspace/soam/reports/writer-retrieval/run.py",
+    "--release",
+    "/Users/spencerneilan/workspace/soam/reports/writer-retrieval/releases/WR2-D3.json"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 30.0,
+    "wall_seconds": 60.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-27T18:20:52Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        83374,
+        83375,
+        83376
+      ],
+      "rss_bytes": 23871488,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.018361666006967425
+    },
+    {
+      "pids": [
+        83374,
+        83375,
+        83379
+      ],
+      "rss_bytes": 310640640,
+      "cpu_seconds_snapshot": 1.06,
+      "cpu_percent_snapshot": 96.0,
+      "elapsed_seconds": 1.0466138750780374
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 310640640,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 83375,
+  "supervisor_pid": 83374,
+  "returncode": 0,
+  "execution_wall_seconds": 2.0572106251493096,
+  "cpu_seconds": 1.4354310000000001,
+  "completed_utc": "2026-11-27T18:20:54Z"
+}

@@ -1,0 +1,57 @@
+{
+  "exact_repeat": true,
+  "cases": [
+    {
+      "bank": 1,
+      "policy": "retain",
+      "q": 103,
+      "prefix": 55
+    },
+    {
+      "bank": 1,
+      "policy": "restart",
+      "q": 96,
+      "prefix": 48
+    },
+    {
+      "bank": 2,
+      "policy": "retain",
+      "q": 112,
+      "prefix": 56
+    },
+    {
+      "bank": 2,
+      "policy": "restart",
+      "q": 0,
+      "prefix": 0
+    },
+    {
+      "bank": 3,
+      "policy": "retain",
+      "q": 36,
+      "prefix": 20
+    },
+    {
+      "bank": 3,
+      "policy": "restart",
+      "q": 0,
+      "prefix": 0
+    },
+    {
+      "bank": 4,
+      "policy": "retain",
+      "q": 0,
+      "prefix": 0
+    },
+    {
+      "bank": 4,
+      "policy": "restart",
+      "q": 0,
+      "prefix": 0
+    }
+  ],
+  "cue_fields": 432,
+  "feature_updates": 256,
+  "feature_tolerance": 1e-12,
+  "cue_comparison": "exact"
+}

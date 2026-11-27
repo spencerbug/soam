@@ -1,0 +1,11596 @@
+{
+ "cooccurrence-restart": [
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 114,
+   "scores": [
+    1.53125,
+    1.53125
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 114,
+   "scores": [
+    1.53125,
+    1.53125
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 116,
+   "scores": [
+    1.3125,
+    1.3125
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 116,
+   "scores": [
+    1.3125,
+    1.3125
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 56,
+   "q": 120,
+   "scores": [
+    2.125,
+    2.125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 56,
+   "q": 120,
+   "scores": [
+    2.125,
+    2.125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 57,
+   "q": 121,
+   "scores": [
+    1.625,
+    1.625
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 57,
+   "q": 121,
+   "scores": [
+    1.625,
+    1.625
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 122,
+   "scores": [
+    2.3125,
+    2.3125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 122,
+   "scores": [
+    2.3125,
+    2.3125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 59,
+   "q": 123,
+   "scores": [
+    0.84375,
+    0.84375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 59,
+   "q": 123,
+   "scores": [
+    0.84375,
+    0.84375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 124,
+   "scores": [
+    2.5,
+    2.5
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 124,
+   "scores": [
+    2.5,
+    2.5
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 61,
+   "q": 125,
+   "scores": [
+    1.21875,
+    1.21875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 61,
+   "q": 125,
+   "scores": [
+    1.21875,
+    1.21875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 62,
+   "q": 126,
+   "scores": [
+    2.1875,
+    2.1875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 62,
+   "q": 126,
+   "scores": [
+    2.1875,
+    2.1875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 63,
+   "q": 127,
+   "scores": [
+    1.875,
+    1.875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 63,
+   "q": 127,
+   "scores": [
+    1.875,
+    1.875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  }
+ ],
+ "cooccurrence-retain": [
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 48,
+   "q": 104,
+   "scores": [
+    1.84375,
+    1.84375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 48,
+   "q": 104,
+   "scores": [
+    1.84375,
+    1.84375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 49,
+   "q": 105,
+   "scores": [
+    2.1875,
+    2.3125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 49,
+   "q": 105,
+   "scores": [
+    2.1875,
+    2.3125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 50,
+   "q": 106,
+   "scores": [
+    2.09375,
+    2.09375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 50,
+   "q": 106,
+   "scores": [
+    2.09375,
+    2.09375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 51,
+   "q": 107,
+   "scores": [
+    1.9375,
+    2.03125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 51,
+   "q": 107,
+   "scores": [
+    1.9375,
+    2.03125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 52,
+   "q": 108,
+   "scores": [
+    1.84375,
+    1.90625
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 52,
+   "q": 108,
+   "scores": [
+    1.84375,
+    1.90625
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 53,
+   "q": 109,
+   "scores": [
+    1.46875,
+    1.46875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 53,
+   "q": 109,
+   "scores": [
+    1.46875,
+    1.46875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 54,
+   "q": 110,
+   "scores": [
+    2.1875,
+    2.3125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 54,
+   "q": 110,
+   "scores": [
+    2.1875,
+    2.3125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 114,
+   "scores": [
+    1.53125,
+    1.53125
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 114,
+   "scores": [
+    1.53125,
+    1.53125
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 116,
+   "scores": [
+    1.3125,
+    1.3125
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 116,
+   "scores": [
+    1.3125,
+    1.3125
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 56,
+   "q": 120,
+   "scores": [
+    2.125,
+    2.125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 56,
+   "q": 120,
+   "scores": [
+    2.125,
+    2.125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 57,
+   "q": 121,
+   "scores": [
+    1.625,
+    1.625
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 57,
+   "q": 121,
+   "scores": [
+    1.625,
+    1.625
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 122,
+   "scores": [
+    2.3125,
+    2.3125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 122,
+   "scores": [
+    2.3125,
+    2.3125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 59,
+   "q": 123,
+   "scores": [
+    0.84375,
+    0.84375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 59,
+   "q": 123,
+   "scores": [
+    0.84375,
+    0.84375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 124,
+   "scores": [
+    2.5,
+    2.5
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 124,
+   "scores": [
+    2.5,
+    2.5
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 61,
+   "q": 125,
+   "scores": [
+    1.21875,
+    1.21875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 61,
+   "q": 125,
+   "scores": [
+    1.21875,
+    1.21875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 62,
+   "q": 126,
+   "scores": [
+    2.1875,
+    2.1875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 62,
+   "q": 126,
+   "scores": [
+    2.1875,
+    2.1875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 63,
+   "q": 127,
+   "scores": [
+    1.875,
+    1.875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 63,
+   "q": 127,
+   "scores": [
+    1.875,
+    1.875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  }
+ ],
+ "corrective-restart": [
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 10,
+   "q": 26,
+   "scores": [
+    1.4034242630004883,
+    1.2197351455688477
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 10,
+   "q": 26,
+   "scores": [
+    1.4034242630004883,
+    1.2197351455688477
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 12,
+   "q": 28,
+   "scores": [
+    1.391118049621582,
+    1.0975666046142578
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 12,
+   "q": 28,
+   "scores": [
+    1.391118049621582,
+    1.0975666046142578
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 13,
+   "q": 29,
+   "scores": [
+    1.2358274459838867,
+    1.1379756927490234
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 13,
+   "q": 29,
+   "scores": [
+    1.2358274459838867,
+    1.1379756927490234
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 15,
+   "q": 31,
+   "scores": [
+    1.6393203735351562,
+    1.4194936752319336
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 15,
+   "q": 31,
+   "scores": [
+    1.6393203735351562,
+    1.4194936752319336
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 16,
+   "q": 40,
+   "scores": [
+    1.0049066543579102,
+    1.2218294143676758
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 16,
+   "q": 40,
+   "scores": [
+    1.0049066543579102,
+    1.2218294143676758
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 19,
+   "q": 43,
+   "scores": [
+    0.8635568618774414,
+    1.1206293106079102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 19,
+   "q": 43,
+   "scores": [
+    0.8635568618774414,
+    1.1206293106079102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 21,
+   "q": 45,
+   "scores": [
+    1.0699043273925781,
+    1.0835142135620117
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 21,
+   "q": 45,
+   "scores": [
+    1.0699043273925781,
+    1.0835142135620117
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 23,
+   "q": 47,
+   "scores": [
+    1.3007888793945312,
+    1.3700246810913086
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 23,
+   "q": 47,
+   "scores": [
+    1.3007888793945312,
+    1.3700246810913086
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 24,
+   "q": 56,
+   "scores": [
+    1.0115747451782227,
+    1.168858528137207
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 24,
+   "q": 56,
+   "scores": [
+    1.0115747451782227,
+    1.168858528137207
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 30,
+   "q": 62,
+   "scores": [
+    1.0503854751586914,
+    1.3676252365112305
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 30,
+   "q": 62,
+   "scores": [
+    1.0503854751586914,
+    1.3676252365112305
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 31,
+   "q": 63,
+   "scores": [
+    1.2061996459960938,
+    1.2062349319458008
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 31,
+   "q": 63,
+   "scores": [
+    1.2061996459960938,
+    1.2062349319458008
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 32,
+   "q": 72,
+   "scores": [
+    1.1796674728393555,
+    1.344172477722168
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 32,
+   "q": 72,
+   "scores": [
+    1.1796674728393555,
+    1.344172477722168
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 34,
+   "q": 74,
+   "scores": [
+    1.038924217224121,
+    1.1741886138916016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 34,
+   "q": 74,
+   "scores": [
+    1.038924217224121,
+    1.1741886138916016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 38,
+   "q": 78,
+   "scores": [
+    1.0071144104003906,
+    1.060866355895996
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 38,
+   "q": 78,
+   "scores": [
+    1.0071144104003906,
+    1.060866355895996
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 39,
+   "q": 79,
+   "scores": [
+    1.3460102081298828,
+    1.3624162673950195
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 39,
+   "q": 79,
+   "scores": [
+    1.3460102081298828,
+    1.3624162673950195
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 49,
+   "q": 105,
+   "scores": [
+    1.4539575576782227,
+    1.061793327331543
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 49,
+   "q": 105,
+   "scores": [
+    1.4539575576782227,
+    1.061793327331543
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 50,
+   "q": 106,
+   "scores": [
+    1.0751819610595703,
+    0.8257865905761719
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 50,
+   "q": 106,
+   "scores": [
+    1.0751819610595703,
+    0.8257865905761719
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 51,
+   "q": 107,
+   "scores": [
+    1.50677490234375,
+    1.415914535522461
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 51,
+   "q": 107,
+   "scores": [
+    1.50677490234375,
+    1.415914535522461
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 52,
+   "q": 108,
+   "scores": [
+    1.237473487854004,
+    1.0738611221313477
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 52,
+   "q": 108,
+   "scores": [
+    1.237473487854004,
+    1.0738611221313477
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 54,
+   "q": 110,
+   "scores": [
+    1.4047794342041016,
+    1.338815689086914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 54,
+   "q": 110,
+   "scores": [
+    1.4047794342041016,
+    1.338815689086914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 56,
+   "q": 120,
+   "scores": [
+    1.2467279434204102,
+    1.2467279434204102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 56,
+   "q": 120,
+   "scores": [
+    1.2467279434204102,
+    1.2467279434204102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 57,
+   "q": 121,
+   "scores": [
+    1.352783203125,
+    1.352783203125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 57,
+   "q": 121,
+   "scores": [
+    1.352783203125,
+    1.352783203125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 122,
+   "scores": [
+    1.442509651184082,
+    1.442509651184082
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 122,
+   "scores": [
+    1.442509651184082,
+    1.442509651184082
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 59,
+   "q": 123,
+   "scores": [
+    0.8793649673461914,
+    0.8793649673461914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 59,
+   "q": 123,
+   "scores": [
+    0.8793649673461914,
+    0.8793649673461914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 124,
+   "scores": [
+    1.2479076385498047,
+    1.2479076385498047
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 60,
+   "q": 124,
+   "scores": [
+    1.2479076385498047,
+    1.2479076385498047
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 61,
+   "q": 125,
+   "scores": [
+    1.059950828552246,
+    1.059950828552246
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 61,
+   "q": 125,
+   "scores": [
+    1.059950828552246,
+    1.059950828552246
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 62,
+   "q": 126,
+   "scores": [
+    1.2498302459716797,
+    1.2498302459716797
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 62,
+   "q": 126,
+   "scores": [
+    1.2498302459716797,
+    1.2498302459716797
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 63,
+   "q": 127,
+   "scores": [
+    0.9415197372436523,
+    0.9415197372436523
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 63,
+   "q": 127,
+   "scores": [
+    0.9415197372436523,
+    0.9415197372436523
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 65,
+   "q": 137,
+   "scores": [
+    1.348374366760254,
+    1.1443195343017578
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 65,
+   "q": 137,
+   "scores": [
+    1.348374366760254,
+    1.1443195343017578
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 67,
+   "q": 139,
+   "scores": [
+    1.5084333419799805,
+    1.292546272277832
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 67,
+   "q": 139,
+   "scores": [
+    1.5084333419799805,
+    1.292546272277832
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 68,
+   "q": 140,
+   "scores": [
+    1.3554887771606445,
+    1.286905288696289
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 68,
+   "q": 140,
+   "scores": [
+    1.3554887771606445,
+    1.286905288696289
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 69,
+   "q": 141,
+   "scores": [
+    1.1364917755126953,
+    1.0622673034667969
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 69,
+   "q": 141,
+   "scores": [
+    1.1364917755126953,
+    1.0622673034667969
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 72,
+   "q": 152,
+   "scores": [
+    1.345179557800293,
+    1.4365015029907227
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 72,
+   "q": 152,
+   "scores": [
+    1.345179557800293,
+    1.4365015029907227
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 73,
+   "q": 153,
+   "scores": [
+    1.0559797286987305,
+    1.2546329498291016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 73,
+   "q": 153,
+   "scores": [
+    1.0559797286987305,
+    1.2546329498291016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 75,
+   "q": 155,
+   "scores": [
+    1.5373668670654297,
+    1.6715803146362305
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 75,
+   "q": 155,
+   "scores": [
+    1.5373668670654297,
+    1.6715803146362305
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 78,
+   "q": 158,
+   "scores": [
+    1.2531099319458008,
+    1.357645034790039
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 78,
+   "q": 158,
+   "scores": [
+    1.2531099319458008,
+    1.357645034790039
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 80,
+   "q": 168,
+   "scores": [
+    1.602086067199707,
+    1.602086067199707
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 80,
+   "q": 168,
+   "scores": [
+    1.602086067199707,
+    1.602086067199707
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 81,
+   "q": 169,
+   "scores": [
+    1.299077033996582,
+    1.299077033996582
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 81,
+   "q": 169,
+   "scores": [
+    1.299077033996582,
+    1.299077033996582
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 82,
+   "q": 170,
+   "scores": [
+    1.2627458572387695,
+    1.2627458572387695
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 82,
+   "q": 170,
+   "scores": [
+    1.2627458572387695,
+    1.2627458572387695
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 83,
+   "q": 171,
+   "scores": [
+    1.3074865341186523,
+    1.3074865341186523
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 83,
+   "q": 171,
+   "scores": [
+    1.3074865341186523,
+    1.3074865341186523
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 84,
+   "q": 172,
+   "scores": [
+    0.9061689376831055,
+    0.9061689376831055
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 84,
+   "q": 172,
+   "scores": [
+    0.9061689376831055,
+    0.9061689376831055
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 85,
+   "q": 173,
+   "scores": [
+    1.1184377670288086,
+    1.1184377670288086
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 85,
+   "q": 173,
+   "scores": [
+    1.1184377670288086,
+    1.1184377670288086
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 86,
+   "q": 174,
+   "scores": [
+    0.935206413269043,
+    0.935206413269043
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 86,
+   "q": 174,
+   "scores": [
+    0.935206413269043,
+    0.935206413269043
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 87,
+   "q": 175,
+   "scores": [
+    0.8447237014770508,
+    0.8447237014770508
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 87,
+   "q": 175,
+   "scores": [
+    0.8447237014770508,
+    0.8447237014770508
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 96,
+   "q": 200,
+   "scores": [
+    0.9896488189697266,
+    1.2017688751220703
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 96,
+   "q": 200,
+   "scores": [
+    0.9896488189697266,
+    1.2017688751220703
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 101,
+   "q": 205,
+   "scores": [
+    1.1033172607421875,
+    1.3103599548339844
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 101,
+   "q": 205,
+   "scores": [
+    1.1033172607421875,
+    1.3103599548339844
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 103,
+   "q": 207,
+   "scores": [
+    1.2578725814819336,
+    1.493544578552246
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 103,
+   "q": 207,
+   "scores": [
+    1.2578725814819336,
+    1.493544578552246
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 105,
+   "q": 217,
+   "scores": [
+    1.3729047775268555,
+    1.272639274597168
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 105,
+   "q": 217,
+   "scores": [
+    1.3729047775268555,
+    1.272639274597168
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 106,
+   "q": 218,
+   "scores": [
+    1.0036649703979492,
+    0.7917718887329102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 106,
+   "q": 218,
+   "scores": [
+    1.0036649703979492,
+    0.7917718887329102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 107,
+   "q": 219,
+   "scores": [
+    0.8405466079711914,
+    0.7875213623046875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 107,
+   "q": 219,
+   "scores": [
+    0.8405466079711914,
+    0.7875213623046875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 108,
+   "q": 220,
+   "scores": [
+    1.1316909790039062,
+    1.1080942153930664
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 108,
+   "q": 220,
+   "scores": [
+    1.1316909790039062,
+    1.1080942153930664
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 109,
+   "q": 221,
+   "scores": [
+    1.257725715637207,
+    1.0077362060546875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 109,
+   "q": 221,
+   "scores": [
+    1.257725715637207,
+    1.0077362060546875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 112,
+   "q": 232,
+   "scores": [
+    1.0052165985107422,
+    1.0052165985107422
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 112,
+   "q": 232,
+   "scores": [
+    1.0052165985107422,
+    1.0052165985107422
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 113,
+   "q": 233,
+   "scores": [
+    1.039607048034668,
+    1.039607048034668
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 113,
+   "q": 233,
+   "scores": [
+    1.039607048034668,
+    1.039607048034668
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 114,
+   "q": 234,
+   "scores": [
+    1.1776952743530273,
+    1.1776952743530273
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 114,
+   "q": 234,
+   "scores": [
+    1.1776952743530273,
+    1.1776952743530273
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 115,
+   "q": 235,
+   "scores": [
+    1.1726999282836914,
+    1.1726999282836914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 115,
+   "q": 235,
+   "scores": [
+    1.1726999282836914,
+    1.1726999282836914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 116,
+   "q": 236,
+   "scores": [
+    1.207794189453125,
+    1.207794189453125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 116,
+   "q": 236,
+   "scores": [
+    1.207794189453125,
+    1.207794189453125
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 117,
+   "q": 237,
+   "scores": [
+    1.1246328353881836,
+    1.1246328353881836
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 117,
+   "q": 237,
+   "scores": [
+    1.1246328353881836,
+    1.1246328353881836
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 118,
+   "q": 238,
+   "scores": [
+    0.8934822082519531,
+    0.8934822082519531
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 118,
+   "q": 238,
+   "scores": [
+    0.8934822082519531,
+    0.8934822082519531
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 119,
+   "q": 239,
+   "scores": [
+    1.3466548919677734,
+    1.3466548919677734
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 119,
+   "q": 239,
+   "scores": [
+    1.3466548919677734,
+    1.3466548919677734
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 121,
+   "q": 249,
+   "scores": [
+    1.3996753692626953,
+    1.3096885681152344
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 121,
+   "q": 249,
+   "scores": [
+    1.3996753692626953,
+    1.3096885681152344
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 122,
+   "q": 250,
+   "scores": [
+    0.9725513458251953,
+    0.9158229827880859
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 122,
+   "q": 250,
+   "scores": [
+    0.9725513458251953,
+    0.9158229827880859
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 124,
+   "q": 252,
+   "scores": [
+    1.0451135635375977,
+    0.8523521423339844
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 124,
+   "q": 252,
+   "scores": [
+    1.0451135635375977,
+    0.8523521423339844
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 126,
+   "q": 254,
+   "scores": [
+    1.2735519409179688,
+    1.1981544494628906
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 126,
+   "q": 254,
+   "scores": [
+    1.2735519409179688,
+    1.1981544494628906
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  }
+ ],
+ "corrective-retain": [
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 0,
+   "prefix": 3,
+   "q": 11,
+   "scores": [
+    0.9639148712158203,
+    0.8793649673461914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 0,
+   "prefix": 3,
+   "q": 11,
+   "scores": [
+    0.9639148712158203,
+    0.8793649673461914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 0,
+   "prefix": 4,
+   "q": 12,
+   "scores": [
+    1.2479076385498047,
+    1.3689699172973633
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 0,
+   "prefix": 4,
+   "q": 12,
+   "scores": [
+    1.2479076385498047,
+    1.3689699172973633
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 10,
+   "q": 26,
+   "scores": [
+    1.4034242630004883,
+    1.2197351455688477
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 10,
+   "q": 26,
+   "scores": [
+    1.4034242630004883,
+    1.2197351455688477
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 13,
+   "q": 29,
+   "scores": [
+    1.2358274459838867,
+    1.2358274459838867
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 13,
+   "q": 29,
+   "scores": [
+    1.2358274459838867,
+    1.2358274459838867
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 15,
+   "q": 31,
+   "scores": [
+    1.6393203735351562,
+    1.4194936752319336
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 1,
+   "prefix": 15,
+   "q": 31,
+   "scores": [
+    1.6393203735351562,
+    1.4194936752319336
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 20,
+   "q": 36,
+   "scores": [
+    0.04053211212158203,
+    0.04053211212158203
+   ],
+   "stratum": 0,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 18,
+   "q": 42,
+   "scores": [
+    0.9158229827880859,
+    0.9158229827880859
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 18,
+   "q": 42,
+   "scores": [
+    0.9158229827880859,
+    0.9158229827880859
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 19,
+   "q": 43,
+   "scores": [
+    0.8635568618774414,
+    1.1206293106079102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 19,
+   "q": 43,
+   "scores": [
+    0.8635568618774414,
+    1.1206293106079102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 20,
+   "q": 44,
+   "scores": [
+    0.8523521423339844,
+    0.8523521423339844
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 20,
+   "q": 44,
+   "scores": [
+    0.8523521423339844,
+    0.8523521423339844
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 21,
+   "q": 45,
+   "scores": [
+    1.0835142135620117,
+    1.0699043273925781
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 2,
+   "prefix": 21,
+   "q": 45,
+   "scores": [
+    1.0835142135620117,
+    1.0699043273925781
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 24,
+   "q": 56,
+   "scores": [
+    1.168858528137207,
+    1.168858528137207
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 24,
+   "q": 56,
+   "scores": [
+    1.168858528137207,
+    1.168858528137207
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 25,
+   "q": 57,
+   "scores": [
+    1.272639274597168,
+    1.272639274597168
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 25,
+   "q": 57,
+   "scores": [
+    1.272639274597168,
+    1.272639274597168
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 30,
+   "q": 62,
+   "scores": [
+    1.3676252365112305,
+    1.0503854751586914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 30,
+   "q": 62,
+   "scores": [
+    1.3676252365112305,
+    1.0503854751586914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 31,
+   "q": 63,
+   "scores": [
+    1.2062349319458008,
+    1.2061996459960938
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 3,
+   "prefix": 31,
+   "q": 63,
+   "scores": [
+    1.2062349319458008,
+    1.2061996459960938
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 32,
+   "q": 72,
+   "scores": [
+    1.344172477722168,
+    1.344172477722168
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 32,
+   "q": 72,
+   "scores": [
+    1.344172477722168,
+    1.344172477722168
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 34,
+   "q": 74,
+   "scores": [
+    1.1741886138916016,
+    1.038924217224121
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 34,
+   "q": 74,
+   "scores": [
+    1.1741886138916016,
+    1.038924217224121
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 35,
+   "q": 75,
+   "scores": [
+    1.292546272277832,
+    1.292546272277832
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 35,
+   "q": 75,
+   "scores": [
+    1.292546272277832,
+    1.292546272277832
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 38,
+   "q": 78,
+   "scores": [
+    1.060866355895996,
+    1.060866355895996
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 38,
+   "q": 78,
+   "scores": [
+    1.060866355895996,
+    1.060866355895996
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 39,
+   "q": 79,
+   "scores": [
+    1.3624162673950195,
+    1.3460102081298828
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 4,
+   "prefix": 39,
+   "q": 79,
+   "scores": [
+    1.3624162673950195,
+    1.3460102081298828
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 41,
+   "q": 89,
+   "scores": [
+    1.352900505065918,
+    1.352900505065918
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 41,
+   "q": 89,
+   "scores": [
+    1.352900505065918,
+    1.352900505065918
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 42,
+   "q": 90,
+   "scores": [
+    1.2627458572387695,
+    1.3013324737548828
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 42,
+   "q": 90,
+   "scores": [
+    1.2627458572387695,
+    1.3013324737548828
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 43,
+   "q": 91,
+   "scores": [
+    1.3074865341186523,
+    1.3775253295898438
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 43,
+   "q": 91,
+   "scores": [
+    1.3074865341186523,
+    1.3775253295898438
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 44,
+   "q": 92,
+   "scores": [
+    1.0547723770141602,
+    0.9061689376831055
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 44,
+   "q": 92,
+   "scores": [
+    1.0547723770141602,
+    0.9061689376831055
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 45,
+   "q": 93,
+   "scores": [
+    1.1184377670288086,
+    1.3380603790283203
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 45,
+   "q": 93,
+   "scores": [
+    1.1184377670288086,
+    1.3380603790283203
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 46,
+   "q": 94,
+   "scores": [
+    1.1224422454833984,
+    0.935206413269043
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 46,
+   "q": 94,
+   "scores": [
+    1.1224422454833984,
+    0.935206413269043
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 47,
+   "q": 95,
+   "scores": [
+    0.8447237014770508,
+    1.2411880493164062
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 5,
+   "prefix": 47,
+   "q": 95,
+   "scores": [
+    0.8447237014770508,
+    1.2411880493164062
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 49,
+   "q": 105,
+   "scores": [
+    1.061793327331543,
+    1.4539575576782227
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 49,
+   "q": 105,
+   "scores": [
+    1.061793327331543,
+    1.4539575576782227
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 51,
+   "q": 107,
+   "scores": [
+    1.415914535522461,
+    1.50677490234375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 51,
+   "q": 107,
+   "scores": [
+    1.415914535522461,
+    1.50677490234375
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 52,
+   "q": 108,
+   "scores": [
+    1.237473487854004,
+    1.0738611221313477
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 52,
+   "q": 108,
+   "scores": [
+    1.237473487854004,
+    1.0738611221313477
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 54,
+   "q": 110,
+   "scores": [
+    1.338815689086914,
+    1.4047794342041016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 6,
+   "prefix": 54,
+   "q": 110,
+   "scores": [
+    1.338815689086914,
+    1.4047794342041016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 56,
+   "q": 120,
+   "scores": [
+    1.2467279434204102,
+    1.1434097290039062
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 56,
+   "q": 120,
+   "scores": [
+    1.2467279434204102,
+    1.1434097290039062
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 57,
+   "q": 121,
+   "scores": [
+    1.352783203125,
+    1.3213520050048828
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 57,
+   "q": 121,
+   "scores": [
+    1.352783203125,
+    1.3213520050048828
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 122,
+   "scores": [
+    1.442509651184082,
+    0.9228458404541016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 58,
+   "q": 122,
+   "scores": [
+    1.442509651184082,
+    0.9228458404541016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 61,
+   "q": 125,
+   "scores": [
+    1.059950828552246,
+    1.059950828552246
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 61,
+   "q": 125,
+   "scores": [
+    1.059950828552246,
+    1.059950828552246
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 62,
+   "q": 126,
+   "scores": [
+    1.0176057815551758,
+    1.2498302459716797
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 62,
+   "q": 126,
+   "scores": [
+    1.0176057815551758,
+    1.2498302459716797
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 63,
+   "q": 127,
+   "scores": [
+    0.9415197372436523,
+    0.8715457916259766
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    5,
+    9,
+    10,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 7,
+   "prefix": 63,
+   "q": 127,
+   "scores": [
+    0.9415197372436523,
+    0.8715457916259766
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 65,
+   "q": 137,
+   "scores": [
+    1.1443195343017578,
+    1.348374366760254
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 65,
+   "q": 137,
+   "scores": [
+    1.1443195343017578,
+    1.348374366760254
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 68,
+   "q": 140,
+   "scores": [
+    1.3554887771606445,
+    1.286905288696289
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 68,
+   "q": 140,
+   "scores": [
+    1.3554887771606445,
+    1.286905288696289
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 69,
+   "q": 141,
+   "scores": [
+    1.0622673034667969,
+    1.1364917755126953
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 8,
+   "prefix": 69,
+   "q": 141,
+   "scores": [
+    1.0622673034667969,
+    1.1364917755126953
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 72,
+   "q": 152,
+   "scores": [
+    1.4365015029907227,
+    1.345179557800293
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 72,
+   "q": 152,
+   "scores": [
+    1.4365015029907227,
+    1.345179557800293
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 73,
+   "q": 153,
+   "scores": [
+    1.0559797286987305,
+    1.2546329498291016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 73,
+   "q": 153,
+   "scores": [
+    1.0559797286987305,
+    1.2546329498291016
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 75,
+   "q": 155,
+   "scores": [
+    1.5373668670654297,
+    1.6715803146362305
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 75,
+   "q": 155,
+   "scores": [
+    1.5373668670654297,
+    1.6715803146362305
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 76,
+   "q": 156,
+   "scores": [
+    1.0975666046142578,
+    1.0975666046142578
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 76,
+   "q": 156,
+   "scores": [
+    1.0975666046142578,
+    1.0975666046142578
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 78,
+   "q": 158,
+   "scores": [
+    1.2531099319458008,
+    1.357645034790039
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 9,
+   "prefix": 78,
+   "q": 158,
+   "scores": [
+    1.2531099319458008,
+    1.357645034790039
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 80,
+   "q": 168,
+   "scores": [
+    1.602086067199707,
+    1.2233953475952148
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    12,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 10,
+   "prefix": 80,
+   "q": 168,
+   "scores": [
+    1.602086067199707,
+    1.2233953475952148
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 11,
+   "prefix": 94,
+   "q": 190,
+   "scores": [
+    1.1471977233886719,
+    0.8934822082519531
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 11,
+   "prefix": 94,
+   "q": 190,
+   "scores": [
+    1.1471977233886719,
+    0.8934822082519531
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 96,
+   "q": 200,
+   "scores": [
+    0.9896488189697266,
+    1.2017688751220703
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 96,
+   "q": 200,
+   "scores": [
+    0.9896488189697266,
+    1.2017688751220703
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 98,
+   "q": 202,
+   "scores": [
+    0.8257865905761719,
+    0.8257865905761719
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 98,
+   "q": 202,
+   "scores": [
+    0.8257865905761719,
+    0.8257865905761719
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 101,
+   "q": 205,
+   "scores": [
+    1.3103599548339844,
+    1.3103599548339844
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 101,
+   "q": 205,
+   "scores": [
+    1.3103599548339844,
+    1.3103599548339844
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 103,
+   "q": 207,
+   "scores": [
+    1.493544578552246,
+    1.2578725814819336
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    1,
+    2,
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 12,
+   "prefix": 103,
+   "q": 207,
+   "scores": [
+    1.493544578552246,
+    1.2578725814819336
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 106,
+   "q": 218,
+   "scores": [
+    0.7917718887329102,
+    1.0036649703979492
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 106,
+   "q": 218,
+   "scores": [
+    0.7917718887329102,
+    1.0036649703979492
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 107,
+   "q": 219,
+   "scores": [
+    0.8405466079711914,
+    0.7875213623046875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 107,
+   "q": 219,
+   "scores": [
+    0.8405466079711914,
+    0.7875213623046875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 108,
+   "q": 220,
+   "scores": [
+    1.1316909790039062,
+    1.1080942153930664
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 108,
+   "q": 220,
+   "scores": [
+    1.1316909790039062,
+    1.1080942153930664
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 109,
+   "q": 221,
+   "scores": [
+    1.257725715637207,
+    1.0077362060546875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 13,
+   "prefix": 109,
+   "q": 221,
+   "scores": [
+    1.257725715637207,
+    1.0077362060546875
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 112,
+   "q": 232,
+   "scores": [
+    0.8818111419677734,
+    1.0052165985107422
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 112,
+   "q": 232,
+   "scores": [
+    0.8818111419677734,
+    1.0052165985107422
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 113,
+   "q": 233,
+   "scores": [
+    1.039607048034668,
+    0.8065958023071289
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 113,
+   "q": 233,
+   "scores": [
+    1.039607048034668,
+    0.8065958023071289
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 114,
+   "q": 234,
+   "scores": [
+    1.1776952743530273,
+    0.8641214370727539
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 114,
+   "q": 234,
+   "scores": [
+    1.1776952743530273,
+    0.8641214370727539
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 115,
+   "q": 235,
+   "scores": [
+    1.0906314849853516,
+    1.1726999282836914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 115,
+   "q": 235,
+   "scores": [
+    1.0906314849853516,
+    1.1726999282836914
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 116,
+   "q": 236,
+   "scores": [
+    1.207794189453125,
+    1.1423463821411133
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 116,
+   "q": 236,
+   "scores": [
+    1.207794189453125,
+    1.1423463821411133
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 117,
+   "q": 237,
+   "scores": [
+    1.0773906707763672,
+    1.1246328353881836
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 117,
+   "q": 237,
+   "scores": [
+    1.0773906707763672,
+    1.1246328353881836
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 119,
+   "q": 239,
+   "scores": [
+    1.3466548919677734,
+    1.1084527969360352
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    4,
+    6,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 14,
+   "prefix": 119,
+   "q": 239,
+   "scores": [
+    1.3466548919677734,
+    1.1084527969360352
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 120,
+   "q": 248,
+   "scores": [
+    1.0049066543579102,
+    1.0049066543579102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 120,
+   "q": 248,
+   "scores": [
+    1.0049066543579102,
+    1.0049066543579102
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 121,
+   "q": 249,
+   "scores": [
+    1.3996753692626953,
+    1.3096885681152344
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    false,
+    true
+   ],
+   "feature_correct_lanes": [
+    false,
+    true
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 121,
+   "q": 249,
+   "scores": [
+    1.3996753692626953,
+    1.3096885681152344
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    1.0,
+    0.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 126,
+   "q": 254,
+   "scores": [
+    1.1981544494628906,
+    1.2735519409179688
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": true,
+   "cue_absent": false,
+   "exact_cue_lanes": [
+    true,
+    false
+   ],
+   "feature_correct_lanes": [
+    true,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 126,
+   "q": 254,
+   "scores": [
+    1.1981544494628906,
+    1.2735519409179688
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.0,
+    1.0
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "context": 0,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 127,
+   "q": 255,
+   "scores": [
+    1.3007888793945312,
+    1.3007888793945312
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "context": 1,
+   "correct_lane_excluded": false,
+   "cue_absent": true,
+   "exact_cue_lanes": [
+    false,
+    false
+   ],
+   "feature_correct_lanes": [
+    false,
+    false
+   ],
+   "first_feature_correct": false,
+   "member": 15,
+   "prefix": 127,
+   "q": 255,
+   "scores": [
+    1.3007888793945312,
+    1.3007888793945312
+   ],
+   "stratum": 1,
+   "tie_mix_with_correct_lane": false,
+   "weights": [
+    0.5,
+    0.5
+   ],
+   "wrong_bits": [
+    2,
+    6,
+    10,
+    11,
+    12,
+    13,
+    15
+   ]
+  }
+ ]
+}

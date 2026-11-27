@@ -10,7 +10,104 @@
   },
   "approved": true,
   "campaign": "SOAM-137/WR2",
-  "jobs": [],
+  "jobs": [
+    {
+      "artifacts_after_bytes": 57392,
+      "cpu_cap": 20,
+      "cpu_seconds": 0.7582979999999999,
+      "fits": 0,
+      "id": "WR2-T",
+      "receipt": "reports/writer-retrieval/jobs/WR2-T.json",
+      "root": null,
+      "status": "complete",
+      "wall_cap": 40,
+      "wall_seconds": 2.0567567911930382
+    },
+    {
+      "artifacts_after_bytes": 1193881,
+      "cpu_cap": 30,
+      "cpu_seconds": 1.4845890000000002,
+      "fits": 0,
+      "id": "WR2-F",
+      "receipt": "reports/writer-retrieval/jobs/WR2-F.json",
+      "root": "PB1-fixture",
+      "status": "complete",
+      "wall_cap": 60,
+      "wall_seconds": 2.0605176670942456
+    },
+    {
+      "artifacts_after_bytes": 2299136,
+      "cpu_cap": 30,
+      "cpu_seconds": 1.475967,
+      "fits": 0,
+      "id": "WR2-D1",
+      "receipt": "reports/writer-retrieval/jobs/WR2-D1.json",
+      "root": "PB1-bank01",
+      "status": "complete",
+      "wall_cap": 60,
+      "wall_seconds": 2.0590635840781033
+    },
+    {
+      "artifacts_after_bytes": 3412401,
+      "cpu_cap": 30,
+      "cpu_seconds": 1.471041,
+      "fits": 0,
+      "id": "WR2-D2",
+      "receipt": "reports/writer-retrieval/jobs/WR2-D2.json",
+      "root": "PB1-bank02",
+      "status": "complete",
+      "wall_cap": 60,
+      "wall_seconds": 2.059023374924436
+    },
+    {
+      "artifacts_after_bytes": 4508080,
+      "cpu_cap": 30,
+      "cpu_seconds": 1.4354310000000001,
+      "fits": 0,
+      "id": "WR2-D3",
+      "receipt": "reports/writer-retrieval/jobs/WR2-D3.json",
+      "root": "PB1-bank03",
+      "status": "complete",
+      "wall_cap": 60,
+      "wall_seconds": 2.0572106251493096
+    },
+    {
+      "artifacts_after_bytes": 5658785,
+      "cpu_cap": 30,
+      "cpu_seconds": 1.439842,
+      "fits": 0,
+      "id": "WR2-D4",
+      "receipt": "reports/writer-retrieval/jobs/WR2-D4.json",
+      "root": "PB1-bank04",
+      "status": "complete",
+      "wall_cap": 60,
+      "wall_seconds": 2.057942874962464
+    },
+    {
+      "artifacts_after_bytes": 6764022,
+      "cpu_cap": 30,
+      "cpu_seconds": 1.490344,
+      "fits": 0,
+      "id": "WR2-V",
+      "receipt": "reports/writer-retrieval/jobs/WR2-V.json",
+      "root": "PB1-bank01",
+      "status": "complete",
+      "wall_cap": 60,
+      "wall_seconds": 2.060630250023678
+    },
+    {
+      "artifacts_after_bytes": 6777040,
+      "cpu_cap": 20,
+      "cpu_seconds": 0.104366,
+      "fits": 0,
+      "id": "WR2-Q",
+      "receipt": "reports/writer-retrieval/jobs/WR2-Q.json",
+      "root": null,
+      "status": "complete",
+      "wall_cap": 40,
+      "wall_seconds": 1.0293874589260668
+    }
+  ],
   "limits": {
     "aggregate_rss_bytes": 2147483648,
     "artifact_bytes": 134217728,
@@ -19,6 +116,6 @@
     "fits": 0,
     "summed_wall_seconds": 600
   },
-  "phase": "approved; invariant tests next",
+  "phase": "execution",
   "previous_allocation_transferred": 0
 }
