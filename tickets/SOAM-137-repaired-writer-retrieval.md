@@ -60,4 +60,11 @@ request selects this continuation; no earlier unused numerical allocation transf
 
 ## Completion record
 
-Preparation underway. No WR2 numerical work has run; fresh allocation pending.
+Protocol and standalone source frozen at `af67ac2`; [byte manifest](../reports/writer-retrieval/freeze.json).
+Static validation: `uv run ruff check reports/writer-retrieval` passes;
+`uv run ruff format reports/writer-retrieval` is clean;
+`uv run python scripts/check_tickets.py` validates 138 tickets; `git diff --check` passes.
+No existing implementation was changed and no numerical tests or WR2 inference ran.
+Fresh zero-fit allocation requested; ledger remains closed to execution until approved.
+The owner's optimization idea is retained in SOAM-136 without selecting a new
+compression or biological-learning experiment.
