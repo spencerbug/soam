@@ -1,9 +1,24 @@
 {
+  "approval": {
+    "builds": 0,
+    "cpu_only": true,
+    "date": "2026-11-27",
+    "fits": 0,
+    "owner_reply": "Approve these limits",
+    "qwen": false,
+    "source_commit": "af67ac22fa7fcd9f88e86a3e31e4c611bd30b9d3"
+  },
+  "approved": true,
   "campaign": "SOAM-137/WR2",
-  "approved": false,
-  "phase": "preparation; fresh allocation pending",
-  "previous_allocation_transferred": 0,
-  "limits": {"fits": 0, "builds": 0, "cpu_seconds": 300, "summed_wall_seconds": 600,
-    "aggregate_rss_bytes": 2147483648, "artifact_bytes": 134217728},
-  "jobs": []
+  "jobs": [],
+  "limits": {
+    "aggregate_rss_bytes": 2147483648,
+    "artifact_bytes": 134217728,
+    "builds": 0,
+    "cpu_seconds": 300,
+    "fits": 0,
+    "summed_wall_seconds": 600
+  },
+  "phase": "approved; invariant tests next",
+  "previous_allocation_transferred": 0
 }
