@@ -1,5 +1,7 @@
 # Work packages and completion criteria
 
+**November 27 WR2 selected:** [SOAM-137](../tickets/SOAM-137-repaired-writer-retrieval.md), P0/in_progress, high, reuses the repaired weights to test ordinary retrieval under unchanged retain/restart and feature dynamics. [Protocol](WRITER_RETRIEVAL.md). Zero fits/builds, CPU only, Qwen off; fresh allocation pending. Writer compression and selective replay remain deferred.
+
 **November 26 WR1 complete:** [SOAM-136](../tickets/SOAM-136-fixed-code-writer-repair.md), P0/done, high, repaired all 32 pairs and every free singleton erasure with unchanged representation and dynamics. [Report](../reports/WRITER_REPAIR.md). Larger-erasure failures and unsupported ambiguous completions remain. Six fits, exact repeat and independent verification passed; CPU only, Qwen off. Allocation closed; no successor selected.
 
 **November 26 CB1 complete:** [SOAM-133–135](../tickets/SOAM-133-cue-basin-diagnostic.md) completed the zero-fit archived-bank diagnostic. [Fresh independent judgment](../reports/cue-basin-campaign/adjudication/judgment.md) prioritizes writing or representation:28/32 twin pairs contain a distinguishing singleton defect; four remain locally robust with unresolved retrieval. CPU only, Qwen off; historical gates unchanged and no successor selected. [Report](../reports/CUE_BASIN_DIAGNOSTIC.md).

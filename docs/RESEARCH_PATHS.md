@@ -1,6 +1,8 @@
 # Conditional research paths
 
-**Current state — November25:** [The information campaign](../reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) is complete through SOAM-122–126 and independent judgment. No experimental successor is selected. The recommendation is an owner-level decision on the benefit ordinary neural controller access must provide over direct lookup; this does not activate a method, sensing, online revision or historical conditional tickets. Prior gates and dated routing records below remain preserved.
+**Current state — November 27:** The owner selected [WR2 / SOAM-137](WRITER_RETRIEVAL.md) after WR1 repaired all 32 pairs locally. The next test replaces only frozen cue weights in ordinary PB1 retrieval; it separates candidate access, feature output and ambiguity. Zero fits/builds; fresh allocation pending. Compression/selective replay are deferred. Earlier dated routing decisions below retain their historical meaning.
+
+**Historical state — November25:** [The information campaign](../reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) is complete through SOAM-122–126 and independent judgment. No experimental successor is selected. The recommendation is an owner-level decision on the benefit ordinary neural controller access must provide over direct lookup; this does not activate a method, sensing, online revision or historical conditional tickets. Prior gates and dated routing records below remain preserved.
 
 **November 24 GCAP-D1 complete:** [The first capacity development screen](../reports/STUDY_GCAP_DEV.md) completes SOAM-109–111: 48 screen fits, eight lookup controls and an exact repeat. GATE passes eight associations but fails 32; larger recurrent/feedforward controls pass 32. No gated-capacity advantage is observed; 28/48 fits do not plateau. Cue-change failures expose a reset-versus-continuous-recall distinction. No confirmation, successor or integration gate is activated.
 

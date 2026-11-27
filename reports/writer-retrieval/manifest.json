@@ -1,0 +1,16 @@
+{
+  "study": "WR2",
+  "roots": ["PB1-fixture", "PB1-bank01", "PB1-bank02", "PB1-bank03", "PB1-bank04"],
+  "writers": ["cooccurrence", "corrective"],
+  "policies": ["retain", "restart"],
+  "primary": {"contrast": "corrective-restart minus cooccurrence-restart", "gain": 13, "banks_at_gain": 3, "other_bank_positive": true, "no_bit_error_increase": true, "max_member_loss": 1},
+  "secondary": {"contrast": "corrective-retain minus corrective-restart", "same_effect_guards": true},
+  "reliability": {"resolved_min_accepted": 231, "each_stratum_max_accepted_wrong": 12, "required_banks": 4},
+  "verification": {"repeat": "exact", "cue": "exact", "feature_atol": 1e-12, "feature_rtol": 0},
+  "work_per_root": {"cue_fields": 32256, "D_projections": 2560, "feature_updates": 20480},
+  "runtime": {"device": "cpu", "dtype": "float64", "threads": 1, "qwen": false},
+  "plan": ["WR2-T", "WR2-F", "WR2-D1", "WR2-D2", "WR2-D3", "WR2-D4", "WR2-V", "WR2-Q", "WR2-RED"],
+  "recovery_only": ["WR2-R1"],
+  "limits": {"fits": 0, "builds": 0, "cpu_seconds": 300, "summed_wall_seconds": 600, "aggregate_rss_bytes": 2147483648, "artifact_bytes": 134217728, "root_comparisons": 7, "cue_fields": 225792, "D_projections": 17920, "feature_updates": 143360, "additional_validation_cue_fields": 2048, "additional_validation_feature_updates": 1024},
+  "numerical_release": false
+}

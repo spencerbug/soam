@@ -1,0 +1,9 @@
+{
+  "campaign": "SOAM-137/WR2",
+  "approved": false,
+  "phase": "preparation; fresh allocation pending",
+  "previous_allocation_transferred": 0,
+  "limits": {"fits": 0, "builds": 0, "cpu_seconds": 300, "summed_wall_seconds": 600,
+    "aggregate_rss_bytes": 2147483648, "artifact_bytes": 134217728},
+  "jobs": []
+}

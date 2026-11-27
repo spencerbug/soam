@@ -1,5 +1,7 @@
 # SOAM — Self-Organizing Attractor Memory
 
+**November 27 writer follow-up selected.** WR1 repaired local storage in all 32 twin pairs with unchanged codes and dynamics. [WR1 report](reports/WRITER_REPAIR.md). [WR2 / SOAM-137](docs/WRITER_RETRIEVAL.md) now asks whether ordinary partial glimpses reach those memories and reconstruct their features. Zero fits/builds; CPU only, Qwen off; fresh allocation pending. Compact cumulative constraints and selective replay are [deferred optimization ideas](tickets/SOAM-136-fixed-code-writer-repair.md#deferred-optimization--owner-note-november-27).
+
 **November 26 cue-basin diagnostic complete.** In 28/32 PB1 twin pairs, one member cannot restore a distinguishing symbol even with the other fifteen groups correct. Four pairs pass local checks but retain unresolved retrieval. The fresh Astra judge prioritizes writing or representation. [Report and recovery curves](reports/CUE_BASIN_DIAGNOSTIC.md) · [32-pair map](reports/cue-basin-campaign/adjudication/pair-map.md) · [Judgment](reports/cue-basin-campaign/adjudication/judgment.md). Zero fits; no successor selected.
 
 **November 26 passive two-stage study complete.** Keeping two cue candidates after an ambiguous first glimpse lost 27 exact feature reconstructions per 1,024 resolving decisions versus equal-work restart. The same recurrent feature receiver reconstructed every identifiable item when given a compatible-key lookup. [Report and error DAG](reports/PASSIVE_BRANCH_COMPLETION.md) · [Judgment](reports/passive-branch-campaign/adjudication/judgment.md).

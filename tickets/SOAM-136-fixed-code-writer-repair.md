@@ -13,7 +13,7 @@ depends_on: ["SOAM-133"]
 labels: ["type:experiment", "priority:P0", "milestone:M1"]
 assignees: []
 created: "2026-11-26"
-updated: "2026-11-26"
+updated: "2026-11-27"
 github_issue: null
 decision: null
 ---
@@ -90,3 +90,24 @@ general capacity, ordinary access, online learning or embodied control. The
 owner-selected narrow comparison avoided an unsupported architecture change;
 the result is flagged as a publication candidate. No successor or publication
 is selected. Allocation closes; unused attempts do not transfer.
+
+## Deferred optimization — owner note, November 27
+
+The owner asked to retain, but not execute, the idea of a running summary of
+cumulative writing constraints: compress redundant constraints, prioritize vulnerable
+distinctions, and use selective replay with occasional full audits. Full WR1 replay
+remains the reference. A summary must protect each prototype's reconstructability;
+an average loss can hide a failed twin. Fixed-size, logarithmic-memory or constant-time
+exact preservation is unproved and may be impossible without additional structure.
+Summary maintenance, correction iterations, retained examples and audit costs must
+all count in a future comparison. This is future capability, not the selected next
+experiment or permission to reuse the closed allocation.
+
+Biological motivation is limited and explicit: human evidence links weak memories
+to preferential replay ([Schapiro et al., 2018](https://www.nature.com/articles/s41467-018-06213-1));
+fast/slow synaptic consolidation is a computational mechanism
+([Benna and Fusi, 2016](https://www.nature.com/articles/nn.4401)); local dendritic
+error correction has computational precedents
+([Mikulasch et al., 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8685685/)).
+None establishes a biological checksum, our scaling bounds or biological validity
+of WR1's exhaustive replay, exact symmetry and global normalization.
