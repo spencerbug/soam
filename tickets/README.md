@@ -1,6 +1,6 @@
 # SOAM issue backlog
 
-**November 27 WR2 selected:** [SOAM-137](SOAM-137-repaired-writer-retrieval.md), P0/in_progress, high, tests ordinary retrieval with WR1 weights. [Protocol](../docs/WRITER_RETRIEVAL.md). Zero fits/builds, CPU only, Qwen off; fresh allocation pending. Cumulative-constraint compression and selective replay are deferred in SOAM-136.
+**November 27 WR2 complete:** [SOAM-137](SOAM-137-repaired-writer-retrieval.md), P0/done, high, improves ordinary resolving recall 578→1,018/1,024 with repaired weights. [Report](../reports/WRITER_RETRIEVAL.md). Writer-effect guards pass; ambiguity reliability fails; retention remains worse. Zero fits/builds, six tests, exact baseline/repeat and eight independent paths pass. CPU only, Qwen off; allocation closed, optimization deferred, no successor selected.
 
 **November 26 WR1 complete:** [SOAM-136](SOAM-136-fixed-code-writer-repair.md), P0/done, high, repaired all 32 twin pairs and all free singleton erasures with fixed codes and dynamics. [Report](../reports/WRITER_REPAIR.md). Six fits, exact repeat and independent field verification passed. Larger-erasure and ambiguity limits remain. CPU only, Qwen off; allocation closed and no successor selected.
 

@@ -1,4 +1,24 @@
 {
+  "actual": {
+    "artifact_scope": "working-tree study files plus entire touched research indexes/tickets; includes 1 MiB final closure headroom; excludes git object duplicates",
+    "artifact_snapshot_bytes": 7279161,
+    "builds": 0,
+    "closure_reserve_bytes": 1048576,
+    "conservative_artifact_bytes": 8327737,
+    "cpu_seconds": 9.792969,
+    "failed_jobs": 0,
+    "fits": 0,
+    "independent_verification_cue_fields": 432,
+    "independent_verification_feature_updates": 256,
+    "invariant_tests": 6,
+    "peak_sampled_tree_rss_bytes": 310902784,
+    "regular_root_D_projections": 15360,
+    "regular_root_cue_fields": 193536,
+    "regular_root_feature_updates": 122880,
+    "root_comparisons": 6,
+    "summed_wall_seconds": 17.502033960074186,
+    "supervised_jobs_including_description": 10
+  },
   "approval": {
     "builds": 0,
     "cpu_only": true,
@@ -8,7 +28,7 @@
     "qwen": false,
     "source_commit": "af67ac22fa7fcd9f88e86a3e31e4c611bd30b9d3"
   },
-  "approved": true,
+  "approved": false,
   "campaign": "SOAM-137/WR2",
   "jobs": [
     {
@@ -106,6 +126,32 @@
       "status": "complete",
       "wall_cap": 40,
       "wall_seconds": 1.0293874589260668
+    },
+    {
+      "artifacts_after_bytes": 6856067,
+      "cpu_cap": 20,
+      "cpu_seconds": 0.04023,
+      "fits": 0,
+      "id": "WR2-RED",
+      "postprocessing": {
+        "cpu_seconds": 0.092861,
+        "id": "WR2-REPORT",
+        "new_model_updates": 0,
+        "purpose": "post-lock descriptive extraction of frozen witness and tables",
+        "receipt": "reports/writer-retrieval/jobs/WR2-REPORT.json",
+        "reservation_within_parent": {
+          "cpu_seconds": 5,
+          "wall_seconds": 10
+        },
+        "source": "reports/writer-retrieval/describe.py",
+        "status": "complete",
+        "wall_seconds": 1.031373333884403
+      },
+      "receipt": "reports/writer-retrieval/jobs/WR2-RED.json",
+      "root": null,
+      "status": "complete",
+      "wall_cap": 40,
+      "wall_seconds": 1.0301279998384416
     }
   ],
   "limits": {
@@ -116,6 +162,7 @@
     "fits": 0,
     "summed_wall_seconds": 600
   },
-  "phase": "execution",
-  "previous_allocation_transferred": 0
+  "phase": "complete; allocation closed",
+  "previous_allocation_transferred": 0,
+  "unused_recovery_transfers": false
 }

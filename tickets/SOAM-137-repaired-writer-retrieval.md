@@ -3,7 +3,7 @@ schema_version: 2
 id: "SOAM-137"
 title: "Test ordinary retrieval with repaired cue weights"
 type: "experiment"
-status: "in_progress"
+status: "done"
 priority: "P0"
 recommended_thinking: "high"
 milestone: "M1"
@@ -40,11 +40,11 @@ constraint compression or biological implementation is selected.
 
 ## Acceptance criteria
 
-- [ ] Freeze criteria/source and record fresh bounded allocation before execution.
-- [ ] Verify exact baseline replay, custody, no writes, matched work and ambiguity.
-- [ ] Report primary restart writer effect, secondary retention effect, reliability,
+- [x] Freeze criteria/source and record fresh bounded allocation before execution.
+- [x] Verify exact baseline replay, custody, no writes, matched work and ambiguity.
+- [x] Report primary restart writer effect, secondary retention effect, reliability,
       per-bank/pair outcomes, all confident errors and a replayable trace.
-- [ ] Complete exact repeat, independent numerical check, provenance/resource ledger
+- [x] Complete exact repeat, independent numerical check, provenance/resource ledger
       and scoped conclusion, including unfavorable or invalid outcomes.
 
 ## Metrics / evidence
@@ -60,11 +60,34 @@ request selects this continuation; no earlier unused numerical allocation transf
 
 ## Completion record
 
-Protocol and standalone source frozen at `af67ac2`; [byte manifest](../reports/writer-retrieval/freeze.json).
-Static validation: `uv run ruff check reports/writer-retrieval` passes;
-`uv run ruff format reports/writer-retrieval` is clean;
-`uv run python scripts/check_tickets.py` validates 138 tickets; `git diff --check` passes.
-No existing implementation was changed and no numerical tests or WR2 inference ran.
-Fresh zero-fit allocation requested; ledger remains closed to execution until approved.
-The owner's optimization idea is retained in SOAM-136 without selecting a new
-compression or biological-learning experiment.
+[Report](../reports/WRITER_RETRIEVAL.md) · [All pairs](../reports/writer-retrieval/pair-map.md)
+· [Field-level failure](../reports/writer-retrieval/failure.md).
+
+Protocol/source `af67ac2`, byte custody `f88a3ff`, fresh owner approval `a6cde74`,
+raw lock `5549cf9`. Corrective restart improves 578→1,018 exact resolving features
+per 1,024 decisions; all frozen writer-effect guards pass. Thirty of 32 pairs
+recover every resolving response. Retention is 48 responses worse than restart.
+All arms fail joint reliability; corrective restart accepts all 1,024 ambiguous
+responses and gets 512 wrong. Retain corrected writing plus restart as the scoped
+recurrent comparator; exact-compatible lookup remains the practical reference.
+No successor experiment selected; compressed constraints/selective replay remain
+future capability in SOAM-136.
+
+Validation: six zero-fit pytest tests pass; fixture plus four banks exactly replay
+PB1 baseline arrays; bank01 repeats all numerical arrays and result/error/DAG JSON;
+eight independent cue/feature paths pass. No fits, builds, failures, retries or
+exclusions. `uv run ruff check reports/writer-retrieval` and format check pass;
+`uv run python scripts/check_tickets.py` validates 138 tickets; `git diff --check`
+passes. The full fitting suite was outside this zero-fit allocation; existing
+project implementation was unchanged.
+
+[Ledger](../reports/writer-retrieval/ledger.json): ten supervised jobs including
+post-lock descriptive extraction use 9.792969 CPU seconds, 17.502034 summed wall
+seconds, peak sampled RSS 310,902,784 bytes. Artifact accounting includes closure
+headroom. Allocation closed, unused recovery not transferred. CPU only; Qwen off.
+
+Decision value: local writing repair translates into ordinary retrieval while
+uncertainty handling remains defective. Separate writer-specific prefixes, exact
+baseline replay and a separately scored ambiguous stratum prevent false success.
+This extends the publication-worthy writer result without claiming online learning,
+new representation, biological validity or fresh-bank generalization.

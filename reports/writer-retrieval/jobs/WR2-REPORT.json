@@ -1,0 +1,37 @@
+{
+  "id": "WR2-REPORT",
+  "command": [
+    ".venv/bin/python",
+    "reports/writer-retrieval/describe.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 5.0,
+    "wall_seconds": 10.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-27T18:22:54Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        84871,
+        84872,
+        84873
+      ],
+      "rss_bytes": 24002560,
+      "cpu_seconds_snapshot": 0.04,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.02089154184795916
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24002560,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 84872,
+  "supervisor_pid": 84871,
+  "returncode": 0,
+  "execution_wall_seconds": 1.031373333884403,
+  "cpu_seconds": 0.092861,
+  "completed_utc": "2026-11-27T18:22:55Z"
+}

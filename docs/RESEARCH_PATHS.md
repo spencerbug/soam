@@ -1,6 +1,6 @@
 # Conditional research paths
 
-**Current state — November 27:** The owner selected [WR2 / SOAM-137](WRITER_RETRIEVAL.md) after WR1 repaired all 32 pairs locally. The next test replaces only frozen cue weights in ordinary PB1 retrieval; it separates candidate access, feature output and ambiguity. Zero fits/builds; fresh allocation pending. Compression/selective replay are deferred. Earlier dated routing decisions below retain their historical meaning.
+**Current state — November 27:** [WR2 / SOAM-137](../reports/WRITER_RETRIEVAL.md) is complete. Corrective W improves ordinary restart recall 578→1,018/1,024 while accepting all ambiguous responses and getting half wrong. The scoped recurrent comparator is corrected writing plus restart; lookup remains the practical reference on these noiseless keys. Allocation closed; compression/selective replay deferred; no successor selected. Earlier dated routing decisions below retain their historical meaning.
 
 **Historical state — November25:** [The information campaign](../reports/ASSOCIATIVE_INFORMATION_CAMPAIGN.md) is complete through SOAM-122–126 and independent judgment. No experimental successor is selected. The recommendation is an owner-level decision on the benefit ordinary neural controller access must provide over direct lookup; this does not activate a method, sensing, online revision or historical conditional tickets. Prior gates and dated routing records below remain preserved.
 

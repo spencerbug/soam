@@ -1,0 +1,37 @@
+{
+  "id": "WR2-RED",
+  "command": [
+    "/Users/spencerneilan/workspace/soam/.venv/bin/python",
+    "/Users/spencerneilan/workspace/soam/reports/writer-retrieval/reduce.py"
+  ],
+  "cwd": "/Users/spencerneilan/workspace/soam",
+  "reservation": {
+    "fits": 0,
+    "cpu_seconds": 20.0,
+    "wall_seconds": 40.0,
+    "process_tree_bytes": 1073741824
+  },
+  "started_utc": "2026-11-27T18:21:53Z",
+  "status": "complete",
+  "samples": [
+    {
+      "pids": [
+        84669,
+        84670,
+        84671
+      ],
+      "rss_bytes": 24707072,
+      "cpu_seconds_snapshot": 0.02,
+      "cpu_percent_snapshot": 0.0,
+      "elapsed_seconds": 0.019599833991378546
+    }
+  ],
+  "peak_sampled_tree_rss_bytes": 24707072,
+  "sampling_limits": "RSS every 1s can miss peaks and double-count shared pages. Includes supervisor and descendants; no core isolation. Runner must enforce per-update numerical/artifact limits.",
+  "pid": 84670,
+  "supervisor_pid": 84669,
+  "returncode": 0,
+  "execution_wall_seconds": 1.0301279998384416,
+  "cpu_seconds": 0.04023,
+  "completed_utc": "2026-11-27T18:21:54Z"
+}
